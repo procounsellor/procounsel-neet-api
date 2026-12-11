@@ -1,0 +1,888 @@
+{
+  "sets": [
+    {
+      "key": "DM-S1",
+      "kind": "passage",
+      "section": "DM",
+      "title": "Tyre purchases at Sahyadri Logistics",
+      "contentHtml": "<p>Meera Kulkarni is the Chief Operating Officer of Sahyadri Logistics, a Pune-based trucking company with about 900 employees and six regional offices. One morning she receives an anonymous e-mail, apparently from an employee of the Nashik regional office. It alleges that the Nashik regional head, Vikram Desai, has for two years been buying tyres for the region's fleet from Dhruv Tyres, a dealership owned by his brother-in-law, at prices roughly 8% higher than quotes from two other dealers.</p><p>Vikram is widely regarded as the company's best regional head. Nashik's on-time delivery rate is 97% against a company average of 88%, and last year he personally persuaded the company's largest client not to switch to a competitor. Fleet records show that tyres from Dhruv Tyres have failed less often than those of the region's previous supplier.</p><p>Sahyadri's code of conduct requires employees to declare in writing any family or financial relationship with a vendor they deal with; there is no declaration from Vikram on file. Procurement policy requires three competitive quotes for any purchase above ₹10 lakh. Nashik's tyre purchases total about ₹1.4 crore a year, but every invoice from Dhruv Tyres is below ₹10 lakh. The company's whistle-blower policy promises confidentiality to anyone who reports a concern in good faith. Two other regional heads have complained informally to Meera in the past that Vikram 'gets away with things because he delivers'.</p>"
+    },
+    {
+      "key": "DM-S2",
+      "kind": "passage",
+      "section": "DM",
+      "title": "Renovating a school library",
+      "contentHtml": "<p>The principal of a school wants the school library renovated before the new term begins. The activities involved, their normal durations, the activities that must be finished before each can start, and the extent to which each can be shortened ('crashed') by paying extra are given below.</p><table><tr><th>Activity</th><th>Description</th><th>Normal duration (days)</th><th>Must follow</th><th>Maximum reduction (days)</th><th>Extra cost per day of reduction (₹)</th></tr><tr><td>A</td><td>Remove old shelving</td><td>3</td><td>—</td><td>1</td><td>15,000</td></tr><tr><td>B</td><td>Rewire electricals</td><td>5</td><td>A</td><td>2</td><td>8,000</td></tr><tr><td>C</td><td>Procure new furniture</td><td>7</td><td>—</td><td>3</td><td>4,000</td></tr><tr><td>D</td><td>Paint walls</td><td>4</td><td>B</td><td>1</td><td>5,000</td></tr><tr><td>E</td><td>Install furniture</td><td>3</td><td>C, D</td><td>1</td><td>12,000</td></tr><tr><td>F</td><td>Catalogue books</td><td>6</td><td>A</td><td>2</td><td>3,000</td></tr><tr><td>G</td><td>Re-shelve books</td><td>2</td><td>E, F</td><td>0</td><td>—</td></tr></table><p>Activities with no predecessor can start on the first day, and any number of activities can proceed at the same time. Durations are in whole days, and an activity can be shortened by any whole number of days up to its maximum.</p>"
+    },
+    {
+      "key": "DM-S3",
+      "kind": "passage",
+      "section": "DM",
+      "title": "Karghaa Weavers' Cooperative",
+      "contentHtml": "<p>Karghaa Weavers' Cooperative has 220 member families in a small town in eastern Uttar Pradesh who weave cotton saris on handlooms. The cooperative produces about 7,000 saris a year. It sells about 60% of them to local traders, who pay ₹1,800 a sari in cash on delivery, and the rest at government-sponsored exhibitions in large cities, where saris sell for about ₹3,200 each. Exhibitions, however, are held only five times a year, and saris that do not sell must be carried back. Most weavers buy yarn every week and depend on being paid within a week of handing over a sari. The average age of the weavers is 52, and few young people in the town want to take up the craft.</p><p>The cooperative has received two offers, which are not mutually exclusive.</p><p><strong>Offer 1:</strong> A Bengaluru fashion label offers a three-year contract to buy 3,000 saris a year at ₹2,400 each. The label will supply the designs, which the cooperative may not sell to anyone else, and will pay 60 days after delivery.</p><p><strong>Offer 2:</strong> A large e-commerce marketplace offers to list the cooperative's saris. The marketplace keeps 25% of the selling price as commission, requires orders to be dispatched within 48 hours, and lets buyers return products within 10 days; about 18% of handloom-sari orders on the platform are returned. The cooperative would set its own prices and designs.</p>"
+    },
+    {
+      "key": "DM-S4",
+      "kind": "passage",
+      "section": "DM",
+      "title": "Choosing civic projects",
+      "contentHtml": "<p>The municipal commissioner of a mid-sized city has ₹100 crore from a state urban-development fund to spend this year. Six projects have been proposed:</p><table><tr><th>Project</th><th>Cost (₹ crore)</th><th>Residents benefiting (lakh)</th></tr><tr><td>Solar street-lighting (S)</td><td>20</td><td>9</td></tr><tr><td>Flyover at the station junction (F)</td><td>45</td><td>20</td></tr><tr><td>Primary health centres (H)</td><td>30</td><td>15</td></tr><tr><td>Rainwater-harvesting network (R)</td><td>15</td><td>6</td></tr><tr><td>Electric bus fleet (B)</td><td>35</td><td>17</td></tr><tr><td>Skill-training centre (K)</td><td>25</td><td>10</td></tr></table><p>The following rules apply:</p><ol><li>The flyover and the bus fleet serve the same corridor, so at most one of F and B can be funded.</li><li>The health centres depend on the rainwater-harvesting network for water, so H can be funded only if R is also funded.</li><li>The skill-training centre will be powered by the solar project, so K can be funded only if S is also funded.</li></ol><p>Each project is either fully funded or not funded at all. The benefits of different projects simply add up, and unspent money must be returned. The commissioner wants to maximise the number of residents who benefit.</p>"
+    },
+    {
+      "key": "DM-S5",
+      "kind": "passage",
+      "section": "DM",
+      "title": "Water for Dharangaon",
+      "contentHtml": "<p>Dharangaon, a village of 3,200 people in a drought-prone district, gets its drinking water from a borewell owned by the gram panchayat. The water is pumped into an overhead tank and supplied through a pipeline to public taps. Because the monsoon failed, the borewell now yields only about 90,000 litres a day. The panchayat estimates that residents need at least 20 litres per person per day for drinking and cooking.</p><p>Twelve farmers who grow pomegranates have asked the sarpanch, Sunanda Pawar, to let them draw 40,000 litres a day from the borewell at night for the next six weeks, until the water tankers promised by the district administration arrive. Without water, they say, orchards that took three years to establish will die, and the 150 villagers who work as labourers in the orchards will lose their jobs. One of the twelve farmers is Sunanda's uncle. Last year the promised tankers arrived two weeks late.</p><p>Households in Wadi, a hamlet of mostly landless families at the far end of the pipeline, already receive water only when the overhead tank is more than half full; when the tank runs low, the pressure is too weak for water to reach them.</p>"
+    },
+    {
+      "key": "DM-S6",
+      "kind": "passage",
+      "section": "DM",
+      "title": "Shipping a mango consignment",
+      "contentHtml": "<p>Konkan Fresh, an exporter of Alphonso mangoes, must decide how to send a consignment to Dubai. If the mangoes arrive in good condition, the consignment will sell for ₹24 lakh. Three options are available:</p><ul><li><strong>Air freight</strong> costs ₹7 lakh; the mangoes always arrive in good condition.</li><li><strong>An ordinary sea container</strong> costs ₹2.5 lakh. If the ship is not delayed, the mangoes arrive in good condition; if it is delayed by port congestion, they arrive over-ripe and sell for only ₹9 lakh.</li><li><strong>A refrigerated sea container</strong> costs ₹4.5 lakh. If the ship is delayed, the mangoes arrive in fair condition and sell for ₹18 lakh; otherwise they sell for ₹24 lakh.</li></ul><p>Past records show that at this time of the year the probability that a ship is delayed is 0.25. Profit = sale value − freight cost; ignore all other costs.</p>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "DM-01",
+      "section": "DM",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "DM-S1",
+      "topic": "Decision Making",
+      "subtopic": "Ethics and HR policy",
+      "difficulty": "easy",
+      "stemHtml": "<p>What should Meera do first?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Phone Vikram, read the e-mail out to him and ask him to explain."
+        },
+        {
+          "id": "B",
+          "textHtml": "Ask the internal audit team to verify the facts discreetly — who owns Dhruv Tyres, the invoices and the competing prices — while keeping the complainant's identity protected."
+        },
+        {
+          "id": "C",
+          "textHtml": "Ignore the e-mail, since anonymous complaints are often driven by jealousy and Vikram's results speak for themselves."
+        },
+        {
+          "id": "D",
+          "textHtml": "Suspend Vikram at once and announce the reason to all regional offices, to show that the company takes its code of conduct seriously."
+        },
+        {
+          "id": "E",
+          "textHtml": "Ask the Nashik office manager to find out who sent the e-mail, so that the complaint can be discussed with that person directly."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is best: the allegation is specific and checkable (ownership, invoice values, quotes), so the facts should be established before anyone is accused, and the whistle-blower policy requires confidentiality.</p><p><strong>A</strong> alerts Vikram before the facts are known and lets records be tidied up. <strong>C</strong> ignores a concrete, verifiable allegation; good results do not rule out misconduct, and others have already complained. <strong>D</strong> punishes publicly on an unverified anonymous claim. <strong>E</strong> breaches the promised confidentiality and discourages future reporting.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-02",
+      "section": "DM",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "DM-S1",
+      "topic": "Decision Making",
+      "subtopic": "Ethics and HR policy",
+      "difficulty": "medium",
+      "stemHtml": "<p>Suppose the audit confirms that Dhruv Tyres is owned by Vikram's brother-in-law, that Vikram never declared the relationship, and that the purchases were deliberately split into invoices below ₹10 lakh. It also finds that the lower tyre-failure rate saved the region more than the 8% price premium. Which of the following is the most appropriate conclusion?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Since the company gained financially, no rule was really broken and the matter should be closed."
+        },
+        {
+          "id": "B",
+          "textHtml": "Vikram should be dismissed immediately, and the savings from fewer tyre failures should be ignored as irrelevant."
+        },
+        {
+          "id": "C",
+          "textHtml": "The company should simply continue buying from Dhruv Tyres, because its tyres are better."
+        },
+        {
+          "id": "D",
+          "textHtml": "Vikram breached the disclosure and procurement rules regardless of the commercial outcome; the savings can be weighed in deciding the penalty, and future tyre purchases should go through a proper competitive process in which Dhruv Tyres may also bid."
+        },
+        {
+          "id": "E",
+          "textHtml": "The audit should be repeated by an outside firm, because its findings contradict each other."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> separates the two questions correctly. The breach (no declaration, invoice-splitting to avoid the three-quote rule) exists whatever the outcome; the outcome is relevant to how severe the penalty should be. The supplier question is settled on merit through competition.</p><p><strong>A</strong> confuses a good result with compliance — rules were clearly broken. <strong>B</strong> is too absolute: mitigating facts are legitimately relevant to the penalty. <strong>C</strong> leaves the conflicted, uncompeted arrangement in place. <strong>E</strong>: the findings do not contradict each other — a rule can be broken while the business happens to benefit.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-03",
+      "section": "DM",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "DM-S1",
+      "topic": "Decision Making",
+      "subtopic": "Ethics and HR policy",
+      "difficulty": "medium",
+      "stemHtml": "<p>In his defence, Vikram makes the following arguments. Which of them deserves the LEAST weight in Meera's decision?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\"My region has the best results in the company. Rules written for average performers should not bind someone who delivers.\""
+        },
+        {
+          "id": "B",
+          "textHtml": "\"When I first bought from Dhruv Tyres, our previous supplier had stopped giving us credit and no other dealer in Nashik could supply at short notice.\""
+        },
+        {
+          "id": "C",
+          "textHtml": "\"Tyre failures on highways put our drivers at risk, and Dhruv's tyres failed less often.\""
+        },
+        {
+          "id": "D",
+          "textHtml": "\"I never hid the relationship; several people in the Nashik office knew that my brother-in-law ran the dealership.\""
+        },
+        {
+          "id": "E",
+          "textHtml": "\"I split the invoices because head-office approval for large purchases used to take six weeks, and trucks were standing idle.\""
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> deserves the least weight: it does not explain or mitigate the conduct but claims an exemption from the rules because of performance. Accepting it would confirm the other regional heads' complaint that he 'gets away with things'.</p><p>The others carry at least some weight as context or mitigation, though none excuses the breach: <strong>B</strong> explains how the relationship began; <strong>C</strong> points to a genuine safety benefit; <strong>D</strong> suggests a lack of intent to conceal (though informal knowledge is not a written declaration); <strong>E</strong> points to a real process problem the company should fix.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-04",
+      "section": "DM",
+      "number": 4,
+      "type": "MCQ",
+      "setKey": "DM-S1",
+      "topic": "Decision Making",
+      "subtopic": "Ethics and HR policy",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following changes would best prevent a recurrence of this kind of problem across the company?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Barring relatives of all employees from ever doing business with the company."
+        },
+        {
+          "id": "B",
+          "textHtml": "Paying cash rewards for anonymous complaints about managers."
+        },
+        {
+          "id": "C",
+          "textHtml": "Transferring every regional head to a different region each year."
+        },
+        {
+          "id": "D",
+          "textHtml": "Moving all purchasing decisions, however small, to head office."
+        },
+        {
+          "id": "E",
+          "textHtml": "Applying the three-quote rule to each vendor's total annual purchases rather than to single invoices, flagging split invoices automatically, and requiring every manager to renew a written conflict-of-interest declaration each year."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> closes the two gaps the case exposed — invoice-splitting to stay under the quote threshold, and undeclared relationships — at low cost and without disrupting operations.</p><p><strong>A</strong> is far broader than needed; a declared and competitively tested relative can be a fine vendor. <strong>B</strong> may invite malicious complaints and does not fix the control gap. <strong>C</strong> is disruptive and would cost the company the local relationships that produce results. <strong>D</strong> worsens the slow approvals that partly drove the invoice-splitting.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-05",
+      "section": "DM",
+      "number": 5,
+      "type": "MCQ",
+      "setKey": "DM-S2",
+      "topic": "Decision Making",
+      "subtopic": "Project scheduling",
+      "difficulty": "medium",
+      "stemHtml": "<p>If every activity takes its normal time, which activity can be delayed by the largest number of days without delaying the completion of the renovation?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "C, by 5 days"
+        },
+        {
+          "id": "B",
+          "textHtml": "F, by 4 days"
+        },
+        {
+          "id": "C",
+          "textHtml": "F, by 6 days"
+        },
+        {
+          "id": "D",
+          "textHtml": "C, by 7 days"
+        },
+        {
+          "id": "E",
+          "textHtml": "B, by 2 days"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The paths to the end are: A–B–D–E–G = 3 + 5 + 4 + 3 + 2 = 17 days; C–E–G = 7 + 3 + 2 = 12 days; A–F–G = 3 + 6 + 2 = 11 days. The renovation takes 17 days and A, B, D, E, G are critical (zero slack), which rules out B.</p><p>E cannot start before day 12 (end of D), while C finishes on day 7: C's slack is 5 days. G cannot start before day 15 (end of E), while F finishes on day 9: F's slack is 6 days.</p><p>So the answer is <strong>F, by 6 days</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-06",
+      "section": "DM",
+      "number": 6,
+      "type": "MCQ",
+      "setKey": "DM-S2",
+      "topic": "Decision Making",
+      "subtopic": "Project scheduling",
+      "difficulty": "medium",
+      "stemHtml": "<p>The new term begins in 14 days. What is the minimum extra cost of completing the renovation within 14 days?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹21,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹13,000"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹24,000"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹29,000"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹33,000"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Only the critical path A–B–D–E–G (17 days) exceeds 14, by 3 days; the other paths (12 and 11 days) need no cutting.</p><p>Cheapest cuts on the critical path, per day: D ₹5,000 (max 1), B ₹8,000 (max 2), E ₹12,000, A ₹15,000. Cut D by 1 and B by 2: 5,000 + 16,000 = <strong>₹21,000</strong>. The path becomes 14 days and the other paths stay within 14.</p><p>₹13,000 (D 1 + B 1) achieves only 15 days; ₹33,000 is the cost of 13 days. A full search of all allowed combinations confirms ₹21,000 as the minimum.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-07",
+      "section": "DM",
+      "number": 7,
+      "type": "MCQ",
+      "setKey": "DM-S2",
+      "topic": "Decision Making",
+      "subtopic": "Project scheduling",
+      "difficulty": "hard",
+      "stemHtml": "<p>Before work begins, the furniture supplier says that procurement (C) will take 13 days instead of 7. It can still be shortened by at most 3 days, at ₹4,000 per day. All other data are unchanged. What is now the minimum extra cost of finishing within 14 days?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹21,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹33,000"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹45,000"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹37,000"
+        },
+        {
+          "id": "E",
+          "textHtml": "It is no longer possible to finish within 14 days"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Now C–E–G = 13 + 3 + 2 = 18 days and A–B–D–E–G = 17 days; both must come down to 14.</p><p>C–E–G needs 4 days cut, but C can give at most 3, so E must be cut by 1 (₹12,000). That single cut also shortens A–B–D–E–G to 16.</p><p>Then: C by 3 (₹12,000) brings C–E–G to 14; D by 1 (₹5,000) and B by 1 (₹8,000) bring A–B–D–E–G to 14. Total = 12,000 + 12,000 + 5,000 + 8,000 = <strong>₹37,000</strong>. A–F–G (11 days) is unaffected.</p><p>₹21,000 ignores the delayed furniture; finishing in 14 days is still possible because E can be crashed. Enumerating every allowed combination confirms ₹37,000 as the unique minimum.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-08",
+      "section": "DM",
+      "number": 8,
+      "type": "MCQ",
+      "setKey": "DM-S3",
+      "topic": "Decision Making",
+      "subtopic": "Business strategy",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following is the strongest reason for the cooperative to accept the fashion label's offer?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The label pays more per sari than the cooperative earns at exhibitions."
+        },
+        {
+          "id": "B",
+          "textHtml": "The label will help the cooperative build its own brand among urban buyers."
+        },
+        {
+          "id": "C",
+          "textHtml": "The 60-day payment terms will improve the cooperative's cash flow."
+        },
+        {
+          "id": "D",
+          "textHtml": "Weaving the label's designs will give members new designs to sell at exhibitions."
+        },
+        {
+          "id": "E",
+          "textHtml": "It assures, for three years, a price one-third higher than the traders pay, for about 43% of the cooperative's output, reducing its dependence on uncertain exhibition sales."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong>: ₹2,400 is 33% more than the traders' ₹1,800, and 3,000 of 7,000 saris is about 43% of output — assured demand for three years, compared with exhibitions that are infrequent and leave unsold stock.</p><p><strong>A</strong> is false (₹2,400 &lt; ₹3,200). <strong>B</strong>: the saris are sold under the label's name with the label's designs. <strong>C</strong> is false — 60-day credit worsens cash flow. <strong>D</strong> is ruled out: the designs may not be sold to anyone else.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-09",
+      "section": "DM",
+      "number": 9,
+      "type": "MCQ",
+      "setKey": "DM-S3",
+      "topic": "Decision Making",
+      "subtopic": "Business strategy",
+      "difficulty": "medium",
+      "stemHtml": "<p>If the cooperative accepts the fashion label's offer, which of the following is the most serious risk it must plan for?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The label may ask for more than 3,000 saris a year."
+        },
+        {
+          "id": "B",
+          "textHtml": "Weavers who need payment within a week cannot wait 60 days, so the cooperative will need working capital to pay them while it waits for the label's payment."
+        },
+        {
+          "id": "C",
+          "textHtml": "The label's designs may not appeal to visitors at the exhibitions."
+        },
+        {
+          "id": "D",
+          "textHtml": "Local traders may start offering more than ₹2,400 a sari."
+        },
+        {
+          "id": "E",
+          "textHtml": "No saris will be left to sell on the e-commerce marketplace."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> follows directly from the case: weavers buy yarn weekly and must be paid within a week, but the label pays after 60 days. On 3,000 saris worth ₹72 lakh a year, about two months of sales (roughly ₹12 lakh) will be tied up at any time; without a way to bridge that, weavers may be unable to buy yarn.</p><p><strong>A</strong> is speculative; the contract fixes the quantity. <strong>C</strong> is irrelevant, as the label's designs cannot be sold at exhibitions. <strong>D</strong> would be welcome, not a risk, and nothing suggests it. <strong>E</strong> is false: about 4,000 saris remain for other channels.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-10",
+      "section": "DM",
+      "number": 10,
+      "type": "MCQ",
+      "setKey": "DM-S3",
+      "topic": "Decision Making",
+      "subtopic": "Business strategy",
+      "difficulty": "medium",
+      "stemHtml": "<p>The cooperative's secretary argues that the marketplace is the best long-term option because it lets the cooperative reach buyers directly under its own name. Which of the following would be MOST useful in evaluating his argument?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The number of other sari sellers already listed on the marketplace."
+        },
+        {
+          "id": "B",
+          "textHtml": "The average age of buyers who shop on the marketplace."
+        },
+        {
+          "id": "C",
+          "textHtml": "How much the cooperative would actually keep per sari sold after commission, returns and shipping, compared with the ₹1,800 paid by traders, and whether it can reliably dispatch orders within 48 hours."
+        },
+        {
+          "id": "D",
+          "textHtml": "Whether the fashion label also sells its products on the same marketplace."
+        },
+        {
+          "id": "E",
+          "textHtml": "The number of exhibitions planned for next year."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> tests whether the channel is viable at all: with 25% commission and about 18% returns, the net realisation per sari may be far below the listed price, and a cooperative of ageing weavers in a small town may struggle with 48-hour dispatch. Direct customer reach is worth little if the channel loses money or penalises late dispatch.</p><p><strong>A</strong> and <strong>B</strong> give some market context but not the economics. <strong>D</strong> and <strong>E</strong> are largely irrelevant to whether the marketplace works for the cooperative.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-11",
+      "section": "DM",
+      "number": 11,
+      "type": "MCQ",
+      "setKey": "DM-S4",
+      "topic": "Decision Making",
+      "subtopic": "Selection under constraints",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which set of projects should the commissioner fund?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "S, H, R and B"
+        },
+        {
+          "id": "B",
+          "textHtml": "S, K, R and B"
+        },
+        {
+          "id": "C",
+          "textHtml": "F, H and R"
+        },
+        {
+          "id": "D",
+          "textHtml": "S, H, R and K"
+        },
+        {
+          "id": "E",
+          "textHtml": "F, S and K"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Costs and benefits of the options: S+H+R+B = 20 + 30 + 15 + 35 = ₹100 crore, 9 + 15 + 6 + 17 = <strong>47 lakh</strong>; S+K+R+B = 95, 42; F+H+R = 90, 41; S+H+R+K = 90, 40; F+S+K = 90, 39. All respect the rules.</p><p>Any plan with the flyover (₹45 crore, 20 lakh) has at most ₹55 crore left and cannot include B; the best such plan is F+H+R (41). Without F, the best use of ₹100 crore is S+H+R+B, which spends the full budget. Answer: <strong>S, H, R and B</strong>.</p><p>(Every allowed combination within the budget was enumerated to confirm this.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-12",
+      "section": "DM",
+      "number": 12,
+      "type": "MCQ",
+      "setKey": "DM-S4",
+      "topic": "Decision Making",
+      "subtopic": "Selection under constraints",
+      "difficulty": "medium",
+      "stemHtml": "<p>If the fund were raised to ₹110 crore, how would the best plan change?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "It would not change; the extra ₹10 crore would be returned."
+        },
+        {
+          "id": "B",
+          "textHtml": "The skill-training centre would be added to the current plan."
+        },
+        {
+          "id": "C",
+          "textHtml": "Rainwater harvesting would be dropped and the skill-training centre added."
+        },
+        {
+          "id": "D",
+          "textHtml": "The bus fleet would be replaced by the flyover, raising the number of residents benefiting to 50 lakh."
+        },
+        {
+          "id": "E",
+          "textHtml": "The bus fleet would be replaced by the flyover and the skill-training centre."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>With ₹110 crore, F+H+R+S costs 45 + 30 + 15 + 20 = 110 and benefits 20 + 15 + 6 + 9 = <strong>50 lakh</strong>, more than the 47 lakh of S+H+R+B. So the bus fleet gives way to the flyover.</p><p><strong>B</strong> would cost 125. <strong>C</strong> breaks rule 2 (H needs R). <strong>E</strong> (F+H+R+S+K) would cost 135. <strong>A</strong> is wrong because a better plan becomes affordable.</p><p>(Every allowed combination within the budget was enumerated to confirm this.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-13",
+      "section": "DM",
+      "number": 13,
+      "type": "MCQ",
+      "setKey": "DM-S4",
+      "topic": "Decision Making",
+      "subtopic": "Selection under constraints",
+      "difficulty": "medium",
+      "stemHtml": "<p>Suppose the state government makes the ₹100 crore grant conditional on the flyover being built. Compared with the best plan without this condition, how many fewer lakh residents would benefit?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3"
+        },
+        {
+          "id": "B",
+          "textHtml": "6"
+        },
+        {
+          "id": "C",
+          "textHtml": "8"
+        },
+        {
+          "id": "D",
+          "textHtml": "11"
+        },
+        {
+          "id": "E",
+          "textHtml": "0"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>With F fixed (₹45 crore, 20 lakh), ₹55 crore remains and B is excluded. Options: H+R (45 crore, 21 lakh) → total 41; S+K (45, 19) → 39; S+R (35, 15) → 35. H+R+S would cost 65, too much.</p><p>Best with the flyover = F+H+R = 41 lakh, against 47 lakh without the condition: <strong>6 lakh fewer</strong>.</p><p>(Every allowed combination within the budget was enumerated to confirm this.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-14",
+      "section": "DM",
+      "number": 14,
+      "type": "MCQ",
+      "setKey": "DM-S4",
+      "topic": "Decision Making",
+      "subtopic": "Selection under constraints",
+      "difficulty": "hard",
+      "stemHtml": "<p>Suppose instead that the fund is cut to ₹90 crore (with no condition about the flyover). Which plan is now best?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "S, H and R"
+        },
+        {
+          "id": "B",
+          "textHtml": "H, R and B"
+        },
+        {
+          "id": "C",
+          "textHtml": "S, H, R and K"
+        },
+        {
+          "id": "D",
+          "textHtml": "S, K and B"
+        },
+        {
+          "id": "E",
+          "textHtml": "F, H and R"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Benefits of the candidates within ₹90 crore: S+H+R (65 crore) 30; H+R+B (80) 38; S+H+R+K (90) 40; S+K+B (80) 36; F+H+R (90) <strong>41</strong>. Other allowed plans are no better (for example B+S+R = 70 crore, 32; F+S+K = 90, 39).</p><p>So <strong>F, H and R</strong> is best — a counter-intuitive result: the flyover, which is not in the best ₹100 crore plan, becomes part of the best plan when the budget is cut, because the bus fleet plan can no longer include both H+R and S.</p><p>(Every allowed combination within the budget was enumerated to confirm this.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-15",
+      "section": "DM",
+      "number": 15,
+      "type": "MCQ",
+      "setKey": "DM-S5",
+      "topic": "Decision Making",
+      "subtopic": "Public resource allocation",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following principles should guide the allocation of the borewell's water?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Water should go first to those who would suffer the largest financial loss without it."
+        },
+        {
+          "id": "B",
+          "textHtml": "Since the borewell belongs to the panchayat, it should sell the water to the highest bidder and use the money to hire tankers."
+        },
+        {
+          "id": "C",
+          "textHtml": "Every household's minimum need for drinking and cooking water must be met first; only what remains can be considered for the orchards."
+        },
+        {
+          "id": "D",
+          "textHtml": "The orchards should get priority, because they provide jobs to 150 villagers."
+        },
+        {
+          "id": "E",
+          "textHtml": "The water should be split equally between households and farmers, since both have legitimate claims."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong>: drinking and cooking water is a basic need that no other use can override. Minimum household need = 3,200 × 20 = 64,000 litres a day, leaving about 26,000 litres that can be considered for the orchards.</p><p><strong>A</strong> and <strong>D</strong> put livelihoods above survival needs. <strong>B</strong> would price poor households out of drinking water. <strong>E</strong> (45,000 litres each) would leave households below the minimum.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-16",
+      "section": "DM",
+      "number": 16,
+      "type": "MCQ",
+      "setKey": "DM-S5",
+      "topic": "Decision Making",
+      "subtopic": "Public resource allocation",
+      "difficulty": "medium",
+      "stemHtml": "<p>After the minimum household need is met, about 26,000 litres a day remain. Which of the following is the best decision for Sunanda?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Allow the orchards up to 26,000 litres a day, drawn at night only after the overhead tank has been refilled enough to supply Wadi, review the allocation weekly as the borewell's yield changes, and press the district administration to send the tankers on time."
+        },
+        {
+          "id": "B",
+          "textHtml": "Give the farmers the full 40,000 litres, since the tankers will arrive in six weeks anyway."
+        },
+        {
+          "id": "C",
+          "textHtml": "Refuse the farmers any water, since the panchayat is responsible only for drinking water."
+        },
+        {
+          "id": "D",
+          "textHtml": "Give the farmers 40,000 litres and ask households to manage with 15 litres per person."
+        },
+        {
+          "id": "E",
+          "textHtml": "Allot 26,000 litres a day to the farmers for the full six weeks, with no review, so that they can plan with certainty."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> protects the household minimum (including Wadi, whose supply depends on the tank level), uses the surplus to save the orchards and the jobs they provide, and allows for the risk that the yield falls further or the tankers come late again.</p><p><strong>B</strong> and <strong>D</strong> push households below the minimum, and B relies on tankers that were late last year. <strong>C</strong> wastes water that could save livelihoods without harming anyone. <strong>E</strong> makes a fixed six-week promise from a falling, uncertain source.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-17",
+      "section": "DM",
+      "number": 17,
+      "type": "MCQ",
+      "setKey": "DM-S5",
+      "topic": "Decision Making",
+      "subtopic": "Public resource allocation",
+      "difficulty": "medium",
+      "stemHtml": "<p>One of the twelve farmers is Sunanda's uncle. How should she best handle this?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Step down as sarpanch for the six weeks."
+        },
+        {
+          "id": "B",
+          "textHtml": "Give her uncle's orchard no water, so that nobody can accuse her of favouritism."
+        },
+        {
+          "id": "C",
+          "textHtml": "Say nothing about it, since she intends to be fair anyway."
+        },
+        {
+          "id": "D",
+          "textHtml": "Let her uncle decide how the farmers' share is divided among the twelve farmers."
+        },
+        {
+          "id": "E",
+          "textHtml": "Disclose the relationship, and have the allocation rule decided openly — for example at a gram sabha meeting — and applied to all twelve farmers alike."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> deals with the conflict of interest through disclosure and an open, uniform rule, so the decision is fair and is seen to be fair.</p><p><strong>A</strong> is an over-reaction that leaves the village without its leader in a crisis. <strong>B</strong> is unfair to her uncle — a conflict calls for neutrality, not discrimination. <strong>C</strong> leaves room for suspicion. <strong>D</strong> hands the decision to the very person with the conflict.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-18",
+      "section": "DM",
+      "number": 18,
+      "type": "MCQ",
+      "setKey": "DM-S5",
+      "topic": "Decision Making",
+      "subtopic": "Stakeholder analysis",
+      "difficulty": "hard",
+      "stemHtml": "<p>In the debate between the farmers and the other villagers, whose interests are most likely to be overlooked, and why?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The pomegranate farmers', because their orchards are a private business."
+        },
+        {
+          "id": "B",
+          "textHtml": "The Wadi families', because a debate about total litres ignores that their supply depends on the tank level, which drawing water for the orchards could keep low."
+        },
+        {
+          "id": "C",
+          "textHtml": "The district administration's, because it will be blamed if the tankers are late."
+        },
+        {
+          "id": "D",
+          "textHtml": "The orchard labourers', because nobody has mentioned them."
+        },
+        {
+          "id": "E",
+          "textHtml": "Sunanda's uncle's, because she may lean over backwards to avoid favouring him."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong>: even if the total allocation meets 20 litres per person on paper, Wadi's landless families get water only when the tank is more than half full. Night-time drawing for orchards could keep the tank low and cut them off entirely — a distributional problem the 'litres per day' framing hides, affecting a group with little voice.</p><p><strong>A</strong>: the farmers are the ones making the request — their interests are at the centre of the debate. <strong>C</strong> is not a stakeholder in the allocation itself. <strong>D</strong> is false: the farmers themselves cite the labourers. <strong>E</strong> is a possible bias, but a minor concern compared with an entire hamlet losing drinking water.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-19",
+      "section": "DM",
+      "number": 19,
+      "type": "MCQ",
+      "setKey": "DM-S6",
+      "topic": "Decision Making",
+      "subtopic": "Decisions under uncertainty",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which option gives the highest expected profit, and what is that expected profit?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Air freight, ₹17 lakh"
+        },
+        {
+          "id": "B",
+          "textHtml": "Ordinary sea container, ₹17.75 lakh"
+        },
+        {
+          "id": "C",
+          "textHtml": "Ordinary sea container, ₹21.5 lakh"
+        },
+        {
+          "id": "D",
+          "textHtml": "Refrigerated container, ₹18 lakh"
+        },
+        {
+          "id": "E",
+          "textHtml": "Refrigerated container, ₹19.5 lakh"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Profits (₹ lakh) — Air: 17 whatever happens. Ordinary container: 21.5 if no delay, 6.5 if delayed. Refrigerated container: 19.5 if no delay, 13.5 if delayed.</p><p>Expected profits: Air = 17; Ordinary = 0.75 × 21.5 + 0.25 × 6.5 = 17.75; Refrigerated = 0.75 × 19.5 + 0.25 × 13.5 = 14.625 + 3.375 = <strong>18</strong>.</p><p>So the <strong>refrigerated container, ₹18 lakh</strong>. (₹21.5 lakh and ₹19.5 lakh are the no-delay profits, not expected values.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-20",
+      "section": "DM",
+      "number": 20,
+      "type": "MCQ",
+      "setKey": "DM-S6",
+      "topic": "Decision Making",
+      "subtopic": "Decisions under uncertainty",
+      "difficulty": "hard",
+      "stemHtml": "<p>A shipping-analytics firm offers to tell Konkan Fresh, before it books, whether the ship will be delayed; its forecasts are always correct. On expected-value grounds, what is the most Konkan Fresh should be willing to pay for this service?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹0.75 lakh"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹1.5 lakh"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹2.375 lakh"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹3.375 lakh"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹4.5 lakh"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Profits (₹ lakh) — Air: 17 whatever happens. Ordinary container: 21.5 if no delay, 6.5 if delayed. Refrigerated container: 19.5 if no delay, 13.5 if delayed.</p><p>With perfect information: if told 'no delay' (probability 0.75), choose the ordinary container (21.5); if told 'delay' (0.25), choose air (17). Expected profit = 0.75 × 21.5 + 0.25 × 17 = 16.125 + 4.25 = 20.375.</p><p>Without the information, the best is 18 (refrigerated container). Value of perfect information = 20.375 − 18 = <strong>₹2.375 lakh</strong>.</p><p>₹3.375 lakh wrongly compares with air freight (17) instead of the best option without information.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-21",
+      "section": "DM",
+      "number": 21,
+      "type": "MCQ",
+      "setKey": "DM-S6",
+      "topic": "Decision Making",
+      "subtopic": "Decisions under uncertainty",
+      "difficulty": "hard",
+      "stemHtml": "<p>Suppose the probability of delay, p, were not known to be 0.25. For which values of p would air freight give the highest expected profit of the three options?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "p greater than about 0.42 (5/12)"
+        },
+        {
+          "id": "B",
+          "textHtml": "p greater than 0.30"
+        },
+        {
+          "id": "C",
+          "textHtml": "p greater than about 0.22 (2/9)"
+        },
+        {
+          "id": "D",
+          "textHtml": "p greater than 0.50"
+        },
+        {
+          "id": "E",
+          "textHtml": "For no value of p, since air freight is the most expensive option"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Profits (₹ lakh) — Air: 17 whatever happens. Ordinary container: 21.5 if no delay, 6.5 if delayed. Refrigerated container: 19.5 if no delay, 13.5 if delayed.</p><p>Expected profits: Air = 17; Ordinary = 21.5 − 15p; Refrigerated = 19.5 − 6p.</p><p>Refrigerated beats ordinary when 19.5 − 6p &gt; 21.5 − 15p, i.e. p &gt; 2/9. Air beats refrigerated when 17 &gt; 19.5 − 6p, i.e. p &gt; 5/12 ≈ 0.42; for such p the refrigerated container already beats the ordinary one, so air is then best of all.</p><p>Answer: <strong>p &gt; 5/12 ≈ 0.42</strong>. At p = 0.30, air only ties with the ordinary container (both 17), while the refrigerated container gives 17.7, so 0.30 is the trap. E is wrong: at p &gt; 5/12 the certainty of air outweighs its cost.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  ]
+}

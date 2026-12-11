@@ -1,0 +1,1443 @@
+{
+  "sets": [
+    {
+      "key": "LS-P1",
+      "kind": "passage",
+      "section": "LS",
+      "title": "The psychology of waiting",
+      "contentHtml": "<p>Engineers who design queues tend to measure success in minutes: the average time a customer waits before being served. The measure is precise and easy to compare across branches, and it points to an obvious remedy — more counters, more staff, faster service. But customers do not experience averages. They experience particular waits, and the way they judge those waits departs from the clock in ways that are by now well documented. Unoccupied time feels longer than occupied time; a wait of unknown length feels longer than one whose end is in sight; and a wait that seems unfair — someone who arrived later being served first — can rankle long after a longer but orderly wait has been forgotten.</p><p>These findings have given rise to a small industry of what might be called perception management. Mirrors beside lifts, progress bars that advance briskly at the start, and announced waiting times deliberately padded so that service seems to arrive early all aim to shorten the felt wait without touching the real one. Their defenders point out that they are cheap. An extra cashier costs a salary every month; a screen showing estimated waiting times is paid for once.</p><p>Yet the approach has limits that its enthusiasts rarely acknowledge. Tricks that work because customers do not notice them tend to stop working once they are noticed: a padded estimate that is always beaten teaches regular customers to discount it, and the progress bar that races and then stalls becomes a joke. More seriously, perception management can become a substitute for capacity. A bank branch that has learnt to make a forty-minute wait feel tolerable has less reason to ask why its customers must wait forty minutes at all.</p><p>The most durable improvements are those in which perception and reality move together. A single winding line feeding several counters does reduce the spread of waiting times, and it is also visibly fair, since nobody can be overtaken by a neighbour who happened to choose a faster line. Accurate estimates are valued not because they shorten waits but because they return to customers some control over their own time: told that service is twenty minutes away, a customer can step out and come back. Managing the experience of waiting, in short, is worth doing chiefly when it is honest about the wait itself.</p>"
+    },
+    {
+      "key": "LS-P2",
+      "kind": "passage",
+      "section": "LS",
+      "title": "Forecasts that admit doubt",
+      "contentHtml": "<p>For much of the last century, a seasonal rainfall forecast took the form of a single number: the coming monsoon, say, would bring 96 per cent of the long-period average. The figure was easy to report and easy to remember, and it was almost always wrong — not dramatically, but by enough that farmers who planned around it learnt to treat it as a rough mood rather than a measurement. Forecasters knew that their models produced a range of possible outcomes; the single number was simply the middle of that range, stripped of any information about how wide the range was.</p><p>The shift towards probabilistic forecasts — \"a 60 per cent chance of above-normal rainfall\" — restores that information, and in principle it is far more useful. A farmer choosing between a water-hungry crop and a hardier one does not need to know the most likely amount of rain so much as the risk of a dry year, and a probability speaks directly to risk.</p><p>In practice, the gain has been uneven. Probabilities are routinely misread: a 60 per cent chance of good rain is heard as a promise, and when the other 40 per cent arrives, the forecast is blamed for being wrong, although it said plainly that such a season was quite possible. A subtler problem is that a forecast can be perfectly calibrated — its 60 per cent events happening about 60 per cent of the time — and still be of little use to anyone, if it hovers year after year near the long-run odds that every farmer already knows from experience.</p><p>What turns a probability into a decision is not the number alone but the setting in which it is received. Where extension workers translate forecasts into concrete advice — with these odds, sow the short-duration variety on unirrigated plots — farmers act on them far more often; where the forecast arrives as a bare percentage at the end of a news bulletin, it is mostly ignored. The forecaster's honesty about uncertainty, in other words, is necessary but not sufficient: someone must also do the work of connecting the odds to the farmer's field.</p>"
+    },
+    {
+      "key": "LS-P3",
+      "kind": "passage",
+      "section": "LS",
+      "title": "How the railways set the clocks",
+      "contentHtml": "<p>Before the railways, every town kept its own time. Noon was the moment the sun stood highest over the town square, and since the sun crosses the sky from east to west, noon in a town a hundred kilometres to the east arrived several minutes earlier. Nobody minded, because nobody travelled fast enough to notice; a coach journey of two days absorbed a ten-minute discrepancy without anyone remarking on it.</p><p>Railways changed the arithmetic. A timetable listing departures from a dozen stations, each on its own local time, was a puzzle for passengers and a hazard for operators, since two trains on a single line had to be kept apart by schedules that the drivers' watches could actually honour. Railway companies therefore adopted a single \"railway time\" across their whole network, usually that of the capital or of the company's headquarters, and many stations began to display two clocks, one for the town and one for the trains.</p><p>The arrangement was not universally welcomed. To some, a clock set by a distant city was an imposition, a sign that commercial convenience now outranked the evidence of the sky; a few town councils pointedly refused to alter their public clocks for years. The objection was not merely sentimental. Local time was woven into daily routines — the hours of markets, schools and services of worship — and changing it meant renegotiating all of them.</p><p>What eventually settled the matter was less the force of argument than the weight of habit. As more of daily life came to be organised around train departures, telegraph messages and, later, time signals on the radio, the railway clock stopped looking like the railway's and began to look simply like the time. Today the idea that noon should differ from town to town strikes most people as quaint — perhaps the clearest sign of how completely a convention, once established, can come to seem natural.</p>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "LS-01",
+      "section": "LS",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "LS-P1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main Idea",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following best captures the central argument of the passage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Average waiting time is a meaningless measure and should no longer be used to judge how well a queue is designed."
+        },
+        {
+          "id": "B",
+          "textHtml": "Techniques that change how waits feel have some value, but they work best and last longest when they go together with honest information and real improvements, not when they replace them."
+        },
+        {
+          "id": "C",
+          "textHtml": "Perception management is a form of deception that service providers should abandon in favour of hiring more staff."
+        },
+        {
+          "id": "D",
+          "textHtml": "Because customers remember unfair waits longer than long ones, fairness is the only aspect of queuing that matters."
+        },
+        {
+          "id": "E",
+          "textHtml": "Cheap devices such as mirrors and progress bars are a more cost-effective way of satisfying customers than adding counters."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. Paragraph 1 shows that felt waits differ from clock time; paragraph 2 describes cheap tricks that exploit this; paragraph 3 sets out their limits (they wear off and can replace real capacity); paragraph 4 concludes that the best improvements make perception and reality move together and that managing the experience is worthwhile \"chiefly when it is honest about the wait itself\".</p><p>The author does not call the average meaningless, only incomplete. The author does not call for abandoning perception management, only for not letting it substitute for capacity. Fairness is one of three factors listed, not the only one. The cost argument is the defenders' view, which the author then qualifies.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-02",
+      "section": "LS",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "LS-P1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Detail",
+      "difficulty": "easy",
+      "stemHtml": "<p>According to the passage, what do the defenders of perception management point to in its favour?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Its techniques reduce the actual time that customers spend waiting."
+        },
+        {
+          "id": "B",
+          "textHtml": "Customers prefer padded estimates to accurate ones."
+        },
+        {
+          "id": "C",
+          "textHtml": "Its techniques continue to work even after customers notice them."
+        },
+        {
+          "id": "D",
+          "textHtml": "Its techniques involve a one-time cost, whereas extra staff must be paid every month."
+        },
+        {
+          "id": "E",
+          "textHtml": "It makes queues visibly fairer to customers."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. Paragraph 2: \"Their defenders point out that they are cheap. An extra cashier costs a salary every month; a screen showing estimated waiting times is paid for once.\"</p><p>The techniques aim to shorten the felt wait \"without touching the real one\", so they do not reduce actual time. Nothing says customers prefer padded estimates. Paragraph 3 says the tricks tend to stop working once noticed. Visible fairness is credited to the single line in paragraph 4, not to perception management.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-03",
+      "section": "LS",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "LS-P1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Function",
+      "difficulty": "medium",
+      "stemHtml": "<p>The example of the bank branch in the third paragraph is used mainly to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "illustrate how making a long wait bearable can reduce the pressure to remove the cause of the wait"
+        },
+        {
+          "id": "B",
+          "textHtml": "show that customers of banks are more patient than customers of other businesses"
+        },
+        {
+          "id": "C",
+          "textHtml": "prove that perception management never succeeds in making waits feel shorter"
+        },
+        {
+          "id": "D",
+          "textHtml": "suggest that forty minutes is the longest wait customers will tolerate"
+        },
+        {
+          "id": "E",
+          "textHtml": "argue that banks should replace their staff with automated screens"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. The example follows the claim that \"perception management can become a substitute for capacity\": a branch that has made a forty-minute wait tolerable \"has less reason to ask why its customers must wait forty minutes at all\".</p><p>The example says nothing about how patient bank customers are compared with others, and it assumes the technique does succeed in making the wait tolerable. Forty minutes is not presented as a limit, and nothing is said about replacing staff.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-04",
+      "section": "LS",
+      "number": 4,
+      "type": "MCQ",
+      "setKey": "LS-P1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Weaken",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following, if true, would most seriously weaken the author's claim that tricks which work because customers do not notice them tend to stop working once they are noticed?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Regular customers of a bank were found to discount the branch's waiting-time estimates more than first-time visitors did."
+        },
+        {
+          "id": "B",
+          "textHtml": "Many customers say they dislike being manipulated by businesses."
+        },
+        {
+          "id": "C",
+          "textHtml": "Progress bars that advance at a steady rate are rated more highly than those that race and then stall."
+        },
+        {
+          "id": "D",
+          "textHtml": "Installing a single winding line costs less than installing a screen showing waiting times."
+        },
+        {
+          "id": "E",
+          "textHtml": "In a study, customers who had been told that mirrors beside lifts are installed to distract them still reported shorter felt waits when mirrors were present than when they were absent."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> is correct. The claim is that such tricks lose their effect once customers are aware of them. If customers who know the purpose of the mirrors still feel the wait as shorter, the trick keeps working despite being noticed — a direct counter-example.</p><p>Regular customers discounting estimates supports the author's point. Disliking manipulation says nothing about whether the effect survives. The steady progress bar finding is consistent with the author's remark about stalling bars. The cost of a single line is irrelevant to the claim.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-05",
+      "section": "LS",
+      "number": 5,
+      "type": "MCQ",
+      "setKey": "LS-P2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Detail",
+      "difficulty": "easy",
+      "stemHtml": "<p>According to the passage, what did the single-number seasonal forecast leave out?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The forecasters' best estimate of the likely rainfall"
+        },
+        {
+          "id": "B",
+          "textHtml": "A comparison with the long-period average"
+        },
+        {
+          "id": "C",
+          "textHtml": "Information about how widely the possible outcomes were spread"
+        },
+        {
+          "id": "D",
+          "textHtml": "Advice on which crops farmers should sow"
+        },
+        {
+          "id": "E",
+          "textHtml": "Any reference to the timing of the monsoon's arrival"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. Paragraph 1: the single number \"was simply the middle of that range, stripped of any information about how wide the range was.\"</p><p>The single number <em>was</em> the best estimate (the middle of the range) and was expressed as a percentage of the long-period average, so neither was left out. Crop advice is discussed only in paragraph 4 as something extension workers supply. Timing of arrival is never mentioned.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-06",
+      "section": "LS",
+      "number": 6,
+      "type": "MCQ",
+      "setKey": "LS-P2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "hard",
+      "stemHtml": "<p>The author suggests that a perfectly calibrated forecast can still be of little use because</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "it may seldom move far from the usual long-run odds, and so tell farmers nothing they did not already assume"
+        },
+        {
+          "id": "B",
+          "textHtml": "calibration can be checked only after many years of forecasts have been made"
+        },
+        {
+          "id": "C",
+          "textHtml": "farmers do not understand what calibration means"
+        },
+        {
+          "id": "D",
+          "textHtml": "a calibrated forecast is wrong about 40 per cent of the time"
+        },
+        {
+          "id": "E",
+          "textHtml": "it is less precise than the single-number forecasts it replaced"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. Paragraph 3: a calibrated forecast can be of little use \"if it hovers year after year near the long-run odds that every farmer already knows from experience\" — it adds no new information.</p><p>The passage never discusses how long calibration takes to check, or whether farmers understand the term. \"Wrong 40 per cent of the time\" misreads a probability as a prediction, the very error the author criticises. The author argues probabilistic forecasts carry <em>more</em> information than single numbers.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-07",
+      "section": "LS",
+      "number": 7,
+      "type": "MCQ",
+      "setKey": "LS-P2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Author's Attitude",
+      "difficulty": "medium",
+      "stemHtml": "<p>The author's attitude towards probabilistic rainfall forecasts can best be described as</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "unreserved enthusiasm, because they have solved the problems of the single-number forecast"
+        },
+        {
+          "id": "B",
+          "textHtml": "scepticism, because farmers misread them so often that they do more harm than good"
+        },
+        {
+          "id": "C",
+          "textHtml": "indifference, since farmers rely mainly on their own experience in any case"
+        },
+        {
+          "id": "D",
+          "textHtml": "qualified approval: they are more informative in principle, but their value depends on how they are interpreted and turned into advice"
+        },
+        {
+          "id": "E",
+          "textHtml": "nostalgia for the simpler single-number forecasts of the past"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. The author calls them \"far more useful\" in principle (paragraph 2) but says \"the gain has been uneven\" (paragraph 3) and that honesty about uncertainty is \"necessary but not sufficient\" without someone connecting the odds to the field (paragraph 4).</p><p>\"Unreserved\" ignores paragraphs 3–4. The author never says they do more harm than good. Indifference and nostalgia are contradicted by the clear preference for probabilities over the single number, which the author says was \"almost always wrong\".</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-08",
+      "section": "LS",
+      "number": 8,
+      "type": "MCQ",
+      "setKey": "LS-P2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following statements would the author most likely agree with?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Forecasts should be issued only when the chance of above-normal rainfall is very high or very low."
+        },
+        {
+          "id": "B",
+          "textHtml": "Judging a probabilistic forecast as right or wrong on the basis of a single season's rainfall is a mistake."
+        },
+        {
+          "id": "C",
+          "textHtml": "News bulletins are the most effective way of getting forecasts to farmers."
+        },
+        {
+          "id": "D",
+          "textHtml": "Farmers should ignore seasonal forecasts and rely on their own experience."
+        },
+        {
+          "id": "E",
+          "textHtml": "The single-number forecast was more honest about uncertainty than the probabilistic one."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. Paragraph 3 criticises blaming a 60 per cent forecast as \"wrong\" when the other 40 per cent arrives, since it \"said plainly that such a season was quite possible\". One season cannot show a probability to be wrong.</p><p>Nothing suggests withholding forecasts. Paragraph 4 says bare percentages in news bulletins are \"mostly ignored\". The author wants forecasts connected to farmers' decisions, not ignored. The single number was the one \"stripped of\" information about uncertainty.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-09",
+      "section": "LS",
+      "number": 9,
+      "type": "MCQ",
+      "setKey": "LS-P3",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main Idea",
+      "difficulty": "easy",
+      "stemHtml": "<p>The passage is primarily concerned with</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "arguing that towns were right to resist the adoption of railway time"
+        },
+        {
+          "id": "B",
+          "textHtml": "explaining how the position of the sun determines local noon"
+        },
+        {
+          "id": "C",
+          "textHtml": "criticising railway companies for putting commercial convenience ahead of local custom"
+        },
+        {
+          "id": "D",
+          "textHtml": "comparing the safety records of railways before and after standard time"
+        },
+        {
+          "id": "E",
+          "textHtml": "describing how a standard time adopted for the practical needs of the railways replaced local time and came to seem natural"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> is correct. The passage moves from local time (paragraph 1), to the railways' practical need for a single time (paragraph 2), to resistance (paragraph 3), to acceptance through habit until the convention \"came to seem natural\" (paragraph 4).</p><p>The author reports the resistance and grants it was \"not merely sentimental\", but does not argue that the towns were right. Solar noon is background in paragraph 1 only. The author does not condemn the railway companies. No safety records are compared.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-10",
+      "section": "LS",
+      "number": 10,
+      "type": "MCQ",
+      "setKey": "LS-P3",
+      "topic": "Reading Comprehension",
+      "subtopic": "Detail",
+      "difficulty": "medium",
+      "stemHtml": "<p>According to the passage, why did the differences between local times cause no difficulty before the railways?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Most towns had already agreed to follow the time of the capital."
+        },
+        {
+          "id": "B",
+          "textHtml": "Clocks were too inaccurate for small differences to be measured."
+        },
+        {
+          "id": "C",
+          "textHtml": "Journeys were slow enough to absorb differences of a few minutes without anyone noticing."
+        },
+        {
+          "id": "D",
+          "textHtml": "Travellers adjusted their watches at every town they passed through."
+        },
+        {
+          "id": "E",
+          "textHtml": "The differences between neighbouring towns were too small to exist in practice."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. Paragraph 1: \"Nobody minded, because nobody travelled fast enough to notice; a coach journey of two days absorbed a ten-minute discrepancy.\"</p><p>A common time came only with the railways. The passage says nothing about clock accuracy or travellers resetting watches. The differences were real (\"several minutes\"), just unimportant at coach speeds.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-11",
+      "section": "LS",
+      "number": 11,
+      "type": "MCQ",
+      "setKey": "LS-P3",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "medium",
+      "stemHtml": "<p>What does the author suggest about the town councils that refused to change their public clocks?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "They were motivated only by attachment to tradition."
+        },
+        {
+          "id": "B",
+          "textHtml": "Their resistance had a practical basis, since local time was tied to many local routines."
+        },
+        {
+          "id": "C",
+          "textHtml": "They eventually forced the railway companies to abandon railway time."
+        },
+        {
+          "id": "D",
+          "textHtml": "They were located mainly in towns that had no railway station."
+        },
+        {
+          "id": "E",
+          "textHtml": "They were persuaded to change by the arguments of the railway companies."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. Right after mentioning the councils, the author says \"The objection was not merely sentimental\": local time was woven into the hours of markets, schools and worship, and changing it meant renegotiating them.</p><p>\"Only tradition\" is exactly what \"not merely sentimental\" denies. Railway time prevailed, so the councils did not force it to be abandoned. Their location is not mentioned. Paragraph 4 says the matter was settled \"less [by] the force of argument than the weight of habit\".</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-12",
+      "section": "LS",
+      "number": 12,
+      "type": "MCQ",
+      "setKey": "LS-P3",
+      "topic": "Reading Comprehension",
+      "subtopic": "Application",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following is most closely analogous to the process described in the last paragraph of the passage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A city that changes its official language after a referendum in which most citizens vote for the change."
+        },
+        {
+          "id": "B",
+          "textHtml": "A company that introduces a new uniform which employees reject, forcing the management to withdraw it."
+        },
+        {
+          "id": "C",
+          "textHtml": "A scientific theory that is abandoned after experiments show that its predictions are wrong."
+        },
+        {
+          "id": "D",
+          "textHtml": "A keyboard layout first chosen to suit the mechanics of early typewriters that, after decades of everyday use, is now regarded simply as the way keys are arranged."
+        },
+        {
+          "id": "E",
+          "textHtml": "A new tax that is accepted by the public because the government explains its benefits convincingly."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. The last paragraph describes a convention adopted for one group's practical needs that, through accumulated habit rather than argument, stops being seen as that group's and comes to seem natural. The keyboard layout follows exactly this path.</p><p>The referendum and the convincing tax explanation are settled by argument or vote, which the author says was not what settled the matter. The rejected uniform is the opposite outcome. An abandoned theory concerns evidence of error, not a convention becoming natural.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-13",
+      "section": "LS",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Synonyms",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the word most nearly SIMILAR in meaning to <strong>PERFUNCTORY</strong>.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Cursory"
+        },
+        {
+          "id": "B",
+          "textHtml": "Meticulous"
+        },
+        {
+          "id": "C",
+          "textHtml": "Obligatory"
+        },
+        {
+          "id": "D",
+          "textHtml": "Punctual"
+        },
+        {
+          "id": "E",
+          "textHtml": "Fragrant"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Perfunctory</strong> describes something done as a routine duty, with little care or interest — a perfunctory glance, a perfunctory apology. <strong>Cursory</strong> (hasty and superficial) is the closest synonym.</p><p><em>Meticulous</em> is close to its opposite. <em>Obligatory</em> (required) is the trap: a perfunctory act is often an obligatory one, but the word describes the careless manner, not the obligation. <em>Punctual</em> and <em>fragrant</em> are unrelated.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-14",
+      "section": "LS",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Antonyms",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the word most nearly OPPOSITE in meaning to <strong>TRUCULENT</strong>.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Aggressive"
+        },
+        {
+          "id": "B",
+          "textHtml": "Truthful"
+        },
+        {
+          "id": "C",
+          "textHtml": "Obstinate"
+        },
+        {
+          "id": "D",
+          "textHtml": "Sluggish"
+        },
+        {
+          "id": "E",
+          "textHtml": "Amiable"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>Truculent</strong> means eager to fight or argue; belligerent. Its opposite is <strong>amiable</strong> (friendly and pleasant).</p><p><em>Aggressive</em> is a synonym. <em>Truthful</em> merely looks similar. <em>Obstinate</em> (stubborn) is related in tone rather than opposite. <em>Sluggish</em> (slow, lacking energy) does not oppose hostility.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-15",
+      "section": "LS",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Analogies",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the pair that best expresses a relationship similar to that in the given pair.</p><p><strong>ARCHIVE : RECORDS</strong></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Library : Reader"
+        },
+        {
+          "id": "B",
+          "textHtml": "Aquarium : Water"
+        },
+        {
+          "id": "C",
+          "textHtml": "Arsenal : Weapons"
+        },
+        {
+          "id": "D",
+          "textHtml": "Kiln : Pottery"
+        },
+        {
+          "id": "E",
+          "textHtml": "Hangar : Pilot"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>An <strong>archive</strong> is a place where <strong>records</strong> are collected and stored. Likewise, an <strong>arsenal</strong> is a place where weapons are collected and stored.</p><p>A library serves readers but does not store them (place : user). An aquarium holds water, but water is the medium, not the collection (that would be fish). A kiln fires pottery; it does not store it. A hangar houses aircraft, not pilots.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-16",
+      "section": "LS",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Analogies",
+      "difficulty": "hard",
+      "stemHtml": "<p>Choose the pair that best expresses a relationship similar to that in the given pair.</p><p><strong>INTREPID : FEAR</strong></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Candid : Frankness"
+        },
+        {
+          "id": "B",
+          "textHtml": "Impartial : Favouritism"
+        },
+        {
+          "id": "C",
+          "textHtml": "Frugal : Thrift"
+        },
+        {
+          "id": "D",
+          "textHtml": "Verbose : Words"
+        },
+        {
+          "id": "E",
+          "textHtml": "Pious : Devotion"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>An <strong>intrepid</strong> person is one <em>without</em> fear. Similarly, an <strong>impartial</strong> person is one without favouritism. The relationship is \"is characterised by the absence of\".</p><p>In every other pair the adjective is characterised by the <em>presence</em> of the noun: a candid person shows frankness, a frugal one thrift, a pious one devotion, and a verbose one uses too many words.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-17",
+      "section": "LS",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Word Usage",
+      "difficulty": "medium",
+      "stemHtml": "<p>In which of the following sentences is the word <strong>flout</strong> used correctly?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "She could not resist the chance to flout her new car in front of the neighbours."
+        },
+        {
+          "id": "B",
+          "textHtml": "He flouted his knowledge of wine at every dinner party."
+        },
+        {
+          "id": "C",
+          "textHtml": "The company flouted its record profits in full-page advertisements."
+        },
+        {
+          "id": "D",
+          "textHtml": "Drivers who flout the speed limit near schools will have their licences suspended."
+        },
+        {
+          "id": "E",
+          "textHtml": "The actor flouted his award as he walked down the red carpet."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>To <strong>flout</strong> is to openly disregard a rule, law or convention. Only the sentence about drivers who flout the speed limit uses it in this sense.</p><p>The other four sentences describe showing something off, which needs <em>flaunt</em> (flaunt her new car, flaunted his knowledge, flaunted its profits, flaunted his award). The two words are often confused.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-18",
+      "section": "LS",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Contextual Meaning",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the word closest in meaning to the word in bold as used in the sentence.</p><p>The minister's speech was full of <strong>anodyne</strong> remarks designed to offend no one.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Bland"
+        },
+        {
+          "id": "B",
+          "textHtml": "Painful"
+        },
+        {
+          "id": "C",
+          "textHtml": "Provocative"
+        },
+        {
+          "id": "D",
+          "textHtml": "Witty"
+        },
+        {
+          "id": "E",
+          "textHtml": "Lengthy"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Here <strong>anodyne</strong> means inoffensive to the point of being dull — remarks \"designed to offend no one\". <strong>Bland</strong> is the closest meaning.</p><p><em>Painful</em> reverses the word's original sense (an anodyne is something that relieves pain). <em>Provocative</em> contradicts \"offend no one\". <em>Witty</em> and <em>lengthy</em> are not suggested by the context.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-19",
+      "section": "LS",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Error Identification",
+      "difficulty": "easy",
+      "stemHtml": "<p>The sentence below has been divided into parts labelled (A) to (D). Identify the part that contains a grammatical error. If there is no error, choose (E).</p><p>(A) Each of the candidates who applied / (B) for the post of accountant / (C) have been asked to bring / (D) the original certificates to the interview.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(A)"
+        },
+        {
+          "id": "B",
+          "textHtml": "(B)"
+        },
+        {
+          "id": "C",
+          "textHtml": "(C)"
+        },
+        {
+          "id": "D",
+          "textHtml": "(D)"
+        },
+        {
+          "id": "E",
+          "textHtml": "No error"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The subject is <em>Each</em>, which is singular; <em>of the candidates who applied</em> only describes it. The verb must be singular: <strong>has been asked</strong>. So part (C) contains the error.</p><p>Parts (A), (B) and (D) are correct as written.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-20",
+      "section": "LS",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Error Identification",
+      "difficulty": "medium",
+      "stemHtml": "<p>The sentence below has been divided into parts labelled (A) to (D). Identify the part that contains a grammatical error. If there is no error, choose (E).</p><p>(A) The salary of a software engineer in Bengaluru / (B) is often higher than / (C) a doctor in a small town, / (D) according to a recent survey.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(A)"
+        },
+        {
+          "id": "B",
+          "textHtml": "(B)"
+        },
+        {
+          "id": "C",
+          "textHtml": "(C)"
+        },
+        {
+          "id": "D",
+          "textHtml": "(D)"
+        },
+        {
+          "id": "E",
+          "textHtml": "No error"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The sentence compares a <em>salary</em> with <em>a doctor</em>, which is illogical. It should compare salary with salary: \"higher than <strong>that of</strong> a doctor in a small town\". The error is in part (C).</p><p>Parts (A), (B) and (D) are correct.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-21",
+      "section": "LS",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Error Identification",
+      "difficulty": "hard",
+      "stemHtml": "<p>The sentence below has been divided into parts labelled (A) to (D). Identify the part that contains a grammatical error. If there is no error, choose (E).</p><p>(A) It is high time / (B) the government takes / (C) concrete steps / (D) to reduce air pollution in our cities.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(A)"
+        },
+        {
+          "id": "B",
+          "textHtml": "(B)"
+        },
+        {
+          "id": "C",
+          "textHtml": "(C)"
+        },
+        {
+          "id": "D",
+          "textHtml": "(D)"
+        },
+        {
+          "id": "E",
+          "textHtml": "No error"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>After <em>It is high time</em>, English uses the past tense to express that something should already have happened: \"It is high time the government <strong>took</strong> concrete steps.\" (An alternative is \"It is high time <em>for the government to take</em>…\".) The error is in part (B).</p><p>The other parts are correct; the present tense <em>takes</em> is the natural-sounding trap.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-22",
+      "section": "LS",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Sentence Correction",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the option that correctly replaces the part of the sentence in bold.</p><p>The committee, along with its chairman, <strong>were present at the meeting</strong>.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "were present at the meeting"
+        },
+        {
+          "id": "B",
+          "textHtml": "have been present at the meeting"
+        },
+        {
+          "id": "C",
+          "textHtml": "are present at the meeting"
+        },
+        {
+          "id": "D",
+          "textHtml": "were presented at the meeting"
+        },
+        {
+          "id": "E",
+          "textHtml": "was present at the meeting"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>The subject is <em>The committee</em> (singular, acting as one body). A phrase introduced by <em>along with</em> does not make the subject plural, so the verb is singular: <strong>was present at the meeting</strong>.</p><p><em>were</em>, <em>have been</em> and <em>are</em> are plural; <em>were presented</em> changes the meaning (to be presented is to be introduced or given).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-23",
+      "section": "LS",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Prepositions",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the correct preposition to fill in the blank.</p><p>The revised leave policy is not applicable ______ contract staff.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "for"
+        },
+        {
+          "id": "B",
+          "textHtml": "on"
+        },
+        {
+          "id": "C",
+          "textHtml": "to"
+        },
+        {
+          "id": "D",
+          "textHtml": "with"
+        },
+        {
+          "id": "E",
+          "textHtml": "at"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The adjective <em>applicable</em> takes the preposition <strong>to</strong>: a rule is applicable <em>to</em> someone or something.</p><p><em>Applicable for</em> is a common error; <em>on</em>, <em>with</em> and <em>at</em> are not used with <em>applicable</em>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-24",
+      "section": "LS",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Sentence Correction",
+      "difficulty": "hard",
+      "stemHtml": "<p>Choose the grammatically correct sentence.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The report not only analyses the causes of the delay but also recommends measures to prevent it."
+        },
+        {
+          "id": "B",
+          "textHtml": "Walking along the beach, the sunset looked spectacular to us."
+        },
+        {
+          "id": "C",
+          "textHtml": "The report not only analyses the causes of the delay but it also recommending measures to prevent it."
+        },
+        {
+          "id": "D",
+          "textHtml": "Not only the report analyses the causes of the delay, but also recommends measures to prevent it."
+        },
+        {
+          "id": "E",
+          "textHtml": "The report analyses not only the causes of the delay but also recommends measures to prevent it."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct: <em>not only</em> and <em>but also</em> are each followed by a verb phrase (<em>analyses…</em> / <em>recommends…</em>), so the two halves are parallel.</p><p>The beach sentence has a dangling modifier (the sunset was not walking). The sentence with <em>it also recommending</em> uses a participle where a finite verb is needed. The sentence opening <em>Not only the report analyses</em> needs inversion (<em>Not only does the report analyse…</em>). The last option places <em>not only</em> before a noun (<em>the causes</em>) but <em>but also</em> before a verb (<em>recommends</em>), breaking parallelism.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-25",
+      "section": "LS",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Para Jumbles",
+      "subtopic": "Sentence Ordering",
+      "difficulty": "easy",
+      "stemHtml": "<p>The following sentences, when properly sequenced, form a coherent paragraph. Choose the most logical order.</p><p>P. Within a few years, the stalls nearest the new bus stand had become the most sought-after in town.</p><p>Q. For decades, the weekly market had been held in the square outside the old temple.</p><p>R. Today, the old square hosts only a handful of flower sellers on festival days.</p><p>S. When the municipality built a bus stand on the edge of town, traders began moving their stalls there to catch arriving passengers.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "QPSR"
+        },
+        {
+          "id": "B",
+          "textHtml": "SQPR"
+        },
+        {
+          "id": "C",
+          "textHtml": "QSRP"
+        },
+        {
+          "id": "D",
+          "textHtml": "QSPR"
+        },
+        {
+          "id": "E",
+          "textHtml": "PQSR"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Q</strong> sets the scene (the market's old location). <strong>S</strong> introduces the change (the bus stand and traders moving). <strong>P</strong> follows with \"Within a few years\" and refers to \"the new bus stand\", which S has introduced. <strong>R</strong> concludes with \"Today\". Order: <strong>QSPR</strong>.</p><p>QPSR mentions \"the new bus stand\" before it is introduced. QSRP jumps to \"Today\" before the intermediate stage. SQPR and PQSR open with sentences that depend on earlier context.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-26",
+      "section": "LS",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Para Jumbles",
+      "subtopic": "Sentence Ordering",
+      "difficulty": "medium",
+      "stemHtml": "<p>The following sentences, when properly sequenced, form a coherent paragraph. Choose the most logical order.</p><p>P. Such passwords are hard to remember, especially for someone who must manage dozens of them.</p><p>Q. The result is that rules meant to strengthen security can end up weakening it.</p><p>R. Users respond by writing their passwords down or reusing the same one on many sites.</p><p>S. Many organisations require passwords that are long, mix letters, numbers and symbols, and are changed every few months.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "SRPQ"
+        },
+        {
+          "id": "B",
+          "textHtml": "SPRQ"
+        },
+        {
+          "id": "C",
+          "textHtml": "PSRQ"
+        },
+        {
+          "id": "D",
+          "textHtml": "SPQR"
+        },
+        {
+          "id": "E",
+          "textHtml": "RSPQ"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>S</strong> introduces the password rules. <strong>P</strong> (\"Such passwords\") describes their drawback. <strong>R</strong> gives users' response to that drawback. <strong>Q</strong> (\"The result is\") draws the conclusion that the rules weaken security. Order: <strong>SPRQ</strong>.</p><p>SRPQ has users respond before the problem is stated. SPQR draws the conclusion before the behaviour that justifies it. PSRQ and RSPQ open with sentences that refer back to something not yet introduced (\"Such passwords\", \"Users respond\").</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-27",
+      "section": "LS",
+      "number": 27,
+      "type": "MCQ",
+      "topic": "Para Jumbles",
+      "subtopic": "Sentence Ordering",
+      "difficulty": "medium",
+      "stemHtml": "<p>The following sentences, when properly sequenced, form a coherent paragraph. Choose the most logical order.</p><p>P. Automation, which came with reliable electric lamps and remote monitoring, made the keepers unnecessary.</p><p>Q. For generations, lighthouses were staffed by keepers who trimmed wicks, wound the clockwork that turned the lens, and logged passing ships.</p><p>R. Some of these buildings have since found new lives as museums or guest houses.</p><p>S. Once the last keepers left, many lighthouses stood empty, visited only occasionally by maintenance crews.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "QSPR"
+        },
+        {
+          "id": "B",
+          "textHtml": "PQSR"
+        },
+        {
+          "id": "C",
+          "textHtml": "QPRS"
+        },
+        {
+          "id": "D",
+          "textHtml": "SQPR"
+        },
+        {
+          "id": "E",
+          "textHtml": "QPSR"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>Q</strong> describes the original situation (staffed lighthouses). <strong>P</strong> explains what changed (automation made keepers unnecessary). <strong>S</strong> describes the consequence (\"Once the last keepers left\"). <strong>R</strong> (\"these buildings… since\") ends with their later reuse. Order: <strong>QPSR</strong>.</p><p>QSPR has the keepers leave before automation is mentioned. QPRS describes the new uses before the buildings stood empty. PQSR and SQPR do not begin with the introductory sentence Q.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-28",
+      "section": "LS",
+      "number": 28,
+      "type": "MCQ",
+      "topic": "Para Jumbles",
+      "subtopic": "Sentence Ordering",
+      "difficulty": "hard",
+      "stemHtml": "<p>The first sentence (1) of a paragraph is given. Arrange P, Q, R and S to complete the paragraph logically.</p><p>1. Economists have long been puzzled by people who buy lottery tickets and insurance at the same time.</p><p>P. Insurance, by contrast, involves paying a small, certain sum to avoid a large but unlikely loss.</p><p>Q. A lottery ticket involves paying a small, certain sum for a tiny chance of a large gain.</p><p>R. Seen this way, the buyer seems to be seeking risk with one purchase and avoiding it with the other.</p><p>S. One proposed explanation is that people treat very small probabilities as larger than they are, which makes both the unlikely jackpot and the unlikely disaster loom large.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "QPRS"
+        },
+        {
+          "id": "B",
+          "textHtml": "PQRS"
+        },
+        {
+          "id": "C",
+          "textHtml": "QPSR"
+        },
+        {
+          "id": "D",
+          "textHtml": "QRPS"
+        },
+        {
+          "id": "E",
+          "textHtml": "SQPR"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Q</strong> describes the lottery, the first item in sentence 1. <strong>P</strong> (\"by contrast\") describes insurance and needs Q before it. <strong>R</strong> (\"Seen this way\") draws the apparent contradiction from both descriptions. <strong>S</strong> (\"One proposed explanation\") resolves the puzzle and must come after it has been fully stated. Order: <strong>QPRS</strong>.</p><p>PQRS puts \"by contrast\" before the thing it contrasts with. QPSR explains the puzzle before R has stated it. QRPS has R summarise both purchases when only one has been described. SQPR offers an explanation before the puzzle is set out.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-29",
+      "section": "LS",
+      "number": 29,
+      "type": "MCQ",
+      "topic": "Fill in the Blanks",
+      "subtopic": "Double Blank",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the pair of words that best completes the sentence.</p><p>The new manager's ______ style, which left most decisions to the team, was a welcome change from her predecessor's ______ control over even trivial matters.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "autocratic, loose"
+        },
+        {
+          "id": "B",
+          "textHtml": "meddlesome, minimal"
+        },
+        {
+          "id": "C",
+          "textHtml": "hands-off, rigid"
+        },
+        {
+          "id": "D",
+          "textHtml": "collaborative, relaxed"
+        },
+        {
+          "id": "E",
+          "textHtml": "hands-off, lax"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The first blank must describe a style that \"left most decisions to the team\"; the second must describe the opposite in the predecessor, since the change was \"welcome\". <strong>hands-off … rigid</strong> fits both.</p><p><em>autocratic</em> and <em>meddlesome</em> contradict \"left most decisions to the team\". <em>relaxed</em>, <em>lax</em> and <em>loose</em> control would not contrast with a hands-off style, so the change would not be a welcome one; \"minimal control over even trivial matters\" is also self-contradictory.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-30",
+      "section": "LS",
+      "number": 30,
+      "type": "MCQ",
+      "topic": "Fill in the Blanks",
+      "subtopic": "Double Blank",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the pair of words that best completes the sentence.</p><p>Though critics ______ the novel as derivative, readers ______ it, and it stayed on the bestseller list for a year.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "praised, rejected"
+        },
+        {
+          "id": "B",
+          "textHtml": "ignored, shunned"
+        },
+        {
+          "id": "C",
+          "textHtml": "hailed, devoured"
+        },
+        {
+          "id": "D",
+          "textHtml": "panned, ignored"
+        },
+        {
+          "id": "E",
+          "textHtml": "dismissed, embraced"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><em>Though</em> sets up a contrast between critics and readers, and \"stayed on the bestseller list\" shows readers liked the book. \"Derivative\" (unoriginal) is a criticism, so the critics must have judged it negatively: <strong>dismissed … embraced</strong>.</p><p><em>praised … rejected</em> reverses both halves. <em>ignored … shunned</em> and <em>panned … ignored</em> make readers reject a bestseller. <em>hailed … devoured</em> removes the contrast, and one does not \"hail\" a book as derivative.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-31",
+      "section": "LS",
+      "number": 31,
+      "type": "MCQ",
+      "topic": "Fill in the Blanks",
+      "subtopic": "Single Blank",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the word that best completes the sentence.</p><p>The founder was ______ about the company's finances, giving vague answers whenever investors pressed him for figures.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "forthright"
+        },
+        {
+          "id": "B",
+          "textHtml": "evasive"
+        },
+        {
+          "id": "C",
+          "textHtml": "meticulous"
+        },
+        {
+          "id": "D",
+          "textHtml": "exuberant"
+        },
+        {
+          "id": "E",
+          "textHtml": "candid"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Giving \"vague answers whenever investors pressed him\" describes someone avoiding direct answers: <strong>evasive</strong>.</p><p><em>forthright</em> and <em>candid</em> mean direct and honest — the opposite. <em>meticulous</em> (very careful about detail) clashes with vagueness. <em>exuberant</em> (full of energy and enthusiasm) is unrelated.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-32",
+      "section": "LS",
+      "number": 32,
+      "type": "MCQ",
+      "topic": "Fill in the Blanks",
+      "subtopic": "Double Blank",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the pair of words that best completes the sentence.</p><p>The scheme's benefits were ______ rather than immediate: few people noticed any change in its first year, but a decade later its effects were ______.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "instantaneous, negligible"
+        },
+        {
+          "id": "B",
+          "textHtml": "illusory, obvious"
+        },
+        {
+          "id": "C",
+          "textHtml": "gradual, imperceptible"
+        },
+        {
+          "id": "D",
+          "textHtml": "cumulative, unmistakable"
+        },
+        {
+          "id": "E",
+          "textHtml": "dramatic, evident"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>\"rather than immediate\" requires a word meaning building up over time, and \"but a decade later\" requires the effects to have become clear: <strong>cumulative … unmistakable</strong>.</p><p><em>instantaneous</em> and <em>dramatic</em> contradict \"rather than immediate\". <em>gradual … imperceptible</em> fits the first blank but not the second, because \"but\" signals that the effects were noticeable later. <em>illusory</em> (not real) clashes with effects that later became obvious.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-33",
+      "section": "LS",
+      "number": 33,
+      "type": "MCQ",
+      "topic": "Idioms and Usage",
+      "subtopic": "Idioms",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the option that best explains the meaning of the idiom in bold.</p><p>The finance head warned that the proposed convention centre could turn out to be a <strong>white elephant</strong>.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A costly possession whose upkeep outweighs its usefulness"
+        },
+        {
+          "id": "B",
+          "textHtml": "A rare and valuable asset"
+        },
+        {
+          "id": "C",
+          "textHtml": "A project that is completed ahead of schedule"
+        },
+        {
+          "id": "D",
+          "textHtml": "A plan that is kept secret from the public"
+        },
+        {
+          "id": "E",
+          "textHtml": "An investment that brings quick profits"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>A <strong>white elephant</strong> is something expensive to own and maintain that is of little real use — which is why a finance head would warn against it.</p><p>The other options describe valuable, fast, secret or profitable things, none of which is the sense of the idiom.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-34",
+      "section": "LS",
+      "number": 34,
+      "type": "MCQ",
+      "topic": "Idioms and Usage",
+      "subtopic": "Idioms",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the option that best explains the meaning of the idiom in bold.</p><p>With elections only a month away, the government is unlikely to <strong>rock the boat</strong> by raising fuel prices.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Take a long-delayed decision"
+        },
+        {
+          "id": "B",
+          "textHtml": "Spend public money freely to win votes"
+        },
+        {
+          "id": "C",
+          "textHtml": "Do something that disturbs a stable situation and causes trouble"
+        },
+        {
+          "id": "D",
+          "textHtml": "Abandon a policy halfway through"
+        },
+        {
+          "id": "E",
+          "textHtml": "Blame others for its own mistakes"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>To <strong>rock the boat</strong> is to do or say something that upsets a calm or stable situation. Before an election, a government avoids unpopular moves such as raising fuel prices for exactly this reason.</p><p>The other options describe different behaviour (deciding, spending, abandoning, blaming) that the idiom does not mean.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-35",
+      "section": "LS",
+      "number": 35,
+      "type": "MCQ",
+      "topic": "Idioms and Usage",
+      "subtopic": "Cloze / Usage",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the word that best fits the blank in the passage.</p><p>Investors were at first sceptical of the start-up, which had no revenue and an untested product. Its steady growth over the next two years, however, gradually ______ their doubts, and the second funding round was oversubscribed.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "aggravated"
+        },
+        {
+          "id": "B",
+          "textHtml": "alleged"
+        },
+        {
+          "id": "C",
+          "textHtml": "allotted"
+        },
+        {
+          "id": "D",
+          "textHtml": "abetted"
+        },
+        {
+          "id": "E",
+          "textHtml": "allayed"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Steady growth and an oversubscribed funding round show that the investors' doubts were eased. To <strong>allay</strong> doubts or fears is to reduce or put them to rest.</p><p><em>aggravated</em> (made worse) and <em>abetted</em> (encouraged, usually wrongdoing) point the wrong way. <em>alleged</em> (claimed without proof) and <em>allotted</em> (distributed) look similar but do not fit the sense.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "LS-36",
+      "section": "LS",
+      "number": 36,
+      "type": "MCQ",
+      "topic": "Idioms and Usage",
+      "subtopic": "Correct Usage",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following sentences is grammatically correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The committee comprises of five members drawn from different departments."
+        },
+        {
+          "id": "B",
+          "textHtml": "Neither of the two proposals were accepted by the board."
+        },
+        {
+          "id": "C",
+          "textHtml": "Lest anyone will misunderstand, the rules were explained twice."
+        },
+        {
+          "id": "D",
+          "textHtml": "Lest anyone should misunderstand, the rules were explained twice."
+        },
+        {
+          "id": "E",
+          "textHtml": "The reason for the delay is because the shipment arrived late."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct: <em>lest</em> is followed by <em>should</em> + verb (or the bare subjunctive, \"lest anyone misunderstand\").</p><p><em>Comprise</em> takes a direct object without <em>of</em> (\"comprises five members\" or \"is composed of\"). <em>Neither</em> is singular and takes a singular verb (\"Neither … was accepted\"). <em>Lest</em> is never followed by <em>will</em>. \"The reason … is because\" is redundant; it should be \"The reason … is that…\".</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  ]
+}

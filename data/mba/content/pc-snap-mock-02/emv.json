@@ -1,0 +1,345 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "EMV-01",
+      "section": "EMV",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Personal Values",
+      "subtopic": "Academic integrity",
+      "difficulty": "easy",
+      "stemHtml": "<p>A close friend asks to copy your completed assignment, saying they will “just change a few words”. The assignment is graded individually. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Let them copy it, since changing the words makes it their own work."
+        },
+        {
+          "id": "B",
+          "textHtml": "Share it, but ask them not to tell anyone where it came from."
+        },
+        {
+          "id": "C",
+          "textHtml": "Decline to share your answers, but offer to explain the concepts so that they can complete the assignment themselves."
+        },
+        {
+          "id": "D",
+          "textHtml": "Report the friend to the professor at once, even though nothing has been copied."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Principle: honesty in individual work, combined with genuine help.</strong> Copying with a few words changed is still plagiarism; it misrepresents whose work is being graded. Explaining the concepts helps your friend honestly and keeps the work their own.</p><p><strong>A</strong> rationalises plagiarism. <strong>B</strong> knowingly enables it and adds concealment. <strong>D</strong> is disproportionate — no wrong has yet been done, and a refusal plus an offer of help addresses the request.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-02",
+      "section": "EMV",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Workplace Ethics",
+      "subtopic": "Honest billing",
+      "difficulty": "easy",
+      "stemHtml": "<p>Your firm bills clients by the hour. Your supervisor asks you to record 10 hours for a task that took you 6, saying “the client never checks”. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Record the actual 6 hours and explain to your supervisor that you cannot bill time that was not worked; raise it through proper channels if you are pressed."
+        },
+        {
+          "id": "B",
+          "textHtml": "Record 10 hours, since the instruction came from your supervisor."
+        },
+        {
+          "id": "C",
+          "textHtml": "Record 8 hours as a compromise between the two figures."
+        },
+        {
+          "id": "D",
+          "textHtml": "Record 10 hours and donate your share of the extra fee to charity."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Principle: billing a client for work not done is fraud, whoever asks for it.</strong> Recording the true hours is the only honest course; explaining your position respectfully and escalating if needed protects you, the client and the firm.</p><p><strong>B</strong>: a superior’s instruction does not make dishonesty acceptable. <strong>C</strong> is still overbilling, just by less. <strong>D</strong> uses a good end to justify a dishonest act; the client is still cheated.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-03",
+      "section": "EMV",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Business Ethics",
+      "subtopic": "Truthful advertising",
+      "difficulty": "medium",
+      "stemHtml": "<p>Your marketing team wants to advertise a fruit drink as “100% natural”, although it contains an artificial colour. The claim would probably increase sales. As the brand manager, what should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Approve the claim, since many competing brands make similar claims."
+        },
+        {
+          "id": "B",
+          "textHtml": "Approve it, adding a disclaimer in print too small for most buyers to read."
+        },
+        {
+          "id": "C",
+          "textHtml": "Leave the decision to the advertising agency so that you are not responsible."
+        },
+        {
+          "id": "D",
+          "textHtml": "Reject the claim and promote what is actually true about the product, such as its real fruit content."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Principle: marketing must not mislead customers.</strong> “100% natural” is false for a drink with artificial colour. Promoting genuine strengths is both honest and sustainable.</p><p><strong>A</strong>: what others do does not make a false claim true. <strong>B</strong> is designed to mislead while appearing compliant. <strong>C</strong> avoids responsibility that is yours as brand manager.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-04",
+      "section": "EMV",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Workplace Ethics",
+      "subtopic": "Confidential information",
+      "difficulty": "hard",
+      "stemHtml": "<p>A new team member who has just joined from a competitor offers to share her former employer’s confidential pricing strategy, which she still has on file. What is the most appropriate response?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Accept it, since she is offering it voluntarily."
+        },
+        {
+          "id": "B",
+          "textHtml": "Decline politely, remind her that she is bound to keep her former employer’s information confidential, and inform your manager or compliance team so that it is not used."
+        },
+        {
+          "id": "C",
+          "textHtml": "Accept it, but use it only informally and avoid putting it in any document."
+        },
+        {
+          "id": "D",
+          "textHtml": "Ask her to send it to your personal email so that it cannot be traced to the company."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Principle: respect for others’ confidential information and for the law.</strong> Using a competitor’s confidential data is unethical and can expose both the employee and the company to legal action. Declining, reminding her of her obligation, and informing compliance protects everyone and sets the right norm for the team.</p><p><strong>A</strong>: her willingness does not make the information hers to share. <strong>C</strong> uses it anyway and merely hides the fact. <strong>D</strong> adds deliberate concealment to the misuse.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-05",
+      "section": "EMV",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Business Ethics",
+      "subtopic": "Whistle-blowing",
+      "difficulty": "medium",
+      "stemHtml": "<p>You discover that your factory has been discharging untreated waste into a nearby river at night. When you tell your supervisor, he asks you to forget about it. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Record what you have seen and report it through the company’s ethics or whistle-blower channel, and to the pollution regulator if the company fails to act."
+        },
+        {
+          "id": "B",
+          "textHtml": "Forget about it, since your supervisor has told you to."
+        },
+        {
+          "id": "C",
+          "textHtml": "Immediately post videos on social media without informing anyone in the company."
+        },
+        {
+          "id": "D",
+          "textHtml": "Resign quietly without telling anyone."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Principle: responsibility to the public and the environment, exercised through proper channels.</strong> Documented reporting through the internal mechanism gives the company a chance to stop the harm, and the regulator remains the next step if it does not.</p><p><strong>B</strong> makes you complicit in continuing harm. <strong>C</strong> skips the channels designed to fix the problem and may spread unverified accusations. <strong>D</strong> protects only you; the river keeps being polluted.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-06",
+      "section": "EMV",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Workplace Ethics",
+      "subtopic": "Respect and dignity",
+      "difficulty": "medium",
+      "stemHtml": "<p>In team meetings, a colleague often jokes about a junior team member’s accent. The junior laughs along, but you notice she looks uncomfortable. What is the most appropriate action?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Laugh along so as not to spoil the mood of the meeting."
+        },
+        {
+          "id": "B",
+          "textHtml": "Do nothing unless the junior files a formal complaint."
+        },
+        {
+          "id": "C",
+          "textHtml": "Speak to the colleague privately about how the jokes may be affecting her, check in with the junior, and raise it with the manager if it continues."
+        },
+        {
+          "id": "D",
+          "textHtml": "Start making jokes about the colleague in return."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Principle: everyone deserves to be treated with dignity, and bystanders share responsibility.</strong> A private word gives the colleague a chance to change without public embarrassment; checking in supports the junior; escalation remains available.</p><p><strong>A</strong> reinforces the behaviour. <strong>B</strong> puts the whole burden on the person least able to speak up. <strong>D</strong> adds a second wrong instead of correcting the first.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-07",
+      "section": "EMV",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Business Ethics",
+      "subtopic": "Confidentiality and insider information",
+      "difficulty": "easy",
+      "stemHtml": "<p>Your company is about to announce a merger that has not yet been made public. Over dinner, a friend asks whether the rumours about the deal are true. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Confirm it, since your friend is trustworthy."
+        },
+        {
+          "id": "B",
+          "textHtml": "Avoid confirming it directly but drop strong hints."
+        },
+        {
+          "id": "C",
+          "textHtml": "Advise your friend to buy the company’s shares before the announcement."
+        },
+        {
+          "id": "D",
+          "textHtml": "Politely decline to discuss it, since it is confidential, unpublished information."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Principle: confidential information entrusted to you must not be disclosed or misused.</strong> Unpublished price-sensitive information must not be shared; trading on it, or helping someone else trade on it, is insider trading, which is illegal.</p><p><strong>A</strong> and <strong>B</strong> both disclose the information — a hint is still a disclosure. <strong>C</strong> encourages insider trading.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-08",
+      "section": "EMV",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Business Ethics",
+      "subtopic": "Responsible sourcing",
+      "difficulty": "medium",
+      "stemHtml": "<p>A new supplier offers raw materials 20% cheaper than your current supplier. On a visit to its unit, you see several children who appear to be well under 14 working at the machines. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Sign the contract, since the supplier’s labour practices are not your company’s responsibility."
+        },
+        {
+          "id": "B",
+          "textHtml": "Do not go ahead unless the supplier stops using child labour, and report what you saw as your company’s policy and the law require."
+        },
+        {
+          "id": "C",
+          "textHtml": "Sign the contract, but ask the supplier to keep the children out of sight during audits."
+        },
+        {
+          "id": "D",
+          "textHtml": "Use what you saw to negotiate a further discount."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Principle: a business is responsible for the human cost of its supply chain.</strong> Employing young children in such work is exploitative and unlawful in India; buying from such a unit profits from that harm. Refusing to proceed and reporting it is the responsible course.</p><p><strong>A</strong> ignores responsibility for the supply chain. <strong>C</strong> actively helps conceal the abuse. <strong>D</strong> turns the exploitation of children into a bargaining chip.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-09",
+      "section": "EMV",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Personal Values",
+      "subtopic": "Empathy",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following best illustrates <em>empathy</em> at the workplace?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Trying to understand a colleague’s situation from their point of view and responding with consideration."
+        },
+        {
+          "id": "B",
+          "textHtml": "Agreeing with whatever colleagues say in order to avoid any disagreement."
+        },
+        {
+          "id": "C",
+          "textHtml": "Feeling sorry for a struggling colleague while keeping one’s distance."
+        },
+        {
+          "id": "D",
+          "textHtml": "Doing other people’s work for them whenever they seem stressed."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. Empathy is the ability to understand and share another person’s feelings — to see the situation from their point of view — and to respond with that understanding.</p><p><strong>B</strong> describes conflict avoidance, not understanding. <strong>C</strong> is closer to pity or sympathy from a distance. <strong>D</strong> may be kind, but it is about taking over tasks, not understanding the person, and can even undermine them.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-10",
+      "section": "EMV",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Personal Values",
+      "subtopic": "Fairness in examinations",
+      "difficulty": "easy",
+      "stemHtml": "<p>The night before a university examination, someone posts what claims to be the leaked question paper in your class’s messaging group. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Download it just to check whether it is genuine."
+        },
+        {
+          "id": "B",
+          "textHtml": "Forward it to friends so that everyone has an equal chance."
+        },
+        {
+          "id": "C",
+          "textHtml": "Ignore it in the group, but privately prepare only the questions in it."
+        },
+        {
+          "id": "D",
+          "textHtml": "Do not use or forward it, and inform the examination authorities about the leak."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Principle: fairness to all candidates.</strong> Using a leaked paper gives an unfair advantage and undermines the exam for everyone. Not using it and informing the authorities lets them act, for example by replacing the paper.</p><p><strong>A</strong> is a first step towards using it. <strong>B</strong> spreads the leak further, and “equal chance” among friends is still unfair to every other candidate. <strong>C</strong> is using the leak while appearing not to.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

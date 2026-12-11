@@ -1,0 +1,356 @@
+{
+  "sets": [
+    {
+      "key": "GE-S1",
+      "kind": "passage",
+      "title": "Why some waits feel longer",
+      "contentHtml": "<p>Anyone who has stood in a slow queue knows that minutes are not all the same length. Ten minutes spent idle at a counter can feel longer than twenty spent chatting with a friend. Researchers who study waiting argue that the experience of delay depends less on the clock than on what fills it. Unoccupied time drags; uncertain time drags further; and time that seems unfair drags most of all.</p><p>Uncertainty matters because the mind keeps checking. A passenger told only that her train is “delayed” keeps glancing at the display board, and each glance reminds her that nothing has changed. Tell her that the delay is twenty-five minutes and she may buy a newspaper, make a phone call and find the wait almost bearable. The delay is identical; only the information differs.</p><p>Fairness is the subtler factor. Many people will accept a single line that feeds several counters even when it looks longer than the separate lines beside it, because in a single line nobody can overtake them by luck. A customer who watches a later arrival being served first experiences not merely delay but injury, and the injury is remembered long after the minutes are forgotten.</p><p>This suggests that organisations which try to fix waiting only by adding staff may be solving the wrong problem. Extra counters are expensive and cannot always be justified. Honest estimates, visible progress and an orderly system cost far less, and they change what customers remember. None of this excuses needless delay; a well-managed queue is no substitute for an efficient service. But where some waiting is unavoidable, the way it is managed may matter as much as its length.</p>",
+      "section": "GE"
+    }
+  ],
+  "questions": [
+    {
+      "key": "GE-01",
+      "section": "GE",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "GE-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main idea",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following best expresses the central idea of the passage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Organisations should stop hiring additional service staff and spend only on queue display boards."
+        },
+        {
+          "id": "B",
+          "textHtml": "A single line feeding several counters always moves faster than separate lines."
+        },
+        {
+          "id": "C",
+          "textHtml": "How long a wait feels depends heavily on whether it is occupied, certain and fair, so managing these factors can matter as much as shortening the wait itself."
+        },
+        {
+          "id": "D",
+          "textHtml": "Train passengers are generally more impatient than customers in shops and offices."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. Paragraph 1 states the thesis (the experience of delay “depends less on the clock than on what fills it” — occupation, uncertainty, fairness); paragraphs 2 and 3 develop uncertainty and fairness; paragraph 4 draws the implication that the way unavoidable waiting is managed “may matter as much as its length”.</p><p><strong>A</strong> distorts the last paragraph: the author says adding staff <em>alone</em> may be the wrong fix and that extra counters “cannot always be justified”, not that hiring should stop. <strong>B</strong> is about speed; the passage says people accept the single line for its fairness even when it looks longer. <strong>D</strong> treats the train example as a comparison between groups, which the passage never makes.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-02",
+      "section": "GE",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "GE-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "medium",
+      "stemHtml": "<p>Based on the passage, which of the following waits would the author expect to <strong>feel</strong> the longest?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A 15-minute wait in a single line, with a screen showing each customer’s position in the queue."
+        },
+        {
+          "id": "B",
+          "textHtml": "A 15-minute wait with no indication of when service will begin, during which the customer sees a later arrival being served first."
+        },
+        {
+          "id": "C",
+          "textHtml": "A 20-minute wait spent chatting with a friend."
+        },
+        {
+          "id": "D",
+          "textHtml": "A 25-minute announced delay during which a passenger buys and reads a newspaper."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. The passage names three things that make time drag: being unoccupied, being uncertain, and — “most of all” — seeming unfair. Only B combines uncertainty (no indication of when service will begin) with unfairness (a later arrival served first).</p><p><strong>A</strong> is certain (visible progress) and fair (single line). <strong>C</strong> is occupied time, which the passage says feels shorter. <strong>D</strong> is longer by the clock, but it is both certain (an announced delay) and occupied — exactly the case the passage describes as “almost bearable”. Since the author says felt delay “depends less on the clock”, clock length alone does not decide the answer.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-03",
+      "section": "GE",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "GE-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Purpose of a statement",
+      "difficulty": "hard",
+      "stemHtml": "<p>The author’s remark that “a well-managed queue is no substitute for an efficient service” serves mainly to:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "prevent the argument from being read as an excuse for delays that could be avoided."
+        },
+        {
+          "id": "B",
+          "textHtml": "withdraw the earlier claim that honest estimates change what customers remember."
+        },
+        {
+          "id": "C",
+          "textHtml": "show that adding staff is the only lasting solution to long queues."
+        },
+        {
+          "id": "D",
+          "textHtml": "blame customers for expecting to be served without any wait."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. The sentence begins “None of this excuses needless delay” and is followed by “But where some waiting is unavoidable…”. It is a qualification: the author limits the argument about managing perception to waits that cannot be avoided, so that it is not taken as a licence to be slow.</p><p><strong>B</strong> is wrong; the author restates, not withdraws, that honest estimates and visible progress “change what customers remember”. <strong>C</strong> contradicts the paragraph, which says extra counters “cannot always be justified”. <strong>D</strong> has no support; customers are never blamed.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-04",
+      "section": "GE",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Error spotting",
+      "difficulty": "easy",
+      "stemHtml": "<p>Read the sentence and identify the part that contains a grammatical error.</p><p><em>The quality of the mangoes (A) / sold in the local market (B) / have improved considerably (C) / since last year. (D)</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(A) The quality of the mangoes"
+        },
+        {
+          "id": "B",
+          "textHtml": "(B) sold in the local market"
+        },
+        {
+          "id": "C",
+          "textHtml": "(C) have improved considerably"
+        },
+        {
+          "id": "D",
+          "textHtml": "(D) since last year"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. The subject of the sentence is “The quality” (singular); “of the mangoes sold in the local market” only describes it. The verb must therefore be singular: <em>The quality … <strong>has</strong> improved considerably</em>.</p><p>The other parts are correct: “sold in the local market” is a participle phrase describing the mangoes, and “since last year” correctly goes with the present perfect tense.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-05",
+      "section": "GE",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Synonym in context",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the word closest in meaning to the word in bold as used in the sentence.</p><p><em>The consultant’s <strong>candid</strong> assessment of the project’s problems surprised a board that was used to polite reassurance.</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "frank"
+        },
+        {
+          "id": "B",
+          "textHtml": "cautious"
+        },
+        {
+          "id": "C",
+          "textHtml": "detailed"
+        },
+        {
+          "id": "D",
+          "textHtml": "flattering"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. <em>Candid</em> means open and honest, saying what one really thinks; the contrast with “polite reassurance” confirms this.</p><p><em>Cautious</em> (B) is nearly the opposite of speaking openly. <em>Detailed</em> (C) describes thoroughness, not honesty. <em>Flattering</em> (D) would be the “polite reassurance” the board was used to, not what surprised it.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-06",
+      "section": "GE",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Antonym in context",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the word most nearly <strong>opposite</strong> in meaning to the word in bold.</p><p><em>Despite his considerable wealth, the old trader remained <strong>frugal</strong> all his life.</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "thrifty"
+        },
+        {
+          "id": "B",
+          "textHtml": "extravagant"
+        },
+        {
+          "id": "C",
+          "textHtml": "humble"
+        },
+        {
+          "id": "D",
+          "textHtml": "cautious"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. <em>Frugal</em> means careful and sparing with money; <em>extravagant</em> means spending much more than is necessary — its opposite. “Despite his considerable wealth” signals that he could have been extravagant but was not.</p><p><em>Thrifty</em> (A) is a synonym. <em>Humble</em> (C) concerns modesty of attitude, and <em>cautious</em> (D) concerns care about risk; neither is the opposite of sparing with money.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-07",
+      "section": "GE",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "One-word substitution",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the one word that can replace the phrase.</p><p><em>A speech delivered without any prior preparation</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "eloquent"
+        },
+        {
+          "id": "B",
+          "textHtml": "verbatim"
+        },
+        {
+          "id": "C",
+          "textHtml": "rhetorical"
+        },
+        {
+          "id": "D",
+          "textHtml": "extempore"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. An <em>extempore</em> speech is one spoken on the spot, without preparation or notes.</p><p><em>Eloquent</em> (A) means fluent and persuasive, whether prepared or not. <em>Verbatim</em> (B) means word for word, as in an exact copy. <em>Rhetorical</em> (C) relates to the art of persuasive speaking (or a question asked for effect), not to lack of preparation.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-08",
+      "section": "GE",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Verbal Ability",
+      "subtopic": "Para jumble",
+      "difficulty": "medium",
+      "stemHtml": "<p>Arrange the sentences P, Q, R and S in a logical order.</p><p>P. Dumped in a landfill along with everything else, this waste rots without air and gives off methane, a potent greenhouse gas.</p><p>Q. A large share of what a household throws away every day is kitchen waste such as vegetable peels and leftover food.</p><p>R. Composted instead, the same material breaks down in the presence of air and turns into rich soil for gardens and farms.</p><p>S. That is why keeping kitchen waste apart from dry waste at home matters so much: compost can be made only from waste that has been separated.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "QPRS"
+        },
+        {
+          "id": "B",
+          "textHtml": "QRPS"
+        },
+        {
+          "id": "C",
+          "textHtml": "PQRS"
+        },
+        {
+          "id": "D",
+          "textHtml": "QPSR"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A (QPRS)</strong> is correct. Q introduces the topic (kitchen waste). P refers back to it as “this waste” and describes what happens in a landfill. R contrasts with P (“Composted <em>instead</em>, the same material…”). S draws the conclusion (“That is why…”) from the benefit of composting described in R.</p><p><strong>B</strong> places R before P, so “instead” has nothing to contrast with. <strong>C</strong> opens with P, whose “this waste” has no referent. <strong>D</strong> puts the conclusion S before R, although S depends on the composting benefit that R explains.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-09",
+      "section": "GE",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Confusable words",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the word that correctly fills the blank.</p><p><em>The new leave policy will ______ every employee who joined the company before March.</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "effect"
+        },
+        {
+          "id": "B",
+          "textHtml": "effected"
+        },
+        {
+          "id": "C",
+          "textHtml": "affection"
+        },
+        {
+          "id": "D",
+          "textHtml": "affect"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. <em>Affect</em> is the verb meaning “to have an influence on”: the policy will influence these employees.</p><p><em>Effect</em> (A) is usually a noun; as a verb it means “to bring about” (e.g. <em>to effect a change</em>), which does not fit “effect every employee”. <em>Effected</em> (B) is the wrong form after “will”. <em>Affection</em> (C) is a noun meaning fondness.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-10",
+      "section": "GE",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Idioms",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the meaning of the idiom in bold.</p><p><em>The defence lawyer’s long story about the witness’s past was a <strong>red herring</strong>, meant to draw the jury’s attention away from the evidence.</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a decisive piece of proof"
+        },
+        {
+          "id": "B",
+          "textHtml": "something that misleads or distracts from the real issue"
+        },
+        {
+          "id": "C",
+          "textHtml": "a long-forgotten family secret"
+        },
+        {
+          "id": "D",
+          "textHtml": "a warning of danger ahead"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. A <em>red herring</em> is something irrelevant introduced to mislead or distract; the sentence itself says it was meant “to draw the jury’s attention away from the evidence”.</p><p><strong>A</strong> is the opposite — it was a distraction, not proof. <strong>C</strong> and <strong>D</strong> have no connection with the idiom; a warning of danger is a “red flag”, not a red herring.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

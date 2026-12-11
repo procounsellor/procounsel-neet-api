@@ -1,0 +1,705 @@
+{
+  "sets": [
+    {
+      "key": "ALR-S1",
+      "kind": "dilr_set",
+      "title": "Eight friends at a round table",
+      "contentHtml": "<p>Eight friends — A, B, C, D, E, F, G and H — sit around a circular table, equally spaced and all facing the centre.</p><ul><li>A sits third to the left of E.</li><li>G sits exactly opposite A.</li><li>B is an immediate neighbour of E.</li><li>H sits second to the right of D.</li><li>F sits immediately to the right of G.</li></ul>",
+      "section": "ALR"
+    },
+    {
+      "key": "ALR-S2",
+      "kind": "dilr_set",
+      "title": "Floors and professions",
+      "contentHtml": "<p>Five friends — Aarav, Bela, Chirag, Diya and Esha — live on the five floors of a building (floor 1 is the lowest and floor 5 the highest), one on each floor. Each has a different profession: doctor, lawyer, engineer, teacher and chef.</p><ul><li>Aarav lives on the top floor.</li><li>The teacher lives on floor 1.</li><li>Bela lives on floor 2 and is not the teacher.</li><li>Chirag lives immediately above the engineer.</li><li>Esha, who is the chef, lives on a higher floor than Diya.</li><li>The doctor does not live immediately above the engineer.</li></ul>",
+      "section": "ALR"
+    }
+  ],
+  "questions": [
+    {
+      "key": "ALR-01",
+      "section": "ALR",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "ALR-S1",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Circular arrangement",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who sits exactly opposite D?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "E"
+        },
+        {
+          "id": "B",
+          "textHtml": "B"
+        },
+        {
+          "id": "C",
+          "textHtml": "G"
+        },
+        {
+          "id": "D",
+          "textHtml": "F"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Solving the arrangement.</strong> When people face the centre, a person’s left is the clockwise direction. Fix A and go clockwise.</p><ul><li>G is opposite A, so G is 4 seats clockwise from A.</li><li>A is third to the left of E, i.e. 3 seats clockwise from E; so E is 3 seats anticlockwise from A, which is 5 seats clockwise from A.</li><li>F is immediately to the right of G (one seat anticlockwise from G): seat 3.</li><li>B is next to E: seat 4 is G, so B is at seat 6.</li><li>Seats 1, 2 and 7 remain for C, D and H. H is second to the right of D (two seats anticlockwise), so D = 1 and H = 7 (D = 2 would put H on seat 0, which is A’s, and D = 7 would put H on seat 5, which is E’s). C takes seat 2.</li></ul><p>Clockwise from A: <strong>A, D, C, F, G, E, B, H</strong> (seats 0–7).</p><p>D is at seat 1; the seat opposite is 1 + 4 = 5, which is <strong>E</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-02",
+      "section": "ALR",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "ALR-S1",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Circular arrangement",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who sits second to the left of G?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "H"
+        },
+        {
+          "id": "B",
+          "textHtml": "C"
+        },
+        {
+          "id": "C",
+          "textHtml": "E"
+        },
+        {
+          "id": "D",
+          "textHtml": "B"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Solving the arrangement.</strong> When people face the centre, a person’s left is the clockwise direction. Fix A and go clockwise.</p><ul><li>G is opposite A, so G is 4 seats clockwise from A.</li><li>A is third to the left of E, i.e. 3 seats clockwise from E; so E is 3 seats anticlockwise from A, which is 5 seats clockwise from A.</li><li>F is immediately to the right of G (one seat anticlockwise from G): seat 3.</li><li>B is next to E: seat 4 is G, so B is at seat 6.</li><li>Seats 1, 2 and 7 remain for C, D and H. H is second to the right of D (two seats anticlockwise), so D = 1 and H = 7 (D = 2 would put H on seat 0, which is A’s, and D = 7 would put H on seat 5, which is E’s). C takes seat 2.</li></ul><p>Clockwise from A: <strong>A, D, C, F, G, E, B, H</strong> (seats 0–7).</p><p>G is at seat 4. Second to the left = two seats clockwise = seat 6, which is <strong>B</strong>. (E is immediately to G’s left.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-03",
+      "section": "ALR",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "ALR-S1",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Circular arrangement",
+      "difficulty": "hard",
+      "stemHtml": "<p>What is the position of C with respect to E?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Third to the left"
+        },
+        {
+          "id": "B",
+          "textHtml": "Third to the right"
+        },
+        {
+          "id": "C",
+          "textHtml": "Second to the right"
+        },
+        {
+          "id": "D",
+          "textHtml": "Fourth to the left"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Solving the arrangement.</strong> When people face the centre, a person’s left is the clockwise direction. Fix A and go clockwise.</p><ul><li>G is opposite A, so G is 4 seats clockwise from A.</li><li>A is third to the left of E, i.e. 3 seats clockwise from E; so E is 3 seats anticlockwise from A, which is 5 seats clockwise from A.</li><li>F is immediately to the right of G (one seat anticlockwise from G): seat 3.</li><li>B is next to E: seat 4 is G, so B is at seat 6.</li><li>Seats 1, 2 and 7 remain for C, D and H. H is second to the right of D (two seats anticlockwise), so D = 1 and H = 7 (D = 2 would put H on seat 0, which is A’s, and D = 7 would put H on seat 5, which is E’s). C takes seat 2.</li></ul><p>Clockwise from A: <strong>A, D, C, F, G, E, B, H</strong> (seats 0–7).</p><p>E is at seat 5 and C at seat 2. Going anticlockwise (to E’s right): seat 4 (G), seat 3 (F), seat 2 (C). So C is <strong>third to the right</strong> of E.</p><p>Check the others: third to E’s left is seat 0 (A); second to E’s right is F; fourth to E’s left is seat 1 (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-04",
+      "section": "ALR",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Coding-decoding",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a certain code, GARDEN is written as FBQEDO. How is MARKET written in that code?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "LZQJDS"
+        },
+        {
+          "id": "B",
+          "textHtml": "NBSLFU"
+        },
+        {
+          "id": "C",
+          "textHtml": "LBQLDU"
+        },
+        {
+          "id": "D",
+          "textHtml": "LBQJDU"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Compare letter by letter: G→F (−1), A→B (+1), R→Q (−1), D→E (+1), E→D (−1), N→O (+1). Letters in odd positions move one step back, letters in even positions one step forward.</p><p>MARKET: M→L, A→B, R→Q, K→L, E→D, T→U = <strong>LBQLDU</strong>.</p><p><strong>D</strong> (LBQJDU) shifts K backwards instead of forwards; <strong>A</strong> moves every letter back; <strong>B</strong> reverses the rule.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-05",
+      "section": "ALR",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Coding-decoding",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a certain code, BOX is written as YLC. How is FIELD written in that code?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "URVOW"
+        },
+        {
+          "id": "B",
+          "textHtml": "URVOX"
+        },
+        {
+          "id": "C",
+          "textHtml": "TRVOW"
+        },
+        {
+          "id": "D",
+          "textHtml": "URWOW"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>B (2nd letter) → Y (2nd from the end), O (15th) → L (12th from the start = 15th from the end), X (24th) → C (3rd). Each letter is replaced by its <em>mirror</em> letter in the alphabet: position <em>n</em> becomes position 27 − <em>n</em> (A↔Z, B↔Y, …).</p><p>A simple shift does not work (B→Y is −3 but X→C is +5).</p><p>FIELD: F(6)→U(21), I(9)→R(18), E(5)→V(22), L(12)→O(15), D(4)→W(23) = <strong>URVOW</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-06",
+      "section": "ALR",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Blood relations",
+      "difficulty": "easy",
+      "stemHtml": "<p>Pointing to a woman, Karan says, “She is the daughter of the only child of my mother’s father.” How is the woman related to Karan?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Cousin"
+        },
+        {
+          "id": "B",
+          "textHtml": "Niece"
+        },
+        {
+          "id": "C",
+          "textHtml": "Mother"
+        },
+        {
+          "id": "D",
+          "textHtml": "Sister"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Karan’s mother’s father has only one child, and Karan’s mother is a child of his — so that only child is <strong>Karan’s mother</strong>.</p><p>The woman is the daughter of Karan’s mother, so she is Karan’s <strong>sister</strong>.</p><p><strong>A</strong> would need the only child to be Karan’s mother’s sibling, which is impossible because there is only one child.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-07",
+      "section": "ALR",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Blood relations",
+      "difficulty": "hard",
+      "stemHtml": "<p>Suppose: ‘P # Q’ means P is the mother of Q; ‘P @ Q’ means P is the brother of Q; ‘P $ Q’ means P is the husband of Q; ‘P % Q’ means P is the daughter of Q. If <strong>K # L @ M $ N</strong>, how is N related to K?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Daughter"
+        },
+        {
+          "id": "B",
+          "textHtml": "Daughter-in-law"
+        },
+        {
+          "id": "C",
+          "textHtml": "Niece"
+        },
+        {
+          "id": "D",
+          "textHtml": "Sister-in-law"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<ul><li>K # L: K is the mother of L.</li><li>L @ M: L is the brother of M, so M is also K’s child.</li><li>M $ N: M is the husband of N, so M is K’s son and N is his wife.</li></ul><p>N is the wife of K’s son, i.e. K’s <strong>daughter-in-law</strong>.</p><p><strong>D</strong> (sister-in-law) is N’s relation to L, not to K.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-08",
+      "section": "ALR",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Direction sense",
+      "difficulty": "medium",
+      "stemHtml": "<p>Starting from point X, Rohan walks 10 m south, turns left and walks 6 m, turns left again and walks 18 m, and finally turns right and walks 9 m. How far is he from X, and in which direction?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "17 m, north-east"
+        },
+        {
+          "id": "B",
+          "textHtml": "17 m, south-east"
+        },
+        {
+          "id": "C",
+          "textHtml": "15 m, north-east"
+        },
+        {
+          "id": "D",
+          "textHtml": "23 m, north-east"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Take X = (0, 0), with east as +x and north as +y.</p><ul><li>10 m south → (0, −10), facing south.</li><li>Left of south is east: 6 m → (6, −10), facing east.</li><li>Left of east is north: 18 m → (6, 8), facing north.</li><li>Right of north is east: 9 m → (15, 8).</li></ul><p>Distance = √(15² + 8²) = √289 = <strong>17 m</strong>. He is 15 m east and 8 m north of X, i.e. <strong>north-east</strong>.</p><p><strong>C</strong> gives only the eastward displacement; <strong>D</strong> adds the two components instead of using Pythagoras.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-09",
+      "section": "ALR",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Direction sense",
+      "difficulty": "medium",
+      "stemHtml": "<p>At 7 o’clock one morning, Neel was standing in an open field and noticed that his shadow fell exactly to his right. Which direction was he facing?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "North"
+        },
+        {
+          "id": "B",
+          "textHtml": "East"
+        },
+        {
+          "id": "C",
+          "textHtml": "South"
+        },
+        {
+          "id": "D",
+          "textHtml": "West"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>In the morning the sun is in the east, so shadows fall towards the <strong>west</strong>.</p><p>His shadow falls to his right, so his right-hand side points west. A person whose right is west is facing <strong>south</strong> (facing south: right = west, left = east).</p><p><strong>A</strong> is the answer if the shadow had fallen to his left.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-10",
+      "section": "ALR",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Syllogisms",
+      "difficulty": "easy",
+      "stemHtml": "<p><strong>Statements:</strong> No doctor is a singer. All singers are dancers.</p><p><strong>Conclusions:</strong> I. Some dancers are not doctors. II. No dancer is a doctor.</p><p>Assuming the statements to be true, which conclusion(s) logically follow?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only conclusion I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only conclusion II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both conclusions I and II follow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither conclusion I nor II follows"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>I follows.</strong> Every singer is a dancer, and no singer is a doctor. So the dancers who are singers are certainly not doctors — some dancers are not doctors.</p><p><strong>II does not follow.</strong> The dancers who are not singers could be doctors; nothing rules it out. (Possible case: a doctor who dances but does not sing.)</p><p>Hence <strong>only conclusion I</strong> follows.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-11",
+      "section": "ALR",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Syllogisms",
+      "difficulty": "hard",
+      "stemHtml": "<p><strong>Statements:</strong> All roses are flowers. Some flowers are red. No red thing is blue.</p><p><strong>Conclusions:</strong> I. Some roses are red. II. No rose is red.</p><p>Assuming the statements to be true, which of the following is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only conclusion I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only conclusion II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Either conclusion I or conclusion II follows"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither conclusion I nor II follows"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Neither conclusion is definite on its own: the red flowers may or may not include roses, so “Some roses are red” is possible but not certain, and so is “No rose is red”.</p><p>However, I and II are about the same two terms (roses, red) and are exact contradictions: one of them <em>must</em> be true and they cannot both be true. In such a complementary pair the answer is <strong>“Either I or II follows”</strong>.</p><p>The third statement (about blue) is irrelevant to both conclusions. <strong>D</strong> is the usual trap — it ignores the either–or relationship.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-12",
+      "section": "ALR",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Number series",
+      "difficulty": "easy",
+      "stemHtml": "<p>Find the next number in the series: 2, 3, 7, 16, 32, 57, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "81"
+        },
+        {
+          "id": "B",
+          "textHtml": "88"
+        },
+        {
+          "id": "C",
+          "textHtml": "92"
+        },
+        {
+          "id": "D",
+          "textHtml": "93"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Differences: 1, 4, 9, 16, 25 — the squares 1², 2², 3², 4², 5². The next difference is 6² = 36.</p><p>57 + 36 = <strong>93</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-13",
+      "section": "ALR",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Number series",
+      "difficulty": "hard",
+      "stemHtml": "<p>Find the next number in the series: 3, 4, 10, 33, 136, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "680"
+        },
+        {
+          "id": "B",
+          "textHtml": "685"
+        },
+        {
+          "id": "C",
+          "textHtml": "690"
+        },
+        {
+          "id": "D",
+          "textHtml": "548"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Each term is (previous term × n) + n, with n = 1, 2, 3, …:</p><p>3×1+1 = 4; 4×2+2 = 10; 10×3+3 = 33; 33×4+4 = 136; 136×5+5 = <strong>685</strong>.</p><p><strong>A</strong> (680) forgets to add 5; <strong>C</strong> (690) adds 10.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-14",
+      "section": "ALR",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Letter series",
+      "difficulty": "medium",
+      "stemHtml": "<p>Find the next term in the series: AZ, CX, FU, JQ, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "OL"
+        },
+        {
+          "id": "B",
+          "textHtml": "NL"
+        },
+        {
+          "id": "C",
+          "textHtml": "OM"
+        },
+        {
+          "id": "D",
+          "textHtml": "PK"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>First letters: A(1), C(3), F(6), J(10) — gaps +2, +3, +4, so next +5: 15 = <strong>O</strong>.</p><p>Second letters: Z(26), X(24), U(21), Q(17) — gaps −2, −3, −4, so next −5: 12 = <strong>L</strong>.</p><p>Next term: <strong>OL</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-15",
+      "section": "ALR",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Statement and conclusions",
+      "difficulty": "medium",
+      "stemHtml": "<p><strong>Statement:</strong> Ticket sales at a city zoo doubled in the month after a pair of white tigers arrived there.</p><p><strong>Conclusions:</strong> I. The white tigers were the only reason for the rise in ticket sales. II. The zoo will now bring in more rare animals to raise its income further.</p><p>Which conclusion(s) logically follow from the statement?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only conclusion I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only conclusion II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both conclusions I and II follow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither conclusion I nor II follows"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>I does not follow.</strong> The statement shows only that the rise came after the tigers arrived. Other factors (holidays, publicity, weather) may also have contributed; “only reason” is far too strong.</p><p><strong>II does not follow.</strong> It predicts a future decision of the zoo, about which the statement says nothing.</p><p>Hence <strong>neither</strong> follows.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-16",
+      "section": "ALR",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Statement and assumptions",
+      "difficulty": "medium",
+      "stemHtml": "<p><strong>Statement:</strong> The principal announced, “Students who wish to take part in the inter-school debate must register with their class teacher by Friday.”</p><p><strong>Assumptions:</strong> I. A student of this school will win the inter-school debate. II. Class teachers will be available to accept registrations before the deadline.</p><p>Which assumption(s) are implicit in the statement?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only assumption I is implicit"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only assumption II is implicit"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both assumptions I and II are implicit"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither assumption I nor II is implicit"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>II is implicit.</strong> Asking students to register with their class teacher by Friday only makes sense if the teachers can receive registrations before then.</p><p><strong>I is not implicit.</strong> The announcement is about registering to take part; it assumes nothing about who will win.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-17",
+      "section": "ALR",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Calendar",
+      "difficulty": "medium",
+      "stemHtml": "<p>If 26 January 2020 was a Sunday, what day of the week was 26 January 2024?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Thursday"
+        },
+        {
+          "id": "B",
+          "textHtml": "Saturday"
+        },
+        {
+          "id": "C",
+          "textHtml": "Friday"
+        },
+        {
+          "id": "D",
+          "textHtml": "Wednesday"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Count the odd days in each year-long step (a step contains 29 February only if that date falls inside it):</p><ul><li>26 Jan 2020 → 26 Jan 2021: includes 29 Feb 2020 → 366 days → 2 odd days.</li><li>2021 → 2022: 1 odd day. 2022 → 2023: 1 odd day.</li><li>26 Jan 2023 → 26 Jan 2024: 29 Feb 2024 comes <em>after</em> 26 Jan 2024 → 365 days → 1 odd day.</li></ul><p>Total = 2 + 1 + 1 + 1 = 5 odd days. Sunday + 5 = <strong>Friday</strong>.</p><p><strong>B</strong> (Saturday) results from wrongly counting 2024 as a leap step.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-18",
+      "section": "ALR",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Analogy",
+      "difficulty": "easy",
+      "stemHtml": "<p>Ornithology : Birds :: Entomology : ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Words"
+        },
+        {
+          "id": "B",
+          "textHtml": "Fungi"
+        },
+        {
+          "id": "C",
+          "textHtml": "Fish"
+        },
+        {
+          "id": "D",
+          "textHtml": "Insects"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Ornithology is the scientific study of birds; <strong>entomology</strong> is the scientific study of <strong>insects</strong>.</p><p>Do not confuse it with <em>etymology</em>, the study of the origin of <em>words</em> (A). Fungi are studied in mycology (B) and fish in ichthyology (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-19",
+      "section": "ALR",
+      "number": 19,
+      "type": "MCQ",
+      "setKey": "ALR-S2",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Puzzle",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who is the lawyer?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Aarav"
+        },
+        {
+          "id": "B",
+          "textHtml": "Chirag"
+        },
+        {
+          "id": "C",
+          "textHtml": "Bela"
+        },
+        {
+          "id": "D",
+          "textHtml": "Diya"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Solving.</strong> Aarav = floor 5; Bela = floor 2; the teacher is on floor 1, so floors 1, 3 and 4 remain for Chirag, Diya and Esha.</p><ul><li>Chirag is immediately above the engineer, so Chirag is not on floor 1. Esha is above Diya, so Esha is not on floor 1. Hence <strong>Diya = floor 1 = teacher</strong>.</li><li>Chirag is on 3 or 4. If Chirag were on 4, the engineer would be on floor 3 — but floor 3 would then be Esha, who is the chef. So <strong>Chirag = 3, Esha = 4</strong>, and the engineer is on floor 2: <strong>Bela = engineer</strong>.</li><li>Doctor and lawyer remain for Chirag (3) and Aarav (5). Chirag is immediately above the engineer, and the doctor is not, so <strong>Chirag = lawyer</strong> and <strong>Aarav = doctor</strong>.</li></ul><p>Floor 1 Diya (teacher), 2 Bela (engineer), 3 Chirag (lawyer), 4 Esha (chef), 5 Aarav (doctor).</p><p>The lawyer is <strong>Chirag</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-20",
+      "section": "ALR",
+      "number": 20,
+      "type": "MCQ",
+      "setKey": "ALR-S2",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Puzzle",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following combinations is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Diya – Teacher – Floor 2"
+        },
+        {
+          "id": "B",
+          "textHtml": "Aarav – Lawyer – Floor 5"
+        },
+        {
+          "id": "C",
+          "textHtml": "Bela – Engineer – Floor 2"
+        },
+        {
+          "id": "D",
+          "textHtml": "Esha – Chef – Floor 3"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Solving.</strong> Aarav = floor 5; Bela = floor 2; the teacher is on floor 1, so floors 1, 3 and 4 remain for Chirag, Diya and Esha.</p><ul><li>Chirag is immediately above the engineer, so Chirag is not on floor 1. Esha is above Diya, so Esha is not on floor 1. Hence <strong>Diya = floor 1 = teacher</strong>.</li><li>Chirag is on 3 or 4. If Chirag were on 4, the engineer would be on floor 3 — but floor 3 would then be Esha, who is the chef. So <strong>Chirag = 3, Esha = 4</strong>, and the engineer is on floor 2: <strong>Bela = engineer</strong>.</li><li>Doctor and lawyer remain for Chirag (3) and Aarav (5). Chirag is immediately above the engineer, and the doctor is not, so <strong>Chirag = lawyer</strong> and <strong>Aarav = doctor</strong>.</li></ul><p>Floor 1 Diya (teacher), 2 Bela (engineer), 3 Chirag (lawyer), 4 Esha (chef), 5 Aarav (doctor).</p><p><strong>Bela – Engineer – Floor 2</strong> is correct. Diya is on floor 1, Aarav is the doctor, and Esha is on floor 4.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

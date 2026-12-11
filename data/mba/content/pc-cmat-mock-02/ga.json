@@ -1,0 +1,685 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "GA-01",
+      "section": "GA",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Indian Polity and Constitution",
+      "subtopic": "Constitutional Bodies",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which Article of the Constitution of India vests the superintendence, direction and control of elections in an Election Commission?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Article 280"
+        },
+        {
+          "id": "B",
+          "textHtml": "Article 324"
+        },
+        {
+          "id": "C",
+          "textHtml": "Article 352"
+        },
+        {
+          "id": "D",
+          "textHtml": "Article 312"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. Article 324 provides for the Election Commission and gives it the superintendence, direction and control of elections to Parliament, the state legislatures and the offices of President and Vice-President.</p><p>Article 280 deals with the Finance Commission, Article 352 with a proclamation of (national) Emergency, and Article 312 with the All India Services.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-02",
+      "section": "GA",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Indian Polity and Constitution",
+      "subtopic": "Parliament",
+      "difficulty": "easy",
+      "stemHtml": "<p>What is the minimum age prescribed by the Constitution of India for a person to be chosen as a member of the Lok Sabha?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "21 years"
+        },
+        {
+          "id": "B",
+          "textHtml": "30 years"
+        },
+        {
+          "id": "C",
+          "textHtml": "25 years"
+        },
+        {
+          "id": "D",
+          "textHtml": "35 years"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. Under Article 84, a person must be at least <strong>25 years</strong> old to be chosen to the Lok Sabha.</p><p>30 years is the minimum for the Rajya Sabha, and 35 years for the President and the Vice-President.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-03",
+      "section": "GA",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Indian Polity and Constitution",
+      "subtopic": "Amendments",
+      "difficulty": "medium",
+      "stemHtml": "<p>The words 'Socialist' and 'Secular' were added to the Preamble of the Constitution of India by which Constitutional Amendment?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "42nd Amendment"
+        },
+        {
+          "id": "B",
+          "textHtml": "44th Amendment"
+        },
+        {
+          "id": "C",
+          "textHtml": "24th Amendment"
+        },
+        {
+          "id": "D",
+          "textHtml": "73rd Amendment"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. The 42nd Amendment Act, 1976 added 'Socialist' and 'Secular' (and changed 'unity of the Nation' to 'unity and integrity of the Nation') in the Preamble.</p><p>The 44th Amendment (1978) undid several changes made during the Emergency; the 73rd Amendment (1992) concerns Panchayati Raj.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-04",
+      "section": "GA",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Indian Polity and Constitution",
+      "subtopic": "Sources of the Constitution",
+      "difficulty": "medium",
+      "stemHtml": "<p>The idea of the Directive Principles of State Policy in the Constitution of India was borrowed from the Constitution of which country?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "United States of America"
+        },
+        {
+          "id": "B",
+          "textHtml": "United Kingdom"
+        },
+        {
+          "id": "C",
+          "textHtml": "Canada"
+        },
+        {
+          "id": "D",
+          "textHtml": "Ireland"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. The Directive Principles (Part IV) were modelled on the Irish Constitution.</p><p>From the USA India drew ideas such as Fundamental Rights and judicial review; from the UK, parliamentary government; from Canada, a federation with a strong Centre.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-05",
+      "section": "GA",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Indian Polity and Constitution",
+      "subtopic": "Constitutional Bodies",
+      "difficulty": "easy",
+      "stemHtml": "<p>The Comptroller and Auditor General (CAG) of India is appointed by</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "the President of India"
+        },
+        {
+          "id": "B",
+          "textHtml": "the Prime Minister of India"
+        },
+        {
+          "id": "C",
+          "textHtml": "the Chief Justice of India"
+        },
+        {
+          "id": "D",
+          "textHtml": "the Speaker of the Lok Sabha"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. Under Article 148, the CAG is appointed by the President of India by warrant under his or her hand and seal.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-06",
+      "section": "GA",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Indian Economy and Banking",
+      "subtopic": "Taxation",
+      "difficulty": "hard",
+      "stemHtml": "<p>Under the Constitution of India, who is the Chairperson of the Goods and Services Tax (GST) Council?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The Prime Minister"
+        },
+        {
+          "id": "B",
+          "textHtml": "The Governor of the Reserve Bank of India"
+        },
+        {
+          "id": "C",
+          "textHtml": "The Union Finance Minister"
+        },
+        {
+          "id": "D",
+          "textHtml": "The Chief Economic Adviser"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. Article 279A, inserted by the 101st Constitutional Amendment (2016), constitutes the GST Council with the Union Finance Minister as Chairperson; the Union Minister of State for finance and the finance (or other nominated) ministers of the states are members.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-07",
+      "section": "GA",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Indian Economy and Banking",
+      "subtopic": "Financial Institutions",
+      "difficulty": "medium",
+      "stemHtml": "<p>The National Bank for Agriculture and Rural Development (NABARD) was established in</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1969"
+        },
+        {
+          "id": "B",
+          "textHtml": "1982"
+        },
+        {
+          "id": "C",
+          "textHtml": "1991"
+        },
+        {
+          "id": "D",
+          "textHtml": "1975"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. NABARD was set up in <strong>1982</strong> under an Act of Parliament to promote and finance agriculture and rural development.</p><p>1969 is the year of the first nationalisation of 14 major banks; 1975 the year Regional Rural Banks were set up; 1991 the year of major economic reforms.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-08",
+      "section": "GA",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Economics Concepts",
+      "subtopic": "Inflation",
+      "difficulty": "easy",
+      "stemHtml": "<p>A situation in which an economy faces high inflation together with high unemployment and slow or stagnant growth is called</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "deflation"
+        },
+        {
+          "id": "B",
+          "textHtml": "disinflation"
+        },
+        {
+          "id": "C",
+          "textHtml": "reflation"
+        },
+        {
+          "id": "D",
+          "textHtml": "stagflation"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. <em>Stagflation</em> combines stagnation (weak growth, high unemployment) with inflation.</p><p><em>Deflation</em> is a fall in the general price level; <em>disinflation</em> is a slowdown in the rate of inflation; <em>reflation</em> is a policy-driven effort to raise output and prices after a downturn.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-09",
+      "section": "GA",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Indian Economy and Banking",
+      "subtopic": "Taxation",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following is a direct tax?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Goods and Services Tax"
+        },
+        {
+          "id": "B",
+          "textHtml": "Customs duty"
+        },
+        {
+          "id": "C",
+          "textHtml": "Income tax"
+        },
+        {
+          "id": "D",
+          "textHtml": "Excise duty"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. A direct tax is paid by the person on whom it is levied and cannot be shifted to someone else; income tax is the standard example.</p><p>GST, customs duty and excise duty are indirect taxes: they are collected through the price of goods and services and their burden is passed on to buyers.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-10",
+      "section": "GA",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Geography",
+      "subtopic": "Indian Geography",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which is the largest state of India by area?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Rajasthan"
+        },
+        {
+          "id": "B",
+          "textHtml": "Madhya Pradesh"
+        },
+        {
+          "id": "C",
+          "textHtml": "Maharashtra"
+        },
+        {
+          "id": "D",
+          "textHtml": "Uttar Pradesh"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. Rajasthan is the largest Indian state by area (about 3.42 lakh km²), followed by Madhya Pradesh and Maharashtra. Uttar Pradesh is the largest by population.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-11",
+      "section": "GA",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Geography",
+      "subtopic": "Rivers",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which river, the longest river of peninsular India, is often called the 'Dakshin Ganga'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Krishna"
+        },
+        {
+          "id": "B",
+          "textHtml": "Godavari"
+        },
+        {
+          "id": "C",
+          "textHtml": "Kaveri"
+        },
+        {
+          "id": "D",
+          "textHtml": "Narmada"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. The Godavari, rising near Trimbakeshwar in Maharashtra and flowing into the Bay of Bengal, is the longest river of peninsular India and is known as the Dakshin (southern) Ganga.</p><p>The Narmada is the largest west-flowing river of the peninsula; the Krishna and Kaveri are other major east-flowing rivers.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-12",
+      "section": "GA",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Geography",
+      "subtopic": "Physiography",
+      "difficulty": "hard",
+      "stemHtml": "<p>The Western Ghats and the Eastern Ghats meet in which of the following hill ranges?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Nilgiri Hills"
+        },
+        {
+          "id": "B",
+          "textHtml": "Aravalli Range"
+        },
+        {
+          "id": "C",
+          "textHtml": "Cardamom Hills"
+        },
+        {
+          "id": "D",
+          "textHtml": "Satpura Range"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. The Western and Eastern Ghats converge in the Nilgiri Hills, at the junction of Tamil Nadu, Kerala and Karnataka.</p><p>The Cardamom Hills lie further south, beyond the Palghat Gap; the Aravalli and Satpura ranges are in north-western and central India and are not part of the Ghats.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-13",
+      "section": "GA",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Indian National Movement",
+      "difficulty": "medium",
+      "stemHtml": "<p>The first session of the Indian National Congress, in 1885, was held in</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Calcutta"
+        },
+        {
+          "id": "B",
+          "textHtml": "Madras"
+        },
+        {
+          "id": "C",
+          "textHtml": "Bombay"
+        },
+        {
+          "id": "D",
+          "textHtml": "Allahabad"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. The first session was held in Bombay in December 1885, presided over by W. C. Bonnerjee; A. O. Hume played a leading part in founding the Congress.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-14",
+      "section": "GA",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Indian National Movement",
+      "difficulty": "easy",
+      "stemHtml": "<p>The Jallianwala Bagh massacre at Amritsar took place in</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1905"
+        },
+        {
+          "id": "B",
+          "textHtml": "1922"
+        },
+        {
+          "id": "C",
+          "textHtml": "1930"
+        },
+        {
+          "id": "D",
+          "textHtml": "1919"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. On 13 April 1919, troops under Brigadier-General Reginald Dyer fired on an unarmed gathering at Jallianwala Bagh, Amritsar.</p><p>1905 is the year of the Partition of Bengal, 1922 of the Chauri Chaura incident, and 1930 of the Dandi March.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-15",
+      "section": "GA",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Modern Indian History",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who was the first Governor-General of independent India?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "C. Rajagopalachari"
+        },
+        {
+          "id": "B",
+          "textHtml": "Lord Mountbatten"
+        },
+        {
+          "id": "C",
+          "textHtml": "Lord Wavell"
+        },
+        {
+          "id": "D",
+          "textHtml": "Lord Linlithgow"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. Lord Mountbatten, the last Viceroy, continued as the first Governor-General of independent India from August 1947 to June 1948.</p><p>C. Rajagopalachari succeeded him as the first (and only) Indian Governor-General. Lords Wavell and Linlithgow were Viceroys before independence.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-16",
+      "section": "GA",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "International Organisations",
+      "subtopic": "Headquarters",
+      "difficulty": "medium",
+      "stemHtml": "<p>The headquarters of UNESCO (United Nations Educational, Scientific and Cultural Organization) is located in</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Geneva"
+        },
+        {
+          "id": "B",
+          "textHtml": "New York"
+        },
+        {
+          "id": "C",
+          "textHtml": "Paris"
+        },
+        {
+          "id": "D",
+          "textHtml": "Rome"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. UNESCO is headquartered in Paris.</p><p>Geneva hosts bodies such as the WHO and the WTO; New York is the seat of the UN headquarters; Rome hosts the FAO.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-17",
+      "section": "GA",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "International Organisations",
+      "subtopic": "Headquarters",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Asian Development Bank (ADB) has its headquarters in</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Manila"
+        },
+        {
+          "id": "B",
+          "textHtml": "Tokyo"
+        },
+        {
+          "id": "C",
+          "textHtml": "Singapore"
+        },
+        {
+          "id": "D",
+          "textHtml": "Beijing"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. The ADB, established in 1966, is headquartered in Manila, the Philippines.</p><p>Beijing is the headquarters of a different body, the Asian Infrastructure Investment Bank (AIIB).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-18",
+      "section": "GA",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Economics Concepts",
+      "subtopic": "Fiscal and Monetary Policy",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following is an instrument of <em>fiscal</em> policy rather than monetary policy?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A change in the repo rate"
+        },
+        {
+          "id": "B",
+          "textHtml": "A change in the cash reserve ratio"
+        },
+        {
+          "id": "C",
+          "textHtml": "Open market operations"
+        },
+        {
+          "id": "D",
+          "textHtml": "A change in income-tax rates"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. Fiscal policy is the government's use of taxation and public expenditure; changing income-tax rates is a fiscal measure.</p><p>The repo rate, the cash reserve ratio and open market operations are tools used by the central bank (the RBI in India) to conduct monetary policy.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-19",
+      "section": "GA",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "General Science",
+      "subtopic": "Biology",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which organ of the human body produces the hormone insulin?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Liver"
+        },
+        {
+          "id": "B",
+          "textHtml": "Thyroid gland"
+        },
+        {
+          "id": "C",
+          "textHtml": "Kidney"
+        },
+        {
+          "id": "D",
+          "textHtml": "Pancreas"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. Insulin is secreted by the beta cells of the islets of Langerhans in the pancreas and lowers the level of glucose in the blood.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-20",
+      "section": "GA",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "General Science",
+      "subtopic": "Physics",
+      "difficulty": "medium",
+      "stemHtml": "<p>In which of the following does sound travel the fastest?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Water"
+        },
+        {
+          "id": "B",
+          "textHtml": "Steel"
+        },
+        {
+          "id": "C",
+          "textHtml": "Air"
+        },
+        {
+          "id": "D",
+          "textHtml": "Vacuum"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. Sound travels fastest in solids such as steel (roughly 5,000 m/s or more), slower in water (about 1,500 m/s) and slowest in air (about 343 m/s at 20 °C).</p><p>Sound cannot travel through a vacuum at all, since it needs a medium.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

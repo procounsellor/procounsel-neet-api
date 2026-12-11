@@ -1,0 +1,705 @@
+{
+  "sets": [
+    {
+      "key": "ALR-S1",
+      "kind": "dilr_set",
+      "title": "Six friends at a round table",
+      "contentHtml": "<p>Six friends — Arjun, Bela, Chetan, Divya, Esha and Farhan — sit around a circular table at equal distances, all facing the centre. (“Left” and “right” are from each person’s own point of view.)</p><ul><li>Arjun sits second to the right of Chetan.</li><li>Bela sits directly opposite Arjun.</li><li>Esha does not sit next to Bela.</li><li>Farhan sits immediately to the right of Divya.</li></ul>",
+      "section": "ALR"
+    },
+    {
+      "key": "ALR-S2",
+      "kind": "dilr_set",
+      "title": "Floors and pets",
+      "contentHtml": "<p>Five friends — Gita, Harsh, Ishaan, Jaya and Kunal — live on the five floors of a building, one on each floor (floor 1 is the lowest and floor 5 the highest). Each keeps a different pet: a cat, a dog, a parrot, a rabbit or a fish.</p><ul><li>Jaya lives on floor 4.</li><li>The person who keeps the fish lives on floor 1.</li><li>Harsh lives exactly three floors above the person who keeps the dog.</li><li>Ishaan keeps the parrot and lives on an odd-numbered floor.</li><li>Kunal does not keep the fish.</li><li>The person who keeps the cat lives on a higher floor than the person who keeps the rabbit.</li></ul>",
+      "section": "ALR"
+    }
+  ],
+  "questions": [
+    {
+      "key": "ALR-01",
+      "section": "ALR",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "ALR-S1",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Circular arrangement",
+      "difficulty": "easy",
+      "stemHtml": "<p>Who sits directly opposite Esha?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Divya"
+        },
+        {
+          "id": "B",
+          "textHtml": "Chetan"
+        },
+        {
+          "id": "C",
+          "textHtml": "Farhan"
+        },
+        {
+          "id": "D",
+          "textHtml": "Arjun"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Solving the arrangement.</strong> Fix Arjun’s seat and count seats in the direction of everyone’s right: Arjun = 0, then +1, +2, +3, +4, +5.</p><ul><li>Arjun is second to the right of Chetan, so Chetan is second to Arjun’s left: Chetan = +4.</li><li>Bela is opposite Arjun: Bela = +3.</li><li>Free seats: +1, +2, +5. Esha is not next to Bela, so Esha ≠ +2 (and +4 is Chetan): Esha = +1 or +5.</li><li>Farhan is immediately to the right of Divya, so they need two consecutive free seats (Divya = k, Farhan = k + 1). The only such pair is +1, +2: Divya = +1, Farhan = +2. Hence Esha = +5.</li></ul><p>Going round to the right from Arjun: <strong>Arjun → Divya → Farhan → Bela → Chetan → Esha → (Arjun)</strong>. Opposite pairs: Arjun–Bela, Divya–Chetan, Farhan–Esha.</p><p>Esha is at +5 and the seat opposite is +2, which is <strong>Farhan</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-02",
+      "section": "ALR",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "ALR-S1",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Circular arrangement",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who sits immediately to the right of Bela?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Chetan"
+        },
+        {
+          "id": "B",
+          "textHtml": "Farhan"
+        },
+        {
+          "id": "C",
+          "textHtml": "Esha"
+        },
+        {
+          "id": "D",
+          "textHtml": "Divya"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Solving the arrangement.</strong> Fix Arjun’s seat and count seats in the direction of everyone’s right: Arjun = 0, then +1, +2, +3, +4, +5.</p><ul><li>Arjun is second to the right of Chetan, so Chetan is second to Arjun’s left: Chetan = +4.</li><li>Bela is opposite Arjun: Bela = +3.</li><li>Free seats: +1, +2, +5. Esha is not next to Bela, so Esha ≠ +2 (and +4 is Chetan): Esha = +1 or +5.</li><li>Farhan is immediately to the right of Divya, so they need two consecutive free seats (Divya = k, Farhan = k + 1). The only such pair is +1, +2: Divya = +1, Farhan = +2. Hence Esha = +5.</li></ul><p>Going round to the right from Arjun: <strong>Arjun → Divya → Farhan → Bela → Chetan → Esha → (Arjun)</strong>. Opposite pairs: Arjun–Bela, Divya–Chetan, Farhan–Esha.</p><p>Bela is at +3; the next seat to her right is +4, which is <strong>Chetan</strong>. (Farhan is immediately to her <em>left</em>.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-03",
+      "section": "ALR",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "ALR-S1",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Circular arrangement",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following pairs sit next to each other?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Arjun and Bela"
+        },
+        {
+          "id": "B",
+          "textHtml": "Divya and Chetan"
+        },
+        {
+          "id": "C",
+          "textHtml": "Farhan and Esha"
+        },
+        {
+          "id": "D",
+          "textHtml": "Esha and Arjun"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Solving the arrangement.</strong> Fix Arjun’s seat and count seats in the direction of everyone’s right: Arjun = 0, then +1, +2, +3, +4, +5.</p><ul><li>Arjun is second to the right of Chetan, so Chetan is second to Arjun’s left: Chetan = +4.</li><li>Bela is opposite Arjun: Bela = +3.</li><li>Free seats: +1, +2, +5. Esha is not next to Bela, so Esha ≠ +2 (and +4 is Chetan): Esha = +1 or +5.</li><li>Farhan is immediately to the right of Divya, so they need two consecutive free seats (Divya = k, Farhan = k + 1). The only such pair is +1, +2: Divya = +1, Farhan = +2. Hence Esha = +5.</li></ul><p>Going round to the right from Arjun: <strong>Arjun → Divya → Farhan → Bela → Chetan → Esha → (Arjun)</strong>. Opposite pairs: Arjun–Bela, Divya–Chetan, Farhan–Esha.</p><p>Esha (+5) and Arjun (0) are neighbours, so <strong>D</strong> is correct. The other three pairs are the three opposite pairs, not neighbours.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-04",
+      "section": "ALR",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Coding-decoding",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a certain code, MANGO is written as NZMTL. How is GRAPE written in that code?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "TJZKV"
+        },
+        {
+          "id": "B",
+          "textHtml": "TIZKV"
+        },
+        {
+          "id": "C",
+          "textHtml": "TIZLV"
+        },
+        {
+          "id": "D",
+          "textHtml": "SIZKV"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Each letter is replaced by its “opposite” letter in the alphabet (the pair whose positions add up to 27): M(13)→N(14), A(1)→Z(26), N(14)→M(13), G(7)→T(20), O(15)→L(12). So MANGO → NZMTL ✓.</p><p>GRAPE: G(7)→T(20), R(18)→I(9), A(1)→Z(26), P(16)→K(11), E(5)→V(22). Answer: <strong>TIZKV</strong>.</p><p>Each distractor gets one letter wrong: A has J for R, C has L for P, D has S for G.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-05",
+      "section": "ALR",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Coding-decoding",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a certain code, BAT is written as 46 and CAR as 44. How is CUP written in that code?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "78"
+        },
+        {
+          "id": "B",
+          "textHtml": "40"
+        },
+        {
+          "id": "C",
+          "textHtml": "80"
+        },
+        {
+          "id": "D",
+          "textHtml": "82"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Add the alphabet positions of the letters and double the sum.</p><ul><li>BAT: 2 + 1 + 20 = 23; 23 × 2 = 46 ✓</li><li>CAR: 3 + 1 + 18 = 22; 22 × 2 = 44 ✓</li><li>CUP: 3 + 21 + 16 = 40; 40 × 2 = <strong>80</strong></li></ul><p>40 (B) is the sum before doubling.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-06",
+      "section": "ALR",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Blood relations",
+      "difficulty": "easy",
+      "stemHtml": "<p>Pointing to a woman, Kabir says, “She is the daughter of the only sister of my father.” How is the woman related to Kabir?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Sister"
+        },
+        {
+          "id": "B",
+          "textHtml": "Niece"
+        },
+        {
+          "id": "C",
+          "textHtml": "Aunt"
+        },
+        {
+          "id": "D",
+          "textHtml": "Cousin"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The only sister of Kabir’s father is Kabir’s paternal aunt. The aunt’s daughter is Kabir’s <strong>cousin</strong>.</p><p>She cannot be his sister (her mother is his aunt, not his mother), his niece (that would be his sibling’s child) or his aunt (she is the aunt’s daughter).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-07",
+      "section": "ALR",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Blood relations",
+      "difficulty": "hard",
+      "stemHtml": "<p>In a family of six — A, B, C, D, E and F — B is the son of C, but C is not the mother of B. A and C are a married couple. E is the brother of C. D is the daughter of A. F is the brother of B. How is E related to D?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Uncle"
+        },
+        {
+          "id": "B",
+          "textHtml": "Father"
+        },
+        {
+          "id": "C",
+          "textHtml": "Brother"
+        },
+        {
+          "id": "D",
+          "textHtml": "Grandfather"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<ul><li>B is the son of C, and C is not B’s mother, so C is B’s <strong>father</strong> (male).</li><li>A is married to C, so A is the mother, and D (A’s daughter) is a child of A and C. B, F and D are siblings.</li><li>E is the brother of C, i.e. the brother of D’s father.</li></ul><p>So E is D’s (paternal) <strong>uncle</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-08",
+      "section": "ALR",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Direction sense",
+      "difficulty": "medium",
+      "stemHtml": "<p>Rohan walks 10 m towards the west from his house, turns left and walks 5 m, turns left again and walks 22 m, and then turns left once more and walks 10 m. How far is he from his house, and in which direction?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "13 m south-east"
+        },
+        {
+          "id": "B",
+          "textHtml": "12 m east"
+        },
+        {
+          "id": "C",
+          "textHtml": "13 m north-east"
+        },
+        {
+          "id": "D",
+          "textHtml": "17 m north-east"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Take the house as (0, 0), east as +x and north as +y.</p><ul><li>10 m west → (−10, 0)</li><li>Left of west is south; 5 m → (−10, −5)</li><li>Left of south is east; 22 m → (12, −5)</li><li>Left of east is north; 10 m → (12, 5)</li></ul><p>He is 12 m east and 5 m north of the house: distance = √(12² + 5²) = √169 = <strong>13 m</strong>, towards the <strong>north-east</strong>.</p><p>A gets the north/south sense wrong; D adds 12 + 5 instead of using Pythagoras.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-09",
+      "section": "ALR",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Direction sense",
+      "difficulty": "medium",
+      "stemHtml": "<p>One morning shortly after sunrise, Tara and Isha stand facing each other. Tara’s shadow falls exactly to her right. Which direction is Isha facing?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "South"
+        },
+        {
+          "id": "B",
+          "textHtml": "North"
+        },
+        {
+          "id": "C",
+          "textHtml": "East"
+        },
+        {
+          "id": "D",
+          "textHtml": "West"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>After sunrise the sun is in the east, so shadows fall towards the <strong>west</strong>.</p><p>Tara’s shadow is to her right, so her right hand points west. A person whose right is west is facing <strong>south</strong>.</p><p>Isha faces Tara, i.e. the opposite way: <strong>north</strong>.</p><p>South (A) is the direction Tara faces, a common slip.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-10",
+      "section": "ALR",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Syllogisms",
+      "difficulty": "easy",
+      "stemHtml": "<p><strong>Statements:</strong> All roses are flowers. No flower is a stone.</p><p><strong>Conclusions:</strong> I. No rose is a stone. II. Some stones are roses.</p><p>Assuming the statements to be true, which conclusion(s) logically follow?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only conclusion I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only conclusion II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both conclusions I and II follow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither conclusion I nor II follows"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>I follows:</strong> every rose is a flower and no flower is a stone, so no rose can be a stone.</p><p><strong>II does not follow:</strong> it actually contradicts conclusion I, which is certain.</p><p>Hence only conclusion I follows. (Checked by enumerating every possible arrangement of the three sets.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-11",
+      "section": "ALR",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Syllogisms",
+      "difficulty": "hard",
+      "stemHtml": "<p><strong>Statements:</strong> Some coins are metals. All metals are solids. No solid is a liquid.</p><p><strong>Conclusions:</strong> I. Some coins are not liquids. II. All coins being solids is a possibility.</p><p>Assuming the statements to be true, which conclusion(s) logically follow?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only conclusion I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only conclusion II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both conclusions I and II follow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither conclusion I nor II follows"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>I follows:</strong> the coins that are metals are solids (all metals are solids), and no solid is a liquid, so those coins are not liquids. Hence some coins are not liquids.</p><p><strong>II follows:</strong> nothing in the statements rules out every coin being a metal (or otherwise a solid). For example, if all coins are metals, all coins are solids and every statement is still true. So it is a possibility.</p><p>Both follow. (Checked by enumerating every possible arrangement of the four sets.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-12",
+      "section": "ALR",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Number series",
+      "difficulty": "easy",
+      "stemHtml": "<p>Find the next number in the series: 2, 6, 12, 20, 30, 42, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "54"
+        },
+        {
+          "id": "B",
+          "textHtml": "56"
+        },
+        {
+          "id": "C",
+          "textHtml": "52"
+        },
+        {
+          "id": "D",
+          "textHtml": "60"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The terms are 1×2, 2×3, 3×4, 4×5, 5×6, 6×7, so the next is 7 × 8 = <strong>56</strong>.</p><p>Equivalently, the differences are 4, 6, 8, 10, 12, so the next difference is 14: 42 + 14 = 56.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-13",
+      "section": "ALR",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Number series",
+      "difficulty": "medium",
+      "stemHtml": "<p>Find the next number in the series: 5, 11, 24, 51, 106, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "213"
+        },
+        {
+          "id": "B",
+          "textHtml": "212"
+        },
+        {
+          "id": "C",
+          "textHtml": "215"
+        },
+        {
+          "id": "D",
+          "textHtml": "217"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Each term is double the previous term plus 1, 2, 3, 4, …:</p><ul><li>5 × 2 + 1 = 11</li><li>11 × 2 + 2 = 24</li><li>24 × 2 + 3 = 51</li><li>51 × 2 + 4 = 106</li><li>106 × 2 + 5 = <strong>217</strong></li></ul><p>213 (A) results from adding 1 every time.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-14",
+      "section": "ALR",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Letter series",
+      "difficulty": "medium",
+      "stemHtml": "<p>Find the next term in the series: AZ, CX, FU, JQ, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "NL"
+        },
+        {
+          "id": "B",
+          "textHtml": "OM"
+        },
+        {
+          "id": "C",
+          "textHtml": "OL"
+        },
+        {
+          "id": "D",
+          "textHtml": "PL"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>First letters:</strong> A(1), C(3), F(6), J(10) — increases of +2, +3, +4, so next +5: 15 = O.</p><p><strong>Second letters:</strong> Z(26), X(24), U(21), Q(17) — decreases of −2, −3, −4, so next −5: 12 = L.</p><p>Next term: <strong>OL</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-15",
+      "section": "ALR",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Statement and course of action",
+      "difficulty": "easy",
+      "stemHtml": "<p><strong>Statement:</strong> Several students in a college hostel fell ill with suspected food poisoning after dinner at the hostel mess.</p><p><strong>Courses of action:</strong> I. The mess kitchen should be inspected and food samples sent for testing at once. II. The hostel should be closed down permanently.</p><p>Which course(s) of action logically follow?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both I and II follow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither I nor II follows"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>I follows:</strong> it addresses the problem directly — it finds the cause and prevents further cases.</p><p><strong>II does not follow:</strong> permanently closing the hostel is an extreme step out of proportion to the problem; the mess can be corrected without depriving students of housing.</p><p>Hence only I follows.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-16",
+      "section": "ALR",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Logical Reasoning",
+      "subtopic": "Cause and effect",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the two statements and decide how they are related.</p><p>I. The government sharply raised the customs duty on imported gold.</p><p>II. Jewellers across the country reported a fall in sales in the following weeks.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement II is the cause and statement I is its effect"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both statements are independent causes"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements are effects of some common cause"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is the cause and statement II is its effect"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>A higher customs duty on imported gold makes gold jewellery more expensive, which reduces what buyers purchase. The fall in sales came “in the following weeks”, after the duty hike. So <strong>I is the cause and II is its effect</strong>.</p><p>A reverses the time order — a fall in jewellery sales cannot explain a duty hike that came first. B and C ignore the direct link between higher prices and lower sales.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-17",
+      "section": "ALR",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Clocks",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the angle between the hour hand and the minute hand of a clock at 4:40?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "120°"
+        },
+        {
+          "id": "B",
+          "textHtml": "100°"
+        },
+        {
+          "id": "C",
+          "textHtml": "90°"
+        },
+        {
+          "id": "D",
+          "textHtml": "80°"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Minute hand: 40 × 6° = 240° from 12.</p><p>Hour hand: 4 × 30° + 40 × 0.5° = 120° + 20° = 140° from 12.</p><p>Angle = 240° − 140° = <strong>100°</strong>.</p><p>Shortcut: |30H − 5.5M| = |120 − 220| = 100°. 120° (A) is what you get if you ignore the hour hand’s movement past 4 (|120° − 240°|); 80° and 90° come from arithmetic slips.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-18",
+      "section": "ALR",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Odd one out",
+      "difficulty": "easy",
+      "stemHtml": "<p>Find the odd one out: 343, 512, 729, 841, 1000</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "841"
+        },
+        {
+          "id": "B",
+          "textHtml": "512"
+        },
+        {
+          "id": "C",
+          "textHtml": "729"
+        },
+        {
+          "id": "D",
+          "textHtml": "1000"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>343 = 7³, 512 = 8³, 729 = 9³ and 1000 = 10³ are consecutive perfect cubes. <strong>841</strong> = 29² is a perfect square but not a cube (and would break the 7³, 8³, 9³, 10³ sequence).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-19",
+      "section": "ALR",
+      "number": 19,
+      "type": "MCQ",
+      "setKey": "ALR-S2",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Puzzle",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which pet does Jaya keep?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Cat"
+        },
+        {
+          "id": "B",
+          "textHtml": "Rabbit"
+        },
+        {
+          "id": "C",
+          "textHtml": "Dog"
+        },
+        {
+          "id": "D",
+          "textHtml": "Fish"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Solving the puzzle.</strong></p><ul><li>Harsh is three floors above the dog owner, so (Harsh, dog) is (floor 4, floor 1) or (floor 5, floor 2). Jaya is on floor 4, so Harsh = 5 and the dog owner is on floor 2. (This fits: floor 1 has the fish.)</li><li>Ishaan is on an odd floor (1, 3 or 5). Floor 5 is Harsh’s, and floor 1 has the fish while Ishaan has the parrot, so Ishaan = 3.</li><li>Gita and Kunal take floors 1 and 2. Kunal does not keep the fish, so Kunal = 2 (dog) and Gita = 1 (fish).</li><li>Cat and rabbit remain for Harsh (5) and Jaya (4). The cat owner is higher, so Harsh has the cat and Jaya the rabbit.</li></ul><p>Final: 1 Gita–fish, 2 Kunal–dog, 3 Ishaan–parrot, 4 Jaya–rabbit, 5 Harsh–cat.</p><p>Jaya (floor 4) keeps the <strong>rabbit</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "ALR-20",
+      "section": "ALR",
+      "number": 20,
+      "type": "MCQ",
+      "setKey": "ALR-S2",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Puzzle",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following combinations of person, floor and pet is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Gita – floor 2 – dog"
+        },
+        {
+          "id": "B",
+          "textHtml": "Harsh – floor 5 – rabbit"
+        },
+        {
+          "id": "C",
+          "textHtml": "Jaya – floor 4 – cat"
+        },
+        {
+          "id": "D",
+          "textHtml": "Kunal – floor 2 – dog"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Solving the puzzle.</strong></p><ul><li>Harsh is three floors above the dog owner, so (Harsh, dog) is (floor 4, floor 1) or (floor 5, floor 2). Jaya is on floor 4, so Harsh = 5 and the dog owner is on floor 2. (This fits: floor 1 has the fish.)</li><li>Ishaan is on an odd floor (1, 3 or 5). Floor 5 is Harsh’s, and floor 1 has the fish while Ishaan has the parrot, so Ishaan = 3.</li><li>Gita and Kunal take floors 1 and 2. Kunal does not keep the fish, so Kunal = 2 (dog) and Gita = 1 (fish).</li><li>Cat and rabbit remain for Harsh (5) and Jaya (4). The cat owner is higher, so Harsh has the cat and Jaya the rabbit.</li></ul><p>Final: 1 Gita–fish, 2 Kunal–dog, 3 Ishaan–parrot, 4 Jaya–rabbit, 5 Harsh–cat.</p><p><strong>D</strong> (Kunal – floor 2 – dog) is correct. Gita is on floor 1 with the fish; Harsh keeps the cat, not the rabbit; Jaya keeps the rabbit, not the cat.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

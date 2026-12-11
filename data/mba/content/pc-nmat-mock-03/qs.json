@@ -1,0 +1,1395 @@
+{
+  "sets": [
+    {
+      "key": "QS-S1",
+      "kind": "data",
+      "section": "QS",
+      "title": "Exports of a garment company by market",
+      "contentHtml": "<p>The table below shows the value of a garment company's exports to five markets in 2024 and 2025 (in ₹ crore), and the percentage of the 2025 export value to each market that was shipped by sea. All exports not shipped by sea were shipped by air.</p><table><thead><tr><th>Market</th><th>Exports 2024</th><th>Exports 2025</th><th>Shipped by sea in 2025 (%)</th></tr></thead><tbody><tr><td>USA</td><td>320</td><td>368</td><td>75</td></tr><tr><td>UK</td><td>180</td><td>216</td><td>60</td></tr><tr><td>UAE</td><td>150</td><td>165</td><td>40</td></tr><tr><td>Germany</td><td>200</td><td>236</td><td>70</td></tr><tr><td>Japan</td><td>120</td><td>156</td><td>50</td></tr></tbody></table>"
+    },
+    {
+      "key": "QS-S2",
+      "kind": "data",
+      "section": "QS",
+      "title": "Room data of five hotels",
+      "contentHtml": "<p>The table below gives, for five hotels in a city, the number of rooms, the average occupancy on a typical night (the percentage of rooms that are occupied) and the average rate charged per occupied room per night (in ₹).</p><table><thead><tr><th>Hotel</th><th>Rooms</th><th>Occupancy (%)</th><th>Average rate per occupied room (₹)</th></tr></thead><tbody><tr><td>Alpine</td><td>120</td><td>75</td><td>6,000</td></tr><tr><td>Bayview</td><td>200</td><td>60</td><td>4,800</td></tr><tr><td>Citadel</td><td>80</td><td>90</td><td>7,200</td></tr><tr><td>Dunes</td><td>150</td><td>70</td><td>5,000</td></tr><tr><td>Evergreen</td><td>100</td><td>85</td><td>5,400</td></tr></tbody></table><p>Room revenue per night = number of occupied rooms × average rate. RevPAR (revenue per available room) = room revenue per night ÷ total number of rooms.</p>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "QS-01",
+      "section": "QS",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "Fractions and Decimals",
+      "difficulty": "easy",
+      "stemHtml": "<p>What is the value of 0.13636… + 0.2727…, where in the first number the digits 36 repeat endlessly after the 1, and in the second number the digits 27 repeat endlessly?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5/11"
+        },
+        {
+          "id": "B",
+          "textHtml": "7/18"
+        },
+        {
+          "id": "C",
+          "textHtml": "9/22"
+        },
+        {
+          "id": "D",
+          "textHtml": "4/11"
+        },
+        {
+          "id": "E",
+          "textHtml": "13/33"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>0.13636… = (136 − 1)/990 = 135/990 = 3/22.</p><p>0.2727… = 27/99 = 3/11 = 6/22.</p><p>Sum = 3/22 + 6/22 = <strong>9/22</strong> (≈ 0.40909…, which you can confirm by adding the decimals: 0.13636… + 0.27272… = 0.40909…).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-02",
+      "section": "QS",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "Logarithms",
+      "difficulty": "medium",
+      "stemHtml": "<p>If log<sub>a</sub> b = 2 and log<sub>b</sub> c = 3, where a, b, c are positive real numbers other than 1, what is the value of log<sub>c</sub>(a<sup>3</sup>b<sup>2</sup>)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "7/6"
+        },
+        {
+          "id": "B",
+          "textHtml": "6/7"
+        },
+        {
+          "id": "C",
+          "textHtml": "7/5"
+        },
+        {
+          "id": "D",
+          "textHtml": "5/6"
+        },
+        {
+          "id": "E",
+          "textHtml": "13/6"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>log<sub>a</sub> b = 2 gives b = a<sup>2</sup>; log<sub>b</sub> c = 3 gives c = b<sup>3</sup> = a<sup>6</sup>.</p><p>a<sup>3</sup>b<sup>2</sup> = a<sup>3</sup> · a<sup>4</sup> = a<sup>7</sup>.</p><p>log<sub>c</sub>(a<sup>7</sup>) = log<sub>a<sup>6</sup></sub>(a<sup>7</sup>) = <strong>7/6</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-03",
+      "section": "QS",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "Factors",
+      "difficulty": "medium",
+      "stemHtml": "<p>How many factors of 10800 are divisible by 12 but not divisible by 9?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "12"
+        },
+        {
+          "id": "B",
+          "textHtml": "18"
+        },
+        {
+          "id": "C",
+          "textHtml": "6"
+        },
+        {
+          "id": "D",
+          "textHtml": "9"
+        },
+        {
+          "id": "E",
+          "textHtml": "15"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>10800 = 2<sup>4</sup> × 3<sup>3</sup> × 5<sup>2</sup>. A factor has the form 2<sup>a</sup> × 3<sup>b</sup> × 5<sup>c</sup>.</p><p>Divisible by 12 = 2<sup>2</sup> × 3 needs a ≥ 2 and b ≥ 1. Not divisible by 9 needs b ≤ 1. So a ∈ {2, 3, 4} (3 ways), b = 1 (1 way), c ∈ {0, 1, 2} (3 ways).</p><p>Count = 3 × 1 × 3 = <strong>9</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-04",
+      "section": "QS",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "HCF and LCM",
+      "difficulty": "easy",
+      "stemHtml": "<p>Three alarms ring at intervals of 18, 24 and 32 minutes respectively. If they all ring together at 8:00 a.m., at what time will they next ring together?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "11:36 a.m."
+        },
+        {
+          "id": "B",
+          "textHtml": "12:48 p.m."
+        },
+        {
+          "id": "C",
+          "textHtml": "1:12 p.m."
+        },
+        {
+          "id": "D",
+          "textHtml": "12:24 p.m."
+        },
+        {
+          "id": "E",
+          "textHtml": "2:24 p.m."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>They next ring together after LCM(18, 24, 32) minutes. 18 = 2 × 3<sup>2</sup>, 24 = 2<sup>3</sup> × 3, 32 = 2<sup>5</sup>, so LCM = 2<sup>5</sup> × 3<sup>2</sup> = 288 minutes = 4 hours 48 minutes.</p><p>8:00 a.m. + 4 h 48 min = <strong>12:48 p.m.</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-05",
+      "section": "QS",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "Prime Factorisation",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the largest integer n such that 7<sup>n</sup> divides 100! (the product of all integers from 1 to 100)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "14"
+        },
+        {
+          "id": "B",
+          "textHtml": "15"
+        },
+        {
+          "id": "C",
+          "textHtml": "17"
+        },
+        {
+          "id": "D",
+          "textHtml": "18"
+        },
+        {
+          "id": "E",
+          "textHtml": "16"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Count the factors of 7 in 1 × 2 × … × 100. Multiples of 7 up to 100: ⌊100/7⌋ = 14. Multiples of 49 contribute one extra 7 each: ⌊100/49⌋ = 2. Multiples of 343: none.</p><p>n = 14 + 2 = <strong>16</strong>. (14 is the trap: it forgets that 49 and 98 each contain 7<sup>2</sup>.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-06",
+      "section": "QS",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "Remainders",
+      "difficulty": "hard",
+      "stemHtml": "<p>What is the remainder when 2<sup>100</sup> + 3<sup>100</sup> is divided by 7?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5"
+        },
+        {
+          "id": "B",
+          "textHtml": "3"
+        },
+        {
+          "id": "C",
+          "textHtml": "6"
+        },
+        {
+          "id": "D",
+          "textHtml": "1"
+        },
+        {
+          "id": "E",
+          "textHtml": "0"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>2<sup>100</sup>:</strong> 2<sup>3</sup> = 8 ≡ 1 (mod 7). 100 = 3 × 33 + 1, so 2<sup>100</sup> = (2<sup>3</sup>)<sup>33</sup> × 2 ≡ 2.</p><p><strong>3<sup>100</sup>:</strong> powers of 3 mod 7 cycle 3, 2, 6, 4, 5, 1, so 3<sup>6</sup> ≡ 1. 100 = 6 × 16 + 4, so 3<sup>100</sup> ≡ 3<sup>4</sup> = 81 ≡ 4.</p><p>Sum ≡ 2 + 4 = <strong>6</strong> (mod 7).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-07",
+      "section": "QS",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Percentages",
+      "difficulty": "easy",
+      "stemHtml": "<p>Asha's income is 20% less than Bina's, and Chitra's income is 25% more than Asha's. How does Chitra's income compare with Bina's?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Chitra's income is 5% more than Bina's"
+        },
+        {
+          "id": "B",
+          "textHtml": "Chitra's income is 5% less than Bina's"
+        },
+        {
+          "id": "C",
+          "textHtml": "Chitra's income is 4% less than Bina's"
+        },
+        {
+          "id": "D",
+          "textHtml": "Chitra's income is 2.5% more than Bina's"
+        },
+        {
+          "id": "E",
+          "textHtml": "Chitra's income is equal to Bina's"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Let Bina's income be 100. Asha's = 80. Chitra's = 80 × 1.25 = 100.</p><p>So <strong>Chitra's income equals Bina's</strong>. A 20% fall followed by a 25% rise on the smaller base cancels out exactly (0.8 × 1.25 = 1); simply netting −20% + 25% = +5% is the trap.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-08",
+      "section": "QS",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Simple and Compound Interest",
+      "difficulty": "medium",
+      "stemHtml": "<p>A sum of money invested at compound interest (compounded annually) amounts to ₹6,050 at the end of 2 years and to ₹6,655 at the end of 3 years. What is the sum invested?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹5,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹5,500"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹4,800"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹5,050"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹4,500"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The interest earned in the third year is 6,655 − 6,050 = ₹605, which is interest on ₹6,050 for one year. Rate = 605/6,050 = 10%.</p><p>Principal = 6,050 / (1.1)<sup>2</sup> = 6,050 / 1.21 = <strong>₹5,000</strong>.</p><p>Check: 5,000 × 1.1<sup>3</sup> = 6,655.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-09",
+      "section": "QS",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Profit and Loss",
+      "difficulty": "medium",
+      "stemHtml": "<p>A shopkeeper marks an article 40% above its cost price and then allows two successive discounts of 10% and 5% on the marked price. What is his profit percentage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "25%"
+        },
+        {
+          "id": "B",
+          "textHtml": "21.6%"
+        },
+        {
+          "id": "C",
+          "textHtml": "26%"
+        },
+        {
+          "id": "D",
+          "textHtml": "19.7%"
+        },
+        {
+          "id": "E",
+          "textHtml": "18.5%"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Let CP = 100. Marked price = 140. After 10% discount: 126. After a further 5%: 126 × 0.95 = 119.70.</p><p>Profit = 19.70 on 100, i.e. <strong>19.7%</strong>.</p><p>25% comes from subtracting the discounts from the mark-up (40 − 15); successive discounts must be applied one after the other, not added.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-10",
+      "section": "QS",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Ratio and Proportion",
+      "difficulty": "easy",
+      "stemHtml": "<p>The ratio of the present ages of Kunal and his sister is 5 : 7. Eight years ago, the ratio of their ages was 3 : 5. What is the sum of their present ages?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "60 years"
+        },
+        {
+          "id": "B",
+          "textHtml": "48 years"
+        },
+        {
+          "id": "C",
+          "textHtml": "36 years"
+        },
+        {
+          "id": "D",
+          "textHtml": "44 years"
+        },
+        {
+          "id": "E",
+          "textHtml": "56 years"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Let the present ages be 5k and 7k. Then (5k − 8)/(7k − 8) = 3/5, so 25k − 40 = 21k − 24, giving 4k = 16 and k = 4.</p><p>Present ages: 20 and 28. Sum = <strong>48 years</strong>.</p><p>Check: eight years ago they were 12 and 20, and 12 : 20 = 3 : 5.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-11",
+      "section": "QS",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Averages",
+      "difficulty": "easy",
+      "stemHtml": "<p>The average weight of 24 students in a class is 52 kg. When the teacher's weight is included, the average increases by 0.6 kg. What is the teacher's weight?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "66.4 kg"
+        },
+        {
+          "id": "B",
+          "textHtml": "67.6 kg"
+        },
+        {
+          "id": "C",
+          "textHtml": "67 kg"
+        },
+        {
+          "id": "D",
+          "textHtml": "65 kg"
+        },
+        {
+          "id": "E",
+          "textHtml": "68 kg"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Total weight of the students = 24 × 52 = 1,248 kg. New average for 25 people = 52.6 kg, so the new total = 25 × 52.6 = 1,315 kg.</p><p>Teacher's weight = 1,315 − 1,248 = <strong>67 kg</strong>.</p><p>Shortcut: the teacher brings 52 kg plus 0.6 kg for each of the 25 people: 52 + 15 = 67.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-12",
+      "section": "QS",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Time and Work",
+      "difficulty": "medium",
+      "stemHtml": "<p>A and B together can complete a job in 12 days, B and C together in 15 days, and C and A together in 20 days. In how many days can A alone complete the job?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "24 days"
+        },
+        {
+          "id": "B",
+          "textHtml": "20 days"
+        },
+        {
+          "id": "C",
+          "textHtml": "40 days"
+        },
+        {
+          "id": "D",
+          "textHtml": "60 days"
+        },
+        {
+          "id": "E",
+          "textHtml": "30 days"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Daily rates: (A + B) = 1/12, (B + C) = 1/15, (C + A) = 1/20. Adding, 2(A + B + C) = 1/12 + 1/15 + 1/20 = (5 + 4 + 3)/60 = 1/5, so A + B + C = 1/10.</p><p>A = (A + B + C) − (B + C) = 1/10 − 1/15 = 1/30. A alone takes <strong>30 days</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-13",
+      "section": "QS",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Pipes and Cisterns",
+      "difficulty": "hard",
+      "stemHtml": "<p>Pipes A and B can fill an empty tank in 12 minutes and 18 minutes respectively, and an outlet pipe C can empty the full tank in 36 minutes. All three are opened together on the empty tank. After 4 minutes, pipe A is closed while B and C remain open. In how many minutes, counted from the start, will the tank be full?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "24 minutes"
+        },
+        {
+          "id": "B",
+          "textHtml": "20 minutes"
+        },
+        {
+          "id": "C",
+          "textHtml": "22 minutes"
+        },
+        {
+          "id": "D",
+          "textHtml": "26 minutes"
+        },
+        {
+          "id": "E",
+          "textHtml": "18 minutes"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Take the tank as 36 units. A fills 3 units/min, B fills 2 units/min, C empties 1 unit/min.</p><p>First 4 minutes (all three): 4 × (3 + 2 − 1) = 16 units.</p><p>Remaining 20 units with B and C only: net 2 − 1 = 1 unit/min, so 20 more minutes.</p><p>Total time = 4 + 20 = <strong>24 minutes</strong>. (20 minutes is the time after A is closed, not from the start.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-14",
+      "section": "QS",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Boats and Streams",
+      "difficulty": "hard",
+      "stemHtml": "<p>A motorboat takes 9 hours to travel 24 km upstream and 50 km downstream. It takes 10 hours to travel 36 km upstream and 40 km downstream. What is the speed of the boat in still water?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "6 km/h"
+        },
+        {
+          "id": "B",
+          "textHtml": "10 km/h"
+        },
+        {
+          "id": "C",
+          "textHtml": "7 km/h"
+        },
+        {
+          "id": "D",
+          "textHtml": "8 km/h"
+        },
+        {
+          "id": "E",
+          "textHtml": "2 km/h"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Let the upstream speed be u and the downstream speed d. Then 24/u + 50/d = 9 and 36/u + 40/d = 10.</p><p>Put x = 1/u, y = 1/d: 24x + 50y = 9 and 36x + 40y = 10. Multiply the first by 3 and the second by 2: 72x + 150y = 27 and 72x + 80y = 20. Subtracting, 70y = 7, so y = 1/10 and d = 10 km/h. Then 24x = 9 − 5 = 4, so x = 1/6 and u = 6 km/h.</p><p>Speed in still water = (u + d)/2 = (6 + 10)/2 = <strong>8 km/h</strong>; the stream flows at (10 − 6)/2 = 2 km/h.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-15",
+      "section": "QS",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Time, Speed and Distance",
+      "difficulty": "easy",
+      "stemHtml": "<p>Towns X and Y are 360 km apart. A car leaves X for Y at 8:00 a.m. at 50 km/h. Another car leaves Y for X at 9:00 a.m. at 70 km/h on the same road. At what time do the two cars meet?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "11:00 a.m."
+        },
+        {
+          "id": "B",
+          "textHtml": "11:35 a.m."
+        },
+        {
+          "id": "C",
+          "textHtml": "11:15 a.m."
+        },
+        {
+          "id": "D",
+          "textHtml": "12:00 noon"
+        },
+        {
+          "id": "E",
+          "textHtml": "11:45 a.m."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>By 9:00 a.m. the first car has covered 50 km, leaving 360 − 50 = 310 km between the cars.</p><p>After 9:00 they close the gap at 50 + 70 = 120 km/h, taking 310/120 h = 2 h 35 min.</p><p>They meet at 9:00 + 2:35 = <strong>11:35 a.m.</strong> (12:00 noon is what you get if you ignore the one-hour head start: 360/120 = 3 h from 9:00.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-16",
+      "section": "QS",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Mixtures and Alligation",
+      "difficulty": "hard",
+      "stemHtml": "<p>A container holds 80 litres of pure milk. 8 litres are drawn off and replaced with water. This operation (drawing off 8 litres of the mixture and replacing it with water) is carried out two more times, three times in all. How much milk does the container now hold?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "56 litres"
+        },
+        {
+          "id": "B",
+          "textHtml": "57.6 litres"
+        },
+        {
+          "id": "C",
+          "textHtml": "58.32 litres"
+        },
+        {
+          "id": "D",
+          "textHtml": "59.04 litres"
+        },
+        {
+          "id": "E",
+          "textHtml": "60.48 litres"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Each operation removes 8/80 = 1/10 of whatever milk is present, leaving 9/10 of it.</p><p>Milk after three operations = 80 × (9/10)<sup>3</sup> = 80 × 0.729 = <strong>58.32 litres</strong>.</p><p>56 litres assumes 8 litres of milk is lost each time (24 litres in all); but after the first operation each 8 litres drawn off is only partly milk.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-17",
+      "section": "QS",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Linear Equations",
+      "difficulty": "easy",
+      "stemHtml": "<p>The digits of a two-digit number add up to 11. When the digits are reversed, the number increases by 27. What is the number?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "38"
+        },
+        {
+          "id": "B",
+          "textHtml": "74"
+        },
+        {
+          "id": "C",
+          "textHtml": "56"
+        },
+        {
+          "id": "D",
+          "textHtml": "29"
+        },
+        {
+          "id": "E",
+          "textHtml": "47"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Let the number be 10a + b. Then a + b = 11 and (10b + a) − (10a + b) = 9(b − a) = 27, so b − a = 3.</p><p>Solving, a = 4 and b = 7: the number is <strong>47</strong> (reversed, 74 = 47 + 27).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-18",
+      "section": "QS",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Quadratic Equations",
+      "difficulty": "medium",
+      "stemHtml": "<p>If α and β are the roots of the equation x<sup>2</sup> − 5x + 3 = 0, what is the value of α<sup>3</sup> + β<sup>3</sup>?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "80"
+        },
+        {
+          "id": "B",
+          "textHtml": "98"
+        },
+        {
+          "id": "C",
+          "textHtml": "125"
+        },
+        {
+          "id": "D",
+          "textHtml": "70"
+        },
+        {
+          "id": "E",
+          "textHtml": "110"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>α + β = 5 and αβ = 3.</p><p>α<sup>3</sup> + β<sup>3</sup> = (α + β)<sup>3</sup> − 3αβ(α + β) = 125 − 3 × 3 × 5 = 125 − 45 = <strong>80</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-19",
+      "section": "QS",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Inequalities and Modulus",
+      "difficulty": "medium",
+      "stemHtml": "<p>How many integers x satisfy |x − 3| + |x + 2| ≤ 9?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "9"
+        },
+        {
+          "id": "B",
+          "textHtml": "11"
+        },
+        {
+          "id": "C",
+          "textHtml": "8"
+        },
+        {
+          "id": "D",
+          "textHtml": "10"
+        },
+        {
+          "id": "E",
+          "textHtml": "12"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>|x − 3| + |x + 2| is the sum of the distances of x from 3 and from −2.</p><p>For −2 ≤ x ≤ 3 the sum is always 5 ≤ 9, so all these x work. For x &gt; 3 the sum is 2x − 1 ≤ 9, giving x ≤ 5. For x &lt; −2 the sum is 1 − 2x ≤ 9, giving x ≥ −4.</p><p>So −4 ≤ x ≤ 5: that is <strong>10</strong> integers.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-20",
+      "section": "QS",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Geometric Progressions",
+      "difficulty": "medium",
+      "stemHtml": "<p>The third term of a geometric progression is 12 and its sixth term is 96. What is the sum of its first eight terms?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "768"
+        },
+        {
+          "id": "B",
+          "textHtml": "765"
+        },
+        {
+          "id": "C",
+          "textHtml": "381"
+        },
+        {
+          "id": "D",
+          "textHtml": "1,533"
+        },
+        {
+          "id": "E",
+          "textHtml": "750"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>ar<sup>2</sup> = 12 and ar<sup>5</sup> = 96, so r<sup>3</sup> = 8 and r = 2; then a = 12/4 = 3.</p><p>S<sub>8</sub> = a(r<sup>8</sup> − 1)/(r − 1) = 3 × (256 − 1)/1 = <strong>765</strong>.</p><p>768 is the ninth term (3 × 2<sup>8</sup>); 381 is the sum of only seven terms.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-21",
+      "section": "QS",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Geometry and Mensuration",
+      "subtopic": "Triangles",
+      "difficulty": "medium",
+      "stemHtml": "<p>The sides of a triangle are 10 cm, 17 cm and 21 cm. What is the length of the altitude drawn to its longest side?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "7.5 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "8.4 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "9 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "6.8 cm"
+        },
+        {
+          "id": "E",
+          "textHtml": "8 cm"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Use Heron's formula. s = (10 + 17 + 21)/2 = 24. Area = √(24 × 14 × 7 × 3) = √7056 = 84 cm<sup>2</sup>.</p><p>Altitude to the 21 cm side = 2 × Area / 21 = 168/21 = <strong>8 cm</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-22",
+      "section": "QS",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Geometry and Mensuration",
+      "subtopic": "Circles",
+      "difficulty": "medium",
+      "stemHtml": "<p>Two circles of radii 9 cm and 4 cm touch each other externally. What is the length of a direct (external) common tangent to the two circles, measured between the points of contact?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "13 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "6 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "12 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "10 cm"
+        },
+        {
+          "id": "E",
+          "textHtml": "2√13 cm"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The circles touch externally, so the distance between their centres is 9 + 4 = 13 cm.</p><p>Length of a direct common tangent = √(d<sup>2</sup> − (r<sub>1</sub> − r<sub>2</sub>)<sup>2</sup>) = √(169 − 25) = √144 = <strong>12 cm</strong>.</p><p>(For circles that touch externally this equals 2√(r<sub>1</sub>r<sub>2</sub>) = 2√36 = 12.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-23",
+      "section": "QS",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Geometry and Mensuration",
+      "subtopic": "Volume and Surface Area",
+      "difficulty": "medium",
+      "stemHtml": "<p>A cylindrical jar of radius 6 cm is partly filled with water. How many solid metal balls, each of radius 1.5 cm, must be dropped into it (and fully submerged) to raise the water level by 5 cm?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "40"
+        },
+        {
+          "id": "B",
+          "textHtml": "36"
+        },
+        {
+          "id": "C",
+          "textHtml": "48"
+        },
+        {
+          "id": "D",
+          "textHtml": "30"
+        },
+        {
+          "id": "E",
+          "textHtml": "45"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Volume of water to be displaced = π × 6<sup>2</sup> × 5 = 180π cm<sup>3</sup>.</p><p>Volume of one ball = (4/3)π × 1.5<sup>3</sup> = (4/3)π × 3.375 = 4.5π cm<sup>3</sup>.</p><p>Number of balls = 180π / 4.5π = <strong>40</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-24",
+      "section": "QS",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Geometry and Mensuration",
+      "subtopic": "Coordinate Geometry",
+      "difficulty": "easy",
+      "stemHtml": "<p>A straight line passes through the point (2, 3) and is perpendicular to the line 3x − 4y + 7 = 0. At which point does it cut the y-axis?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(0, 1/3)"
+        },
+        {
+          "id": "B",
+          "textHtml": "(0, 3/2)"
+        },
+        {
+          "id": "C",
+          "textHtml": "(0, 9/2)"
+        },
+        {
+          "id": "D",
+          "textHtml": "(0, 17/3)"
+        },
+        {
+          "id": "E",
+          "textHtml": "(0, 6)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>3x − 4y + 7 = 0 has slope 3/4, so a perpendicular line has slope −4/3.</p><p>Through (2, 3): y − 3 = −(4/3)(x − 2). At x = 0, y = 3 + 8/3 = 17/3.</p><p>The line cuts the y-axis at <strong>(0, 17/3)</strong>. (0, 3/2) comes from wrongly using slope +3/4 (a parallel line), and (0, 1/3) from a sign slip, 3 − 8/3.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-25",
+      "section": "QS",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Permutation, Combination and Probability",
+      "subtopic": "Combinations",
+      "difficulty": "medium",
+      "stemHtml": "<p>A committee of 5 is to be chosen from 6 men and 4 women. In how many ways can it be formed if it must include at least 2 women?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "180"
+        },
+        {
+          "id": "B",
+          "textHtml": "186"
+        },
+        {
+          "id": "C",
+          "textHtml": "192"
+        },
+        {
+          "id": "D",
+          "textHtml": "156"
+        },
+        {
+          "id": "E",
+          "textHtml": "246"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Total committees of 5 from 10 people: C(10, 5) = 252.</p><p>Subtract those with fewer than 2 women: no women, C(6, 5) = 6; exactly one woman, C(4, 1) × C(6, 4) = 4 × 15 = 60.</p><p>252 − 6 − 60 = <strong>186</strong>.</p><p>Direct count: 2 women C(4,2) × C(6,3) = 120; 3 women C(4,3) × C(6,2) = 60; 4 women C(4,4) × C(6,1) = 6; total 186.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-26",
+      "section": "QS",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Permutation, Combination and Probability",
+      "subtopic": "Probability",
+      "difficulty": "hard",
+      "stemHtml": "<p>Three fair six-sided dice are rolled together. What is the probability that the largest of the three numbers shown is exactly 5?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "125/216"
+        },
+        {
+          "id": "B",
+          "textHtml": "1/6"
+        },
+        {
+          "id": "C",
+          "textHtml": "91/216"
+        },
+        {
+          "id": "D",
+          "textHtml": "37/216"
+        },
+        {
+          "id": "E",
+          "textHtml": "61/216"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>\"Largest is exactly 5\" means every die shows at most 5, but not every die shows at most 4.</p><p>Outcomes with all dice ≤ 5: 5<sup>3</sup> = 125. Outcomes with all dice ≤ 4: 4<sup>3</sup> = 64. Favourable = 125 − 64 = 61.</p><p>Probability = <strong>61/216</strong>.</p><p>125/216 is the probability that the largest is at most 5. 91/216 is the probability that at least one die shows a 5 (216 − 125), which wrongly includes outcomes such as (5, 6, 2) where the largest is 6.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-27",
+      "section": "QS",
+      "number": 27,
+      "type": "MCQ",
+      "setKey": "QS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which market recorded the highest percentage growth in exports from 2024 to 2025?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "USA"
+        },
+        {
+          "id": "B",
+          "textHtml": "UK"
+        },
+        {
+          "id": "C",
+          "textHtml": "Japan"
+        },
+        {
+          "id": "D",
+          "textHtml": "UAE"
+        },
+        {
+          "id": "E",
+          "textHtml": "Germany"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Growth: USA 48/320 = 15%; UK 36/180 = 20%; UAE 15/150 = 10%; Germany 36/200 = 18%; Japan 36/120 = 30%.</p><p>The highest is <strong>Japan</strong> at 30%. The USA has the largest absolute increase (₹48 crore) but one of the smaller percentage increases.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-28",
+      "section": "QS",
+      "number": 28,
+      "type": "MCQ",
+      "setKey": "QS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "medium",
+      "stemHtml": "<p>In 2025, the value of exports shipped by air was the highest for which market?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "USA"
+        },
+        {
+          "id": "B",
+          "textHtml": "UK"
+        },
+        {
+          "id": "C",
+          "textHtml": "Germany"
+        },
+        {
+          "id": "D",
+          "textHtml": "UAE"
+        },
+        {
+          "id": "E",
+          "textHtml": "Japan"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Air share = 100% − sea share. Air-shipped value in 2025: USA 368 × 25% = 92; UK 216 × 40% = 86.4; UAE 165 × 60% = 99; Germany 236 × 30% = 70.8; Japan 156 × 50% = 78 (₹ crore).</p><p>The highest is <strong>UAE</strong> (₹99 crore): although it is a small market, 60% of its exports went by air. The USA, the largest market, ships three-quarters by sea.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-29",
+      "section": "QS",
+      "number": 29,
+      "type": "MCQ",
+      "setKey": "QS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "easy",
+      "stemHtml": "<p>Approximately what percentage of the company's total exports in 2025 went to Germany?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "20.7%"
+        },
+        {
+          "id": "B",
+          "textHtml": "18.0%"
+        },
+        {
+          "id": "C",
+          "textHtml": "22.4%"
+        },
+        {
+          "id": "D",
+          "textHtml": "19.3%"
+        },
+        {
+          "id": "E",
+          "textHtml": "23.6%"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Total 2025 exports = 368 + 216 + 165 + 236 + 156 = ₹1,141 crore.</p><p>Germany's share = 236 / 1,141 ≈ 0.2068, i.e. about <strong>20.7%</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-30",
+      "section": "QS",
+      "number": 30,
+      "type": "MCQ",
+      "setKey": "QS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "hard",
+      "stemHtml": "<p>Suppose that in 2026 exports to each market grow at the same percentage rate as they did from 2024 to 2025. By approximately what percentage will the company's total exports in 2026 exceed its total exports in 2025?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "17.6%"
+        },
+        {
+          "id": "B",
+          "textHtml": "16.6%"
+        },
+        {
+          "id": "C",
+          "textHtml": "19.2%"
+        },
+        {
+          "id": "D",
+          "textHtml": "18.6%"
+        },
+        {
+          "id": "E",
+          "textHtml": "17.9%"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>2026 exports by market (₹ crore): USA 368 × 1.15 = 423.2; UK 216 × 1.20 = 259.2; UAE 165 × 1.10 = 181.5; Germany 236 × 1.18 = 278.48; Japan 156 × 1.30 = 202.8. Total = 1,345.18.</p><p>Increase over 2025 = 1,345.18 / 1,141 − 1 ≈ 0.179, i.e. about <strong>17.9%</strong>.</p><p>17.6% is the growth of the total from 2024 (970) to 2025 (1,141); it does not carry over, because the faster-growing markets now carry more weight. Averaging the five growth rates gives 18.6%, which ignores the weights altogether.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-31",
+      "section": "QS",
+      "number": 31,
+      "type": "MCQ",
+      "setKey": "QS-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which hotel has the greatest number of occupied rooms on a typical night?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Alpine"
+        },
+        {
+          "id": "B",
+          "textHtml": "Bayview"
+        },
+        {
+          "id": "C",
+          "textHtml": "Citadel"
+        },
+        {
+          "id": "D",
+          "textHtml": "Dunes"
+        },
+        {
+          "id": "E",
+          "textHtml": "Evergreen"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Occupied rooms = rooms × occupancy: Alpine 120 × 75% = 90; Bayview 200 × 60% = 120; Citadel 80 × 90% = 72; Dunes 150 × 70% = 105; Evergreen 100 × 85% = 85.</p><p><strong>Bayview</strong> has the most (120), despite having the lowest occupancy rate.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-32",
+      "section": "QS",
+      "number": 32,
+      "type": "MCQ",
+      "setKey": "QS-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which hotel earns the highest room revenue on a typical night?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Bayview"
+        },
+        {
+          "id": "B",
+          "textHtml": "Alpine"
+        },
+        {
+          "id": "C",
+          "textHtml": "Citadel"
+        },
+        {
+          "id": "D",
+          "textHtml": "Dunes"
+        },
+        {
+          "id": "E",
+          "textHtml": "Evergreen"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Room revenue = occupied rooms × rate: Alpine 90 × 6,000 = ₹5,40,000; Bayview 120 × 4,800 = ₹5,76,000; Citadel 72 × 7,200 = ₹5,18,400; Dunes 105 × 5,000 = ₹5,25,000; Evergreen 85 × 5,400 = ₹4,59,000.</p><p>The highest is <strong>Bayview</strong>. Citadel has the highest rate and occupancy but too few rooms to lead on total revenue.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-33",
+      "section": "QS",
+      "number": 33,
+      "type": "MCQ",
+      "setKey": "QS-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "hard",
+      "stemHtml": "<p>Taking the five hotels together as one group, what is the group's RevPAR on a typical night, to the nearest rupee?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹4,390"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹4,480"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹5,547"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹4,028"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹3,952"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Group room revenue = 5,40,000 + 5,76,000 + 5,18,400 + 5,25,000 + 4,59,000 = ₹26,18,400. Total rooms = 120 + 200 + 80 + 150 + 100 = 650.</p><p>Group RevPAR = 26,18,400 / 650 ≈ <strong>₹4,028</strong>.</p><p>Averaging the five hotels' own RevPARs (4,500; 2,880; 6,480; 3,500; 4,590) gives ₹4,390 — wrong, because the hotels have different numbers of rooms. Dividing revenue by occupied rooms (472) gives ₹5,547, the average rate per occupied room, not RevPAR.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-34",
+      "section": "QS",
+      "number": 34,
+      "type": "MCQ",
+      "topic": "Data Sufficiency",
+      "subtopic": "Number Properties",
+      "difficulty": "hard",
+      "stemHtml": "<p><em>Directions: The question below is followed by two statements, I and II. Decide whether the data in the statements are sufficient to answer the question, and choose:</em></p><p>A — if statement I alone is sufficient, but statement II alone is not sufficient;</p><p>B — if statement II alone is sufficient, but statement I alone is not sufficient;</p><p>C — if both statements together are sufficient, but neither statement alone is sufficient;</p><p>D — if each statement alone is sufficient;</p><p>E — if statements I and II together are still not sufficient.</p><p><strong>Question:</strong> Is the positive integer n odd?</p><p>I. n<sup>2</sup> + n is even.</p><p>II. n<sup>2</sup> − 1 is divisible by 8.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not sufficient"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not sufficient"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither statement alone is sufficient"
+        },
+        {
+          "id": "D",
+          "textHtml": "Each statement alone is sufficient"
+        },
+        {
+          "id": "E",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>I alone:</strong> n<sup>2</sup> + n = n(n + 1) is a product of two consecutive integers, so it is even for every n (n = 1 gives 2, n = 2 gives 6). It tells us nothing — not sufficient.</p><p><strong>II alone:</strong> if n were even, n<sup>2</sup> − 1 would be odd and could not be divisible by 8. So n must be odd — sufficient. (And for every odd n, n<sup>2</sup> − 1 = (n − 1)(n + 1) is a product of consecutive even numbers, one of them a multiple of 4, so statement II is consistent with n being odd.)</p><p>Hence <strong>B</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-35",
+      "section": "QS",
+      "number": 35,
+      "type": "MCQ",
+      "topic": "Data Sufficiency",
+      "subtopic": "Ages",
+      "difficulty": "easy",
+      "stemHtml": "<p><em>Directions: The question below is followed by two statements, I and II. Decide whether the data in the statements are sufficient to answer the question, and choose:</em></p><p>A — if statement I alone is sufficient, but statement II alone is not sufficient;</p><p>B — if statement II alone is sufficient, but statement I alone is not sufficient;</p><p>C — if both statements together are sufficient, but neither statement alone is sufficient;</p><p>D — if each statement alone is sufficient;</p><p>E — if statements I and II together are still not sufficient.</p><p><strong>Question:</strong> What is Meera's present age?</p><p>I. Ten years ago, Meera's age was half of what it will be six years from now.</p><p>II. The ratio of Meera's present age to her daughter's present age is 13 : 4, and her daughter is 18 years younger than her.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not sufficient"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not sufficient"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither statement alone is sufficient"
+        },
+        {
+          "id": "D",
+          "textHtml": "Each statement alone is sufficient"
+        },
+        {
+          "id": "E",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>I alone:</strong> m − 10 = (m + 6)/2 gives 2m − 20 = m + 6, so m = 26 — sufficient.</p><p><strong>II alone:</strong> ages 13k and 4k with 13k − 4k = 9k = 18, so k = 2 and Meera is 26 — sufficient.</p><p>Each statement alone answers the question: <strong>D</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-36",
+      "section": "QS",
+      "number": 36,
+      "type": "MCQ",
+      "topic": "Data Sufficiency",
+      "subtopic": "Geometry",
+      "difficulty": "medium",
+      "stemHtml": "<p><em>Directions: The question below is followed by two statements, I and II. Decide whether the data in the statements are sufficient to answer the question, and choose:</em></p><p>A — if statement I alone is sufficient, but statement II alone is not sufficient;</p><p>B — if statement II alone is sufficient, but statement I alone is not sufficient;</p><p>C — if both statements together are sufficient, but neither statement alone is sufficient;</p><p>D — if each statement alone is sufficient;</p><p>E — if statements I and II together are still not sufficient.</p><p><strong>Question:</strong> What is the area of rectangle PQRS?</p><p>I. The perimeter of PQRS is 34 cm.</p><p>II. The diagonal PR is 13 cm long.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not sufficient"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not sufficient"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither statement alone is sufficient"
+        },
+        {
+          "id": "D",
+          "textHtml": "Each statement alone is sufficient"
+        },
+        {
+          "id": "E",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>I alone:</strong> l + w = 17, but the area could be 1 × 16 = 16 or 8 × 9 = 72, among others — not sufficient.</p><p><strong>II alone:</strong> l<sup>2</sup> + w<sup>2</sup> = 169, but the area could be 5 × 12 = 60 or 6 × √133 ≈ 69.2, among others — not sufficient.</p><p><strong>Together:</strong> (l + w)<sup>2</sup> = l<sup>2</sup> + w<sup>2</sup> + 2lw, so 289 = 169 + 2lw and lw = 60 cm<sup>2</sup> (the sides are 5 cm and 12 cm). Answer <strong>C</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

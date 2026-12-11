@@ -1,0 +1,345 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "EMV-01",
+      "section": "EMV",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Academic Ethics",
+      "subtopic": "Plagiarism",
+      "difficulty": "medium",
+      "stemHtml": "<p>Your project partner has pasted several paragraphs from a published article into your joint report without any citation. The deadline is three hours away, and he says, “Everyone does this; the faculty never checks.” What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Submit the report as it is, since he wrote that section and it is his responsibility."
+        },
+        {
+          "id": "B",
+          "textHtml": "Tell him the report cannot go in this way, and use the time left to rewrite the material in your own words with proper citations (or quote and cite it) before submitting."
+        },
+        {
+          "id": "C",
+          "textHtml": "Submit it, and afterwards send the faculty an anonymous note naming your partner."
+        },
+        {
+          "id": "D",
+          "textHtml": "Delete his section and submit the report under your name alone without telling him."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Principle: academic honesty and shared responsibility.</strong> A joint submission is the responsibility of both authors; presenting someone else’s words as your own is plagiarism whether or not anyone checks. There is still time to fix it properly.</p><p><strong>A</strong> makes you a party to the plagiarism. <strong>C</strong> knowingly submits dishonest work and then shifts blame covertly. <strong>D</strong> is unfair to the partner and misrepresents the authorship of a joint project.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-02",
+      "section": "EMV",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Business Ethics",
+      "subtopic": "Confidential information",
+      "difficulty": "medium",
+      "stemHtml": "<p>You work in the finance team of a listed company and know that it will announce the acquisition of a rival next week. Your uncle, who invests in shares, asks whether this is a good time to buy your company’s shares. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Tell him to buy now, since he is family and the amount he invests is small."
+        },
+        {
+          "id": "B",
+          "textHtml": "Avoid saying anything specific but hint that “good news is coming soon”."
+        },
+        {
+          "id": "C",
+          "textHtml": "Suggest that he buy through a friend’s account so the trade cannot be linked to you."
+        },
+        {
+          "id": "D",
+          "textHtml": "Politely decline to discuss it, because passing on unpublished price-sensitive information is a breach of confidentiality and of insider-trading rules, whatever the amount."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Principle: confidentiality and fairness to other investors.</strong> Unpublished price-sensitive information must not be used or passed on for trading; doing so cheats investors who lack that information and is prohibited under securities law.</p><p><strong>A</strong> is plain tipping. <strong>B</strong> is still tipping — a hint conveys the same advantage. <strong>C</strong> adds concealment to the wrongdoing.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-03",
+      "section": "EMV",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Business Ethics",
+      "subtopic": "Fairness to customers",
+      "difficulty": "medium",
+      "stemHtml": "<p>While reconciling accounts, you find that a software glitch charged about 200 customers twice for one month’s subscription. No one has complained yet, and your supervisor suggests waiting “to see who notices”. What is the most appropriate action?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Escalate the issue so that every affected customer is refunded without being asked and the glitch is fixed."
+        },
+        {
+          "id": "B",
+          "textHtml": "Follow the supervisor’s suggestion and refund only those customers who complain."
+        },
+        {
+          "id": "C",
+          "textHtml": "Quietly fix the glitch so that it does not recur, without refunding the past charges."
+        },
+        {
+          "id": "D",
+          "textHtml": "Offer the affected customers a discount on next year’s renewal instead of a refund."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Principle: honesty and fairness.</strong> Money taken by mistake belongs to the customers. The right course is to correct the error for everyone affected, proactively, and fix its cause — not to profit from customers’ inattention.</p><p><strong>B</strong> knowingly keeps money from those who did not notice. <strong>C</strong> fixes the future but keeps the overcharge. <strong>D</strong> ties the customers’ own money to a further purchase.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-04",
+      "section": "EMV",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Business Ethics",
+      "subtopic": "Environmental responsibility",
+      "difficulty": "hard",
+      "stemHtml": "<p>As a junior engineer, you notice that your factory releases untreated effluent into a nearby river at night. When you mention it, your supervisor says it is “only temporary until the treatment plant is repaired” and asks you to keep quiet. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Keep quiet, since your supervisor has assured you that it is temporary."
+        },
+        {
+          "id": "B",
+          "textHtml": "Immediately post photographs on social media to put pressure on the company."
+        },
+        {
+          "id": "C",
+          "textHtml": "Record the facts and raise the matter through the company’s compliance or ethics channel; if the discharge continues, report it to the pollution control authority."
+        },
+        {
+          "id": "D",
+          "textHtml": "Resign quietly so that you are not associated with the wrongdoing."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Principle: responsibility to the public, exercised through proper channels.</strong> Untreated discharge harms people and the environment, and a promise that it is “temporary” does not make it lawful. Escalating with documented facts gives the company a chance to stop it; going to the regulator is justified if it does not.</p><p><strong>A</strong> accepts ongoing harm. <strong>B</strong> skips internal escalation and may spread incomplete information. <strong>D</strong> protects only yourself and leaves the harm unchecked.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-05",
+      "section": "EMV",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Workplace Ethics",
+      "subtopic": "Fairness and favouritism",
+      "difficulty": "medium",
+      "stemHtml": "<p>You are asked to recommend one of two team members for a promotion. One is a close friend; the other has a clearly better performance record. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Recommend your friend, since you understand his potential better than anyone else."
+        },
+        {
+          "id": "B",
+          "textHtml": "Ask the team to vote so that the decision is not yours."
+        },
+        {
+          "id": "C",
+          "textHtml": "Recommend neither, and tell your manager that both are equally suitable."
+        },
+        {
+          "id": "D",
+          "textHtml": "Recommend the better performer on the basis of the documented record, and disclose your friendship to your manager so that the process is seen to be fair."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Principle: merit and transparency.</strong> Promotions should rest on evidence of performance, and a personal relationship that could appear to bias you should be disclosed.</p><p><strong>A</strong> is favouritism. <strong>B</strong> turns a merit decision into a popularity contest and avoids your responsibility. <strong>C</strong> is untrue — the records are not equal.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-06",
+      "section": "EMV",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Workplace Ethics",
+      "subtopic": "Harassment and dignity",
+      "difficulty": "medium",
+      "stemHtml": "<p>In team meetings, a senior colleague repeatedly makes demeaning jokes about a new junior colleague’s accent and appearance. The junior looks uncomfortable but says nothing. What is the most appropriate response?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Laugh along to keep the mood light; the junior will get used to it."
+        },
+        {
+          "id": "B",
+          "textHtml": "Speak to the junior privately to offer support, and raise the behaviour through the organisation’s grievance or HR channel."
+        },
+        {
+          "id": "C",
+          "textHtml": "Do nothing unless the junior complains, since it is not your business."
+        },
+        {
+          "id": "D",
+          "textHtml": "Mock the senior colleague in the next meeting so he learns how it feels."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Principle: respect for dignity and a duty not to be a passive bystander.</strong> Repeated demeaning remarks create a hostile workplace. Supporting the affected person and using the proper channel addresses it fairly.</p><p><strong>A</strong> joins in the harassment. <strong>C</strong> leaves a junior, who may fear speaking up, to cope alone. <strong>D</strong> answers disrespect with disrespect and escalates the conflict.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-07",
+      "section": "EMV",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Personal Values",
+      "subtopic": "Honesty",
+      "difficulty": "easy",
+      "stemHtml": "<p>A close friend asks you to mark his attendance in a lecture he plans to skip for a concert, saying, “You would do the same for me.” What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Politely refuse, explaining that marking false attendance is dishonest, and offer to share your notes instead."
+        },
+        {
+          "id": "B",
+          "textHtml": "Mark it this once, since it is a small favour."
+        },
+        {
+          "id": "C",
+          "textHtml": "Mark it, and confess to the teacher at the end of the semester."
+        },
+        {
+          "id": "D",
+          "textHtml": "Refuse, and immediately report his plan to the principal."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Principle: honesty without unkindness.</strong> Proxy attendance is falsifying a record. You can refuse firmly while still helping your friend legitimately.</p><p><strong>B</strong> and <strong>C</strong> both falsify the record. <strong>D</strong> is disproportionate: he has not done anything yet, and refusing already prevents the wrong.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-08",
+      "section": "EMV",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Business Ethics",
+      "subtopic": "Truthful advertising",
+      "difficulty": "medium",
+      "stemHtml": "<p>Your manager asks you to write an advertisement saying that your company’s herbal supplement is “clinically proven to boost immunity”. No clinical trials have been carried out. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Write it as asked, since the responsibility lies with the manager."
+        },
+        {
+          "id": "B",
+          "textHtml": "Write it, but add a disclaimer in very small print."
+        },
+        {
+          "id": "C",
+          "textHtml": "Explain that the claim would mislead consumers and could break advertising rules, and propose accurate claims the company can support."
+        },
+        {
+          "id": "D",
+          "textHtml": "Change the wording to “doctor recommended”, which sounds less specific."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Principle: truthfulness towards consumers.</strong> A health claim with no evidence misleads buyers about their well-being. The constructive response is to object and offer honest alternatives.</p><p><strong>A</strong> — following orders does not remove your own responsibility. <strong>B</strong> hides the truth in small print. <strong>D</strong> is another unsupported claim.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-09",
+      "section": "EMV",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Ethical Theory",
+      "subtopic": "Utilitarianism",
+      "difficulty": "medium",
+      "stemHtml": "<p>A hospital administrator with a limited budget decides to fund vaccinations for 10,000 children rather than one very expensive surgery, reasoning that this choice will save more lives overall. Which ethical approach does this reasoning most closely reflect?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Deontology (duty-based ethics)"
+        },
+        {
+          "id": "B",
+          "textHtml": "Virtue ethics"
+        },
+        {
+          "id": "C",
+          "textHtml": "Ethical egoism"
+        },
+        {
+          "id": "D",
+          "textHtml": "Utilitarianism"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Utilitarianism</strong> judges an action by its consequences, choosing the option that produces the greatest good (here, lives saved) for the greatest number.</p><p><strong>Deontology</strong> (A) judges actions by duties and rules, regardless of outcomes. <strong>Virtue ethics</strong> (B) focuses on the character of the person acting. <strong>Ethical egoism</strong> (C) holds that one should act in one’s own self-interest.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "EMV-10",
+      "section": "EMV",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Workplace Ethics",
+      "subtopic": "Use of company resources",
+      "difficulty": "easy",
+      "stemHtml": "<p>With your employer’s permission, you run weekend tutoring classes as a side activity. A colleague suggests you print your study material on the office printer after hours, since “no one tracks it”. What should you do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Print it, since the printer is idle after hours anyway."
+        },
+        {
+          "id": "B",
+          "textHtml": "Do not use office resources for your private business; print at your own cost, or ask for explicit permission first."
+        },
+        {
+          "id": "C",
+          "textHtml": "Print it, but only a few pages each day so it is not noticed."
+        },
+        {
+          "id": "D",
+          "textHtml": "Print it and make up for it by working an extra hour without pay."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Principle: honesty in the use of the employer’s property.</strong> Permission to run a side activity is not permission to use company resources for it. Whether anyone tracks it is irrelevant.</p><p><strong>A</strong> and <strong>C</strong> are unauthorised use (C also hides it). <strong>D</strong> is a private “compensation” the employer never agreed to.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

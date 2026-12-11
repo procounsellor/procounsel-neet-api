@@ -1,0 +1,685 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "IE-01",
+      "section": "IE",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Innovation Theory",
+      "subtopic": "Creative Destruction",
+      "difficulty": "medium",
+      "stemHtml": "<p>The idea of 'creative destruction' — the process by which new innovations displace older products, firms and industries — is most closely associated with which economist?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Joseph Schumpeter"
+        },
+        {
+          "id": "B",
+          "textHtml": "John Maynard Keynes"
+        },
+        {
+          "id": "C",
+          "textHtml": "Adam Smith"
+        },
+        {
+          "id": "D",
+          "textHtml": "Milton Friedman"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. Joseph Schumpeter popularised 'creative destruction' (notably in <em>Capitalism, Socialism and Democracy</em>, 1942) and placed the innovating entrepreneur at the centre of economic change.</p><p>Keynes is known for his theory of aggregate demand, Adam Smith for the 'invisible hand' and the division of labour, and Friedman for monetarism.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-02",
+      "section": "IE",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Innovation Theory",
+      "subtopic": "Open Innovation",
+      "difficulty": "medium",
+      "stemHtml": "<p>A large consumer-goods company invites start-ups and university researchers to propose solutions to its technical problems, and licenses some of its own unused patents to other firms. This approach is best described as</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "closed innovation"
+        },
+        {
+          "id": "B",
+          "textHtml": "open innovation"
+        },
+        {
+          "id": "C",
+          "textHtml": "reverse engineering"
+        },
+        {
+          "id": "D",
+          "textHtml": "vertical integration"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. <em>Open innovation</em>, a term popularised by Henry Chesbrough, means using purposeful inflows of outside ideas and outflows of in-house knowledge (for example, licensing unused patents) to speed up innovation.</p><p><em>Closed innovation</em> relies only on internal R&amp;D. <em>Reverse engineering</em> means taking apart an existing product to learn how it works. <em>Vertical integration</em> is owning more stages of one's supply chain.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-03",
+      "section": "IE",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Types of Innovation",
+      "subtopic": "Frugal Innovation",
+      "difficulty": "easy",
+      "stemHtml": "<p>A company designs a simple, rugged and very low-cost medical device for rural clinics by stripping out every feature that is not essential to the core function. This is an example of</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "radical innovation"
+        },
+        {
+          "id": "B",
+          "textHtml": "incremental innovation"
+        },
+        {
+          "id": "C",
+          "textHtml": "frugal innovation"
+        },
+        {
+          "id": "D",
+          "textHtml": "sustaining innovation"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. <em>Frugal innovation</em> means reducing the complexity and cost of a product so that it meets essential needs of resource-constrained customers — 'doing more with less'.</p><p><em>Radical</em> innovation creates fundamentally new technology; <em>incremental</em> innovation makes small improvements to an existing product; <em>sustaining</em> innovation improves products for a firm's existing, demanding customers — usually by adding performance, not removing it.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-04",
+      "section": "IE",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Strategy",
+      "subtopic": "Blue Ocean Strategy",
+      "difficulty": "medium",
+      "stemHtml": "<p>A strategy that aims to create new, uncontested market space — making competition irrelevant rather than fighting rivals for share of an existing market — is called</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "red ocean strategy"
+        },
+        {
+          "id": "B",
+          "textHtml": "cost leadership"
+        },
+        {
+          "id": "C",
+          "textHtml": "market penetration"
+        },
+        {
+          "id": "D",
+          "textHtml": "blue ocean strategy"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. W. Chan Kim and Renée Mauborgne describe a <em>blue ocean</em> as an uncontested market space created by offering new value, while <em>red oceans</em> are existing industries where firms fight over the same demand.</p><p><em>Cost leadership</em> (Porter) competes on being the lowest-cost producer in an existing market; <em>market penetration</em> means selling more of existing products in existing markets.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-05",
+      "section": "IE",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Business Planning and Analysis",
+      "subtopic": "Business Model Canvas",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following is NOT one of the nine building blocks of the Business Model Canvas?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Value Propositions"
+        },
+        {
+          "id": "B",
+          "textHtml": "Key Partnerships"
+        },
+        {
+          "id": "C",
+          "textHtml": "Competitor Analysis"
+        },
+        {
+          "id": "D",
+          "textHtml": "Cost Structure"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. The nine blocks of the Business Model Canvas (Alexander Osterwalder) are: Customer Segments, Value Propositions, Channels, Customer Relationships, Revenue Streams, Key Resources, Key Activities, Key Partnerships and Cost Structure.</p><p>Competitor analysis is useful in a business plan, but it is not a block of the canvas.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-06",
+      "section": "IE",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Startup Metrics",
+      "subtopic": "Unit Economics",
+      "difficulty": "medium",
+      "stemHtml": "<p>A subscription start-up charges each customer ₹500 per month and earns a gross margin of 60% on this revenue. An average customer stays for 20 months, and the start-up spends ₹2,000 to acquire each customer. What is its ratio of customer lifetime value (LTV) to customer acquisition cost (CAC), measured on gross margin?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5 : 1"
+        },
+        {
+          "id": "B",
+          "textHtml": "3 : 1"
+        },
+        {
+          "id": "C",
+          "textHtml": "2 : 1"
+        },
+        {
+          "id": "D",
+          "textHtml": "6 : 1"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Gross margin per customer per month = 60% of ₹500 = ₹300.</p><p><strong>Step 2:</strong> LTV = 300 × 20 months = ₹6,000.</p><p><strong>Step 3:</strong> LTV : CAC = 6,000 : 2,000 = <strong>3 : 1</strong>.</p><p>(5 : 1 uses revenue, ₹10,000, instead of gross margin. A ratio of about 3 : 1 is often quoted as a healthy benchmark.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-07",
+      "section": "IE",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Startup Metrics",
+      "subtopic": "Burn Rate and Runway",
+      "difficulty": "medium",
+      "stemHtml": "<p>A start-up has ₹1.8 crore in the bank. Its monthly expenses are ₹25 lakh and its monthly revenue is ₹10 lakh. If these figures stay constant, what is its cash runway?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "7.2 months"
+        },
+        {
+          "id": "B",
+          "textHtml": "18 months"
+        },
+        {
+          "id": "C",
+          "textHtml": "10 months"
+        },
+        {
+          "id": "D",
+          "textHtml": "12 months"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Net burn rate = expenses − revenue = 25 − 10 = ₹15 lakh per month.</p><p><strong>Step 2:</strong> Runway = cash ÷ net burn = 180 lakh ÷ 15 lakh = <strong>12 months</strong>.</p><p>(7.2 months divides by the gross burn of ₹25 lakh and ignores revenue; 18 months divides by the revenue of ₹10 lakh.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-08",
+      "section": "IE",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Startup Financing",
+      "subtopic": "Valuation",
+      "difficulty": "hard",
+      "stemHtml": "<p>An investor puts ₹4 crore into a start-up in exchange for 20% of its equity after the investment. What is the start-up's <em>pre-money</em> valuation?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹16 crore"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹20 crore"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹24 crore"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹12 crore"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Post-money valuation = investment ÷ stake = 4 ÷ 0.20 = ₹20 crore.</p><p><strong>Step 2:</strong> Pre-money valuation = post-money − new investment = 20 − 4 = <strong>₹16 crore</strong>.</p><p>(₹20 crore is the post-money valuation, the most common trap.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-09",
+      "section": "IE",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Startup Financing",
+      "subtopic": "Equity Dilution",
+      "difficulty": "medium",
+      "stemHtml": "<p>The founders of a start-up own 100% of it. In a seed round they issue new shares so that the seed investor holds 20% of the company. Later, in a Series A round, new shares are issued so that the Series A investor holds 25% of the company. Assuming no other share issues, what percentage do the founders own after the Series A round?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "55%"
+        },
+        {
+          "id": "B",
+          "textHtml": "45%"
+        },
+        {
+          "id": "C",
+          "textHtml": "60%"
+        },
+        {
+          "id": "D",
+          "textHtml": "65%"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> After the seed round the founders own 80%.</p><p><strong>Step 2:</strong> The Series A dilutes all existing holders proportionately: existing shareholders keep 75% of the company, so founders own 80% × 75% = <strong>60%</strong>.</p><p>(55% wrongly subtracts both stakes: 100 − 20 − 25. After Series A the seed investor holds 20% × 75% = 15%; 60 + 15 + 25 = 100. ✓)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-10",
+      "section": "IE",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Entrepreneurship Concepts",
+      "subtopic": "Startup Terminology",
+      "difficulty": "easy",
+      "stemHtml": "<p>In start-up terminology, a 'unicorn' is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a privately held start-up valued at over US$1 billion"
+        },
+        {
+          "id": "B",
+          "textHtml": "a start-up that becomes profitable in its first year"
+        },
+        {
+          "id": "C",
+          "textHtml": "a listed company whose share price has doubled in a year"
+        },
+        {
+          "id": "D",
+          "textHtml": "a start-up run by a single founder without employees"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. The term, coined by venture investor Aileen Lee in 2013, refers to a privately held start-up valued at more than US$1 billion — once considered as rare as the mythical animal.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-11",
+      "section": "IE",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Startup Ecosystem",
+      "subtopic": "Incubators and Accelerators",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following best describes a start-up <em>accelerator</em>, as distinct from a typical incubator?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A government office that grants patents to new ventures"
+        },
+        {
+          "id": "B",
+          "textHtml": "A fixed-term, cohort-based programme of intensive mentoring that usually ends in a demo day, often in exchange for a small equity stake"
+        },
+        {
+          "id": "C",
+          "textHtml": "An open-ended arrangement offering office space for as long as a start-up wishes, without any structured programme"
+        },
+        {
+          "id": "D",
+          "textHtml": "A bank loan whose size grows automatically with the start-up's revenue"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. Accelerators run time-bound programmes (often around three months) for a batch, or cohort, of start-ups, with intensive mentoring that typically ends in a demo day for investors, and often take a small equity stake.</p><p>Incubators usually support earlier-stage ventures for longer, more open-ended periods, often with office space and shared services. <strong>C</strong> is closer to a co-working arrangement. <strong>A</strong> and <strong>D</strong> describe unrelated things.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-12",
+      "section": "IE",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Startup Financing",
+      "subtopic": "Crowdfunding",
+      "difficulty": "medium",
+      "stemHtml": "<p>A designer of a new travel backpack raises money online from thousands of people. Each backer receives a backpack (or a discount on one) when production begins, but nobody receives shares in the company or repayment with interest. This is an example of</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "equity crowdfunding"
+        },
+        {
+          "id": "B",
+          "textHtml": "peer-to-peer lending"
+        },
+        {
+          "id": "C",
+          "textHtml": "reward-based crowdfunding"
+        },
+        {
+          "id": "D",
+          "textHtml": "venture capital"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. In <em>reward-based</em> crowdfunding, backers receive a product or other reward rather than a financial return.</p><p><em>Equity crowdfunding</em> gives backers shares; <em>peer-to-peer lending</em> (debt crowdfunding) gives repayment with interest; <em>venture capital</em> is professional equity investment from a fund.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-13",
+      "section": "IE",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Intellectual Property",
+      "subtopic": "Geographical Indication",
+      "difficulty": "easy",
+      "stemHtml": "<p>Products such as Darjeeling Tea and Mysore Silk, whose qualities are linked to the place where they are produced, are protected in India as</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "trademarks"
+        },
+        {
+          "id": "B",
+          "textHtml": "patents"
+        },
+        {
+          "id": "C",
+          "textHtml": "copyrights"
+        },
+        {
+          "id": "D",
+          "textHtml": "geographical indications (GI)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. A geographical indication identifies goods as originating in a particular territory where a given quality, reputation or characteristic is essentially due to that origin. In India GIs are registered under the Geographical Indications of Goods (Registration and Protection) Act, 1999; Darjeeling Tea was the first product registered under it.</p><p>A trademark protects a brand of a particular business, a patent protects an invention, and copyright protects original creative works.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-14",
+      "section": "IE",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Intellectual Property",
+      "subtopic": "Trade Secret",
+      "difficulty": "medium",
+      "stemHtml": "<p>A food company never registers the recipe of its signature sauce. Instead it keeps the recipe confidential, shares it with only a few employees under non-disclosure agreements, and relies on this secrecy for its competitive advantage. The recipe is protected as a</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "patent"
+        },
+        {
+          "id": "B",
+          "textHtml": "trade secret"
+        },
+        {
+          "id": "C",
+          "textHtml": "copyright"
+        },
+        {
+          "id": "D",
+          "textHtml": "industrial design"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. A <em>trade secret</em> is commercially valuable information protected by keeping it confidential (through contracts and security), with no registration; protection can last indefinitely as long as secrecy is maintained.</p><p>A patent would require publicly disclosing the recipe and would last only for a limited term (20 years). Copyright does not protect a recipe's underlying formula, and an industrial design protects only a product's visual appearance.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-15",
+      "section": "IE",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Strategy",
+      "subtopic": "Porter's Five Forces",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following is NOT one of Michael Porter's 'five forces' that shape competition in an industry?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Threat of new entrants"
+        },
+        {
+          "id": "B",
+          "textHtml": "Bargaining power of suppliers"
+        },
+        {
+          "id": "C",
+          "textHtml": "Threat of substitute products or services"
+        },
+        {
+          "id": "D",
+          "textHtml": "Level of government regulation"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. Porter's five forces are: rivalry among existing competitors, threat of new entrants, threat of substitutes, bargaining power of buyers, and bargaining power of suppliers.</p><p>Government regulation can influence these forces (for example, by raising entry barriers), but it is not one of the five forces in the model.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-16",
+      "section": "IE",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Innovation Theory",
+      "subtopic": "Diffusion of Innovations",
+      "difficulty": "hard",
+      "stemHtml": "<p>In Geoffrey Moore's book <em>Crossing the Chasm</em>, the 'chasm' that high-technology products struggle to cross lies between which two groups of adopters?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Innovators and early adopters"
+        },
+        {
+          "id": "B",
+          "textHtml": "Early adopters and the early majority"
+        },
+        {
+          "id": "C",
+          "textHtml": "The early majority and the late majority"
+        },
+        {
+          "id": "D",
+          "textHtml": "The late majority and laggards"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. Building on Everett Rogers' adopter categories (innovators, early adopters, early majority, late majority, laggards), Moore argued that the biggest gap lies between visionary <em>early adopters</em>, who accept risk, and the pragmatic <em>early majority</em>, who want proven, complete solutions.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-17",
+      "section": "IE",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Entrepreneurship Concepts",
+      "subtopic": "Intrapreneurship",
+      "difficulty": "easy",
+      "stemHtml": "<p>An employee of a large company is given a budget, a small team and the freedom to develop a new product line within the company, taking initiative and risks like an entrepreneur. This is known as</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "intrapreneurship"
+        },
+        {
+          "id": "B",
+          "textHtml": "franchising"
+        },
+        {
+          "id": "C",
+          "textHtml": "outsourcing"
+        },
+        {
+          "id": "D",
+          "textHtml": "a joint venture"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. <em>Intrapreneurship</em> is entrepreneurial behaviour by employees inside an existing organisation, using the organisation's resources.</p><p><em>Franchising</em> licenses a business format to independent operators; <em>outsourcing</em> hands work to an outside firm; a <em>joint venture</em> is a new entity created by two or more firms.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-18",
+      "section": "IE",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Entrepreneurship Concepts",
+      "subtopic": "Government Initiatives",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Stand-Up India scheme, launched by the Government of India in 2016, mainly facilitates bank loans for setting up greenfield enterprises by</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "foreign companies setting up Indian subsidiaries"
+        },
+        {
+          "id": "B",
+          "textHtml": "large listed companies"
+        },
+        {
+          "id": "C",
+          "textHtml": "Scheduled Caste / Scheduled Tribe and women entrepreneurs"
+        },
+        {
+          "id": "D",
+          "textHtml": "retired government employees"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. Stand-Up India (launched in April 2016) facilitates bank loans between ₹10 lakh and ₹1 crore for greenfield enterprises to at least one SC or ST borrower and at least one woman borrower per bank branch.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-19",
+      "section": "IE",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Entrepreneurship Concepts",
+      "subtopic": "Government Initiatives",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Atal Innovation Mission, which runs Atal Tinkering Labs in schools and Atal Incubation Centres, was set up in 2016 under</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "the Reserve Bank of India"
+        },
+        {
+          "id": "B",
+          "textHtml": "the Department of Science and Technology"
+        },
+        {
+          "id": "C",
+          "textHtml": "the Small Industries Development Bank of India"
+        },
+        {
+          "id": "D",
+          "textHtml": "NITI Aayog"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. The Atal Innovation Mission (AIM) was set up in 2016 under NITI Aayog to promote a culture of innovation and entrepreneurship, through initiatives such as Atal Tinkering Labs (schools) and Atal Incubation Centres.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-20",
+      "section": "IE",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Entrepreneurship Concepts",
+      "subtopic": "Network Effects",
+      "difficulty": "easy",
+      "stemHtml": "<p>A messaging app becomes more useful to each of its users as more people join it, because there are more people they can contact. This phenomenon is called</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a network effect"
+        },
+        {
+          "id": "B",
+          "textHtml": "economies of scale"
+        },
+        {
+          "id": "C",
+          "textHtml": "first-mover disadvantage"
+        },
+        {
+          "id": "D",
+          "textHtml": "price elasticity of demand"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. A <em>network effect</em> exists when the value of a product to each user rises with the number of other users.</p><p><em>Economies of scale</em> refer to lower average cost as output grows — a cost-side effect, not a value-to-user effect. <em>Price elasticity</em> measures how demand responds to price changes.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

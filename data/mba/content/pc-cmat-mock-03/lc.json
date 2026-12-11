@@ -1,0 +1,708 @@
+{
+  "sets": [
+    {
+      "key": "LC-S1",
+      "kind": "passage",
+      "section": "LC",
+      "title": "Why old street plans survive",
+      "contentHtml": "<p>Read the passage and answer the questions that follow.</p><p>When a great fire destroyed much of a city, reformers often saw a rare chance to start afresh. Plans were drawn for broad avenues, generous squares and tidy grids that would replace the cramped and crooked lanes the flames had consumed. Yet, again and again, the rebuilt city looked remarkably like the old one. The new houses were sturdier and the materials safer, but the streets ran along almost exactly the lines they had followed before.</p><p>The reason was not a lack of imagination. A street plan is not merely a drawing; it is a map of thousands of property claims. Every plot of land had an owner, every owner had a boundary, and every boundary was recorded, disputed or remembered. A fire could burn the buildings, but it could not burn the claims. To straighten a single crooked lane, the authorities would have had to take land from some owners and give it to others, compensate those who lost frontage, and settle quarrels that might drag on for years. Meanwhile, merchants who had lost their shops wanted to reopen at once, and they could do so quickly only on land they already held. Speed favoured the old pattern.</p><p>Economists call this kind of persistence path dependence: early choices, even accidental ones, shape later ones because the cost of departing from them keeps rising as more is built on top of them. A lane laid out to follow a long-vanished stream may survive for centuries, not because anyone still values the stream, but because drains, foundations, deeds and habits have accumulated along its course. The original reason disappears; the arrangement remains.</p><p>None of this means that cities are frozen. Where land was held by a single powerful owner, or where a government was willing to override private claims, sweeping replanning did occur, sometimes at great human cost. What path dependence suggests is that the shape of a city at any moment is less a statement of what its present inhabitants want than a record of the bargains, accidents and constraints of those who came before. To read a street map carefully is to read a kind of history that was never written down.</p>"
+    },
+    {
+      "key": "LC-S2",
+      "kind": "passage",
+      "section": "LC",
+      "title": "Saving together",
+      "contentHtml": "<p>Read the passage and answer the questions that follow.</p><p>In many villages and city neighbourhoods, people who have no access to a bank, and some who do, save through an arrangement that looks, at first sight, almost too simple to work. A group of, say, twelve members agrees to contribute a fixed sum every month. Each month the whole pot goes to one member, chosen by lot or by turn, until every member has received it once. Then the cycle ends, and often a new one begins.</p><p>Economists long regarded such rotating groups as a second-best substitute for formal finance, a sign of what poor households lacked rather than of what they had achieved. On the face of it, the arrangement is hard to justify. A member who receives the pot in the last month has simply saved for a year and received exactly what she put in, with no interest. She could, one might think, have kept the money at home.</p><p>But keeping money at home is precisely what many members find difficult. Cash in hand is exposed to the demands of relatives, the temptations of the market and the small emergencies that never stop arriving. A monthly obligation to the group converts a private intention to save into a public commitment, one that neighbours will notice if it is broken. For the member who receives the pot early, the group works as an interest-free loan; for the member who receives it late, it works as a discipline device. Both gain something that a lone saver cannot easily obtain.</p><p>The arrangement also solves a problem that formal lenders find costly: knowing whom to trust. Members usually know one another's families, work and reputations. A person who collected the pot early and then stopped paying would face not a court case but something more immediate — the disapproval of the people among whom she lives. Information and enforcement, which banks must buy through paperwork and collateral, the group obtains almost for free.</p><p>None of this makes such groups ideal. They are small, they are vulnerable to a single dishonest organiser, and they cannot easily lend large sums for long periods. Yet to see them merely as a symptom of exclusion is to miss what they reveal: that saving is as much a social problem as an arithmetical one.</p>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "LC-01",
+      "section": "LC",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "LC-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main Idea",
+      "difficulty": "medium",
+      "stemHtml": "<p>The passage is primarily concerned with explaining</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "why reformers' plans for rebuilding cities after fires were usually badly designed"
+        },
+        {
+          "id": "B",
+          "textHtml": "why the street layout of a city tends to persist even when its buildings are destroyed"
+        },
+        {
+          "id": "C",
+          "textHtml": "how economists measure the cost of replanning a city"
+        },
+        {
+          "id": "D",
+          "textHtml": "why governments should override private property claims when rebuilding a city"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The passage opens with the puzzle that rebuilt cities kept their old street lines, explains it through property claims and the need for speed, names the general idea (path dependence), and ends by saying a street map is a record of past constraints. Explaining the <strong>persistence of street layouts</strong> is the central concern.</p><p><strong>A</strong>: the author says the reason 'was not a lack of imagination'; the plans' quality is not criticised. <strong>C</strong>: no measurement is discussed. <strong>D</strong>: the passage notes that overriding claims sometimes happened 'at great human cost'; it does not recommend it.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-02",
+      "section": "LC",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "LC-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Detail",
+      "difficulty": "easy",
+      "stemHtml": "<p>According to the passage, what was it that a fire could NOT destroy?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The sturdier materials used in new houses"
+        },
+        {
+          "id": "B",
+          "textHtml": "The reformers' plans for broad avenues"
+        },
+        {
+          "id": "C",
+          "textHtml": "The merchants' wish to reopen their shops"
+        },
+        {
+          "id": "D",
+          "textHtml": "The property claims attached to each plot of land"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The second paragraph says: 'A fire could burn the buildings, but it could not burn the claims' — the ownership and boundary claims on each plot. The answer is the <strong>property claims</strong>.</p><p>The other options are mentioned in the passage but not as things a fire could not destroy.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-03",
+      "section": "LC",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "LC-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Function of a Detail",
+      "difficulty": "medium",
+      "stemHtml": "<p>The author mentions a lane that follows 'a long-vanished stream' in order to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "illustrate that an arrangement can outlast the reason it was created for"
+        },
+        {
+          "id": "B",
+          "textHtml": "show that natural features matter more than human choices in city planning"
+        },
+        {
+          "id": "C",
+          "textHtml": "suggest that old lanes should be preserved for their historical value"
+        },
+        {
+          "id": "D",
+          "textHtml": "explain why drains are usually laid along the course of streams"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The example comes right after the definition of path dependence and ends with 'The original reason disappears; the arrangement remains.' The stream is the original reason for the lane; the lane survives because drains, foundations, deeds and habits have built up along it. So the example <strong>illustrates an arrangement outliving its original reason</strong>.</p><p><strong>B</strong> reverses the point (the stream is gone; human accumulation keeps the lane). <strong>C</strong> adds a recommendation the author never makes. <strong>D</strong> mistakes a detail for the purpose.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-04",
+      "section": "LC",
+      "number": 4,
+      "type": "MCQ",
+      "setKey": "LC-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Application",
+      "difficulty": "hard",
+      "stemHtml": "<p>Based on the passage, in which of the following situations would sweeping replanning of the streets after a disaster be most likely?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A town in which many small merchants owned their plots and wanted to reopen quickly"
+        },
+        {
+          "id": "B",
+          "textHtml": "A town whose property records all survived the disaster intact"
+        },
+        {
+          "id": "C",
+          "textHtml": "A town in which almost all the land belonged to a single estate whose owner wanted a new layout"
+        },
+        {
+          "id": "D",
+          "textHtml": "A town in which reformers had prepared unusually detailed plans for new avenues"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The last paragraph says sweeping replanning occurred 'where land was held by a single powerful owner, or where a government was willing to override private claims'. A town owned by <strong>a single estate whose owner wanted a new layout</strong> fits exactly: there are no competing claims to settle.</p><p><strong>A</strong> describes the conditions that favoured the old pattern (many claims, pressure for speed). <strong>B</strong>: surviving records keep the old claims alive, which supports persistence. <strong>D</strong>: the passage says detailed plans were drawn and still failed; imagination was not the constraint.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-05",
+      "section": "LC",
+      "number": 5,
+      "type": "MCQ",
+      "setKey": "LC-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main Idea",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following best expresses the author's main argument?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Rotating savings groups are a poor substitute for bank accounts and should be replaced by formal finance."
+        },
+        {
+          "id": "B",
+          "textHtml": "Rotating savings groups meet real needs — commitment and trust — that their simple arithmetic hides."
+        },
+        {
+          "id": "C",
+          "textHtml": "Members who receive the pot late lose money compared with members who receive it early."
+        },
+        {
+          "id": "D",
+          "textHtml": "Rotating savings groups work only in villages where everyone knows one another."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The author first presents the view that such groups are 'hard to justify', then shows what they provide: a public commitment that helps people save, and cheap information and enforcement. The closing line says that seeing them as a mere symptom of exclusion misses what they reveal. So the main argument is that <strong>they meet real needs that their arithmetic conceals</strong>.</p><p><strong>A</strong> is the view the author argues against. <strong>C</strong> is a detail, and the passage says late receivers get 'exactly what she put in' — no loss. <strong>D</strong> is too narrow; the passage mentions city neighbourhoods too.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-06",
+      "section": "LC",
+      "number": 6,
+      "type": "MCQ",
+      "setKey": "LC-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Tone / Attitude",
+      "difficulty": "medium",
+      "stemHtml": "<p>The author's attitude towards rotating savings groups can best be described as</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "unreservedly enthusiastic"
+        },
+        {
+          "id": "B",
+          "textHtml": "mildly contemptuous"
+        },
+        {
+          "id": "C",
+          "textHtml": "detached and indifferent"
+        },
+        {
+          "id": "D",
+          "textHtml": "sympathetic but not uncritical"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The author defends the groups against the view that they are merely second-best, explaining the benefits they provide (sympathetic). But the final paragraph lists their limits: they are small, vulnerable to a dishonest organiser and unable to lend large sums for long periods (not uncritical). Hence <strong>sympathetic but not uncritical</strong>.</p><p>'Unreservedly enthusiastic' ignores the stated limits; 'contemptuous' and 'indifferent' do not fit an author who argues for the groups' value.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-07",
+      "section": "LC",
+      "number": 7,
+      "type": "MCQ",
+      "setKey": "LC-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Vocabulary in Context",
+      "difficulty": "medium",
+      "stemHtml": "<p>In the passage, the phrase 'a discipline device' refers to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a means of keeping a member to a savings plan that she might otherwise abandon"
+        },
+        {
+          "id": "B",
+          "textHtml": "a penalty imposed on members who fail to pay their monthly contribution"
+        },
+        {
+          "id": "C",
+          "textHtml": "a rule that decides the order in which members receive the pot"
+        },
+        {
+          "id": "D",
+          "textHtml": "a way of earning interest on money saved over a year"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The phrase describes the group's value to the member who receives the pot late. She earns no interest, but the monthly public obligation stops her money from leaking away to relatives, temptations and emergencies. So 'discipline device' means <strong>something that keeps her saving when she might otherwise stop</strong>.</p><p><strong>B</strong>: the passage mentions social disapproval for defaulters, but that is not what this phrase describes. <strong>C</strong>: the order is decided 'by lot or by turn'; that is unrelated. <strong>D</strong>: the passage says the late receiver gets no interest.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-08",
+      "section": "LC",
+      "number": 8,
+      "type": "MCQ",
+      "setKey": "LC-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Strengthen / Weaken",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following, if true, would most strengthen the author's claim that the groups help members overcome the difficulty of saving on their own?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Groups with more members tend to have larger monthly contributions."
+        },
+        {
+          "id": "B",
+          "textHtml": "In some groups the order in which members receive the pot is decided by bidding rather than by lot."
+        },
+        {
+          "id": "C",
+          "textHtml": "In a survey, most members who received the pot in the last month said they could not have saved the same amount on their own during that year."
+        },
+        {
+          "id": "D",
+          "textHtml": "Members who receive the pot late often say they regret joining the group."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The claim is that the group's public commitment lets members save money they would otherwise lose to everyday pressures. Direct evidence from late receivers — the members for whom the group is purely a saving device — that they <strong>could not have saved the same amount alone</strong> strongly supports this.</p><p><strong>A</strong> and <strong>B</strong> are about the size and mechanics of groups, not about whether they help people save. <strong>D</strong> would weaken the claim by suggesting late receivers gain nothing they value.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-09",
+      "section": "LC",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Synonym in Context",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the word closest in meaning to the word in bold as used in the sentence.</p><p>The committee's report was criticised for being <strong>perfunctory</strong>: it listed the complaints but examined none of them.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Meticulous"
+        },
+        {
+          "id": "B",
+          "textHtml": "Cursory"
+        },
+        {
+          "id": "C",
+          "textHtml": "Hostile"
+        },
+        {
+          "id": "D",
+          "textHtml": "Lengthy"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><em>Perfunctory</em> means done with minimum effort, as a routine, without real attention. The sentence explains it: the report listed complaints but examined none. The closest word is <strong>cursory</strong> (hasty and superficial).</p><p><em>Meticulous</em> is roughly the opposite; <em>hostile</em> and <em>lengthy</em> are unrelated to the explanation given.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-10",
+      "section": "LC",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Antonym in Context",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the word most nearly OPPOSITE in meaning to the word in bold.</p><p>Even under hostile questioning, the witness gave a <strong>lucid</strong> account of what she had seen.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Muddled"
+        },
+        {
+          "id": "B",
+          "textHtml": "Clear"
+        },
+        {
+          "id": "C",
+          "textHtml": "Brief"
+        },
+        {
+          "id": "D",
+          "textHtml": "Detailed"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><em>Lucid</em> means clear and easy to understand. Its opposite is <strong>muddled</strong> (confused, unclear).</p><p><em>Clear</em> is a synonym; <em>brief</em> and <em>detailed</em> describe the length of an account, not its clarity.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-11",
+      "section": "LC",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Word Meaning in Context",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the option that best gives the meaning of the word in bold as used in the sentence.</p><p>The audit brought to light several <strong>egregious</strong> errors in the company's accounts.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Minor and easily corrected"
+        },
+        {
+          "id": "B",
+          "textHtml": "Deliberately hidden"
+        },
+        {
+          "id": "C",
+          "textHtml": "Previously unnoticed"
+        },
+        {
+          "id": "D",
+          "textHtml": "Outstandingly bad; shocking"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><em>Egregious</em> means outstandingly bad or shocking. <strong>Outstandingly bad</strong> is correct.</p><p>'Minor' is the opposite of the word's force. 'Deliberately hidden' and 'previously unnoticed' may be suggested by 'brought to light', but they describe how the errors were found, not what <em>egregious</em> means.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-12",
+      "section": "LC",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Error Spotting",
+      "difficulty": "easy",
+      "stemHtml": "<p>Identify the part of the sentence that contains an error. If there is no error, choose D.</p><p>(A) The number of applicants / (B) for the management course / (C) have doubled since last year.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The number of applicants"
+        },
+        {
+          "id": "B",
+          "textHtml": "for the management course"
+        },
+        {
+          "id": "C",
+          "textHtml": "have doubled since last year"
+        },
+        {
+          "id": "D",
+          "textHtml": "No error"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> contains the error. The subject is 'The number', which is singular ('the number of …' takes a singular verb, while 'a number of …' takes a plural one). The correct form is 'The number of applicants for the management course <strong>has</strong> doubled since last year.'</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-13",
+      "section": "LC",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Error Spotting",
+      "difficulty": "medium",
+      "stemHtml": "<p>Identify the part of the sentence that contains an error. If there is no error, choose D.</p><p>(A) No sooner had the meeting begun / (B) when the fire alarm / (C) went off in the building.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "No sooner had the meeting begun"
+        },
+        {
+          "id": "B",
+          "textHtml": "when the fire alarm"
+        },
+        {
+          "id": "C",
+          "textHtml": "went off in the building"
+        },
+        {
+          "id": "D",
+          "textHtml": "No error"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> contains the error. 'No sooner' is always followed by '<strong>than</strong>', not 'when': 'No sooner had the meeting begun <strong>than</strong> the fire alarm went off in the building.' ('Hardly' and 'scarcely' are the ones that take 'when'.)</p><p>Part A correctly uses the inverted order 'had the meeting begun' after 'No sooner'.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-14",
+      "section": "LC",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Sentence Correction",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the grammatically correct sentence.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Each of the trainees have been given a laptop."
+        },
+        {
+          "id": "B",
+          "textHtml": "She is one of those managers who always meets deadlines."
+        },
+        {
+          "id": "C",
+          "textHtml": "Scarcely had we reached the station when the train left."
+        },
+        {
+          "id": "D",
+          "textHtml": "He prefers tea than coffee."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>'Scarcely had we reached the station when the train left.'</strong> is correct: 'scarcely' takes inverted order and is followed by 'when'.</p><ul><li>'Each of the trainees <em>have</em> been given…' — the subject is 'Each', which is singular, so 'has been given'.</li><li>'one of those managers who always <em>meets</em>…' — 'who' refers to 'managers' (plural), so 'meet'.</li><li>'prefers tea <em>than</em> coffee' — 'prefer' takes 'to': 'prefers tea to coffee'.</li></ul>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-15",
+      "section": "LC",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Sentence Improvement",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the option that best replaces the underlined part. If no improvement is needed, choose D.</p><p>The reason he missed the interview was <u>because</u> his train was cancelled.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "that"
+        },
+        {
+          "id": "B",
+          "textHtml": "why"
+        },
+        {
+          "id": "C",
+          "textHtml": "due to"
+        },
+        {
+          "id": "D",
+          "textHtml": "No improvement needed"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>'The reason … was because …' is redundant, since 'reason' already expresses cause. The standard construction is 'The reason … was <strong>that</strong> …': 'The reason he missed the interview was that his train was cancelled.'</p><p>'why' and 'due to' do not fit grammatically after 'was' here, and the original needs improvement.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-16",
+      "section": "LC",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Verbal Ability",
+      "subtopic": "Para Jumbles",
+      "difficulty": "medium",
+      "stemHtml": "<p>Arrange the following sentences in the most logical order.</p><p>P. Within a few weeks, however, many of them stop going altogether.<br>Q. Gyms see a surge of new members every January.<br>R. The pattern suggests that the hard part is not starting a habit but sustaining it.<br>S. Most of them join with firm resolutions to exercise several times a week.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "SQPR"
+        },
+        {
+          "id": "B",
+          "textHtml": "QPSR"
+        },
+        {
+          "id": "C",
+          "textHtml": "QSRP"
+        },
+        {
+          "id": "D",
+          "textHtml": "QSPR"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>QSPR</strong>. Q introduces the topic (new gym members in January). S describes them ('Most of them' needs Q before it). P gives the contrast ('however … stop going'), which needs the resolutions of S first. R draws the conclusion from 'the pattern' described in Q–S–P.</p><p>SQPR starts with 'them' with no antecedent; QPSR puts the drop-off before the resolutions it contrasts with; QSRP draws the conclusion before the pattern is complete.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-17",
+      "section": "LC",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Idioms and Phrases",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the option that best expresses the meaning of the idiom in bold.</p><p>The scheme was launched with great fanfare, but in practice it turned out to be <strong>a damp squib</strong>.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "An unexpected success"
+        },
+        {
+          "id": "B",
+          "textHtml": "A disappointing failure"
+        },
+        {
+          "id": "C",
+          "textHtml": "A dangerous gamble"
+        },
+        {
+          "id": "D",
+          "textHtml": "A hidden expense"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><em>A damp squib</em> is something that was expected to be impressive but turns out to be <strong>a disappointing failure</strong> (a squib is a small firework, which fizzles out when damp). The contrast with 'great fanfare' supports this.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-18",
+      "section": "LC",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Idioms and Phrases",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the option that best expresses the meaning of the idiom in bold.</p><p>Instead of answering the shareholders' questions directly, the chairman kept <strong>beating about the bush</strong>.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Speaking forcefully"
+        },
+        {
+          "id": "B",
+          "textHtml": "Blaming others"
+        },
+        {
+          "id": "C",
+          "textHtml": "Avoiding the main point"
+        },
+        {
+          "id": "D",
+          "textHtml": "Making false promises"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><em>To beat about the bush</em> means to talk around a subject without coming to the point. 'Instead of answering … directly' confirms the meaning: <strong>avoiding the main point</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-19",
+      "section": "LC",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Verbal Ability",
+      "subtopic": "Fill in the Blanks",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the word that best fills the blank.</p><p>Her argument was so ______ that even her strongest critics conceded its force.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "cogent"
+        },
+        {
+          "id": "B",
+          "textHtml": "tenuous"
+        },
+        {
+          "id": "C",
+          "textHtml": "verbose"
+        },
+        {
+          "id": "D",
+          "textHtml": "specious"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The blank must describe an argument persuasive enough to win over critics. <strong>Cogent</strong> (clear, logical and convincing) fits.</p><p><em>Tenuous</em> means weak; <em>verbose</em> means wordy; <em>specious</em> means superficially plausible but actually wrong — none of these would make critics concede an argument's force.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-20",
+      "section": "LC",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Verbal Ability",
+      "subtopic": "Fill in the Blanks",
+      "difficulty": "hard",
+      "stemHtml": "<p>Choose the pair of words that best fills the blanks.</p><p>The company's annual report was strangely ______ about the year's losses, devoting a single vague sentence to them, and analysts were ______ by the omission.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "forthcoming … reassured"
+        },
+        {
+          "id": "B",
+          "textHtml": "reticent … alarmed"
+        },
+        {
+          "id": "C",
+          "textHtml": "candid … alarmed"
+        },
+        {
+          "id": "D",
+          "textHtml": "reticent … reassured"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>'Devoting a single vague sentence' to the losses shows the report said very little, so the first blank needs a word meaning unwilling to disclose: <em>reticent</em>. That rules out <em>forthcoming</em> and <em>candid</em>.</p><p>An unexplained omission of bad news is likely to worry analysts, not comfort them, so the second blank is <em>alarmed</em>. Answer: <strong>reticent … alarmed</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

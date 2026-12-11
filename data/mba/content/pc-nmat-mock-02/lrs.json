@@ -1,0 +1,1406 @@
+{
+  "sets": [
+    {
+      "key": "LRS-S1",
+      "kind": "dilr_set",
+      "section": "LRS",
+      "title": "Seven residents of a building",
+      "contentHtml": "<p>Seven people — P, Q, R, S, T, U and V — live in a seven-storey building, one person on each floor. The lowest floor is numbered 1 and the topmost floor is numbered 7.</p><ul><li>Q lives on an even-numbered floor.</li><li>Exactly three people live between Q and U, and U lives on a higher floor than Q.</li><li>T lives on the floor immediately below R.</li><li>R lives on an odd-numbered floor.</li><li>S lives neither on the lowest floor nor on the topmost floor.</li><li>V lives on a higher floor than P.</li><li>P and T do not live on adjacent floors.</li></ul>"
+    },
+    {
+      "key": "LRS-S2",
+      "kind": "dilr_set",
+      "section": "LRS",
+      "title": "Market presentations",
+      "contentHtml": "<p>Five managers — Farah, Gopal, Hema, Imran and Jaya — each make one presentation on a different day from Monday to Friday of the same week. Each presentation covers a different city market: Pune, Surat, Kochi, Indore and Patna.</p><ul><li>Hema presents on Wednesday.</li><li>The Kochi presentation is on the day immediately after Gopal's presentation.</li><li>Exactly one presentation is held between Imran's presentation and the Surat presentation.</li><li>Hema does not present the Patna market.</li><li>The Indore presentation is held either on Monday or on Friday.</li><li>The Pune presentation is held earlier in the week than the Patna presentation.</li><li>Farah presents earlier in the week than Jaya, and Jaya presents earlier in the week than Gopal.</li><li>Jaya does not present on Friday.</li><li>Farah does not present the Surat market, and Gopal does not present the Indore market.</li></ul>"
+    },
+    {
+      "key": "LRS-S3",
+      "kind": "dilr_set",
+      "section": "LRS",
+      "title": "Eight colleagues at a round table",
+      "contentHtml": "<p>Eight colleagues — K, L, M, N, O, P, Q and R — sit around a circular table at equal distances from one another, all facing the centre. 'Left' and 'right' are from each person's own point of view.</p><ul><li>K and O sit directly opposite each other.</li><li>M sits third to the left of K.</li><li>Q sits second to the right of O.</li><li>L sits directly opposite Q.</li><li>P is not an immediate neighbour of K.</li><li>N is not an immediate neighbour of L.</li></ul>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "LRS-01",
+      "section": "LRS",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Series",
+      "subtopic": "Number Series",
+      "difficulty": "easy",
+      "stemHtml": "<p>Find the next number in the series: 2, 6, 12, 20, 30, 42, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "54"
+        },
+        {
+          "id": "B",
+          "textHtml": "58"
+        },
+        {
+          "id": "C",
+          "textHtml": "56"
+        },
+        {
+          "id": "D",
+          "textHtml": "52"
+        },
+        {
+          "id": "E",
+          "textHtml": "60"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The differences are 4, 6, 8, 10, 12 — consecutive even numbers — so the next difference is 14: 42 + 14 = <strong>56</strong>.</p><p>Equivalently, the terms are 1×2, 2×3, 3×4, 4×5, 5×6, 6×7, so the next is 7 × 8 = 56.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-02",
+      "section": "LRS",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Series",
+      "subtopic": "Number Series",
+      "difficulty": "medium",
+      "stemHtml": "<p>Find the next number in the series: 5, 11, 24, 51, 106, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "212"
+        },
+        {
+          "id": "B",
+          "textHtml": "213"
+        },
+        {
+          "id": "C",
+          "textHtml": "221"
+        },
+        {
+          "id": "D",
+          "textHtml": "215"
+        },
+        {
+          "id": "E",
+          "textHtml": "217"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Each term is double the previous term plus an increasing number: 5 × 2 + 1 = 11, 11 × 2 + 2 = 24, 24 × 2 + 3 = 51, 51 × 2 + 4 = 106.</p><p>Next: 106 × 2 + 5 = <strong>217</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-03",
+      "section": "LRS",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Series",
+      "subtopic": "Letter Series",
+      "difficulty": "hard",
+      "stemHtml": "<p>Find the next term in the series: BY, EV, JQ, QJ, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "ZA"
+        },
+        {
+          "id": "B",
+          "textHtml": "YB"
+        },
+        {
+          "id": "C",
+          "textHtml": "ZB"
+        },
+        {
+          "id": "D",
+          "textHtml": "XC"
+        },
+        {
+          "id": "E",
+          "textHtml": "AZ"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>First letters:</strong> B, E, J, Q are at alphabet positions 2, 5, 10, 17 — that is, 1<sup>2</sup> + 1, 2<sup>2</sup> + 1, 3<sup>2</sup> + 1, 4<sup>2</sup> + 1. The next is 5<sup>2</sup> + 1 = 26 → Z.</p><p><strong>Second letters:</strong> each is the 'opposite' of the first letter (positions adding up to 27): B–Y, E–V, J–Q, Q–J. The opposite of Z is A.</p><p>Next term: <strong>ZA</strong>. (AZ reverses the pair.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-04",
+      "section": "LRS",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Analogies",
+      "subtopic": "Word Analogy",
+      "difficulty": "easy",
+      "stemHtml": "<p>Thermometer : Temperature :: Barometer : ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Humidity"
+        },
+        {
+          "id": "B",
+          "textHtml": "Altitude"
+        },
+        {
+          "id": "C",
+          "textHtml": "Wind speed"
+        },
+        {
+          "id": "D",
+          "textHtml": "Atmospheric pressure"
+        },
+        {
+          "id": "E",
+          "textHtml": "Rainfall"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>A thermometer is the instrument that measures temperature. A barometer is the instrument that measures <strong>atmospheric pressure</strong>.</p><p>Humidity is measured by a hygrometer, altitude by an altimeter, wind speed by an anemometer and rainfall by a rain gauge.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-05",
+      "section": "LRS",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Analogies",
+      "subtopic": "Number Analogy",
+      "difficulty": "medium",
+      "stemHtml": "<p>7 : 50 :: 11 : ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "121"
+        },
+        {
+          "id": "B",
+          "textHtml": "122"
+        },
+        {
+          "id": "C",
+          "textHtml": "132"
+        },
+        {
+          "id": "D",
+          "textHtml": "124"
+        },
+        {
+          "id": "E",
+          "textHtml": "143"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>50 = 7<sup>2</sup> + 1. Applying the same rule to 11: 11<sup>2</sup> + 1 = 121 + 1 = <strong>122</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-06",
+      "section": "LRS",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Analogies",
+      "subtopic": "Letter Analogy",
+      "difficulty": "hard",
+      "stemHtml": "<p>ACE : FHJ :: LNP : ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "PRT"
+        },
+        {
+          "id": "B",
+          "textHtml": "QRT"
+        },
+        {
+          "id": "C",
+          "textHtml": "RTV"
+        },
+        {
+          "id": "D",
+          "textHtml": "QTU"
+        },
+        {
+          "id": "E",
+          "textHtml": "QSU"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Each letter of ACE moves 5 places forward: A → F, C → H, E → J.</p><p>Applying the same shift to LNP: L → Q, N → S, P → U, giving <strong>QSU</strong>.</p><p>(The letters within each group also keep the gap of 2 — QSU preserves it; QTU and QRT do not.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-07",
+      "section": "LRS",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Coding-Decoding",
+      "subtopic": "Letter Shifting",
+      "difficulty": "easy",
+      "stemHtml": "<p>In a certain code, TABLE is written as VCDNG. How is CHAIR written in that code?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "EJCKT"
+        },
+        {
+          "id": "B",
+          "textHtml": "DIBJS"
+        },
+        {
+          "id": "C",
+          "textHtml": "EJCJT"
+        },
+        {
+          "id": "D",
+          "textHtml": "FKDLU"
+        },
+        {
+          "id": "E",
+          "textHtml": "EICKT"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Each letter is moved 2 places forward: T → V, A → C, B → D, L → N, E → G.</p><p>CHAIR: C → E, H → J, A → C, I → K, R → T, giving <strong>EJCKT</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-08",
+      "section": "LRS",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Coding-Decoding",
+      "subtopic": "Reverse and Shift",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a certain code, PLANT is written as UOBMQ. How is GREEN written in that code?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "OFFTH"
+        },
+        {
+          "id": "B",
+          "textHtml": "HSFFO"
+        },
+        {
+          "id": "C",
+          "textHtml": "NEERG"
+        },
+        {
+          "id": "D",
+          "textHtml": "OFFSH"
+        },
+        {
+          "id": "E",
+          "textHtml": "OFESH"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Move each letter of PLANT one place forward: QMBOU. Then write it in reverse: <strong>UOBMQ</strong>. That is the code.</p><p>GREEN → one place forward: HSFFO → reversed: <strong>OFFSH</strong>. (HSFFO stops before reversing; NEERG only reverses.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-09",
+      "section": "LRS",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Coding-Decoding",
+      "subtopic": "Word Codes",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a certain code language, 'tik mo ra' means 'save more money', 'ra zul pen' means 'money grows slowly' and 'pen tik so' means 'save time slowly'. What is the code for 'grows'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "ra"
+        },
+        {
+          "id": "B",
+          "textHtml": "pen"
+        },
+        {
+          "id": "C",
+          "textHtml": "zul"
+        },
+        {
+          "id": "D",
+          "textHtml": "tik"
+        },
+        {
+          "id": "E",
+          "textHtml": "so"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Compare sentences that share a word:</p><p>Sentences 1 and 2 share 'money' and the code 'ra' → money = ra. Sentences 2 and 3 share 'slowly' and 'pen' → slowly = pen. Sentences 1 and 3 share 'save' and 'tik' → save = tik.</p><p>In sentence 2, 'ra' = money and 'pen' = slowly, so the remaining code 'zul' = <strong>grows</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-10",
+      "section": "LRS",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree",
+      "difficulty": "easy",
+      "stemHtml": "<p>Pointing to a man, Priya said, \"His mother is the only daughter of my mother.\" How is the man related to Priya?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Nephew"
+        },
+        {
+          "id": "B",
+          "textHtml": "Son"
+        },
+        {
+          "id": "C",
+          "textHtml": "Brother"
+        },
+        {
+          "id": "D",
+          "textHtml": "Cousin"
+        },
+        {
+          "id": "E",
+          "textHtml": "Grandson"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Priya is a daughter of her own mother. If her mother has only one daughter, that daughter must be Priya herself.</p><p>So the man's mother is Priya, and the man is Priya's <strong>son</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-11",
+      "section": "LRS",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Blood Relations",
+      "subtopic": "Coded Relations",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a certain code, 'P # Q' means 'P is the mother of Q', 'P @ Q' means 'P is the brother of Q', 'P $ Q' means 'P is the husband of Q' and 'P &amp; Q' means 'P is the son of Q'. If A @ B # C $ D, how is A related to C?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Father"
+        },
+        {
+          "id": "B",
+          "textHtml": "Brother"
+        },
+        {
+          "id": "C",
+          "textHtml": "Paternal uncle"
+        },
+        {
+          "id": "D",
+          "textHtml": "Maternal uncle"
+        },
+        {
+          "id": "E",
+          "textHtml": "Grandfather"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>A @ B: A is the brother of B. B # C: B is the mother of C. C $ D: C is the husband of D, so C is male.</p><p>A is the brother of C's mother, i.e. C's <strong>maternal uncle</strong>. (A paternal uncle would be the brother of C's father.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-12",
+      "section": "LRS",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Direction Sense",
+      "subtopic": "Distance and Direction",
+      "difficulty": "medium",
+      "stemHtml": "<p>Sameer starts from his house and walks 8 km towards the South. He turns left and walks 6 km, turns left again and walks 16 km, and then turns right and walks 9 km. How far is he from his house, and in which direction?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "17 km, North-East"
+        },
+        {
+          "id": "B",
+          "textHtml": "17 km, South-East"
+        },
+        {
+          "id": "C",
+          "textHtml": "15 km, East"
+        },
+        {
+          "id": "D",
+          "textHtml": "23 km, North-East"
+        },
+        {
+          "id": "E",
+          "textHtml": "13 km, North-West"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Take the house as the origin. 8 km South → (0, −8). Facing South, a left turn faces East: 6 km → (6, −8). Facing East, a left turn faces North: 16 km → (6, 8). Facing North, a right turn faces East: 9 km → (15, 8).</p><p>He is 15 km East and 8 km North of his house. Distance = √(15<sup>2</sup> + 8<sup>2</sup>) = √289 = <strong>17 km</strong>, towards the <strong>North-East</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-13",
+      "section": "LRS",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Direction Sense",
+      "subtopic": "Clock Orientation",
+      "difficulty": "medium",
+      "stemHtml": "<p>A wall clock is lying flat on a table. At 3:00, its hour hand points towards the North-East. In which direction will its minute hand point at 7:30?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "South-West"
+        },
+        {
+          "id": "B",
+          "textHtml": "North-West"
+        },
+        {
+          "id": "C",
+          "textHtml": "South"
+        },
+        {
+          "id": "D",
+          "textHtml": "East"
+        },
+        {
+          "id": "E",
+          "textHtml": "South-East"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>On a normally oriented clock the hour hand at 3:00 points East. Here it points North-East, so the whole dial is turned 45° anticlockwise.</p><p>At 7:30 the minute hand points at the 6, which would normally be South. Turning South by 45° anticlockwise gives <strong>South-East</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-14",
+      "section": "LRS",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Deductive Reasoning",
+      "subtopic": "Syllogisms",
+      "difficulty": "easy",
+      "stemHtml": "<p><em>Directions: Read the statements and the two conclusions that follow. Take the statements to be true even if they seem to differ from commonly known facts, and decide which conclusion(s) logically follow.</em></p><p><strong>Statements:</strong> Some laptops are tablets. All tablets are phones.</p><p><strong>Conclusions:</strong></p><p>I. Some laptops are phones.</p><p>II. All phones are tablets.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only conclusion I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only conclusion II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Either conclusion I or conclusion II follows"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither conclusion I nor conclusion II follows"
+        },
+        {
+          "id": "E",
+          "textHtml": "Both conclusions I and II follow"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>I:</strong> The laptops that are tablets are also phones (since all tablets are phones), so some laptops are phones — it follows.</p><p><strong>II:</strong> 'All tablets are phones' cannot be reversed into 'all phones are tablets'; there may be phones that are not tablets — it does not follow.</p><p>Hence <strong>only I</strong> follows.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-15",
+      "section": "LRS",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Deductive Reasoning",
+      "subtopic": "Syllogisms",
+      "difficulty": "medium",
+      "stemHtml": "<p><em>Directions: Read the statements and the two conclusions that follow. Take the statements to be true even if they seem to differ from commonly known facts, and decide which conclusion(s) logically follow.</em></p><p><strong>Statements:</strong> No teacher is a singer. Some singers are dancers.</p><p><strong>Conclusions:</strong></p><p>I. Some dancers are teachers.</p><p>II. No dancer is a teacher.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only conclusion I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only conclusion II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Either conclusion I or conclusion II follows"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither conclusion I nor conclusion II follows"
+        },
+        {
+          "id": "E",
+          "textHtml": "Both conclusions I and II follow"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The dancers who are singers cannot be teachers, but nothing is said about dancers who are not singers. They may or may not be teachers, so neither I nor II follows on its own.</p><p>However, I ('some dancers are teachers') and II ('no dancer is a teacher') form a complementary pair: exactly one of them must be true. Hence <strong>either I or II</strong> follows.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-16",
+      "section": "LRS",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Deductive Reasoning",
+      "subtopic": "Syllogisms",
+      "difficulty": "medium",
+      "stemHtml": "<p><em>Directions: Read the statements and the two conclusions that follow. Take the statements to be true even if they seem to differ from commonly known facts, and decide which conclusion(s) logically follow.</em></p><p><strong>Statements:</strong> All managers are graduates. No graduate is illiterate.</p><p><strong>Conclusions:</strong></p><p>I. No manager is illiterate.</p><p>II. Some graduates are managers.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only conclusion I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only conclusion II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Either conclusion I or conclusion II follows"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither conclusion I nor conclusion II follows"
+        },
+        {
+          "id": "E",
+          "textHtml": "Both conclusions I and II follow"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>I:</strong> Every manager is a graduate, and no graduate is illiterate, so no manager can be illiterate — it follows.</p><p><strong>II:</strong> 'All managers are graduates' converts to 'some graduates are managers' — it follows.</p><p>Hence <strong>both</strong> follow.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-17",
+      "section": "LRS",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Statement and Conclusion",
+      "subtopic": "Conclusions",
+      "difficulty": "easy",
+      "stemHtml": "<p><em>Directions: Read the statement and the two conclusions that follow. Take the statements to be true even if they seem to differ from commonly known facts, and decide which conclusion(s) logically follow.</em></p><p><strong>Statement:</strong> From next month, tickets for the city's suburban trains can be bought only through the railway's mobile app or at station counters; all paper-ticket vending machines at suburban stations will be removed.</p><p><strong>Conclusions:</strong></p><p>I. The railway expects every suburban passenger to buy tickets through its mobile app.</p><p>II. Paper-ticket vending machines will not be available at suburban stations next month.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only conclusion I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only conclusion II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Either conclusion I or conclusion II follows"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither conclusion I nor conclusion II follows"
+        },
+        {
+          "id": "E",
+          "textHtml": "Both conclusions I and II follow"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>I:</strong> Station counters remain open, so the railway clearly does not expect every passenger to use the app — it does not follow.</p><p><strong>II:</strong> The statement says the machines will be removed from next month — it follows directly.</p><p>Hence <strong>only II</strong> follows.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-18",
+      "section": "LRS",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Statement and Conclusion",
+      "subtopic": "Conclusions",
+      "difficulty": "medium",
+      "stemHtml": "<p><em>Directions: Read the statements and the two conclusions that follow. Take the statements to be true even if they seem to differ from commonly known facts, and decide which conclusion(s) logically follow.</em></p><p><strong>Statements:</strong> The company gives an annual bonus only to employees whose annual rating is 'Outstanding'. Raj, an employee of the company, received the annual bonus this year.</p><p><strong>Conclusions:</strong></p><p>I. Raj's annual rating this year was 'Outstanding'.</p><p>II. Every employee rated 'Outstanding' this year received the annual bonus.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only conclusion I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only conclusion II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Either conclusion I or conclusion II follows"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither conclusion I nor conclusion II follows"
+        },
+        {
+          "id": "E",
+          "textHtml": "Both conclusions I and II follow"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>'Only to employees rated Outstanding' means that a bonus requires an Outstanding rating: everyone who got a bonus was rated Outstanding.</p><p><strong>I:</strong> Raj got the bonus, so his rating must have been Outstanding — it follows.</p><p><strong>II:</strong> The rating is a necessary condition, not a guarantee. Some Outstanding employees may still not have received a bonus — it does not follow.</p><p>Hence <strong>only I</strong> follows.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-19",
+      "section": "LRS",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Assumption",
+      "difficulty": "medium",
+      "stemHtml": "<p>A chain of bookstores plans to open small cafés inside its stores to raise its profits. The chain's managers reason that customers who can buy a coffee will stay in the stores longer, and that customers who stay longer buy more books.</p><p>Which of the following is an assumption on which the managers' plan depends?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Most of the chain's customers prefer coffee to tea."
+        },
+        {
+          "id": "B",
+          "textHtml": "Cafés have increased sales in other kinds of retail stores."
+        },
+        {
+          "id": "C",
+          "textHtml": "Every customer who enters a store will buy something at the café."
+        },
+        {
+          "id": "D",
+          "textHtml": "The extra revenue from the cafés and from any additional book sales will be greater than the cost of setting up and running the cafés."
+        },
+        {
+          "id": "E",
+          "textHtml": "The price of books in the chain's stores will not rise."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The goal is higher <em>profit</em>, not just more sales. If the cafés cost more to set up and run than the extra money they bring in, profits would fall even if customers stay longer and buy more. So the plan depends on the extra revenue exceeding the extra cost. Negating this option destroys the plan.</p><p>Tea versus coffee and other kinds of retail stores are beside the point. 'Every customer' is far stronger than the plan needs. Book prices are not part of the reasoning.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-20",
+      "section": "LRS",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Weaken",
+      "difficulty": "medium",
+      "stemHtml": "<p>A hospital found that patients who recovered from surgery in rooms with a window left hospital, on average, two days sooner than patients in windowless rooms. The hospital's administrators concluded that a view of the outdoors speeds recovery, and they plan to add windows to all recovery rooms.</p><p>Which of the following, if true, most seriously weakens the administrators' conclusion?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Patients in rooms with windows said they were more satisfied with their stay."
+        },
+        {
+          "id": "B",
+          "textHtml": "Rooms with windows were usually given to patients who had undergone minor, routine operations."
+        },
+        {
+          "id": "C",
+          "textHtml": "Adding windows to the windowless rooms will be expensive."
+        },
+        {
+          "id": "D",
+          "textHtml": "A few patients in rooms with windows took longer than average to recover."
+        },
+        {
+          "id": "E",
+          "textHtml": "A hospital in another city reported a similar difference in recovery times."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>If window rooms went mostly to patients with minor operations, those patients would be expected to leave sooner anyway. The difference in recovery time may then be due to the type of surgery, not the view. This offers an alternative cause and seriously weakens the conclusion.</p><p>Higher satisfaction and a similar finding elsewhere, if anything, support the conclusion. Cost bears on whether the plan is worth it, not on whether windows speed recovery. A few slow cases do not change an average difference.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-21",
+      "section": "LRS",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Strengthen",
+      "difficulty": "medium",
+      "stemHtml": "<p>A restaurant chain began printing calorie counts on the menus of 20 of its outlets. Over the next six months, sales of high-calorie dishes at those 20 outlets fell by 12%. The chain's management concluded that the calorie labels led customers to choose lower-calorie dishes.</p><p>Which of the following, if true, most strengthens the management's conclusion?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Some customers at the 20 outlets said they had not noticed the calorie counts."
+        },
+        {
+          "id": "B",
+          "textHtml": "During the same six months, the prices of high-calorie dishes were raised at the 20 outlets."
+        },
+        {
+          "id": "C",
+          "textHtml": "Nutrition experts generally recommend that restaurants display calorie counts."
+        },
+        {
+          "id": "D",
+          "textHtml": "Over the same six months, sales of high-calorie dishes stayed the same at the chain's other outlets, which have similar menus and customers but no calorie labels."
+        },
+        {
+          "id": "E",
+          "textHtml": "Printing calorie counts on menus costs the chain very little."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>The last option supplies a comparison group: outlets that were alike in every relevant way except the labels showed no fall. This rules out general causes (a seasonal change or a new health trend, for example) and points to the labels as the reason for the drop.</p><p>Low cost and expert opinion do not show that the labels caused anything. Customers who did not notice the labels, and a simultaneous price rise, both <em>weaken</em> the conclusion.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-22",
+      "section": "LRS",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Inference",
+      "difficulty": "hard",
+      "stemHtml": "<p>In a certain state, every licensed pharmacist must complete 30 hours of training each year. Some licensed pharmacists in the state hold a degree in chemistry. No one who holds a degree in chemistry works at Medline Pharmacy.</p><p>If the statements above are true, which of the following must also be true?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "No licensed pharmacist works at Medline Pharmacy."
+        },
+        {
+          "id": "B",
+          "textHtml": "Some of the people who work at Medline Pharmacy hold a degree in chemistry."
+        },
+        {
+          "id": "C",
+          "textHtml": "Some people who completed the annual training do not work at Medline Pharmacy."
+        },
+        {
+          "id": "D",
+          "textHtml": "Everyone who holds a degree in chemistry has completed the annual training."
+        },
+        {
+          "id": "E",
+          "textHtml": "Everyone who works at Medline Pharmacy is unlicensed."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Take the licensed pharmacists who hold a chemistry degree (the statements say there are some). As licensed pharmacists, they completed the training. As chemistry graduates, they do not work at Medline. So some people who completed the training do not work at Medline — this must be true.</p><p>The statements say nothing that rules out licensed pharmacists <em>without</em> a chemistry degree working at Medline, so the claims that no licensed pharmacist works there and that everyone there is unlicensed do not follow. The claim that some Medline staff hold a chemistry degree contradicts the third statement. Chemistry graduates who are not licensed pharmacists need not have trained.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-23",
+      "section": "LRS",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Paradox",
+      "difficulty": "medium",
+      "stemHtml": "<p>After a city made travel on its public buses free, the number of bus passengers rose by 40% within a year. Yet traffic congestion in the city centre did not fall at all over the same period.</p><p>Which of the following, if true, best explains this situation?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Most of the new bus passengers had previously walked or cycled to the city centre rather than driven there."
+        },
+        {
+          "id": "B",
+          "textHtml": "The free-bus policy was very popular with the city's voters."
+        },
+        {
+          "id": "C",
+          "textHtml": "Bus ridership also rose in several neighbouring cities."
+        },
+        {
+          "id": "D",
+          "textHtml": "The city plans to extend free bus travel to its suburbs next year."
+        },
+        {
+          "id": "E",
+          "textHtml": "Before the policy, buses in the city often ran less than half full."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Congestion would fall only if people moved from cars to buses. If most new passengers were former walkers and cyclists, the number of cars on the road need not change, so ridership can rise sharply without any easing of congestion. This resolves the apparent contradiction.</p><p>The policy's popularity, trends in other cities and future plans do not explain this city's traffic. Half-empty buses explain where the new passengers fitted, not why congestion stayed the same.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-24",
+      "section": "LRS",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Flaw",
+      "difficulty": "easy",
+      "stemHtml": "<p>Ankit argues: \"My grandfather smoked every day of his adult life and lived to be 95. So smoking cannot be as harmful as doctors claim.\"</p><p>Which of the following best describes the flaw in Ankit's reasoning?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "It draws a general conclusion from a single, possibly unusual case."
+        },
+        {
+          "id": "B",
+          "textHtml": "It attacks the doctors personally instead of addressing their evidence."
+        },
+        {
+          "id": "C",
+          "textHtml": "It assumes that what is true of smoking is true of every other habit."
+        },
+        {
+          "id": "D",
+          "textHtml": "It confuses the number of cigarettes smoked with the number of years spent smoking."
+        },
+        {
+          "id": "E",
+          "textHtml": "It assumes that the grandfather's doctors approved of his smoking."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>One long-lived smoker does not show that smoking is harmless for people in general; claims about harm are about risks across large numbers of people. Ankit generalises from a single case that may be an exception.</p><p>He does not attack the doctors personally, compare smoking with other habits, mix up quantities or mention any doctor's approval.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-25",
+      "section": "LRS",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Evaluate the Argument",
+      "difficulty": "hard",
+      "stemHtml": "<p>A municipal corporation plans to reduce litter in its public parks by doubling the number of dustbins in each park. Officials argue that with more bins, visitors will dispose of their waste properly instead of dropping it on the ground.</p><p>The answer to which of the following questions would be most useful in evaluating the officials' argument?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Are the parks busier on weekends than on weekdays?"
+        },
+        {
+          "id": "B",
+          "textHtml": "In which years were the parks first opened to the public?"
+        },
+        {
+          "id": "C",
+          "textHtml": "Do most visitors who drop litter in the parks do so because there is no dustbin close by?"
+        },
+        {
+          "id": "D",
+          "textHtml": "How much do dustbins cost in other cities?"
+        },
+        {
+          "id": "E",
+          "textHtml": "Would visitors prefer green dustbins to grey ones?"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The plan works only if a shortage of nearby bins is what causes littering. If most litterers do so because no bin is close by, more bins should help. If they would litter anyway, doubling the bins changes little. The answer to this question therefore directly strengthens or weakens the argument.</p><p>Costs elsewhere, weekend crowds, the parks' age and bin colour do not bear on whether more bins will reduce littering.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-26",
+      "section": "LRS",
+      "number": 26,
+      "type": "MCQ",
+      "setKey": "LRS-S1",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Floor Arrangement",
+      "difficulty": "easy",
+      "stemHtml": "<p>Who lives on the topmost floor?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "U"
+        },
+        {
+          "id": "B",
+          "textHtml": "R"
+        },
+        {
+          "id": "C",
+          "textHtml": "S"
+        },
+        {
+          "id": "D",
+          "textHtml": "P"
+        },
+        {
+          "id": "E",
+          "textHtml": "V"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>Solving the arrangement:</strong> U is 4 floors above Q, and Q is even, so (Q, U) = (2, 6). (Q = 4 would put U at 8.)</p><p>R is odd and T is immediately below it, so (T, R) is (2, 3), (4, 5) or (6, 7). Floors 2 and 6 are taken, so (T, R) = (4, 5).</p><p>Floors 1, 3 and 7 remain for P, S and V. S is not on 1 or 7, so S = 3. V is above P, so P = 1 and V = 7. P (1) and T (4) are not adjacent, as required.</p><p>Floors 1 to 7: <strong>P, Q, S, T, R, U, V</strong>.</p><p>Floor 7 belongs to <strong>V</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-27",
+      "section": "LRS",
+      "number": 27,
+      "type": "MCQ",
+      "setKey": "LRS-S1",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Floor Arrangement",
+      "difficulty": "medium",
+      "stemHtml": "<p>How many people live between S and V?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2"
+        },
+        {
+          "id": "B",
+          "textHtml": "4"
+        },
+        {
+          "id": "C",
+          "textHtml": "3"
+        },
+        {
+          "id": "D",
+          "textHtml": "1"
+        },
+        {
+          "id": "E",
+          "textHtml": "5"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Solving the arrangement:</strong> U is 4 floors above Q, and Q is even, so (Q, U) = (2, 6). (Q = 4 would put U at 8.)</p><p>R is odd and T is immediately below it, so (T, R) is (2, 3), (4, 5) or (6, 7). Floors 2 and 6 are taken, so (T, R) = (4, 5).</p><p>Floors 1, 3 and 7 remain for P, S and V. S is not on 1 or 7, so S = 3. V is above P, so P = 1 and V = 7. P (1) and T (4) are not adjacent, as required.</p><p>Floors 1 to 7: <strong>P, Q, S, T, R, U, V</strong>.</p><p>S is on floor 3 and V on floor 7; T, R and U live between them: <strong>3</strong> people.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-28",
+      "section": "LRS",
+      "number": 28,
+      "type": "MCQ",
+      "setKey": "LRS-S1",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Floor Arrangement",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who lives on the floor immediately below U?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "T"
+        },
+        {
+          "id": "B",
+          "textHtml": "R"
+        },
+        {
+          "id": "C",
+          "textHtml": "V"
+        },
+        {
+          "id": "D",
+          "textHtml": "S"
+        },
+        {
+          "id": "E",
+          "textHtml": "Q"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Solving the arrangement:</strong> U is 4 floors above Q, and Q is even, so (Q, U) = (2, 6). (Q = 4 would put U at 8.)</p><p>R is odd and T is immediately below it, so (T, R) is (2, 3), (4, 5) or (6, 7). Floors 2 and 6 are taken, so (T, R) = (4, 5).</p><p>Floors 1, 3 and 7 remain for P, S and V. S is not on 1 or 7, so S = 3. V is above P, so P = 1 and V = 7. P (1) and T (4) are not adjacent, as required.</p><p>Floors 1 to 7: <strong>P, Q, S, T, R, U, V</strong>.</p><p>U is on floor 6, so the person on floor 5 is <strong>R</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-29",
+      "section": "LRS",
+      "number": 29,
+      "type": "MCQ",
+      "setKey": "LRS-S1",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Floor Arrangement",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following statements is true?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "P lives on floor 2."
+        },
+        {
+          "id": "B",
+          "textHtml": "T lives on floor 5."
+        },
+        {
+          "id": "C",
+          "textHtml": "U lives on the topmost floor."
+        },
+        {
+          "id": "D",
+          "textHtml": "S lives on the floor immediately above Q."
+        },
+        {
+          "id": "E",
+          "textHtml": "R lives on the floor immediately below T."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Solving the arrangement:</strong> U is 4 floors above Q, and Q is even, so (Q, U) = (2, 6). (Q = 4 would put U at 8.)</p><p>R is odd and T is immediately below it, so (T, R) is (2, 3), (4, 5) or (6, 7). Floors 2 and 6 are taken, so (T, R) = (4, 5).</p><p>Floors 1, 3 and 7 remain for P, S and V. S is not on 1 or 7, so S = 3. V is above P, so P = 1 and V = 7. P (1) and T (4) are not adjacent, as required.</p><p>Floors 1 to 7: <strong>P, Q, S, T, R, U, V</strong>.</p><p>Q is on floor 2 and S on floor 3, so <strong>S lives immediately above Q</strong>. The others are false: P is on floor 1, T on floor 4, V (not U) is on the top floor, and R is immediately <em>above</em> T.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-30",
+      "section": "LRS",
+      "number": 30,
+      "type": "MCQ",
+      "setKey": "LRS-S2",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Scheduling",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who presents the Patna market?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Gopal"
+        },
+        {
+          "id": "B",
+          "textHtml": "Farah"
+        },
+        {
+          "id": "C",
+          "textHtml": "Jaya"
+        },
+        {
+          "id": "D",
+          "textHtml": "Imran"
+        },
+        {
+          "id": "E",
+          "textHtml": "Hema"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Solving the schedule:</strong> Hema is on Wednesday. Farah is before Jaya, who is before Gopal, and Gopal's day is followed by the Kochi presentation, so Gopal is not on Friday. With Wednesday taken, the only order that fits is Farah Monday, Jaya Tuesday, Gopal Thursday, which leaves Imran on Friday. (Jaya could not be on Thursday, since Gopal must come after her and before Friday.)</p><p>Kochi is the day after Gopal's: Friday (Imran). Exactly one presentation lies between Imran (Friday) and Surat, so Surat is on Wednesday (Hema). Indore is on Monday or Friday; Friday is Kochi, so Indore is Monday (Farah). Pune and Patna remain for Tuesday (Jaya) and Thursday (Gopal); Pune comes before Patna, so Jaya presents Pune and Gopal presents Patna. All the other conditions hold.</p><p><strong>Schedule:</strong> Mon – Farah – Indore; Tue – Jaya – Pune; Wed – Hema – Surat; Thu – Gopal – Patna; Fri – Imran – Kochi.</p><p>The Patna market is presented by <strong>Gopal</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-31",
+      "section": "LRS",
+      "number": 31,
+      "type": "MCQ",
+      "setKey": "LRS-S2",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Scheduling",
+      "difficulty": "medium",
+      "stemHtml": "<p>On which day does Imran present?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Monday"
+        },
+        {
+          "id": "B",
+          "textHtml": "Tuesday"
+        },
+        {
+          "id": "C",
+          "textHtml": "Friday"
+        },
+        {
+          "id": "D",
+          "textHtml": "Thursday"
+        },
+        {
+          "id": "E",
+          "textHtml": "Wednesday"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Solving the schedule:</strong> Hema is on Wednesday. Farah is before Jaya, who is before Gopal, and Gopal's day is followed by the Kochi presentation, so Gopal is not on Friday. With Wednesday taken, the only order that fits is Farah Monday, Jaya Tuesday, Gopal Thursday, which leaves Imran on Friday. (Jaya could not be on Thursday, since Gopal must come after her and before Friday.)</p><p>Kochi is the day after Gopal's: Friday (Imran). Exactly one presentation lies between Imran (Friday) and Surat, so Surat is on Wednesday (Hema). Indore is on Monday or Friday; Friday is Kochi, so Indore is Monday (Farah). Pune and Patna remain for Tuesday (Jaya) and Thursday (Gopal); Pune comes before Patna, so Jaya presents Pune and Gopal presents Patna. All the other conditions hold.</p><p><strong>Schedule:</strong> Mon – Farah – Indore; Tue – Jaya – Pune; Wed – Hema – Surat; Thu – Gopal – Patna; Fri – Imran – Kochi.</p><p>Imran presents on <strong>Friday</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-32",
+      "section": "LRS",
+      "number": 32,
+      "type": "MCQ",
+      "setKey": "LRS-S2",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Scheduling",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which market does Jaya present?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Pune"
+        },
+        {
+          "id": "B",
+          "textHtml": "Surat"
+        },
+        {
+          "id": "C",
+          "textHtml": "Kochi"
+        },
+        {
+          "id": "D",
+          "textHtml": "Indore"
+        },
+        {
+          "id": "E",
+          "textHtml": "Patna"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Solving the schedule:</strong> Hema is on Wednesday. Farah is before Jaya, who is before Gopal, and Gopal's day is followed by the Kochi presentation, so Gopal is not on Friday. With Wednesday taken, the only order that fits is Farah Monday, Jaya Tuesday, Gopal Thursday, which leaves Imran on Friday. (Jaya could not be on Thursday, since Gopal must come after her and before Friday.)</p><p>Kochi is the day after Gopal's: Friday (Imran). Exactly one presentation lies between Imran (Friday) and Surat, so Surat is on Wednesday (Hema). Indore is on Monday or Friday; Friday is Kochi, so Indore is Monday (Farah). Pune and Patna remain for Tuesday (Jaya) and Thursday (Gopal); Pune comes before Patna, so Jaya presents Pune and Gopal presents Patna. All the other conditions hold.</p><p><strong>Schedule:</strong> Mon – Farah – Indore; Tue – Jaya – Pune; Wed – Hema – Surat; Thu – Gopal – Patna; Fri – Imran – Kochi.</p><p>Jaya presents the <strong>Pune</strong> market.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-33",
+      "section": "LRS",
+      "number": 33,
+      "type": "MCQ",
+      "setKey": "LRS-S2",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Scheduling",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following combinations of manager, day and market is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Hema – Wednesday – Patna"
+        },
+        {
+          "id": "B",
+          "textHtml": "Farah – Monday – Indore"
+        },
+        {
+          "id": "C",
+          "textHtml": "Imran – Thursday – Kochi"
+        },
+        {
+          "id": "D",
+          "textHtml": "Jaya – Tuesday – Surat"
+        },
+        {
+          "id": "E",
+          "textHtml": "Gopal – Friday – Patna"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Solving the schedule:</strong> Hema is on Wednesday. Farah is before Jaya, who is before Gopal, and Gopal's day is followed by the Kochi presentation, so Gopal is not on Friday. With Wednesday taken, the only order that fits is Farah Monday, Jaya Tuesday, Gopal Thursday, which leaves Imran on Friday. (Jaya could not be on Thursday, since Gopal must come after her and before Friday.)</p><p>Kochi is the day after Gopal's: Friday (Imran). Exactly one presentation lies between Imran (Friday) and Surat, so Surat is on Wednesday (Hema). Indore is on Monday or Friday; Friday is Kochi, so Indore is Monday (Farah). Pune and Patna remain for Tuesday (Jaya) and Thursday (Gopal); Pune comes before Patna, so Jaya presents Pune and Gopal presents Patna. All the other conditions hold.</p><p><strong>Schedule:</strong> Mon – Farah – Indore; Tue – Jaya – Pune; Wed – Hema – Surat; Thu – Gopal – Patna; Fri – Imran – Kochi.</p><p>Only <strong>Farah – Monday – Indore</strong> matches. Hema presents Surat, Imran presents on Friday, Jaya presents Pune, and Gopal presents on Thursday.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-34",
+      "section": "LRS",
+      "number": 34,
+      "type": "MCQ",
+      "setKey": "LRS-S3",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Circular Arrangement",
+      "difficulty": "easy",
+      "stemHtml": "<p>Who sits immediately to the left of P?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "O"
+        },
+        {
+          "id": "B",
+          "textHtml": "R"
+        },
+        {
+          "id": "C",
+          "textHtml": "M"
+        },
+        {
+          "id": "D",
+          "textHtml": "N"
+        },
+        {
+          "id": "E",
+          "textHtml": "L"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>Solving the arrangement:</strong> Number the seats 1 to 8 going round to K's left (for people facing the centre, moving to one's left is the same direction all the way round). Put K in seat 1; O, opposite, is in seat 5.</p><p>M is third to the left of K: seat 4. Q is second to the right of O: going right from seat 5 gives seat 4, then seat 3, so Q is in seat 3. L, opposite Q, is in seat 7.</p><p>Seats 2, 6 and 8 remain for N, P and R. P is not next to K (seats 2 and 8), so P is in seat 6. N is not next to L (seats 6 and 8), so N is in seat 2 and R in seat 8.</p><p>Going round to the left from K: <strong>K, N, Q, M, O, P, L, R</strong> (and back to K).</p><p>P is in seat 6; the seat to P's left is seat 7: <strong>L</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-35",
+      "section": "LRS",
+      "number": 35,
+      "type": "MCQ",
+      "setKey": "LRS-S3",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Circular Arrangement",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who sits directly opposite N?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "O"
+        },
+        {
+          "id": "B",
+          "textHtml": "R"
+        },
+        {
+          "id": "C",
+          "textHtml": "P"
+        },
+        {
+          "id": "D",
+          "textHtml": "L"
+        },
+        {
+          "id": "E",
+          "textHtml": "M"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Solving the arrangement:</strong> Number the seats 1 to 8 going round to K's left (for people facing the centre, moving to one's left is the same direction all the way round). Put K in seat 1; O, opposite, is in seat 5.</p><p>M is third to the left of K: seat 4. Q is second to the right of O: going right from seat 5 gives seat 4, then seat 3, so Q is in seat 3. L, opposite Q, is in seat 7.</p><p>Seats 2, 6 and 8 remain for N, P and R. P is not next to K (seats 2 and 8), so P is in seat 6. N is not next to L (seats 6 and 8), so N is in seat 2 and R in seat 8.</p><p>Going round to the left from K: <strong>K, N, Q, M, O, P, L, R</strong> (and back to K).</p><p>N is in seat 2; the opposite seat is 6: <strong>P</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRS-36",
+      "section": "LRS",
+      "number": 36,
+      "type": "MCQ",
+      "setKey": "LRS-S3",
+      "topic": "Analytical Reasoning",
+      "subtopic": "Circular Arrangement",
+      "difficulty": "hard",
+      "stemHtml": "<p>Who sits third to the right of L?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Q"
+        },
+        {
+          "id": "B",
+          "textHtml": "O"
+        },
+        {
+          "id": "C",
+          "textHtml": "K"
+        },
+        {
+          "id": "D",
+          "textHtml": "M"
+        },
+        {
+          "id": "E",
+          "textHtml": "R"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Solving the arrangement:</strong> Number the seats 1 to 8 going round to K's left (for people facing the centre, moving to one's left is the same direction all the way round). Put K in seat 1; O, opposite, is in seat 5.</p><p>M is third to the left of K: seat 4. Q is second to the right of O: going right from seat 5 gives seat 4, then seat 3, so Q is in seat 3. L, opposite Q, is in seat 7.</p><p>Seats 2, 6 and 8 remain for N, P and R. P is not next to K (seats 2 and 8), so P is in seat 6. N is not next to L (seats 6 and 8), so N is in seat 2 and R in seat 8.</p><p>Going round to the left from K: <strong>K, N, Q, M, O, P, L, R</strong> (and back to K).</p><p>L is in seat 7. Moving to L's right goes back through the seat numbers: seat 6 (P), seat 5 (O), seat 4 (M). Third to the right of L is <strong>M</strong>. (Third to the left of L would be N.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

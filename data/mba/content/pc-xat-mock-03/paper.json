@@ -1,0 +1,13 @@
+{
+  "id": "pc-xat-mock-03",
+  "examId": "xat",
+  "title": "ProCounsel XAT Mock 03",
+  "examVersionYear": 2027,
+  "year": null,
+  "slot": null,
+  "source": {
+    "kind": "original",
+    "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+    "retrievedAt": "2026-12-11"
+  }
+}

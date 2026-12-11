@@ -1,0 +1,685 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "IE-01",
+      "section": "IE",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Types of Innovation",
+      "subtopic": "Reverse Innovation",
+      "difficulty": "medium",
+      "stemHtml": "<p>A medical-equipment company designs a cheap, portable ECG machine for small clinics in India. A few years later it sells an adapted version of the same machine in the United States and Europe, where doctors value its portability. This pattern — an innovation developed first for an emerging market and then taken to rich markets — is called</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "closed innovation"
+        },
+        {
+          "id": "B",
+          "textHtml": "reverse innovation"
+        },
+        {
+          "id": "C",
+          "textHtml": "sustaining innovation"
+        },
+        {
+          "id": "D",
+          "textHtml": "process innovation"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Reverse innovation</strong> (a term associated with Vijay Govindarajan) describes innovations first developed for or in emerging markets that later flow 'upstream' to developed markets — the reverse of the usual direction.</p><p>Closed innovation relies only on in-house research; sustaining innovation improves products for existing demanding customers; process innovation changes how a product is made, not where it is first sold.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-02",
+      "section": "IE",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Types of Innovation",
+      "subtopic": "Continuous Improvement",
+      "difficulty": "easy",
+      "stemHtml": "<p>The Japanese management philosophy of making small, continuous, incremental improvements to processes, with ideas coming from employees at every level, is known as</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Kanban"
+        },
+        {
+          "id": "B",
+          "textHtml": "Poka-yoke"
+        },
+        {
+          "id": "C",
+          "textHtml": "Kaizen"
+        },
+        {
+          "id": "D",
+          "textHtml": "Just-in-time"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Kaizen</strong> means 'change for the better' — continuous, incremental improvement involving everyone in the organisation.</p><p>Kanban is a visual signalling system for scheduling production; poka-yoke means mistake-proofing a process; just-in-time aims to produce and receive goods only as they are needed, keeping inventory low.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-03",
+      "section": "IE",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Diffusion of Innovation",
+      "subtopic": "Adopter Categories",
+      "difficulty": "medium",
+      "stemHtml": "<p>In Everett Rogers' diffusion of innovations model, adopters are grouped into five categories by how early they adopt a new product. Which category comes immediately after the early adopters?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Innovators"
+        },
+        {
+          "id": "B",
+          "textHtml": "Late majority"
+        },
+        {
+          "id": "C",
+          "textHtml": "Laggards"
+        },
+        {
+          "id": "D",
+          "textHtml": "Early majority"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Rogers' order is: innovators → early adopters → <strong>early majority</strong> → late majority → laggards (roughly 2.5%, 13.5%, 34%, 34% and 16% of adopters).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-04",
+      "section": "IE",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Strategy and Business Models",
+      "subtopic": "First-Mover Advantage",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following is NOT usually a source of advantage for the first firm to enter a new market?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Building brand recognition before rivals arrive"
+        },
+        {
+          "id": "B",
+          "textHtml": "Being able to learn from the mistakes of earlier entrants and copy what works at lower cost"
+        },
+        {
+          "id": "C",
+          "textHtml": "Locking up scarce resources such as prime locations or key suppliers"
+        },
+        {
+          "id": "D",
+          "textHtml": "Creating switching costs for customers who adopt its product early"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>First movers can gain brand recognition, pre-empt scarce assets and lock in customers through switching costs. <strong>Learning from earlier entrants' mistakes and imitating at lower cost</strong> is an advantage of a <em>late</em> mover (a 'fast follower'), not of the first mover — the first mover has no earlier entrants to learn from.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-05",
+      "section": "IE",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Strategy and Business Models",
+      "subtopic": "Ansoff Matrix",
+      "difficulty": "medium",
+      "stemHtml": "<p>A biscuit manufacturer that has always sold food products to households launches a range of industrial cleaning chemicals for factories. In terms of the Ansoff product–market matrix, this growth strategy is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "market penetration"
+        },
+        {
+          "id": "B",
+          "textHtml": "market development"
+        },
+        {
+          "id": "C",
+          "textHtml": "product development"
+        },
+        {
+          "id": "D",
+          "textHtml": "diversification"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The Ansoff matrix classifies growth by product (existing/new) and market (existing/new): existing products in existing markets = market penetration; existing products in new markets = market development; new products in existing markets = product development; <strong>new products in new markets = diversification</strong>.</p><p>Industrial cleaning chemicals are a new product, and factories are a new market for this firm, so this is diversification.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-06",
+      "section": "IE",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Entrepreneurship Concepts",
+      "subtopic": "Product–Market Fit",
+      "difficulty": "medium",
+      "stemHtml": "<p>In start-up terminology, a venture is said to have achieved 'product–market fit' when</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "its product satisfies a strong, real demand in a well-defined market, so customers buy, use and recommend it"
+        },
+        {
+          "id": "B",
+          "textHtml": "its product includes every feature listed in the original business plan"
+        },
+        {
+          "id": "C",
+          "textHtml": "its revenue exceeds its total costs for the first time"
+        },
+        {
+          "id": "D",
+          "textHtml": "it has raised its first round of venture capital"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Product–market fit</strong> means the product meets a real and strong need of a clearly defined group of customers — shown by customers buying, returning and recommending it. It is about demand, not about features, profitability or funding, which may come before or after it.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-07",
+      "section": "IE",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Entrepreneurship Concepts",
+      "subtopic": "Types of Entrepreneurship",
+      "difficulty": "easy",
+      "stemHtml": "<p>A factory worker loses his job and, unable to find other employment, starts a small roadside food stall to support his family. This is best described as</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "opportunity-driven entrepreneurship"
+        },
+        {
+          "id": "B",
+          "textHtml": "social entrepreneurship"
+        },
+        {
+          "id": "C",
+          "textHtml": "necessity-driven entrepreneurship"
+        },
+        {
+          "id": "D",
+          "textHtml": "serial entrepreneurship"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Necessity-driven entrepreneurship</strong> means starting a business because other options for work are absent or unsatisfactory. Opportunity-driven entrepreneurs start a business to pursue a perceived opportunity, by choice. Social entrepreneurship has a social mission at its core; a serial entrepreneur starts one venture after another.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-08",
+      "section": "IE",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Entrepreneurship Concepts",
+      "subtopic": "Effectuation",
+      "difficulty": "hard",
+      "stemHtml": "<p>In Saras Sarasvathy's theory of effectuation, the 'affordable loss' principle says that an entrepreneur should</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "first estimate the total market size and then raise capital to capture it"
+        },
+        {
+          "id": "B",
+          "textHtml": "avoid all risk until a detailed business plan has been approved by investors"
+        },
+        {
+          "id": "C",
+          "textHtml": "invest whatever is needed to maximise the expected return of the venture"
+        },
+        {
+          "id": "D",
+          "textHtml": "decide how much to commit based on what she can afford to lose, rather than on forecasts of expected returns"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Effectuation describes how expert entrepreneurs act under uncertainty. The <strong>affordable loss</strong> principle says: limit what you put at stake to what you can afford to lose, instead of committing resources based on predicted returns. The distractors describe prediction-based ('causal') planning or the opposite of the principle.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-09",
+      "section": "IE",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Startup Finance",
+      "subtopic": "Break-even and Margin of Safety",
+      "difficulty": "hard",
+      "stemHtml": "<p>A start-up sells a product at ₹250 per unit. The variable cost is ₹150 per unit and fixed costs are ₹6,00,000 a year. If it sells 8,000 units in a year, what is its margin of safety as a percentage of actual sales?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "33.3%"
+        },
+        {
+          "id": "B",
+          "textHtml": "25%"
+        },
+        {
+          "id": "C",
+          "textHtml": "20%"
+        },
+        {
+          "id": "D",
+          "textHtml": "40%"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Contribution per unit = 250 − 150 = ₹100. Break-even volume = 6,00,000 ÷ 100 = 6,000 units.</p><p>Margin of safety = (actual sales − break-even sales) ÷ actual sales = (8,000 − 6,000) ÷ 8,000 = <strong>25%</strong>. In value terms, sales of ₹20 lakh against break-even sales of ₹15 lakh.</p><p>33.3% divides by break-even sales instead of actual sales; 40% is the contribution margin ratio (100/250).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-10",
+      "section": "IE",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Startup Finance",
+      "subtopic": "Unit Economics",
+      "difficulty": "medium",
+      "stemHtml": "<p>A subscription app begins a month with 2,000 paying subscribers. During the month 150 of them cancel and 400 new subscribers join. What is the app's customer churn rate for the month, measured on the opening base?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "7.5%"
+        },
+        {
+          "id": "B",
+          "textHtml": "6.7%"
+        },
+        {
+          "id": "C",
+          "textHtml": "12.5%"
+        },
+        {
+          "id": "D",
+          "textHtml": "20%"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Churn rate = customers lost during the period ÷ customers at the start = 150 ÷ 2,000 = <strong>7.5%</strong>.</p><p>New sign-ups do not reduce churn; they are tracked separately. 6.7% divides by the closing base (2,250); 12.5% is net growth (250/2,000); 20% is the rate of new additions.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-11",
+      "section": "IE",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Startup Finance",
+      "subtopic": "Growth Metrics",
+      "difficulty": "medium",
+      "stemHtml": "<p>A start-up's annual revenue grew from ₹2 crore to ₹4.5 crore over two years. What was its compound annual growth rate (CAGR) over this period?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "62.5%"
+        },
+        {
+          "id": "B",
+          "textHtml": "125%"
+        },
+        {
+          "id": "C",
+          "textHtml": "50%"
+        },
+        {
+          "id": "D",
+          "textHtml": "45%"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>CAGR = (final ÷ initial)<sup>1/years</sup> − 1 = (4.5 ÷ 2)<sup>1/2</sup> − 1 = √2.25 − 1 = 1.5 − 1 = <strong>50%</strong>.</p><p>Check: 2 × 1.5 = 3, and 3 × 1.5 = 4.5. Total growth is 125%; dividing it by 2 (62.5%) ignores compounding.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-12",
+      "section": "IE",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Startup Finance",
+      "subtopic": "Equity and Debt",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following is a feature of equity financing rather than debt financing for a start-up?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The financier is repaid on a fixed schedule with interest, whether or not the firm makes a profit"
+        },
+        {
+          "id": "B",
+          "textHtml": "The financier usually asks for collateral, such as property or equipment"
+        },
+        {
+          "id": "C",
+          "textHtml": "The financier has a claim on the firm's assets ahead of the owners if the firm is wound up"
+        },
+        {
+          "id": "D",
+          "textHtml": "The investors become part-owners, and the firm has no obligation to repay the money or pay a fixed return"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>With <strong>equity</strong>, investors buy a share of ownership; the firm does not have to repay the capital or pay a fixed return, and investors gain only if the firm creates value (through dividends or a sale of shares).</p><p>Fixed repayment with interest, collateral and priority over the owners in a winding-up are all features of <strong>debt</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-13",
+      "section": "IE",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Startup Finance",
+      "subtopic": "Funding Instruments",
+      "difficulty": "medium",
+      "stemHtml": "<p>An early-stage investor lends money to a start-up on the understanding that the loan will convert into equity at the next priced funding round, usually at a discount to that round's price or subject to a valuation cap. This instrument is a</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "convertible note"
+        },
+        {
+          "id": "B",
+          "textHtml": "term loan"
+        },
+        {
+          "id": "C",
+          "textHtml": "debenture redeemable in cash"
+        },
+        {
+          "id": "D",
+          "textHtml": "preference dividend"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>A <strong>convertible note</strong> is short-term debt that converts into equity at a later priced round, typically with a discount and/or a valuation cap that rewards the early investor for the risk taken. It lets the parties put off agreeing a valuation at a very early stage.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-14",
+      "section": "IE",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Startup Finance",
+      "subtopic": "Equity for Contributors",
+      "difficulty": "medium",
+      "stemHtml": "<p>Under the Companies Act, 2013, shares issued by a company to its directors or employees at a discount, or for consideration other than cash, in return for providing know-how or making available intellectual property rights or value additions, are called</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "bonus shares"
+        },
+        {
+          "id": "B",
+          "textHtml": "sweat equity shares"
+        },
+        {
+          "id": "C",
+          "textHtml": "rights shares"
+        },
+        {
+          "id": "D",
+          "textHtml": "preference shares"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Sweat equity shares</strong> reward directors or employees for know-how, intellectual property or value additions, and are issued at a discount or for non-cash consideration.</p><p>Bonus shares are issued free to existing shareholders out of reserves; rights shares are offered to existing shareholders in proportion to their holdings; preference shares carry preferential rights to dividends and repayment of capital.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-15",
+      "section": "IE",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Startup Finance",
+      "subtopic": "Employee Stock Options",
+      "difficulty": "hard",
+      "stemHtml": "<p>A start-up grants an employee stock options under a four-year vesting schedule with a one-year cliff. If the employee leaves after 10 months, she will typically</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "be able to exercise 10/48 of her options, in proportion to the time served"
+        },
+        {
+          "id": "B",
+          "textHtml": "be able to exercise 25% of her options"
+        },
+        {
+          "id": "C",
+          "textHtml": "have no vested options, because nothing vests before the one-year cliff"
+        },
+        {
+          "id": "D",
+          "textHtml": "be able to exercise all her options, since they were granted on joining"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Under vesting, options become exercisable only over time. A <strong>one-year cliff</strong> means nothing vests until the employee completes one year; on that date the first 25% (one year's worth) vests, and the rest usually vests monthly or quarterly over the remaining three years.</p><p>Leaving after 10 months — before the cliff — means <strong>no options have vested</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-16",
+      "section": "IE",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Intellectual Property",
+      "subtopic": "Industrial Designs",
+      "difficulty": "medium",
+      "stemHtml": "<p>A start-up creates a new, distinctive shape and surface pattern for its water bottle; the shape is purely visual and gives no technical advantage. Which form of protection in India is meant specifically for such features of an article?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A patent under the Patents Act, 1970"
+        },
+        {
+          "id": "B",
+          "textHtml": "Registration of the design under the Designs Act, 2000"
+        },
+        {
+          "id": "C",
+          "textHtml": "A geographical indication"
+        },
+        {
+          "id": "D",
+          "textHtml": "Protection as a trade secret"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The <strong>Designs Act, 2000</strong> protects the features of shape, configuration, pattern, ornamentation or composition of lines or colours applied to an article that appeal to the eye.</p><p>A patent protects a new technical invention (the stem says the shape gives no technical advantage); a geographical indication identifies goods by place of origin; a visible shape cannot be kept as a trade secret once the product is sold.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-17",
+      "section": "IE",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Intellectual Property",
+      "subtopic": "International IP Framework",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which agreement administered by the World Trade Organization (WTO) sets minimum standards that member countries must provide for the protection of intellectual property such as patents, copyrights and trademarks?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "TRIMS"
+        },
+        {
+          "id": "B",
+          "textHtml": "GATS"
+        },
+        {
+          "id": "C",
+          "textHtml": "TRIPS"
+        },
+        {
+          "id": "D",
+          "textHtml": "The Agreement on Agriculture"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The Agreement on <strong>Trade-Related Aspects of Intellectual Property Rights (TRIPS)</strong>, in force since 1995, sets minimum standards of IP protection for WTO members.</p><p>TRIMS covers trade-related investment measures; GATS covers trade in services; the Agreement on Agriculture covers farm trade and subsidies.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-18",
+      "section": "IE",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Intellectual Property",
+      "subtopic": "Patents",
+      "difficulty": "easy",
+      "stemHtml": "<p>Under the Patents Act, 1970 (as amended), what is the term of a patent granted in India?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "20 years from the date of filing of the application"
+        },
+        {
+          "id": "B",
+          "textHtml": "10 years from the date of grant"
+        },
+        {
+          "id": "C",
+          "textHtml": "60 years from the date of filing"
+        },
+        {
+          "id": "D",
+          "textHtml": "The lifetime of the inventor plus 60 years"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>A patent in India lasts <strong>20 years from the date of filing</strong> of the application, subject to payment of annual renewal fees. 'Lifetime plus 60 years' is the general copyright term for literary works in India, not a patent term.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-19",
+      "section": "IE",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Government Initiatives",
+      "subtopic": "MUDRA",
+      "difficulty": "easy",
+      "stemHtml": "<p>'Shishu', 'Kishor' and 'Tarun' are categories of loans for micro enterprises under which scheme launched in 2015?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Pradhan Mantri MUDRA Yojana"
+        },
+        {
+          "id": "B",
+          "textHtml": "Stand-Up India"
+        },
+        {
+          "id": "C",
+          "textHtml": "Pradhan Mantri Jan Dhan Yojana"
+        },
+        {
+          "id": "D",
+          "textHtml": "Startup India Seed Fund Scheme"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The <strong>Pradhan Mantri MUDRA Yojana</strong> (launched in April 2015) provides collateral-free loans to non-farm micro and small enterprises in the categories Shishu, Kishor and Tarun, in increasing order of loan size.</p><p>Jan Dhan Yojana (2014) is about bank accounts for households; Stand-Up India and the Startup India Seed Fund Scheme are separate schemes.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "IE-20",
+      "section": "IE",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Government Initiatives",
+      "subtopic": "PMEGP",
+      "difficulty": "hard",
+      "stemHtml": "<p>The Prime Minister's Employment Generation Programme (PMEGP), a credit-linked subsidy scheme for setting up new micro enterprises, is implemented at the national level by which nodal agency?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Small Industries Development Bank of India (SIDBI)"
+        },
+        {
+          "id": "B",
+          "textHtml": "National Bank for Agriculture and Rural Development (NABARD)"
+        },
+        {
+          "id": "C",
+          "textHtml": "NITI Aayog"
+        },
+        {
+          "id": "D",
+          "textHtml": "Khadi and Village Industries Commission (KVIC)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>PMEGP, launched in 2008–09 under the Ministry of MSME, is implemented at the national level by the <strong>Khadi and Village Industries Commission (KVIC)</strong>, working with state KVIC offices, Khadi and Village Industries Boards and District Industries Centres, with loans given by banks.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

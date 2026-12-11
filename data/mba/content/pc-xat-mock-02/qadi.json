@@ -1,0 +1,1120 @@
+{
+  "sets": [
+    {
+      "key": "QADI-S1",
+      "kind": "data",
+      "section": "QADI",
+      "title": "Tourist arrivals at five destinations",
+      "contentHtml": "<p>The table gives the number of tourist arrivals (in thousands) at five destinations in a state from 2021 to 2024.</p><table><tr><th>Destination</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr><tr><td>Lakeside</td><td>180</td><td>210</td><td>240</td><td>264</td></tr><tr><td>Hilltop</td><td>150</td><td>195</td><td>230</td><td>255</td></tr><tr><td>Heritage Fort</td><td>220</td><td>230</td><td>225</td><td>250</td></tr><tr><td>Beach Town</td><td>300</td><td>330</td><td>390</td><td>420</td></tr><tr><td>Wildlife Reserve</td><td>90</td><td>120</td><td>135</td><td>171</td></tr></table><p>Average spending per tourist in 2024 (₹ thousand): Lakeside 9.5, Hilltop 11, Heritage Fort 8, Beach Town 7, Wildlife Reserve 14.</p>"
+    },
+    {
+      "key": "QADI-S2",
+      "kind": "data",
+      "section": "QADI",
+      "title": "A manufacturer's expenses",
+      "contentHtml": "<p>A manufacturing company's total expenses were ₹2,400 crore in 2024 and ₹2,700 crore in 2025. The table shows how the total was divided among six heads (percentage of that year's total expenses).</p><table><tr><th>Expense head</th><th>2024 (%)</th><th>2025 (%)</th></tr><tr><td>Raw materials</td><td>35</td><td>32</td></tr><tr><td>Employee costs</td><td>20</td><td>22</td></tr><tr><td>Power and fuel</td><td>12</td><td>10</td></tr><tr><td>Marketing</td><td>8</td><td>10</td></tr><tr><td>Logistics</td><td>15</td><td>16</td></tr><tr><td>Others</td><td>10</td><td>10</td></tr></table>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "QADI-01",
+      "section": "QADI",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Percentages",
+      "difficulty": "easy",
+      "stemHtml": "<p>In an election between two candidates, 10% of the voters on the list did not vote and 400 of the votes cast were declared invalid. The winner received 54% of the valid votes and won by 1,840 votes. How many voters were on the list?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "24,500"
+        },
+        {
+          "id": "B",
+          "textHtml": "25,000"
+        },
+        {
+          "id": "C",
+          "textHtml": "25,500"
+        },
+        {
+          "id": "D",
+          "textHtml": "26,000"
+        },
+        {
+          "id": "E",
+          "textHtml": "26,500"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The winner got 54% and the loser 46% of valid votes, so the margin is 8% of valid votes: 0.08V = 1,840 ⇒ V = 23,000.</p><p>Votes cast = 23,000 + 400 = 23,400 = 90% of the list ⇒ list = 23,400 / 0.9 = <strong>26,000</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-02",
+      "section": "QADI",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Profit and loss",
+      "difficulty": "easy",
+      "stemHtml": "<p>A shopkeeper sells rice at 8% above its cost price, but uses a false weight of 900 g in place of 1 kg. What is his actual profit percentage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "8%"
+        },
+        {
+          "id": "B",
+          "textHtml": "12.5%"
+        },
+        {
+          "id": "C",
+          "textHtml": "17%"
+        },
+        {
+          "id": "D",
+          "textHtml": "18%"
+        },
+        {
+          "id": "E",
+          "textHtml": "20%"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Let the cost price be ₹1 per gram. For each 'kilogram' he hands over 900 g (cost ₹900) and charges the price of 1,000 g plus 8%: ₹1,080.</p><p>Profit % = (1,080 − 900) / 900 × 100 = <strong>20%</strong>. (Adding 8% and 10% to get 18% is a common error.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-03",
+      "section": "QADI",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Mixtures and replacement",
+      "difficulty": "medium",
+      "stemHtml": "<p>A 60-litre can holds alcohol and water in the ratio 7 : 3. A certain quantity of the mixture is drawn off and replaced with water, and the operation is then repeated once with the same quantity. Alcohol now makes up 44.8% of the mixture. How many litres were drawn off each time?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "12"
+        },
+        {
+          "id": "B",
+          "textHtml": "15"
+        },
+        {
+          "id": "C",
+          "textHtml": "18"
+        },
+        {
+          "id": "D",
+          "textHtml": "20"
+        },
+        {
+          "id": "E",
+          "textHtml": "24"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Each replacement multiplies the alcohol concentration by (1 − x/60). Starting at 70%: 0.7 × (1 − x/60)² = 0.448 ⇒ (1 − x/60)² = 0.64 ⇒ 1 − x/60 = 0.8 ⇒ x = <strong>12 litres</strong>.</p><p>Check: 42 L alcohol → 42 × 0.8 = 33.6 → 33.6 × 0.8 = 26.88 L = 44.8% of 60 L.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-04",
+      "section": "QADI",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Pipes and cisterns",
+      "difficulty": "medium",
+      "stemHtml": "<p>Pipes A and B can fill an empty tank in 20 minutes and 30 minutes respectively, and outlet C can empty a full tank in 15 minutes. All three are opened together when the tank is empty. After 10 minutes, C is closed. How many more minutes will it take to fill the tank?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10"
+        },
+        {
+          "id": "B",
+          "textHtml": "12"
+        },
+        {
+          "id": "C",
+          "textHtml": "15"
+        },
+        {
+          "id": "D",
+          "textHtml": "18"
+        },
+        {
+          "id": "E",
+          "textHtml": "20"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Net rate with all three open = 1/20 + 1/30 − 1/15 = (3 + 2 − 4)/60 = 1/60 tank per minute. In 10 minutes: 10/60 = 1/6 of the tank.</p><p>A and B together fill 1/20 + 1/30 = 1/12 per minute. Remaining 5/6 takes (5/6) ÷ (1/12) = <strong>10 minutes</strong>. (20 minutes is the total time from the start.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-05",
+      "section": "QADI",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Time, speed and distance",
+      "difficulty": "hard",
+      "stemHtml": "<p>Two trains start at the same time from stations P and Q, 360 km apart, and travel towards each other at constant speeds. After they meet, the train from P takes 4 hours to reach Q and the train from Q takes 9 hours to reach P. What is the speed of the train from P?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "24 km/h"
+        },
+        {
+          "id": "B",
+          "textHtml": "30 km/h"
+        },
+        {
+          "id": "C",
+          "textHtml": "32 km/h"
+        },
+        {
+          "id": "D",
+          "textHtml": "36 km/h"
+        },
+        {
+          "id": "E",
+          "textHtml": "40 km/h"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Let the speeds be a (from P) and b (from Q), and let them meet after t hours. After meeting, the train from P covers the distance the other train has already covered: bt = 4a. Similarly at = 9b.</p><p>Multiplying the two equations: abt² = 36ab ⇒ t = 6 hours. Dividing them: b/a = 4a/(9b) ⇒ (a/b)² = 9/4 ⇒ a/b = 3/2.</p><p>(a + b) × 6 = 360 ⇒ a + b = 60 ⇒ a = <strong>36 km/h</strong>, b = 24 km/h. Check: after meeting, the P-train has 24 × 6 = 144 km left, taking 144/36 = 4 h; the Q-train has 216 km left, taking 216/24 = 9 h.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-06",
+      "section": "QADI",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Compound interest",
+      "difficulty": "medium",
+      "stemHtml": "<p>A sum of money lent at compound interest (compounded annually) amounts to ₹8,820 in 2 years and to ₹9,261 in 3 years. What is the sum?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹8,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹8,100"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹8,200"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹8,400"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹8,500"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The third year's interest is 9,261 − 8,820 = 441, which is 441/8,820 = 5% of the amount at the end of year 2. So r = 5%.</p><p>Principal = 8,820 / (1.05)² = 8,820 / 1.1025 = <strong>₹8,000</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-07",
+      "section": "QADI",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Averages",
+      "difficulty": "easy",
+      "stemHtml": "<p>The average age of the 11 players in a cricket team is 27 years. If the captain, who is 34, and the wicket-keeper are left out, the average age of the remaining players is 1 year less than the team's average. How old is the wicket-keeper?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "26"
+        },
+        {
+          "id": "B",
+          "textHtml": "27"
+        },
+        {
+          "id": "C",
+          "textHtml": "28"
+        },
+        {
+          "id": "D",
+          "textHtml": "29"
+        },
+        {
+          "id": "E",
+          "textHtml": "30"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Total age of the team = 11 × 27 = 297. The other 9 players average 26, total 234.</p><p>Captain + wicket-keeper = 297 − 234 = 63 ⇒ wicket-keeper = 63 − 34 = <strong>29 years</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-08",
+      "section": "QADI",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Linear equations",
+      "difficulty": "easy",
+      "stemHtml": "<p>A cash box contains ₹5 coins, ₹10 coins and ₹20 notes — 40 pieces in all, worth ₹450. The number of ₹10 coins is twice the number of ₹5 coins. How many ₹10 coins are there?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "20"
+        },
+        {
+          "id": "B",
+          "textHtml": "24"
+        },
+        {
+          "id": "C",
+          "textHtml": "25"
+        },
+        {
+          "id": "D",
+          "textHtml": "30"
+        },
+        {
+          "id": "E",
+          "textHtml": "32"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Let there be x ₹5 coins, 2x ₹10 coins and y ₹20 notes. Then 3x + y = 40 and 5x + 20x + 20y = 450, i.e. 25x + 20y = 450 ⇒ 5x + 4y = 90.</p><p>Substituting y = 40 − 3x: 5x + 160 − 12x = 90 ⇒ x = 10, y = 10. Number of ₹10 coins = 2x = <strong>20</strong>. Check: 50 + 200 + 200 = ₹450.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-09",
+      "section": "QADI",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Quadratic equations",
+      "difficulty": "medium",
+      "stemHtml": "<p>The roots of the equation 2x² − 11x + k = 0 differ by 3/2. What is the value of k?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "7"
+        },
+        {
+          "id": "B",
+          "textHtml": "10"
+        },
+        {
+          "id": "C",
+          "textHtml": "12"
+        },
+        {
+          "id": "D",
+          "textHtml": "13"
+        },
+        {
+          "id": "E",
+          "textHtml": "14"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Sum of roots = 11/2. With difference 3/2, the roots are (11/2 + 3/2)/2 = 7/2 and 7/2 − 3/2 = 2.</p><p>Product of roots = k/2 = 7/2 × 2 = 7 ⇒ k = <strong>14</strong>. Check: 2x² − 11x + 14 = (2x − 7)(x − 2).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-10",
+      "section": "QADI",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Inequalities",
+      "difficulty": "medium",
+      "stemHtml": "<p>How many positive integers n satisfy (n − 3)(n − 8)(n − 12) &lt; 0?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5"
+        },
+        {
+          "id": "B",
+          "textHtml": "6"
+        },
+        {
+          "id": "C",
+          "textHtml": "7"
+        },
+        {
+          "id": "D",
+          "textHtml": "8"
+        },
+        {
+          "id": "E",
+          "textHtml": "9"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The product of three factors is negative when exactly one or all three factors are negative. For n &lt; 3 all three are negative ⇒ n = 1, 2. For 3 &lt; n &lt; 8 two are negative (product positive). For 8 &lt; n &lt; 12 only (n − 12) is negative ⇒ n = 9, 10, 11. For n &gt; 12 all are positive; at 3, 8, 12 the product is 0.</p><p>Total = 2 + 3 = <strong>5</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-11",
+      "section": "QADI",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Logarithms",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given that log<sub>10</sub> 2 = 0.3010, how many digits does 2<sup>50</sup> have?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "15"
+        },
+        {
+          "id": "B",
+          "textHtml": "16"
+        },
+        {
+          "id": "C",
+          "textHtml": "17"
+        },
+        {
+          "id": "D",
+          "textHtml": "25"
+        },
+        {
+          "id": "E",
+          "textHtml": "50"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>log<sub>10</sub>(2<sup>50</sup>) = 50 × 0.3010 = 15.05. A number whose logarithm has integer part 15 has 15 + 1 = <strong>16 digits</strong>. (Indeed 2<sup>50</sup> = 1,125,899,906,842,624.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-12",
+      "section": "QADI",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Progressions",
+      "difficulty": "medium",
+      "stemHtml": "<p>The third term of a geometric progression is 12 and its sixth term is 96. What is the sum of its first eight terms?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "381"
+        },
+        {
+          "id": "B",
+          "textHtml": "765"
+        },
+        {
+          "id": "C",
+          "textHtml": "768"
+        },
+        {
+          "id": "D",
+          "textHtml": "1,533"
+        },
+        {
+          "id": "E",
+          "textHtml": "1,536"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>ar² = 12 and ar⁵ = 96 ⇒ r³ = 8 ⇒ r = 2, a = 3.</p><p>S₈ = a(r⁸ − 1)/(r − 1) = 3 × 255 = <strong>765</strong>. (381 is the sum of seven terms, 1,533 the sum of nine; 768 is the ninth term.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-13",
+      "section": "QADI",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Triangles",
+      "difficulty": "hard",
+      "stemHtml": "<p>In triangle ABC, AB = 8 cm, AC = 6 cm and BC = 7 cm. The bisector of angle A meets BC at D. What is the length of AD?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "4√2 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "6 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "4√3 cm"
+        },
+        {
+          "id": "E",
+          "textHtml": "7 cm"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>By the angle-bisector theorem, BD : DC = AB : AC = 8 : 6, so BD = 4 cm and DC = 3 cm.</p><p>Stewart's theorem: AB²·DC + AC²·BD = BC·(AD² + BD·DC) ⇒ 64 × 3 + 36 × 4 = 7(AD² + 12) ⇒ 336 = 7AD² + 84 ⇒ AD² = 36 ⇒ AD = <strong>6 cm</strong>.</p><p>(Equivalently, AD² = AB·AC·[1 − BC²/(AB + AC)²] = 48 × (1 − 49/196) = 36.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-14",
+      "section": "QADI",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Circles",
+      "difficulty": "medium",
+      "stemHtml": "<p>Two circles of radii 9 cm and 4 cm touch each other externally. What is the length of their direct (external) common tangent?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "6 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "8 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "10 cm"
+        },
+        {
+          "id": "E",
+          "textHtml": "12 cm"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Distance between centres = 9 + 4 = 13 cm. Length of the direct common tangent = √(d² − (r₁ − r₂)²) = √(169 − 25) = √144 = <strong>12 cm</strong>. (Equivalently 2√(r₁r₂) = 2√36 = 12 for circles that touch externally.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-15",
+      "section": "QADI",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Mensuration",
+      "difficulty": "easy",
+      "stemHtml": "<p>All the water in a cylindrical tank of diameter 14 m and depth 5 m is pumped out on to a flat rectangular field measuring 77 m by 50 m and spreads evenly over it. By how much does the water level on the field rise? (Use π = 22/7.)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "10 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "15 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "20 cm"
+        },
+        {
+          "id": "E",
+          "textHtml": "25 cm"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Volume of water = π r² h = (22/7) × 7² × 5 = 770 m³. Area of field = 77 × 50 = 3,850 m².</p><p>Rise = 770 / 3,850 = 0.2 m = <strong>20 cm</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-16",
+      "section": "QADI",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Coordinate geometry",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the distance between the parallel lines 3x + 4y = 12 and 6x + 8y + 11 = 0?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1.3"
+        },
+        {
+          "id": "B",
+          "textHtml": "2.3"
+        },
+        {
+          "id": "C",
+          "textHtml": "3.5"
+        },
+        {
+          "id": "D",
+          "textHtml": "4.6"
+        },
+        {
+          "id": "E",
+          "textHtml": "7"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Write both with the same coefficients: 3x + 4y − 12 = 0 and 3x + 4y + 5.5 = 0.</p><p>Distance = |−12 − 5.5| / √(3² + 4²) = 17.5 / 5 = <strong>3.5</strong>. (Forgetting to halve the second equation gives |−12 − 11|/5 = 4.6; taking the difference of the constants as 12 − 5.5 instead of −12 − 5.5 gives 1.3.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-17",
+      "section": "QADI",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Number system",
+      "subtopic": "Remainders",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the remainder when 3<sup>202</sup> is divided by 13?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "3"
+        },
+        {
+          "id": "D",
+          "textHtml": "4"
+        },
+        {
+          "id": "E",
+          "textHtml": "9"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>3³ = 27 = 2 × 13 + 1, so 3³ ≡ 1 (mod 13). 202 = 3 × 67 + 1, so 3<sup>202</sup> = (3³)<sup>67</sup> × 3 ≡ 1 × 3 = <strong>3</strong> (mod 13).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-18",
+      "section": "QADI",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Number system",
+      "subtopic": "HCF and LCM",
+      "difficulty": "medium",
+      "stemHtml": "<p>The HCF of two natural numbers is 18 and their LCM is 1,260. How many such pairs of numbers are there? (Treat (a, b) and (b, a) as the same pair.)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2"
+        },
+        {
+          "id": "B",
+          "textHtml": "3"
+        },
+        {
+          "id": "C",
+          "textHtml": "4"
+        },
+        {
+          "id": "D",
+          "textHtml": "6"
+        },
+        {
+          "id": "E",
+          "textHtml": "8"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Write the numbers as 18m and 18n with m, n co-prime. Then LCM = 18mn = 1,260 ⇒ mn = 70 = 2 × 5 × 7.</p><p>Co-prime splits of 70: (1, 70), (2, 35), (5, 14), (7, 10) — that is, 2<sup>3 − 1</sup> = 4 pairs. The numbers are (18, 1260), (36, 630), (90, 252) and (126, 180): <strong>4 pairs</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-19",
+      "section": "QADI",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Modern math",
+      "subtopic": "Permutations and combinations",
+      "difficulty": "medium",
+      "stemHtml": "<p>A committee of 5 is to be chosen from 6 men and 4 women. In how many ways can this be done if the committee must include at least 2 women?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "126"
+        },
+        {
+          "id": "B",
+          "textHtml": "186"
+        },
+        {
+          "id": "C",
+          "textHtml": "192"
+        },
+        {
+          "id": "D",
+          "textHtml": "210"
+        },
+        {
+          "id": "E",
+          "textHtml": "252"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Total committees = C(10, 5) = 252. Committees with no woman: C(6, 5) = 6. With exactly one woman: C(4, 1) × C(6, 4) = 4 × 15 = 60.</p><p>At least 2 women = 252 − 6 − 60 = <strong>186</strong>. (Direct count: 2 women C(4, 2) × C(6, 3) = 6 × 20 = 120, 3 women 4 × 15 = 60, 4 women 1 × 6 = 6; total 186.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-20",
+      "section": "QADI",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Modern math",
+      "subtopic": "Probability",
+      "difficulty": "hard",
+      "stemHtml": "<p>A bag contains 4 red and 6 blue balls. Two balls are drawn at random without replacement. Given that at least one of the balls drawn is red, what is the probability that both are red?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1/9"
+        },
+        {
+          "id": "B",
+          "textHtml": "2/15"
+        },
+        {
+          "id": "C",
+          "textHtml": "1/5"
+        },
+        {
+          "id": "D",
+          "textHtml": "1/3"
+        },
+        {
+          "id": "E",
+          "textHtml": "2/5"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>P(both red) = C(4, 2)/C(10, 2) = 6/45. P(at least one red) = 1 − C(6, 2)/C(10, 2) = 1 − 15/45 = 30/45.</p><p>Required probability = (6/45) ÷ (30/45) = 6/30 = <strong>1/5</strong>. (2/15 is the unconditional probability of two reds.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-21",
+      "section": "QADI",
+      "number": 21,
+      "type": "MCQ",
+      "setKey": "QADI-S1",
+      "topic": "Data interpretation",
+      "subtopic": "Growth rates",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which destination recorded the highest percentage growth in tourist arrivals from 2021 to 2024?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Lakeside"
+        },
+        {
+          "id": "B",
+          "textHtml": "Hilltop"
+        },
+        {
+          "id": "C",
+          "textHtml": "Heritage Fort"
+        },
+        {
+          "id": "D",
+          "textHtml": "Beach Town"
+        },
+        {
+          "id": "E",
+          "textHtml": "Wildlife Reserve"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Growth 2021→2024: Lakeside 84/180 = 46.7%; Hilltop 105/150 = 70%; Heritage Fort 30/220 = 13.6%; Beach Town 120/300 = 40%; Wildlife Reserve 81/90 = <strong>90%</strong>. Wildlife Reserve is highest, although Beach Town had the largest absolute increase.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-22",
+      "section": "QADI",
+      "number": 22,
+      "type": "MCQ",
+      "setKey": "QADI-S1",
+      "topic": "Data interpretation",
+      "subtopic": "Growth rates",
+      "difficulty": "medium",
+      "stemHtml": "<p>At how many destinations did arrivals grow by more than 10% in each of the three years 2022, 2023 and 2024 (each over the previous year)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "3"
+        },
+        {
+          "id": "D",
+          "textHtml": "4"
+        },
+        {
+          "id": "E",
+          "textHtml": "5"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Year-on-year growth (2022, 2023, 2024):</p><ul><li>Lakeside: 16.7%, 14.3%, 10.0% — 2024 is exactly 10% (24/240), not more than 10%.</li><li>Hilltop: 30.0%, 17.9%, 10.9% — yes.</li><li>Heritage Fort: 4.5%, −2.2%, 11.1% — no.</li><li>Beach Town: 10.0%, 18.2%, 7.7% — no.</li><li>Wildlife Reserve: 33.3%, 12.5%, 26.7% — yes.</li></ul><p>Answer: <strong>2</strong> (Hilltop and Wildlife Reserve).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-23",
+      "section": "QADI",
+      "number": 23,
+      "type": "MCQ",
+      "setKey": "QADI-S1",
+      "topic": "Data interpretation",
+      "subtopic": "Percentages and share",
+      "difficulty": "medium",
+      "stemHtml": "<p>Over the four years taken together, Beach Town accounted for approximately what percentage of all tourist arrivals at the five destinations?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "25%"
+        },
+        {
+          "id": "B",
+          "textHtml": "27%"
+        },
+        {
+          "id": "C",
+          "textHtml": "29%"
+        },
+        {
+          "id": "D",
+          "textHtml": "31%"
+        },
+        {
+          "id": "E",
+          "textHtml": "33%"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Total arrivals by year: 940, 1,085, 1,220 and 1,360 — together 4,605 thousand. Beach Town: 300 + 330 + 390 + 420 = 1,440 thousand.</p><p>Share = 1,440 / 4,605 ≈ 31.3% ≈ <strong>31%</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-24",
+      "section": "QADI",
+      "number": 24,
+      "type": "MCQ",
+      "setKey": "QADI-S1",
+      "topic": "Data interpretation",
+      "subtopic": "Derived quantities",
+      "difficulty": "hard",
+      "stemHtml": "<p>What was the approximate total spending by tourists at the five destinations in 2024?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹1,180 crore"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹1,265 crore"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹1,310 crore"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹1,360 crore"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹1,450 crore"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Spending = arrivals × average spend. With arrivals in thousands and spend in ₹ thousand, each product is in ₹ million:</p><ul><li>Lakeside 264 × 9.5 = 2,508</li><li>Hilltop 255 × 11 = 2,805</li><li>Heritage Fort 250 × 8 = 2,000</li><li>Beach Town 420 × 7 = 2,940</li><li>Wildlife Reserve 171 × 14 = 2,394</li></ul><p>Total = ₹12,647 million = ₹1,264.7 crore ≈ <strong>₹1,265 crore</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-25",
+      "section": "QADI",
+      "number": 25,
+      "type": "MCQ",
+      "setKey": "QADI-S2",
+      "topic": "Data interpretation",
+      "subtopic": "Comparisons",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which expense head increased the most in absolute terms from 2024 to 2025?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Raw materials"
+        },
+        {
+          "id": "B",
+          "textHtml": "Employee costs"
+        },
+        {
+          "id": "C",
+          "textHtml": "Marketing"
+        },
+        {
+          "id": "D",
+          "textHtml": "Logistics"
+        },
+        {
+          "id": "E",
+          "textHtml": "Others"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Amounts (₹ crore), 2024 → 2025: Raw materials 840 → 864; Employee costs 480 → 594; Power and fuel 288 → 270; Marketing 192 → 270; Logistics 360 → 432; Others 240 → 270.</p><p>Increases: Raw materials 24, Employee costs <strong>114</strong>, Marketing 78, Logistics 72, Others 30 (Power and fuel fell by 18). Marketing had the largest percentage rise, but Employee costs the largest absolute rise.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-26",
+      "section": "QADI",
+      "number": 26,
+      "type": "MCQ",
+      "setKey": "QADI-S2",
+      "topic": "Data interpretation",
+      "subtopic": "Growth rates",
+      "difficulty": "medium",
+      "stemHtml": "<p>By approximately what percentage did the company's marketing expense increase from 2024 to 2025?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "25.0%"
+        },
+        {
+          "id": "B",
+          "textHtml": "33.3%"
+        },
+        {
+          "id": "C",
+          "textHtml": "37.5%"
+        },
+        {
+          "id": "D",
+          "textHtml": "40.6%"
+        },
+        {
+          "id": "E",
+          "textHtml": "45.0%"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Marketing: 8% of 2,400 = ₹192 crore in 2024; 10% of 2,700 = ₹270 crore in 2025.</p><p>Increase = 78/192 ≈ <strong>40.6%</strong>. (25% is the rise in the share from 8 to 10 percentage points, which ignores the growth in total expenses.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-27",
+      "section": "QADI",
+      "number": 27,
+      "type": "MCQ",
+      "setKey": "QADI-S2",
+      "topic": "Data interpretation",
+      "subtopic": "Comparisons",
+      "difficulty": "medium",
+      "stemHtml": "<p>For how many of the six expense heads did the amount spent in 2025 exceed the amount spent in 2024 by more than 15%?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "3"
+        },
+        {
+          "id": "D",
+          "textHtml": "4"
+        },
+        {
+          "id": "E",
+          "textHtml": "5"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Amounts (₹ crore), 2024 → 2025: Raw materials 840 → 864; Employee costs 480 → 594; Power and fuel 288 → 270; Marketing 192 → 270; Logistics 360 → 432; Others 240 → 270.</p><p>Growth: Raw materials 2.9%, Employee costs 23.75%, Power and fuel −6.25%, Marketing 40.6%, Logistics 20.0%, Others 12.5%. More than 15%: Employee costs, Marketing and Logistics — <strong>3</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-28",
+      "section": "QADI",
+      "number": 28,
+      "type": "MCQ",
+      "setKey": "QADI-S2",
+      "topic": "Data interpretation",
+      "subtopic": "Projections",
+      "difficulty": "hard",
+      "stemHtml": "<p>Suppose that in 2026 the company's total expenses grow by 10% over 2025, and its employee costs grow by the same percentage as they did from 2024 to 2025. Approximately what percentage of total expenses in 2026 would employee costs be?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "21.5%"
+        },
+        {
+          "id": "B",
+          "textHtml": "22.0%"
+        },
+        {
+          "id": "C",
+          "textHtml": "23.5%"
+        },
+        {
+          "id": "D",
+          "textHtml": "24.0%"
+        },
+        {
+          "id": "E",
+          "textHtml": "24.7%"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Employee costs grew from 480 to 594 crore, i.e. by 23.75%. In 2026: 594 × 1.2375 ≈ 735.1 crore. Total expenses in 2026 = 2,700 × 1.1 = 2,970 crore.</p><p>Share = 735.1 / 2,970 ≈ <strong>24.7%</strong>. (Shortcut: 22% × 1.2375 / 1.1 ≈ 24.75%.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  ]
+}

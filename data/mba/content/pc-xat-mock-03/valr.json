@@ -1,0 +1,1061 @@
+{
+  "sets": [
+    {
+      "key": "VALR-S1",
+      "kind": "passage",
+      "section": "VALR",
+      "title": "The work of keeping things running",
+      "contentHtml": "<p>Every city celebrates the day a bridge opens. Ribbons are cut, speeches are made, and the engineer's name goes on a plaque. No city has ever held a ceremony for the day a bridge was repainted, its bearings greased, its drainage holes cleared of the silt that would otherwise rust its steel from the inside. Yet the second kind of day decides whether the first was worth celebrating. A bridge that is built and then neglected will last a fraction of its design life; a modest bridge that is patiently maintained can outlive the government that built it.</p><p>Some historians of technology have begun to argue that our habit of telling the story of machines as a story of invention has distorted how we fund, staff and value them. In the invention story, the important moment is the first one: the prototype, the patent, the launch. What happens afterwards is treated as mere continuation, the slow expiry of a novelty. But for most technologies, most of the time, the decisive human effort comes after the launch. A national telephone network in the twentieth century was not mainly a feat of invention; it was the work of linemen who climbed poles in the rain, of exchange operators, of clerks who kept track of which cable ran where. Remove them and the invention evaporates within a season.</p><p>The bias is not only a matter of storytelling. It is built into budgets. Capital spending on new assets is often easier to approve than recurring spending on old ones, because a new asset can be photographed, counted and credited to someone. A maintenance budget buys an absence — the collapse that did not happen, the outage nobody noticed — and absences make poor headlines. Public bodies under pressure therefore tend to defer maintenance, which is cheap this year and expensive later, while continuing to announce new projects, which are expensive this year and whose upkeep is invisible until later. The result is a peculiar kind of poverty: an organisation rich in assets it cannot afford to keep working.</p><p>It would be too simple, however, to conclude that we should merely spend more on repair and less on novelty. Some old systems deserve to die, and a culture that maintains everything is as foolish as one that maintains nothing. The harder task is judgement: deciding which inherited things are worth the patient labour of keeping alive, and then honouring that labour with the status we now reserve for founders. Maintenance, properly understood, is not the opposite of innovation but its precondition — and often, in the small adjustments that keep an old machine running in new conditions, a form of innovation itself.</p>"
+    },
+    {
+      "key": "VALR-S2",
+      "kind": "passage",
+      "section": "VALR",
+      "title": "A baseline that keeps moving",
+      "contentHtml": "<p>In the mid-1990s a fisheries scientist gave a name to an error he suspected his own profession of making. Each generation of researchers, he argued, accepts as 'natural' the state of the sea it first encounters, and measures loss from that point. When the next generation arrives, the already depleted sea becomes its baseline. Over decades the world grows steadily poorer while every individual observer records only modest decline. He called this the shifting baseline syndrome, and the phrase has since travelled far beyond fisheries.</p><p>The mechanism is not stupidity but the ordinary economy of memory. A person's sense of what is normal is formed early and updated quietly. A woman who remembers the river full of fish in her childhood will describe its present state as a catastrophe; her grandson, who has never seen it otherwise, will describe the same river as merely a river. Neither is lying. Each is reporting accurately against the only standard available to them. The difficulty is that a society's collective standard is assembled from such individual memories, and the oldest of them die first.</p><p>Two remedies are usually proposed. The first is to trust records rather than recollection: catch logs, old photographs, the accounts of early travellers. These have the advantage of not ageing with their keepers, but they bring their own distortions. Early records were kept for purposes other than ours — a ship's captain noted the fish he could sell, not those he threw back — and an abundance that nobody thought worth writing down leaves no trace at all. The second remedy is to question the old deliberately, treating elderly fishers and farmers as a kind of archive. Researchers who have tried this report that the testimony is often startlingly specific, and that its value lies less in exact numbers than in establishing what was once possible: that a certain fish was once caught from the shore, that a certain bird once nested in the village.</p><p>Neither remedy, however, touches the deepest problem, which is not informational but motivational. Even a society that knew precisely how rich its environment used to be might decide that the present, poorer state is good enough. A baseline is not only a measurement; it is also an expectation, a sense of what one is entitled to demand. Restoring a forgotten abundance requires not just evidence that it existed but a desire for it — and desire, unlike data, cannot be retrieved from an archive. It has to be cultivated, often by giving people direct experience of the richness they have only been told about.</p>"
+    },
+    {
+      "key": "VALR-S3",
+      "kind": "passage",
+      "section": "VALR",
+      "title": "Rules and the improviser",
+      "contentHtml": "<p>Listeners new to Hindustani classical music are often told that the performer is improvising, and they imagine something like total freedom: a musician who may play anything at all. The reality is nearly the opposite. A raga is a dense web of rules — which notes may be used, in what order when ascending and descending, which notes are to be dwelt upon and which merely touched, which characteristic phrases identify it, and even, by tradition, the time of day it suits. A performer who ignores these rules is not being creative; she has simply stopped performing that raga.</p><p>Why should constraint be the condition of creativity rather than its enemy? One answer is that rules make expectation possible, and expectation is what makes surprise meaningful. A knowledgeable listener knows roughly where a phrase in a familiar raga is heading; the musician's art lies in arriving there by a route the listener did not foresee, or in delaying arrival until the tension becomes almost unbearable. Without a shared grammar there could be no such delayed resolution, because there would be nothing to resolve towards. Total freedom produces not surprise but noise.</p><p>A second answer concerns the performer rather than the audience. A musician facing a blank page has too many choices and no reason to prefer one over another. The rules of a raga cut the space of possibilities down to a size the mind can explore, and exploring a small space deeply is a different activity from wandering across a large one. Performers who have sung a raga for fifty years often say that they are still discovering new things in it — a claim that would make no sense if novelty depended on the number of options available.</p><p>None of this means that the rules are sacred. Ragas have changed over centuries, and some that are now considered classical once struck purists as violations. But the change has come mostly from musicians who knew the rules well enough to bend them in ways that other knowledgeable listeners could recognise as deliberate. A departure is legible only against a norm.</p>"
+    },
+    {
+      "key": "VALR-S4",
+      "kind": "passage",
+      "section": "VALR",
+      "title": "Poem: Darning",
+      "contentHtml": "<p>Read the following poem and answer the questions that follow.</p><p><strong>Darning</strong></p><p>My mother darned our socks by lamplight,<br>a wooden egg inside the heel,<br>her needle going under, over,<br>under, over, till the hole<br>was not a hole but a small field<br>of woven thread, a little thicker<br>than the cloth around it, and a different blue.</p><p>We laughed at her — who darns these days? —<br>and bought new socks in packs of six.<br>She did not argue. She just held<br>the mended heel up to the lamp<br>and said, <em>This part will be the last to go.</em></p><p>She was right. I have one pair still.<br>The cloth has thinned to almost nothing.<br>The darn holds.</p>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "VALR-01",
+      "section": "VALR",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "VALR-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main Idea",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following best captures the central argument of the passage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Societies should shift most of their spending from new projects to the repair of existing ones."
+        },
+        {
+          "id": "B",
+          "textHtml": "Inventions matter less than the workers who operate them."
+        },
+        {
+          "id": "C",
+          "textHtml": "Public bodies defer maintenance mainly because of corruption in awarding contracts for new projects."
+        },
+        {
+          "id": "D",
+          "textHtml": "An outlook centred on invention leads us to undervalue maintenance in both budgets and esteem, though correcting this calls for judgement about what is worth keeping rather than blanket repair."
+        },
+        {
+          "id": "E",
+          "textHtml": "Old technologies are generally more reliable than new ones and should be preserved."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> covers both halves of the argument: the bias against maintenance (paragraphs 1–3) and the caution that the remedy is judgement, not simply 'more repair' (paragraph 4).</p><p><strong>A</strong> is the very conclusion the author calls 'too simple'. <strong>B</strong> overstates a point made with one example. <strong>C</strong>: the passage blames visibility and credit, not corruption. <strong>E</strong> contradicts 'some old systems deserve to die'.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-02",
+      "section": "VALR",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "VALR-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "hard",
+      "stemHtml": "<p>The 'peculiar kind of poverty' mentioned in the third paragraph most likely refers to a situation in which:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "an organisation looks well endowed on paper but lacks the means to keep what it owns in working order."
+        },
+        {
+          "id": "B",
+          "textHtml": "organisations that maintain their assets run out of money for new projects."
+        },
+        {
+          "id": "C",
+          "textHtml": "public bodies are poor because they spend too much on maintenance."
+        },
+        {
+          "id": "D",
+          "textHtml": "assets lose value faster when they are photographed and publicised."
+        },
+        {
+          "id": "E",
+          "textHtml": "organisations become poor when they fail to invent new technologies."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong>: the phrase is glossed as 'an organisation rich in assets it cannot afford to keep working' — wealthy in what it owns, poor in its ability to sustain it.</p><p><strong>B</strong> and <strong>C</strong> reverse the passage, which says maintenance is under-funded. <strong>D</strong> twists the remark about photographs, which explains why new assets are easier to approve. <strong>E</strong> is unrelated to the paragraph.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-03",
+      "section": "VALR",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "VALR-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Author's Attitude",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the author's attitude towards the view that 'we should merely spend more on repair and less on novelty'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Wholehearted agreement, since the passage as a whole is a case for repair."
+        },
+        {
+          "id": "B",
+          "textHtml": "Outright rejection, since the author thinks the importance of maintenance is exaggerated."
+        },
+        {
+          "id": "C",
+          "textHtml": "Qualified sympathy: the author agrees that maintenance is undervalued but finds the proposal too crude, since some old systems ought to be abandoned."
+        },
+        {
+          "id": "D",
+          "textHtml": "Indifference, since the author is interested only in how historians tell the story of technology."
+        },
+        {
+          "id": "E",
+          "textHtml": "Agreement in principle, combined with the belief that it is politically impossible."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong>: the author has argued at length that maintenance is undervalued, yet calls the simple conclusion 'too simple' because 'some old systems deserve to die' and the real task is judgement.</p><p><strong>A</strong> ignores the explicit reservation. <strong>B</strong> contradicts the first three paragraphs. <strong>D</strong> ignores the discussion of budgets. <strong>E</strong>: political feasibility is never discussed.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-04",
+      "section": "VALR",
+      "number": 4,
+      "type": "MCQ",
+      "setKey": "VALR-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Weaken",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following, if true, would most seriously weaken the author's claim that the bias against maintenance 'is built into budgets'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Many new bridges are designed to need less maintenance than older ones."
+        },
+        {
+          "id": "B",
+          "textHtml": "Some historians of technology still write mainly about inventors."
+        },
+        {
+          "id": "C",
+          "textHtml": "Newspapers occasionally report on infrastructure collapses caused by neglect."
+        },
+        {
+          "id": "D",
+          "textHtml": "In many countries, maintenance workers are paid less than design engineers."
+        },
+        {
+          "id": "E",
+          "textHtml": "In most public bodies, recurring maintenance budgets are protected by law, and are approved more readily and cut less often than budgets for new projects."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>The claim is that budgeting systems favour new capital spending over recurring maintenance. <strong>E</strong> directly contradicts this: if maintenance budgets are protected and approved more readily, the bias is not built into budgets.</p><p><strong>A</strong> concerns engineering, not budgeting. <strong>B</strong> is about storytelling, which the author treats separately. <strong>C</strong> is consistent with the author's view that only failures, not absences of failure, make news. <strong>D</strong>, if anything, fits the author's point about status.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-05",
+      "section": "VALR",
+      "number": 5,
+      "type": "MCQ",
+      "setKey": "VALR-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Detail",
+      "difficulty": "easy",
+      "stemHtml": "<p>According to the passage, why can early written records give an incomplete picture of past abundance?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Because the people who kept them often exaggerated what they saw."
+        },
+        {
+          "id": "B",
+          "textHtml": "Because they were kept for their writers' own purposes, so abundance that nobody thought worth recording left no trace."
+        },
+        {
+          "id": "C",
+          "textHtml": "Because most of them have decayed and can no longer be read."
+        },
+        {
+          "id": "D",
+          "textHtml": "Because they were kept by scientists who shared the shifting baseline."
+        },
+        {
+          "id": "E",
+          "textHtml": "Because elderly fishers and farmers contradict them."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> restates the passage: records 'were kept for purposes other than ours … and an abundance that nobody thought worth writing down leaves no trace at all'.</p><p><strong>A</strong>: exaggeration is never mentioned. <strong>C</strong>: records are praised for 'not ageing with their keepers'. <strong>D</strong>: the example is a ship's captain, not a scientist. <strong>E</strong>: the two remedies are presented as complementary, not conflicting.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-06",
+      "section": "VALR",
+      "number": 6,
+      "type": "MCQ",
+      "setKey": "VALR-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Purpose",
+      "difficulty": "medium",
+      "stemHtml": "<p>The example of the woman and her grandson in the second paragraph is used primarily to:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "show that older people tend to romanticise the past."
+        },
+        {
+          "id": "B",
+          "textHtml": "suggest that the grandson is less observant than his grandmother."
+        },
+        {
+          "id": "C",
+          "textHtml": "argue that oral testimony is more reliable than written records."
+        },
+        {
+          "id": "D",
+          "textHtml": "explain how each new generation causes environmental decline."
+        },
+        {
+          "id": "E",
+          "textHtml": "show how two accurate but conflicting descriptions of the same environment can arise from different personal reference points."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong>: 'Neither is lying. Each is reporting accurately against the only standard available to them.' The example illustrates the 'ordinary economy of memory'.</p><p><strong>A</strong> contradicts 'Neither is lying' — her account is accurate, not romantic. <strong>B</strong>: the grandson is also accurate. <strong>C</strong>: records and testimony are compared only in the next paragraph, and neither is ranked. <strong>D</strong>: the passage concerns how decline is perceived, not who causes it.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-07",
+      "section": "VALR",
+      "number": 7,
+      "type": "MCQ",
+      "setKey": "VALR-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "medium",
+      "stemHtml": "<p>What, according to the author, is 'the deepest problem'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Knowing how rich an environment once was does not, by itself, create the will to restore it."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both records and personal testimony are unreliable sources about the past."
+        },
+        {
+          "id": "C",
+          "textHtml": "The oldest memories in a society die first."
+        },
+        {
+          "id": "D",
+          "textHtml": "Scientists measure decline only from the beginning of their own careers."
+        },
+        {
+          "id": "E",
+          "textHtml": "Restoring a depleted environment is too expensive for most societies."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong>: the problem is 'not informational but motivational' — a society might know its past abundance and still accept the poorer present; desire 'cannot be retrieved from an archive'.</p><p><strong>B</strong> overstates the passage's measured view of the remedies. <strong>C</strong> and <strong>D</strong> describe the mechanism of the syndrome, which the remedies address, not the deepest problem. <strong>E</strong>: cost is not discussed.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-08",
+      "section": "VALR",
+      "number": 8,
+      "type": "MCQ",
+      "setKey": "VALR-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Application",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following situations is most closely analogous to the shifting baseline syndrome described in the passage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "An elderly man insists, against all records, that the summers of his youth were much cooler than they actually were."
+        },
+        {
+          "id": "B",
+          "textHtml": "A company's sales fall sharply in one year, and its managers notice at once and respond."
+        },
+        {
+          "id": "C",
+          "textHtml": "Over several decades, each new group of residents in a city judges its traffic 'normal' on arrival, so surveys of perceived congestion stay flat even as average commuting times rise steadily."
+        },
+        {
+          "id": "D",
+          "textHtml": "A historian uses the accounts of early travellers to reconstruct the wildlife of a region."
+        },
+        {
+          "id": "E",
+          "textHtml": "A farmer keeps careful records of his crop yields so that he can compare harvests across years."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> has every element of the syndrome: each cohort takes the conditions it first meets as normal, so each perceives little change while the real decline accumulates unnoticed.</p><p><strong>A</strong> is faulty memory, which the passage explicitly says is not the mechanism ('Neither is lying'). <strong>B</strong> is a sudden decline that is noticed — the opposite. <strong>D</strong> and <strong>E</strong> are examples of the records remedy, not of the syndrome.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-09",
+      "section": "VALR",
+      "number": 9,
+      "type": "MCQ",
+      "setKey": "VALR-S3",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "medium",
+      "stemHtml": "<p>With which of the following statements would the author most likely agree?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The best improvisers are those who have learned the fewest rules."
+        },
+        {
+          "id": "B",
+          "textHtml": "An unexpected phrase delights a knowledgeable listener partly because it departs from an expectation that the raga's rules made possible."
+        },
+        {
+          "id": "C",
+          "textHtml": "The rules of a raga exist mainly to make music easier to teach."
+        },
+        {
+          "id": "D",
+          "textHtml": "Ragas have remained essentially unchanged for centuries."
+        },
+        {
+          "id": "E",
+          "textHtml": "Listeners who do not know a raga enjoy it more, because they have no expectations to be disappointed."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> restates the second paragraph: 'rules make expectation possible, and expectation is what makes surprise meaningful'.</p><p><strong>A</strong> contradicts the whole passage. <strong>C</strong>: teaching is never mentioned. <strong>D</strong> contradicts 'Ragas have changed over centuries'. <strong>E</strong> contradicts the argument that surprise depends on expectation.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-10",
+      "section": "VALR",
+      "number": 10,
+      "type": "MCQ",
+      "setKey": "VALR-S3",
+      "topic": "Reading Comprehension",
+      "subtopic": "Purpose",
+      "difficulty": "medium",
+      "stemHtml": "<p>The author mentions performers who are 'still discovering new things' after fifty years in order to:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "show that ragas are too complex to be mastered in a lifetime."
+        },
+        {
+          "id": "B",
+          "textHtml": "argue that older musicians are more creative than younger ones."
+        },
+        {
+          "id": "C",
+          "textHtml": "suggest that audiences eventually tire of familiar ragas."
+        },
+        {
+          "id": "D",
+          "textHtml": "support the view that novelty comes from exploring a limited space deeply rather than from the number of options available."
+        },
+        {
+          "id": "E",
+          "textHtml": "prove that the rules of ragas change over time."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong>: the author says the claim 'would make no sense if novelty depended on the number of options available' — it supports the 'second answer' about deep exploration of a constrained space.</p><p><strong>A</strong> and <strong>B</strong> go beyond the point being made. <strong>C</strong> runs against the example. <strong>E</strong> belongs to the last paragraph, not to this example.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-11",
+      "section": "VALR",
+      "number": 11,
+      "type": "MCQ",
+      "setKey": "VALR-S3",
+      "topic": "Reading Comprehension",
+      "subtopic": "Application",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following best illustrates the point made in the final paragraph of the passage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A poet who has mastered the sonnet leaves out its expected closing couplet, and readers who know sonnets recognise the omission as a deliberate effect."
+        },
+        {
+          "id": "B",
+          "textHtml": "A beginner who has never studied chess makes an unusual opening move that happens to win the game."
+        },
+        {
+          "id": "C",
+          "textHtml": "A committee of officials rewrites the rules of a sport to make it more exciting on television."
+        },
+        {
+          "id": "D",
+          "textHtml": "A painter with no training produces work that critics describe as fresh."
+        },
+        {
+          "id": "E",
+          "textHtml": "A chef follows a classic recipe exactly and is praised for faithfulness."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The final paragraph says that rules change through masters who bend them in ways knowledgeable audiences can recognise as deliberate: 'A departure is legible only against a norm.' <strong>A</strong> matches each element — mastery, a departure, and an informed audience that reads it as intended.</p><p><strong>B</strong> and <strong>D</strong> involve no mastery of the norm. <strong>C</strong> is rule change imposed from outside, not by practitioners. <strong>E</strong> involves no departure.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-12",
+      "section": "VALR",
+      "number": 12,
+      "type": "MCQ",
+      "setKey": "VALR-S4",
+      "topic": "Reading Comprehension",
+      "subtopic": "Poetry",
+      "difficulty": "medium",
+      "stemHtml": "<p>The detail that the darn was 'a different blue' most likely suggests that:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "the mother had run out of matching thread and did not care how the sock looked."
+        },
+        {
+          "id": "B",
+          "textHtml": "the speaker was embarrassed to wear socks with a visible repair."
+        },
+        {
+          "id": "C",
+          "textHtml": "the repair does not disguise itself: it remains visibly distinct from the original cloth even as it becomes part of the sock."
+        },
+        {
+          "id": "D",
+          "textHtml": "the socks were of poor quality to begin with."
+        },
+        {
+          "id": "E",
+          "textHtml": "the lamplight made the thread look a different colour from what it was."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong>: the darn is described as a 'small field' woven into the heel, 'thicker' than the cloth and 'a different blue' — an honest, visible repair that is nevertheless part of the sock and, as the poem ends, its strongest part.</p><p><strong>A</strong> reads carelessness into a poem that shows meticulous work ('under, over, / under, over'). <strong>B</strong>: the family laughed at darning, but nothing shows embarrassment about wearing it. <strong>D</strong> and <strong>E</strong> have no support in the poem.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-13",
+      "section": "VALR",
+      "number": 13,
+      "type": "MCQ",
+      "setKey": "VALR-S4",
+      "topic": "Reading Comprehension",
+      "subtopic": "Poetry",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following best describes the change in the speaker's attitude over the course of the poem?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "From admiration for the mother to resentment of her thrift."
+        },
+        {
+          "id": "B",
+          "textHtml": "From grief at the mother's death to acceptance of it."
+        },
+        {
+          "id": "C",
+          "textHtml": "From indifference towards the socks to anxiety that they will soon wear out."
+        },
+        {
+          "id": "D",
+          "textHtml": "From confidence that new things are better to anger at their poor quality."
+        },
+        {
+          "id": "E",
+          "textHtml": "From amused dismissal of mending to a quiet acknowledgement that the mended part has proved the most durable."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong>: in the second stanza the family 'laughed' and bought new socks; in the last, the speaker concedes 'She was right' — the cloth has thinned 'to almost nothing' but 'The darn holds'. The tone is understated acknowledgement.</p><p><strong>A</strong> reverses the movement. <strong>B</strong>: the poem never says the mother has died. <strong>C</strong>: no anxiety is expressed; the ending is calm. <strong>D</strong>: the new socks are not mentioned again, so there is no anger at their quality.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-14",
+      "section": "VALR",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Assumption",
+      "difficulty": "medium",
+      "stemHtml": "<p>A state government plans to raise vegetable farmers' incomes by building cold-storage warehouses near the main growing areas. Its reasoning is that farmers now sell their tomatoes immediately after harvest, when market prices are at their lowest, because tomatoes spoil within days. With access to cold storage, farmers could store the harvest and sell it some weeks later, when prices have recovered.</p><p>Which of the following is an assumption on which the plan depends?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Tomato prices recover by the same amount every year."
+        },
+        {
+          "id": "B",
+          "textHtml": "Cold storage is cheaper than any other way of preserving tomatoes."
+        },
+        {
+          "id": "C",
+          "textHtml": "All farmers in the state grow tomatoes."
+        },
+        {
+          "id": "D",
+          "textHtml": "A substantial number of farmers can afford to wait several weeks before being paid for their harvest."
+        },
+        {
+          "id": "E",
+          "textHtml": "Consumers prefer stored tomatoes to freshly harvested ones."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The plan assumes that spoilage is the only reason farmers sell at once. If most farmers must sell immediately to repay loans or meet household needs, they will not use the warehouses and incomes will not rise. Negating <strong>D</strong> breaks the plan.</p><p><strong>A</strong> is far stronger than needed — prices need only recover enough to beat storage costs. <strong>B</strong>: cold storage need only be worthwhile, not the cheapest method. <strong>C</strong> is unnecessary. <strong>E</strong>: consumers need only be willing to buy stored tomatoes, not prefer them.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-15",
+      "section": "VALR",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Weaken",
+      "difficulty": "medium",
+      "stemHtml": "<p>After a city installed CCTV cameras throughout its largest market, the number of thefts reported to the police from the market fell by 30% over the following year. The city council concluded that the cameras deter thieves and plans to install them in other markets.</p><p>Which of the following, if true, most seriously weakens the council's conclusion?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The cameras cost less to install than the council had budgeted."
+        },
+        {
+          "id": "B",
+          "textHtml": "Since the cameras were installed, the police have required shopkeepers to obtain and submit camera footage before a theft complaint is registered, a process that takes several hours."
+        },
+        {
+          "id": "C",
+          "textHtml": "The number of thefts in other markets without cameras stayed about the same during the year."
+        },
+        {
+          "id": "D",
+          "textHtml": "Some shopkeepers say they feel safer since the cameras were installed."
+        },
+        {
+          "id": "E",
+          "textHtml": "Thieves caught on camera in the market were prosecuted faster than before."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The council's evidence is a fall in <em>reported</em> thefts. <strong>B</strong> gives another explanation: reporting has become burdensome, so fewer thefts are reported even if just as many occur. The evidence no longer shows deterrence.</p><p><strong>A</strong> is irrelevant to whether the cameras work. <strong>C</strong> strengthens the conclusion by ruling out a city-wide trend. <strong>D</strong> concerns feelings, not thefts. <strong>E</strong> offers a mechanism by which cameras could deter, so it slightly supports the conclusion.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-16",
+      "section": "VALR",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Strengthen",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a mountainous region, linguists found that villages in the same river valley share more vocabulary with one another than with villages in neighbouring valleys — even when a village across the ridge is closer, in a straight line, than one farther along the same valley. They conclude that historical contact between villages followed the river valleys rather than straight-line distance.</p><p>Which of the following, if true, most strengthens their conclusion?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Until the last century, the ridges between valleys could be crossed only for a few weeks each year, whereas paths along the rivers were usable all year round."
+        },
+        {
+          "id": "B",
+          "textHtml": "Villages in the region are now connected by roads that cross the ridges."
+        },
+        {
+          "id": "C",
+          "textHtml": "The villages share many words with the language spoken in the plains."
+        },
+        {
+          "id": "D",
+          "textHtml": "Some villages in the region were founded only in the last two centuries."
+        },
+        {
+          "id": "E",
+          "textHtml": "Linguists working in other regions have found that villages which trade with each other tend to share vocabulary."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> explains why contact would have followed the valleys: movement along rivers was possible all year, while crossing ridges was rarely possible. This makes the proposed explanation much more plausible.</p><p><strong>B</strong> describes the present and, if anything, would blur the pattern. <strong>C</strong> concerns contact with the plains, not between valleys. <strong>D</strong> is irrelevant or slightly weakening. <strong>E</strong> links contact to shared vocabulary in general, but says nothing about whether contact here followed rivers rather than distance.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-17",
+      "section": "VALR",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Inference / Deduction",
+      "difficulty": "hard",
+      "stemHtml": "<p>In a certain company:</p><ul><li>Every employee who has been promoted twice has completed the leadership course.</li><li>No employee who joined after 2020 has completed the leadership course.</li><li>Some members of the audit team have been promoted twice.</li></ul><p>Which of the following must be true?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Every member of the audit team joined in or before 2020."
+        },
+        {
+          "id": "B",
+          "textHtml": "No one who joined after 2020 is a member of the audit team."
+        },
+        {
+          "id": "C",
+          "textHtml": "Some members of the audit team joined in or before 2020."
+        },
+        {
+          "id": "D",
+          "textHtml": "Everyone who has completed the leadership course has been promoted twice."
+        },
+        {
+          "id": "E",
+          "textHtml": "Some employees who joined after 2020 have been promoted twice."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Take an audit-team member who has been promoted twice. By the first statement, this person has completed the leadership course; by the second, this person did not join after 2020. So <strong>C</strong> must be true.</p><p><strong>A</strong> and <strong>B</strong> claim too much: audit-team members who have not been promoted twice could have joined after 2020. <strong>D</strong> reverses the first statement. <strong>E</strong> must be false: anyone promoted twice has completed the course and so did not join after 2020.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-18",
+      "section": "VALR",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Paradox",
+      "difficulty": "hard",
+      "stemHtml": "<p>After a popular hill town banned private cars from its main shopping street and began running free electric shuttles, the number of tourists visiting the town rose by 20% over the next year. Yet shopkeepers on the main street reported that their total sales fell.</p><p>Which of the following, if true, best explains this?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The electric shuttles are cheaper to run than the town's old diesel buses."
+        },
+        {
+          "id": "B",
+          "textHtml": "Several shops on the main street were renovated during the year."
+        },
+        {
+          "id": "C",
+          "textHtml": "Tourists say they find the main street more pleasant without cars."
+        },
+        {
+          "id": "D",
+          "textHtml": "Prices in the main-street shops did not change during the year."
+        },
+        {
+          "id": "E",
+          "textHtml": "The increase came entirely from day-trippers who ride the shuttle in from a car park outside town, while the number of overnight visitors — who used to drive in, stay in the town's hotels and do most of the shopping — fell."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> resolves the puzzle: tourist numbers rose, but the mix changed from high-spending overnight visitors to low-spending day-trippers, so sales could fall.</p><p><strong>A</strong> concerns running costs. <strong>B</strong> might explain a short disruption but not a year-long fall, and is not tied to the car ban. <strong>C</strong> deepens the puzzle. <strong>D</strong> removes one explanation (higher prices) but adds none.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-19",
+      "section": "VALR",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Flaw",
+      "difficulty": "medium",
+      "stemHtml": "<p>A restaurant owner argues: \"Every restaurant in this city that has won the state's 'Best Kitchen' award sources its vegetables from local farms. Our restaurant has just started sourcing all its vegetables from local farms. So we can expect to win the award next year.\"</p><p>Which of the following best describes the flaw in this reasoning?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "It assumes that local vegetables are fresher than others."
+        },
+        {
+          "id": "B",
+          "textHtml": "It treats a feature shared by all award winners as though it were enough to win the award."
+        },
+        {
+          "id": "C",
+          "textHtml": "It relies on the opinion of someone with no expertise."
+        },
+        {
+          "id": "D",
+          "textHtml": "It assumes that what is true of the restaurant as a whole is true of each of its dishes."
+        },
+        {
+          "id": "E",
+          "textHtml": "It assumes that the award will be given next year."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Local sourcing is something every winner has — at most a necessary condition — but many non-winners may also source locally. The argument treats it as sufficient: <strong>B</strong>.</p><p><strong>A</strong> is not assumed; freshness is never mentioned. <strong>C</strong>: no expert opinion is cited. <strong>D</strong>: no part–whole reasoning occurs. <strong>E</strong> is a trivial background assumption, not the logical flaw.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-20",
+      "section": "VALR",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Para Jumbles",
+      "subtopic": "Sentence Ordering",
+      "difficulty": "medium",
+      "stemHtml": "<p>The sentences given below, labelled P, Q, R, S and T, form a coherent paragraph when arranged in the right order. Choose the most logical order.</p><ul><li>P. Before it, cargo was loaded piece by piece — sacks, barrels, crates — by gangs of dockworkers who might spend a week emptying a single ship.</li><li>Q. The container changed this by turning cargo into a standard box that cranes could lift without anyone handling what was inside.</li><li>R. Few inventions look as dull as the steel shipping container.</li><li>S. Yet its effect on world trade has arguably been greater than that of many far more celebrated technologies.</li><li>T. As loading times shrank from days to hours, the cost of moving goods across oceans fell so far that, for many products, it ceased to matter.</li></ul>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "RSPQT"
+        },
+        {
+          "id": "B",
+          "textHtml": "RPQST"
+        },
+        {
+          "id": "C",
+          "textHtml": "SRPQT"
+        },
+        {
+          "id": "D",
+          "textHtml": "RSQPT"
+        },
+        {
+          "id": "E",
+          "textHtml": "PQRST"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>RSPQT</strong>: R introduces the container; S ('Yet its effect…') must follow immediately, contrasting with 'dull'; P describes loading 'Before it'; Q says the container 'changed this'; T gives the consequence.</p><p><strong>B</strong> separates 'Yet' from the dullness it contrasts with. <strong>C</strong> and <strong>E</strong> begin with sentences whose pronouns ('its', 'it') have no antecedent. <strong>D</strong> puts Q ('changed this') before P describes what 'this' is.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-21",
+      "section": "VALR",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Para Jumbles",
+      "subtopic": "Sentence Ordering",
+      "difficulty": "medium",
+      "stemHtml": "<p>The sentences given below, labelled P, Q, R, S and T, form a coherent paragraph when arranged in the right order. Choose the most logical order.</p><ul><li>P. A forecast of a '70 per cent chance of rain' is therefore not wrong merely because the day turned out dry.</li><li>Q. Many people judge a weather forecast by asking whether it was right on a particular day.</li><li>R. It is wrong only if, across the many days given that forecast, rain fell on far more or far fewer than seven in ten.</li><li>S. But a forecast stated as a probability cannot be right or wrong on a single day; it can only be well or badly calibrated over many.</li><li>T. Judging forecasters day by day thus rewards those who speak with false confidence and penalises the honest ones.</li></ul>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "QPSRT"
+        },
+        {
+          "id": "B",
+          "textHtml": "SQPRT"
+        },
+        {
+          "id": "C",
+          "textHtml": "QSRPT"
+        },
+        {
+          "id": "D",
+          "textHtml": "QSPRT"
+        },
+        {
+          "id": "E",
+          "textHtml": "QRSPT"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>QSPRT</strong>: Q states the common practice; S ('But…') challenges it; P draws the consequence ('therefore') for a 70% forecast; R ('It is wrong only if… seven in ten') completes P's example; T draws the overall conclusion ('thus').</p><p><strong>A</strong> puts 'therefore' (P) before the principle it follows from (S). <strong>B</strong> opens with 'But'. <strong>C</strong> and <strong>E</strong> place R ('seven in ten') before the 70% forecast is introduced in P.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-22",
+      "section": "VALR",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Grammar and Usage",
+      "subtopic": "Subject–Verb Agreement",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following sentences is grammatically correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Neither the manager nor the employees was informed about the audit."
+        },
+        {
+          "id": "B",
+          "textHtml": "The number of applicants have doubled since last year."
+        },
+        {
+          "id": "C",
+          "textHtml": "Each of the reports that were submitted last week contain errors."
+        },
+        {
+          "id": "D",
+          "textHtml": "One of the engineers who work on the bridge project has resigned."
+        },
+        {
+          "id": "E",
+          "textHtml": "The committee have reached its decision after a long debate."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct: 'who work' agrees with its antecedent 'engineers' (several engineers work on the project), and 'has resigned' agrees with the subject 'One'.</p><p><strong>A</strong>: with 'neither … nor', the verb agrees with the nearer subject 'employees' → 'were'. <strong>B</strong>: 'The number' is singular → 'has'. <strong>C</strong>: the subject is 'Each' → 'contains'. <strong>E</strong> mixes plural 'have' with singular 'its'.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-23",
+      "section": "VALR",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Grammar and Usage",
+      "subtopic": "Inversion",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the option that correctly completes the sentence:</p><p>\"Hardly ______ the meeting when the power went out.\"</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "we had begun"
+        },
+        {
+          "id": "B",
+          "textHtml": "had we begun"
+        },
+        {
+          "id": "C",
+          "textHtml": "did we begin"
+        },
+        {
+          "id": "D",
+          "textHtml": "we began"
+        },
+        {
+          "id": "E",
+          "textHtml": "have we begun"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>When a negative adverb such as 'hardly' opens the sentence, subject and auxiliary are inverted, and 'hardly … when' takes the past perfect for the earlier action: <strong>'Hardly had we begun the meeting when the power went out.'</strong></p><p><strong>A</strong> and <strong>D</strong> lack inversion. <strong>C</strong> uses the simple past, which does not fit 'hardly … when' for an action completed before another past action. <strong>E</strong> is in the wrong tense.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-24",
+      "section": "VALR",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Word in Context",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the word or phrase closest in meaning to the word in bold, as used in the sentence:</p><p>\"The minister's reply was so <strong>anodyne</strong> that neither her supporters nor her critics found anything in it worth quoting.\"</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "provocative"
+        },
+        {
+          "id": "B",
+          "textHtml": "bland and inoffensive"
+        },
+        {
+          "id": "C",
+          "textHtml": "pain-relieving"
+        },
+        {
+          "id": "D",
+          "textHtml": "lengthy"
+        },
+        {
+          "id": "E",
+          "textHtml": "sarcastic"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>'Anodyne' means unlikely to provoke or offend — bland. The sentence confirms this: the reply contained nothing worth quoting for either side. <strong>B</strong>.</p><p><strong>C</strong> is the word's literal, medical sense (a painkiller), which does not fit here. <strong>A</strong> and <strong>E</strong> are opposite in spirit; <strong>D</strong> is unrelated.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-25",
+      "section": "VALR",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Fill in the Blanks",
+      "difficulty": "hard",
+      "stemHtml": "<p>Choose the pair of words that best completes the sentence:</p><p>\"The committee's report was praised for its ______, but critics noted that its brevity came at the cost of ______: several important qualifications had been left out.\"</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "thoroughness … speed"
+        },
+        {
+          "id": "B",
+          "textHtml": "eloquence … elegance"
+        },
+        {
+          "id": "C",
+          "textHtml": "concision … nuance"
+        },
+        {
+          "id": "D",
+          "textHtml": "verbosity … precision"
+        },
+        {
+          "id": "E",
+          "textHtml": "candour … brevity"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>'Its brevity' in the second clause refers back to the quality praised in the first, so the first blank must mean brevity: 'concision'. Leaving out qualifications sacrifices 'nuance'. <strong>C</strong>.</p><p><strong>A</strong>: a thorough report would not have left things out. <strong>B</strong>: omitted qualifications are not a loss of elegance. <strong>D</strong>: verbosity is not praised, and contradicts brevity. <strong>E</strong>: brevity cannot come at the cost of brevity.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-26",
+      "section": "VALR",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Fill in the Blank",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the word that best completes the sentence:</p><p>\"Far from being ______, the chief executive's apology had been carefully worded to express regret without admitting any liability.\"</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "guarded"
+        },
+        {
+          "id": "B",
+          "textHtml": "lawyerly"
+        },
+        {
+          "id": "C",
+          "textHtml": "measured"
+        },
+        {
+          "id": "D",
+          "textHtml": "strategic"
+        },
+        {
+          "id": "E",
+          "textHtml": "artless"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>'Far from being X' sets up a contrast with 'carefully worded', so X must mean the opposite: spontaneous or unstudied — <strong>'artless'</strong>.</p><p>The other options — guarded, lawyerly, measured, strategic — all <em>describe</em> a carefully worded apology, so 'far from being' them would contradict the rest of the sentence.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  ]
+}
