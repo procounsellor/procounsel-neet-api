@@ -1,0 +1,356 @@
+{
+  "sets": [
+    {
+      "key": "GE-S1",
+      "kind": "passage",
+      "title": "Vaults and living fields",
+      "contentHtml": "<p>When we think of preserving crop diversity, we tend to picture vaults: rows of sealed packets in cold rooms, kept as insurance against catastrophe. Such collections matter. A rice variety that resisted a fungus fifty years ago can be retrieved, crossed with modern lines and returned to the field. But a seed in a freezer is a photograph of a plant, not the plant’s story. It records what the variety was at the moment it was collected; it cannot record what it might have become.</p><p>Crops in farmers’ fields are not static. Every season, a farmer who saves seed from the plants that survived a late drought or a new pest is conducting a small experiment in selection. Over decades these experiments accumulate into local varieties, or landraces, finely adapted to particular valleys, soils and even cooking habits. The diversity that matters is therefore not only a stock to be stored but a process to be sustained, and processes cannot be frozen.</p><p>The distinction has practical consequences. Programmes that judge success by the number of samples banked can report steady progress even as the communities that generate new diversity abandon their own varieties for uniform commercial seed. The count rises while the source dries up. Conversely, efforts to support farmers who keep growing local varieties — through fair prices, seed fairs or recognition of their knowledge — produce little that can be tallied in a vault inventory, and so are easily underfunded.</p><p>None of this means that gene banks are a mistake. The sensible view is that they and living farms answer different questions. The vault asks, “What have we got?”; the field asks, “What can we still adapt?” A strategy that funds only the first is like a library that collects every book ever printed while closing the schools where new writers learn their craft.</p>",
+      "section": "GE"
+    }
+  ],
+  "questions": [
+    {
+      "key": "GE-01",
+      "section": "GE",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "GE-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main idea",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following best expresses the central argument of the passage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Gene banks are an expensive mistake and should be replaced by direct support for traditional farmers."
+        },
+        {
+          "id": "B",
+          "textHtml": "Commercial seed is the main threat to food security and should be discouraged by law."
+        },
+        {
+          "id": "C",
+          "textHtml": "Crop diversity is a continuing process as well as a stored stock, so conserving it requires supporting the farmers who keep adapting varieties, not only banking seeds."
+        },
+        {
+          "id": "D",
+          "textHtml": "The number of samples stored in gene banks is the most reliable measure of how well crop diversity is being conserved."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. The passage grants that seed vaults “matter” (para 1), then argues that diversity is “not only a stock to be stored but a process to be sustained” (para 2), shows how counting stored samples can hide the loss of that process (para 3), and concludes that vaults and living farms “answer different questions” (para 4).</p><p><strong>A</strong> contradicts “None of this means that gene banks are a mistake.” <strong>B</strong> goes far beyond the text, which mentions commercial seed only as what farmers switch to and proposes no law. <strong>D</strong> is the very view the author criticises: “The count rises while the source dries up.”</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-02",
+      "section": "GE",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "GE-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "medium",
+      "stemHtml": "<p>When the author says that “a seed in a freezer is a photograph of a plant, not the plant’s story”, the author most likely means that:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a stored sample preserves a variety as it was when collected, but cannot capture the adaptation it would have continued to undergo in the field."
+        },
+        {
+          "id": "B",
+          "textHtml": "seeds kept in cold storage gradually lose their ability to germinate."
+        },
+        {
+          "id": "C",
+          "textHtml": "seed collections are useful mainly for display and education rather than for farming."
+        },
+        {
+          "id": "D",
+          "textHtml": "photographing plants would be a cheaper way to record crop varieties than storing their seeds."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. The next sentence explains the metaphor: the stored seed “records what the variety was at the moment it was collected; it cannot record what it might have become.” A photograph freezes one moment; a story continues.</p><p><strong>B</strong> introduces seed viability, which the passage never discusses. <strong>C</strong> contradicts para 1, where stored seed is retrieved and “returned to the field”. <strong>D</strong> takes the metaphor literally.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-03",
+      "section": "GE",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "GE-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Author's attitude",
+      "difficulty": "hard",
+      "stemHtml": "<p>The author’s attitude towards gene banks is best described as:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "dismissive — they are a costly distraction from real conservation."
+        },
+        {
+          "id": "B",
+          "textHtml": "uncritically enthusiastic — they are a complete answer to the loss of crop diversity."
+        },
+        {
+          "id": "C",
+          "textHtml": "suspicious — they are the reason farmers abandon their traditional varieties."
+        },
+        {
+          "id": "D",
+          "textHtml": "appreciative but qualified — they are valuable insurance, yet on their own they cannot sustain the process that creates new diversity."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. The author says such collections “matter” and describes a useful retrieval, and later insists “None of this means that gene banks are a mistake”. But the author also argues that a strategy funding <em>only</em> vaults neglects the source of future diversity (the library-and-schools analogy). That is appreciation with a qualification.</p><p><strong>A</strong> ignores the explicit defence of gene banks. <strong>B</strong> ignores the whole critique. <strong>C</strong> is the trap: the passage blames a <em>way of measuring success</em> (counting samples) for hiding the abandonment of local varieties; it never says the banks cause that abandonment.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-04",
+      "section": "GE",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Error spotting",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the sentence and identify the part that contains a grammatical error.</p><p><em>Neither the manager nor his assistants (A) / was aware that the (B) / shipment had been held (C) / at the port for a week. (D)</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(A) Neither the manager nor his assistants"
+        },
+        {
+          "id": "B",
+          "textHtml": "(B) was aware that the"
+        },
+        {
+          "id": "C",
+          "textHtml": "(C) shipment had been held"
+        },
+        {
+          "id": "D",
+          "textHtml": "(D) at the port for a week"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. With <em>neither … nor</em> (and <em>either … or</em>), the verb agrees with the subject nearer to it. The nearer subject is the plural <em>assistants</em>, so the verb must be <em>were</em>: “Neither the manager nor his assistants <strong>were</strong> aware…”.</p><p>Part A is correctly formed, and C and D (“had been held at the port for a week”) correctly use the past perfect for an action completed before the moment of awareness.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-05",
+      "section": "GE",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Synonym in context",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the word closest in meaning to the word in bold as used in the sentence.</p><p><em>The minister’s <strong>perfunctory</strong> apology, delivered while he kept glancing at his phone, only deepened the public’s anger.</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "cursory"
+        },
+        {
+          "id": "B",
+          "textHtml": "heartfelt"
+        },
+        {
+          "id": "C",
+          "textHtml": "belated"
+        },
+        {
+          "id": "D",
+          "textHtml": "lengthy"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. <em>Perfunctory</em> means done as a routine duty, with little care or interest — <em>cursory</em>. Glancing at his phone shows the apology was half-hearted.</p><p><em>Heartfelt</em> (B) is the opposite. <em>Belated</em> (C) means late — the sentence says nothing about timing. <em>Lengthy</em> (D) refers to duration, not to the lack of care.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-06",
+      "section": "GE",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Antonym in context",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the word most nearly <strong>opposite</strong> in meaning to the word in bold.</p><p><em>Despite two poor quarters, the finance director remained <strong>sanguine</strong> about the company’s prospects.</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "buoyant"
+        },
+        {
+          "id": "B",
+          "textHtml": "callous"
+        },
+        {
+          "id": "C",
+          "textHtml": "gloomy"
+        },
+        {
+          "id": "D",
+          "textHtml": "candid"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. <em>Sanguine</em> means cheerfully optimistic, especially in a difficult situation (“despite two poor quarters”). Its opposite is <em>gloomy</em> (pessimistic).</p><p><em>Buoyant</em> (A) is a near-synonym. <em>Callous</em> (B, unfeeling) and <em>candid</em> (D, frank) are unrelated to optimism. (The word comes from the Latin for “blood”, but in modern use it means hopeful.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-07",
+      "section": "GE",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Sentence completion",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the pair of words that best completes the sentence.</p><p><em>The new rules were meant to ______ the approval process, but the extra paperwork they demanded only ______ it.</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "expedite … accelerated"
+        },
+        {
+          "id": "B",
+          "textHtml": "complicate … simplified"
+        },
+        {
+          "id": "C",
+          "textHtml": "scrutinise … shortened"
+        },
+        {
+          "id": "D",
+          "textHtml": "streamline … protracted"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. “were meant to … but … only …” signals that the result was the opposite of the intention. Rules intended to <em>streamline</em> (simplify and speed up) the process ended up having it <em>protracted</em> (drawn out) — and extra paperwork naturally slows things down.</p><p><strong>A</strong> has no contrast (both words mean speed up), and paperwork does not accelerate a process. <strong>B</strong> reverses the logic: no rule is “meant to complicate”, and extra paperwork does not simplify. <strong>C</strong>: extra paperwork does not shorten a process, and “scrutinise” does not set up a contrast with “shortened”.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-08",
+      "section": "GE",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Verbal Ability",
+      "subtopic": "Para jumble",
+      "difficulty": "medium",
+      "stemHtml": "<p>Arrange the sentences P, Q, R and S in a logical order.</p><p>P. Ironically, the very reliability of the automated lights soon created a new difficulty.</p><p>Q. For most of the twentieth century, lighthouses were tended by keepers who lived beside the lamp.</p><p>R. The difficulty was this: with breakdowns so rare, inspection visits were cut back, and the occasional fault went unnoticed for weeks.</p><p>S. Automation gradually replaced these keepers, cutting costs and ending the hardship of isolated postings.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "QPSR"
+        },
+        {
+          "id": "B",
+          "textHtml": "QSPR"
+        },
+        {
+          "id": "C",
+          "textHtml": "SQPR"
+        },
+        {
+          "id": "D",
+          "textHtml": "QSRP"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B (QSPR)</strong> is correct. Q sets the scene (keepers in the twentieth century). S follows with “these keepers” and introduces automation. P refers to “the automated lights” and announces “a new difficulty”. R begins “The difficulty was this”, which must come after P, and explains it.</p><p><strong>A</strong> mentions “the automated lights” (P) before automation is introduced (S). <strong>C</strong> opens with S, whose “these keepers” has no referent. <strong>D</strong> puts R’s “The difficulty” before P introduces any difficulty.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-09",
+      "section": "GE",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Correct usage",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the option that correctly fills the blank.</p><p><em>If I ______ about the strike, I would have taken an earlier flight.</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "knew"
+        },
+        {
+          "id": "B",
+          "textHtml": "had known"
+        },
+        {
+          "id": "C",
+          "textHtml": "would know"
+        },
+        {
+          "id": "D",
+          "textHtml": "have known"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. The main clause “I would have taken” refers to an unreal past situation, so this is a third conditional: <em>If + past perfect, … would have + past participle</em> — “If I <strong>had known</strong> …”.</p><p><em>Knew</em> (A) belongs to the second conditional (“If I knew, I would take…”). <em>Would know</em> (C) is not used in the if-clause. <em>Have known</em> (D) is the present perfect and does not fit an unreal past condition.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GE-10",
+      "section": "GE",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Idioms",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the meaning of the idiom in bold.</p><p><em>Investigators later admitted that the anonymous letter had been <strong>a red herring</strong>.</em></p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "something that draws attention away from the real issue or misleads"
+        },
+        {
+          "id": "B",
+          "textHtml": "a decisive piece of evidence that settles a case"
+        },
+        {
+          "id": "C",
+          "textHtml": "an embarrassing secret that is finally revealed"
+        },
+        {
+          "id": "D",
+          "textHtml": "a costly mistake made out of haste"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. A <em>red herring</em> is a misleading clue or distraction that draws attention away from what really matters — here, a letter that sent the investigators in the wrong direction.</p><p><strong>B</strong> is nearly the opposite (that would be a “smoking gun”). <strong>C</strong> and <strong>D</strong> have no connection with the idiom.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

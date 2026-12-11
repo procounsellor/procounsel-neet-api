@@ -1,0 +1,888 @@
+{
+  "sets": [
+    {
+      "key": "DM-S1",
+      "kind": "passage",
+      "section": "DM",
+      "title": "An audit at an embroidery unit",
+      "contentHtml": "<p>Arjun is the sourcing manager at Varuna Apparel, a garment exporter. Its largest customer, a European retailer, requires all suppliers and their subcontractors to follow its code of conduct, which prohibits employing anyone under 15 and caps working hours at 60 per week. Varuna's own policy requires any suspected case of child labour to be reported to its compliance head within 24 hours; the retailer's code requires that remediation put the child's interests first — for example, by moving the child out of work and into school — rather than simply dismissing the child.</p><p>On an unannounced visit to an embroidery unit run by Mr Sethi, a subcontractor who has worked with Varuna for 15 years and who kept supplying it on credit during a difficult year, Arjun sees two boys who appear to be about 12 or 13 years old at work. He also learns from the attendance registers that adult workers have been working about 70 hours a week. Sethi's unit is handling 30% of the embroidery for a large order for the European retailer that must ship in three weeks. Sethi says the boys are 'relatives of workers who help after school', asks Arjun to leave them out of his report, and promises that it will not happen again.</p>"
+    },
+    {
+      "key": "DM-S2",
+      "kind": "passage",
+      "section": "DM",
+      "title": "Opening a regional office",
+      "contentHtml": "<p>A company is opening a regional office. The project consists of seven activities. An activity can start only when all the activities it depends on are complete; activities that do not depend on one another can run at the same time.</p><table><tr><th>Activity</th><th>Description</th><th>Duration (days)</th><th>Can start after</th></tr><tr><td>A</td><td>Lease paperwork and handover of premises</td><td>4</td><td>—</td></tr><tr><td>B</td><td>Recruit local staff</td><td>6</td><td>—</td></tr><tr><td>C</td><td>Install IT network</td><td>3</td><td>A</td></tr><tr><td>D</td><td>Interior fit-out</td><td>5</td><td>A</td></tr><tr><td>E</td><td>Train staff on office systems</td><td>4</td><td>B, C</td></tr><tr><td>F</td><td>Furnishing and fire-safety certification</td><td>7</td><td>D</td></tr><tr><td>G</td><td>Soft launch</td><td>2</td><td>E, F</td></tr></table>"
+    },
+    {
+      "key": "DM-S3",
+      "kind": "passage",
+      "section": "DM",
+      "title": "The Sahyadri growers' collective",
+      "contentHtml": "<p>The Sahyadri Growers' Collective has about 600 small coffee-growing members in the Western Ghats. It sells its entire harvest of roughly 900 tonnes a year at auction to large traders. Many members are in debt and depend on receiving their payments soon after the harvest.</p><p>A young board member ran a pilot in which the collective roasted and packed some of its coffee under its own brand and sold it online. Over six months the pilot sold 2 tonnes at a realisation per kilogram about three times the auction price. She proposes scaling up the brand, which would need about ₹1.5 crore over two years for roasting equipment and marketing, to be funded by holding back 10% of every member's payments for two years. Older members strongly oppose the hold-back.</p><p>Meanwhile, a large trader has offered a five-year contract to buy the collective's entire output at 5% above the prevailing auction price, provided the collective sells to no one else — including through its own brand.</p>"
+    },
+    {
+      "key": "DM-S4",
+      "kind": "passage",
+      "section": "DM",
+      "title": "Scheduling a workshop week",
+      "contentHtml": "<p>Rhea, the learning head of a private bank, must schedule six one-day workshops for branch managers in a single week, from Monday to Saturday, one workshop per day: Leadership (L), Marketing (M), Negotiation (N), Operations (O), Pricing (P) and Strategy (S). The schedule must satisfy all of the following:</p><ol><li>Negotiation must be held on an earlier day than Leadership.</li><li>Operations must be held on the day immediately after Negotiation, because both are taught by a visiting faculty member who is available for only two consecutive days.</li><li>Strategy, led by the CEO, can be held only on Wednesday or Thursday.</li><li>Marketing and Pricing cannot be held on consecutive days.</li><li>Pricing cannot be held on Monday or Saturday.</li></ol>"
+    },
+    {
+      "key": "DM-S5",
+      "kind": "passage",
+      "section": "DM",
+      "title": "Ratings and deactivations at QuickCart",
+      "contentHtml": "<p>Kavya is the head of operations at QuickCart, a grocery-delivery app that works with about 9,000 self-employed delivery riders. Riders whose average customer rating falls below 4.2 out of 5 for two consecutive weeks are automatically deactivated, and for most of them QuickCart is the main source of income.</p><p>An analyst on Kavya's team finds that riders who mainly serve three hilly, low-income neighbourhoods — where roads are poor, addresses are hard to find and most buildings have no lifts — receive ratings about 0.4 points lower than riders elsewhere for deliveries that are equally punctual and accurate. About 70% of the riders deactivated in the last quarter mainly served these three neighbourhoods.</p><p>The head of growth says the rule is 'neutral, because it applies to everyone equally', and that loosening it just before the festive season, when service standards matter most, would hurt customers. A riders' union has threatened a strike, and a journalist has asked QuickCart for comment.</p>"
+    },
+    {
+      "key": "DM-S6",
+      "kind": "passage",
+      "section": "DM",
+      "title": "Roses for Valentine's Day",
+      "contentHtml": "<p>Joseph runs a flower stall. For Valentine's Day he must order roses from a wholesaler a week in advance, in lots of 100, at ₹20 per rose. He sells roses at ₹50 each on the day. Roses unsold by the end of the day are bought the next morning by a wedding decorator at ₹5 each. Unmet demand is simply lost, and there are no other costs.</p><p>From past years, Joseph estimates that demand on the day will be 300 roses with probability 0.2, 400 roses with probability 0.5, and 500 roses with probability 0.3. He is considering ordering 300, 400 or 500 roses.</p>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "DM-01",
+      "section": "DM",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "DM-S1",
+      "topic": "Decision Making",
+      "subtopic": "Ethics and supplier compliance",
+      "difficulty": "easy",
+      "stemHtml": "<p>What is the most appropriate first step for Arjun?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Accept Mr Sethi's promise, since the relationship is long-standing and the order is urgent."
+        },
+        {
+          "id": "B",
+          "textHtml": "Report the finding to Varuna's compliance head within 24 hours, as the policy requires, recording what he observed and what Mr Sethi told him."
+        },
+        {
+          "id": "C",
+          "textHtml": "Ask Mr Sethi to send the boys home quietly, and leave them out of the report since the problem has then been solved."
+        },
+        {
+          "id": "D",
+          "textHtml": "Cancel all orders with Mr Sethi's unit at once and write to the retailer before informing anyone at Varuna."
+        },
+        {
+          "id": "E",
+          "textHtml": "Wait until the order has shipped and then raise the matter at the next quarterly supplier review."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. The policy leaves no discretion: a suspected case must be reported within 24 hours. Reporting accurately, including Sethi's explanation, lets the company verify the facts and plan a remediation that serves the children.</p><p><strong>A</strong>: this conceals a suspected violation and breaches Varuna's own policy. <strong>C</strong>: a cover-up; it also ignores the requirement that remediation put the children's interests first. <strong>D</strong>: premature and bypasses Varuna's own process; it also does nothing for the children. <strong>E</strong>: delaying violates the 24-hour rule and leaves the children at work.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-02",
+      "section": "DM",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "DM-S1",
+      "topic": "Decision Making",
+      "subtopic": "Ethics and supplier compliance",
+      "difficulty": "medium",
+      "stemHtml": "<p>The compliance head confirms that the boys are 12 and 13 years old. Which remediation is most consistent with the retailer's code and the boys' welfare?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Have Mr Sethi dismiss the boys immediately and end Varuna's relationship with his unit."
+        },
+        {
+          "id": "B",
+          "textHtml": "Let the boys continue at lighter tasks for no more than four hours a day."
+        },
+        {
+          "id": "C",
+          "textHtml": "Move the boys to another of Varuna's suppliers where working hours are shorter."
+        },
+        {
+          "id": "D",
+          "textHtml": "Stop the boys working at the unit, enrol them in school with Varuna and Mr Sethi meeting the costs, compensate their families for the lost earnings until the boys reach working age, and monitor the unit."
+        },
+        {
+          "id": "E",
+          "textHtml": "Fine Mr Sethi and leave any decision about the boys to their families."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. This removes the children from work while protecting them from being pushed into worse work elsewhere — which is what 'putting the child's interests first' requires.</p><p><strong>A</strong>: dismissal alone may push the boys into worse, unmonitored work — the outcome the code tries to prevent. <strong>B</strong>: they would still be employed below the minimum age. <strong>C</strong>: this is still child labour, merely relocated. <strong>E</strong>: this punishes the supplier but does nothing to secure the boys' welfare.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-03",
+      "section": "DM",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "DM-S1",
+      "topic": "Decision Making",
+      "subtopic": "Ethics and supplier compliance",
+      "difficulty": "medium",
+      "stemHtml": "<p>Arjun's manager argues: 'Sethi stood by us when no one else would. Loyalty means we give him a quiet warning, not a formal report.' Which of the following is the strongest counter to this argument?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Past help from a supplier is a reason to help him put things right, not a reason to conceal a violation that harms children and breaks commitments Varuna has made to its customer."
+        },
+        {
+          "id": "B",
+          "textHtml": "Mr Sethi's unit is small and could easily be replaced by another supplier."
+        },
+        {
+          "id": "C",
+          "textHtml": "A quiet warning would be cheaper for Varuna than a formal process."
+        },
+        {
+          "id": "D",
+          "textHtml": "Other subcontractors in the industry probably employ children too."
+        },
+        {
+          "id": "E",
+          "textHtml": "Mr Sethi's help in the difficult year was a business decision and created no obligation."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. It accepts the value of loyalty but shows its limits: loyalty can justify support during remediation, not concealment of harm to third parties or breach of the company's commitments.</p><p><strong>B</strong>: this is cynical and does not address the ethical claim; it implies loyalty would win if he were hard to replace. <strong>C</strong>: this supports the manager rather than countering him. <strong>D</strong>: irrelevant, and if anything it is offered as an excuse. <strong>E</strong>: debatable, and it denies loyalty altogether rather than showing why it cannot justify concealment.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-04",
+      "section": "DM",
+      "number": 4,
+      "type": "MCQ",
+      "setKey": "DM-S1",
+      "topic": "Decision Making",
+      "subtopic": "Ethics and supplier compliance",
+      "difficulty": "hard",
+      "stemHtml": "<p>Moving Mr Sethi's share of the embroidery to other suppliers would delay the shipment by about 10 days and trigger a contractual penalty of ₹40 lakh. Sethi's unit can finish on time only if its workers continue to work about 70 hours a week. What should Varuna do?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Let Mr Sethi's unit work 70-hour weeks until the order ships, since excess hours are less serious than child labour."
+        },
+        {
+          "id": "B",
+          "textHtml": "Ship on time using the 70-hour weeks and tell the retailer about the overtime afterwards."
+        },
+        {
+          "id": "C",
+          "textHtml": "Ask Mr Sethi to hire extra workers quickly through informal labour contractors, without checking their ages, to meet the deadline."
+        },
+        {
+          "id": "D",
+          "textHtml": "Pay the ₹40 lakh penalty, move all the work elsewhere and give the retailer no reason for the delay."
+        },
+        {
+          "id": "E",
+          "textHtml": "Tell the retailer about the findings and the remediation plan, and negotiate a short extension or a split shipment, while dividing the remaining embroidery between Mr Sethi's unit (within the 60-hour cap) and another supplier."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> is correct. It is honest with the customer, complies with the hours cap, keeps Sethi's workers employed, and tries to limit the commercial loss; retailers generally prefer transparent remediation to violations they discover later.</p><p><strong>A</strong>: knowingly continues a second violation of the code. <strong>B</strong>: deliberately breaches the code and only discloses after the fact. <strong>C</strong>: risks repeating the very violation just found. <strong>D</strong>: abandons Sethi's workers, forgoes a chance to negotiate, and is not transparent with the customer.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-05",
+      "section": "DM",
+      "number": 5,
+      "type": "MCQ",
+      "setKey": "DM-S2",
+      "topic": "Decision Making",
+      "subtopic": "Project scheduling",
+      "difficulty": "easy",
+      "stemHtml": "<p>What is the minimum number of days needed to complete the project?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "13"
+        },
+        {
+          "id": "B",
+          "textHtml": "16"
+        },
+        {
+          "id": "C",
+          "textHtml": "18"
+        },
+        {
+          "id": "D",
+          "textHtml": "20"
+        },
+        {
+          "id": "E",
+          "textHtml": "31"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The project has three paths from start to finish:</p><ul><li>A → C → E → G: 4 + 3 + 4 + 2 = 13 days</li><li>A → D → F → G: 4 + 5 + 7 + 2 = 18 days</li><li>B → E → G: 6 + 4 + 2 = 12 days</li></ul><p>The project cannot finish before its longest (critical) path, A–D–F–G, so the minimum is <strong>18 days</strong>. (31 is the sum of all durations, ignoring parallel work.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-06",
+      "section": "DM",
+      "number": 6,
+      "type": "MCQ",
+      "setKey": "DM-S2",
+      "topic": "Decision Making",
+      "subtopic": "Project scheduling",
+      "difficulty": "medium",
+      "stemHtml": "<p>By at most how many days can activity E (staff training) be delayed without delaying the completion of the project?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "0"
+        },
+        {
+          "id": "B",
+          "textHtml": "3"
+        },
+        {
+          "id": "C",
+          "textHtml": "4"
+        },
+        {
+          "id": "D",
+          "textHtml": "5"
+        },
+        {
+          "id": "E",
+          "textHtml": "6"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>E can start once both B (ends day 6) and C (ends day 4 + 3 = 7) are complete, i.e. on day 7, and normally finishes on day 11. G can start only after F, which finishes on day 4 + 5 + 7 = 16. So E may finish as late as day 16 without holding up G.</p><p>Slack of E = 16 − 11 = <strong>5 days</strong>. Equivalently, the longest path through E is A–C–E–G = 13 days, 5 less than the critical 18.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-07",
+      "section": "DM",
+      "number": 7,
+      "type": "MCQ",
+      "setKey": "DM-S2",
+      "topic": "Decision Making",
+      "subtopic": "Project scheduling",
+      "difficulty": "hard",
+      "stemHtml": "<p>The company can shorten ('crash') some activities by paying extra. The maximum reduction possible and the extra cost per day saved are:</p><table><tr><th>Activity</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr><tr><td>Maximum reduction (days)</td><td>1</td><td>2</td><td>1</td><td>2</td><td>2</td><td>3</td><td>1</td></tr><tr><td>Extra cost per day (₹ thousand)</td><td>40</td><td>25</td><td>10</td><td>30</td><td>15</td><td>20</td><td>60</td></tr></table><p>What is the minimum extra cost of completing the project in 12 days?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹1.2 lakh"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹1.4 lakh"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹1.6 lakh"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹1.8 lakh"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹2.2 lakh"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Path lengths: A–D–F–G = 18, A–C–E–G = 13, B–E–G = 12. To finish in 12 days, A–D–F–G must lose 6 days and A–C–E–G must lose 1 day; B–E–G is already 12.</p><p>On A–D–F–G, the cheapest days are F (3 days × 20 = 60) and D (2 days × 30 = 60), giving 5 days for ₹1.2 lakh (the path is now 13). One more day is needed on A–D–F–G and one day on A–C–E–G. Activity A lies on both paths, so crashing A by 1 day (₹40 thousand) achieves both at once. Crashing G (₹60 thousand) would also work but costs more; crashing C or E alone does not shorten A–D–F–G.</p><p>Minimum cost = 60 + 60 + 40 = ₹160 thousand = <strong>₹1.6 lakh</strong>. (₹1.2 lakh only brings the project to 13 days.) A full search over all permissible crash combinations confirms ₹1.6 lakh as the unique minimum.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-08",
+      "section": "DM",
+      "number": 8,
+      "type": "MCQ",
+      "setKey": "DM-S3",
+      "topic": "Decision Making",
+      "subtopic": "Business strategy",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following is the most appropriate course of action for the board?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Sign the trader's exclusive five-year contract as offered."
+        },
+        {
+          "id": "B",
+          "textHtml": "Negotiate the trader's contract to exclude a small volume reserved for the brand, and grow the brand gradually with funds from members who choose to invest, rather than through a compulsory hold-back."
+        },
+        {
+          "id": "C",
+          "textHtml": "Divert the whole harvest to the collective's own brand from next season."
+        },
+        {
+          "id": "D",
+          "textHtml": "Approve the 10% hold-back from all members and scale up the brand as proposed."
+        },
+        {
+          "id": "E",
+          "textHtml": "Drop the brand and continue selling everything at auction."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. This captures most of the trader's premium and payment certainty for indebted members, keeps alive the high-margin option the pilot revealed, and does not force cash-strapped members to fund an unproven venture.</p><p><strong>A</strong>: it gives up the brand option entirely for five years, despite promising pilot results. <strong>C</strong>: the pilot sold only 2 tonnes in six months, against a 900-tonne harvest; this would leave most coffee unsold and members unpaid. <strong>D</strong>: it ignores the hardship to indebted members and their strong opposition, and bets heavily on a small pilot. <strong>E</strong>: it gives up both the trader's premium and the brand's potential without testing either.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-09",
+      "section": "DM",
+      "number": 9,
+      "type": "MCQ",
+      "setKey": "DM-S3",
+      "topic": "Decision Making",
+      "subtopic": "Business strategy",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following, if true, most strengthens the case for building the collective's own brand?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Coffee consumption in India has been rising steadily."
+        },
+        {
+          "id": "B",
+          "textHtml": "Auction prices have been volatile over the past five years."
+        },
+        {
+          "id": "C",
+          "textHtml": "The young board member holds a management degree."
+        },
+        {
+          "id": "D",
+          "textHtml": "The trader's offer is the best that any trader in the region has made."
+        },
+        {
+          "id": "E",
+          "textHtml": "About 60% of the pilot's customers bought again, and a national online retailer has offered to list the brand at similar prices, giving it access to far more buyers."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> is correct. The main doubt about the brand is whether demand can scale beyond the tiny pilot. Strong repeat purchase plus a much larger sales channel at similar prices address exactly that doubt.</p><p><strong>A</strong>: a general trend that does not show this brand can sell at the pilot's prices. <strong>B</strong>: volatility could equally favour the trader's fixed-premium contract; it is weaker support. <strong>C</strong>: her qualifications say nothing about the brand's prospects. <strong>D</strong>: this strengthens the case for the trader's contract, not the brand.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-10",
+      "section": "DM",
+      "number": 10,
+      "type": "MCQ",
+      "setKey": "DM-S3",
+      "topic": "Decision Making",
+      "subtopic": "Business strategy",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following is LEAST relevant to the board's decision?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Whether the young board member studied in India or abroad."
+        },
+        {
+          "id": "B",
+          "textHtml": "How much the members owe and to whom they owe it."
+        },
+        {
+          "id": "C",
+          "textHtml": "The trader's financial strength and record of paying on time."
+        },
+        {
+          "id": "D",
+          "textHtml": "The cost of roasting and packing one kilogram of coffee."
+        },
+        {
+          "id": "E",
+          "textHtml": "Whether online demand would hold at the pilot's prices for much larger volumes."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. Her educational background has no bearing on the economics of the brand, the trader's contract or members' needs.</p><p><strong>B</strong>: relevant: members' need for timely cash is central to the hold-back and to the contract. <strong>C</strong>: relevant: a five-year exclusive contract is only as good as the trader's ability to pay. <strong>D</strong>: relevant: the brand's true margin depends on it, not on realisation alone. <strong>E</strong>: relevant: this is the key uncertainty about scaling the brand.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-11",
+      "section": "DM",
+      "number": 11,
+      "type": "MCQ",
+      "setKey": "DM-S4",
+      "topic": "Decision Making",
+      "subtopic": "Scheduling under constraints",
+      "difficulty": "medium",
+      "stemHtml": "<p>How many different schedules satisfy all the conditions?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3"
+        },
+        {
+          "id": "B",
+          "textHtml": "4"
+        },
+        {
+          "id": "C",
+          "textHtml": "5"
+        },
+        {
+          "id": "D",
+          "textHtml": "6"
+        },
+        {
+          "id": "E",
+          "textHtml": "8"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>N–O occupy two consecutive days, L comes after them, and S is on Wednesday or Thursday.</p><ul><li><strong>S on Wednesday.</strong> N–O can be Mon–Tue or Thu–Fri (Fri–Sat leaves no day for L). Thu–Fri: L must be Saturday, P must be Tuesday (not Monday), so M is Monday — adjacent to P: invalid. Mon–Tue: Thu, Fri, Sat remain. P on Thursday → M cannot be Friday, so M Saturday, L Friday: N O S P L M. P on Friday → M cannot be Thursday or Saturday: invalid. <em>1 schedule.</em></li><li><strong>S on Thursday.</strong> N–O can be Mon–Tue or Tue–Wed. Mon–Tue: Wed, Fri, Sat remain. P Wednesday → M on Friday or Saturday, L on the other: N O P S M L, N O P S L M. P Friday → M cannot be Saturday, so M Wednesday, L Saturday: N O M S P L. Tue–Wed: Mon, Fri, Sat remain; P must be Friday, M cannot be Saturday, so M Monday, L Saturday: M N O S P L. <em>4 schedules.</em></li></ul><p>Total = <strong>5</strong>. (A computer enumeration of all 720 orderings confirms exactly 5.)</p><p>The valid schedules (Monday to Saturday) are: M N O S P L; N O M S P L; N O P S L M; N O P S M L; N O S P L M.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-12",
+      "section": "DM",
+      "number": 12,
+      "type": "MCQ",
+      "setKey": "DM-S4",
+      "topic": "Decision Making",
+      "subtopic": "Scheduling under constraints",
+      "difficulty": "easy",
+      "stemHtml": "<p>If Marketing is held on Wednesday, on which day is Pricing held?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Monday"
+        },
+        {
+          "id": "B",
+          "textHtml": "Tuesday"
+        },
+        {
+          "id": "C",
+          "textHtml": "Thursday"
+        },
+        {
+          "id": "D",
+          "textHtml": "Friday"
+        },
+        {
+          "id": "E",
+          "textHtml": "Saturday"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>With M on Wednesday, S must be on Thursday. P cannot be on Tuesday or Thursday (adjacent to M), nor Monday or Saturday, so P is on <strong>Friday</strong>. N–O then take Monday–Tuesday and L is on Saturday: N O M S P L — the only schedule with M on Wednesday.</p><p>The valid schedules (Monday to Saturday) are: M N O S P L; N O M S P L; N O P S L M; N O P S M L; N O S P L M.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-13",
+      "section": "DM",
+      "number": 13,
+      "type": "MCQ",
+      "setKey": "DM-S4",
+      "topic": "Decision Making",
+      "subtopic": "Scheduling under constraints",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following must be true of every valid schedule?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Negotiation is held on Monday or Tuesday."
+        },
+        {
+          "id": "B",
+          "textHtml": "Leadership is held on Saturday."
+        },
+        {
+          "id": "C",
+          "textHtml": "Pricing is held on Wednesday or Friday."
+        },
+        {
+          "id": "D",
+          "textHtml": "Strategy is held on Thursday."
+        },
+        {
+          "id": "E",
+          "textHtml": "Marketing is held on Monday or Saturday."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. In all five valid schedules (M N O S P L; N O M S P L; N O P S L M; N O P S M L; N O S P L M), Negotiation is on Monday or Tuesday.</p><p><strong>B</strong>: false in N O P S L M and N O S P L M, where Leadership is on Friday. <strong>C</strong>: false in N O S P L M, where Pricing is on Thursday. <strong>D</strong>: false in N O S P L M, where Strategy is on Wednesday. <strong>E</strong>: false in N O M S P L, where Marketing is on Wednesday.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-14",
+      "section": "DM",
+      "number": 14,
+      "type": "MCQ",
+      "setKey": "DM-S4",
+      "topic": "Decision Making",
+      "subtopic": "Scheduling under constraints",
+      "difficulty": "hard",
+      "stemHtml": "<p>The CEO's calendar is cleared, so condition 3 is dropped: Strategy may now be held on any day. All other conditions remain. How many valid schedules are there now?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10"
+        },
+        {
+          "id": "B",
+          "textHtml": "12"
+        },
+        {
+          "id": "C",
+          "textHtml": "15"
+        },
+        {
+          "id": "D",
+          "textHtml": "18"
+        },
+        {
+          "id": "E",
+          "textHtml": "24"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Place the N–O block (positions 1–2, 2–3, 3–4, 4–5 or 5–6); L must come after it; P is on Tue–Fri and not adjacent to M; S fills the remaining day.</p><ul><li>N–O on Mon–Tue: L, M, P, S on Wed–Sat. P on Wed: M on Fri or Sat (2 ways), L and S fill the rest (2 ways) = 4. P on Thu: M must be on Sat (Wed and Fri are adjacent) and L, S fill Wed, Fri = 2. P on Fri: M on Wed only, L and S fill Thu, Sat = 2. Subtotal 8.</li><li>N–O on Tue–Wed: Mon, Thu, Fri, Sat remain, L on Thu–Sat. P on Thu: M on Mon or Sat. M Mon → L, S on Fri, Sat (2); M Sat → L on Fri, S on Mon (1). P on Fri: M on Mon only (Thu, Sat adjacent) → L, S on Thu, Sat (2). Subtotal 5.</li><li>N–O on Wed–Thu: Mon, Tue, Fri, Sat remain, L on Fri or Sat. P on Tue: M on Fri or Sat, L the other, S Mon (2). P on Fri: M on Mon or Tue; L on Sat; S the other (2). Subtotal 4.</li><li>N–O on Thu–Fri: L on Sat; P on Tue or Wed and M not adjacent among Mon–Wed: P Tue leaves M on Mon or Wed, both adjacent — invalid; P Wed → M Mon, S Tue (1). Subtotal 1.</li><li>N–O on Fri–Sat: no day left for L after N — invalid.</li></ul><p>Total = 8 + 5 + 4 + 1 = <strong>18</strong>, confirmed by enumerating all 720 orderings.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-15",
+      "section": "DM",
+      "number": 15,
+      "type": "MCQ",
+      "setKey": "DM-S5",
+      "topic": "Decision Making",
+      "subtopic": "Business ethics",
+      "difficulty": "easy",
+      "stemHtml": "<p>What is the most appropriate immediate step for Kavya?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Keep the rule unchanged, since it is applied in the same way to every rider."
+        },
+        {
+          "id": "B",
+          "textHtml": "Stop accepting orders from the three neighbourhoods during the festive season."
+        },
+        {
+          "id": "C",
+          "textHtml": "Pause automatic rating-based deactivations while the rule is reviewed, and re-examine recent deactivations of riders from the three neighbourhoods, while continuing to monitor punctuality and order accuracy."
+        },
+        {
+          "id": "D",
+          "textHtml": "Raise every rider's rating across the city by 0.4 points."
+        },
+        {
+          "id": "E",
+          "textHtml": "Tell the journalist that QuickCart's systems are free of bias, and reconsider the rule after the festive season."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. The analysis suggests the rule may be removing riders for reasons outside their control. Pausing the automatic step and reviewing past cases limits further harm, while objective checks keep service standards in place during the festive season.</p><p><strong>A</strong>: ignores evidence that the rule is producing unfair outcomes. <strong>B</strong>: punishes customers in those areas and does not address the unfairness to riders. <strong>D</strong>: the gap affects only riders serving the three areas; a city-wide adjustment does not correct it. <strong>E</strong>: makes a claim the company's own data contradict and delays action.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-16",
+      "section": "DM",
+      "number": 16,
+      "type": "MCQ",
+      "setKey": "DM-S5",
+      "topic": "Decision Making",
+      "subtopic": "Business ethics",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following is the strongest counter to the head of growth's claim that the rule is 'neutral, because it applies to everyone equally'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Riders are self-employed, so QuickCart owes them no duty of fairness."
+        },
+        {
+          "id": "B",
+          "textHtml": "A rule applied identically can still treat people unfairly when the measure it relies on is systematically affected by conditions outside their control, as the ratings data show."
+        },
+        {
+          "id": "C",
+          "textHtml": "The union may call a strike during the festive season."
+        },
+        {
+          "id": "D",
+          "textHtml": "Competing apps use different deactivation thresholds."
+        },
+        {
+          "id": "E",
+          "textHtml": "Customer ratings are always unreliable and should never be used."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. The issue is not how the rule is applied but what it measures: equally good deliveries get lower ratings in the three areas, so the same threshold falls harder on riders there.</p><p><strong>A</strong>: this does not counter the claim; if anything it dismisses the concern. <strong>C</strong>: a practical risk, not an argument that the rule is unfair. <strong>D</strong>: what competitors do does not show whether this rule is fair. <strong>E</strong>: overstated; the problem shown is a specific, systematic gap, not that all ratings are worthless.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-17",
+      "section": "DM",
+      "number": 17,
+      "type": "MCQ",
+      "setKey": "DM-S5",
+      "topic": "Decision Making",
+      "subtopic": "Business ethics",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following changes would best address the problem in a lasting way?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Abolish customer ratings altogether."
+        },
+        {
+          "id": "B",
+          "textHtml": "Raise the deactivation threshold to 4.5 to improve service quality."
+        },
+        {
+          "id": "C",
+          "textHtml": "Assign the three neighbourhoods only to newly joined riders."
+        },
+        {
+          "id": "D",
+          "textHtml": "Pay riders in the three areas a bonus but keep the deactivation rule unchanged."
+        },
+        {
+          "id": "E",
+          "textHtml": "Compare each rider's ratings with those of riders serving the same areas, combine them with objective measures such as punctuality and accuracy, and require a human review with a right of appeal before any deactivation."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> is correct. Comparing like with like removes the area effect, objective measures keep standards meaningful, and human review with appeal catches remaining errors — fixing the cause rather than the symptom.</p><p><strong>A</strong>: throws away useful information about service; the problem is the comparison, not the existence of ratings. <strong>B</strong>: makes the unfair effect on riders in the three areas worse. <strong>C</strong>: shifts the unfairness on to new riders rather than removing it. <strong>D</strong>: compensates them a little while they continue to be deactivated unfairly.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-18",
+      "section": "DM",
+      "number": 18,
+      "type": "MCQ",
+      "setKey": "DM-S5",
+      "topic": "Decision Making",
+      "subtopic": "Evaluating evidence",
+      "difficulty": "hard",
+      "stemHtml": "<p>Before concluding that the rating gap reflects local conditions rather than the riders' own performance, which additional information would be most useful for Kavya to check?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The average age of riders working in the three neighbourhoods."
+        },
+        {
+          "id": "B",
+          "textHtml": "How many orders QuickCart receives from the three neighbourhoods each week."
+        },
+        {
+          "id": "C",
+          "textHtml": "Whether customers in the three neighbourhoods also rate other apps' riders lower."
+        },
+        {
+          "id": "D",
+          "textHtml": "Whether the same riders' ratings change when they deliver in other parts of the city."
+        },
+        {
+          "id": "E",
+          "textHtml": "Which neighbourhoods the head of growth personally lives in or visits."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. If the same riders score lower only when they serve the three areas, the gap comes from local conditions; if they score low everywhere, it reflects the riders themselves. This directly separates the two explanations.</p><p><strong>A</strong>: age does not separate the effect of the area from the effect of the rider. <strong>B</strong>: order volume does not explain who or what causes low ratings. <strong>C</strong>: useful context, but it does not test these riders' own performance as directly. <strong>E</strong>: irrelevant to the cause of the gap.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-19",
+      "section": "DM",
+      "number": 19,
+      "type": "MCQ",
+      "setKey": "DM-S6",
+      "topic": "Decision Making",
+      "subtopic": "Decisions under uncertainty",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which order quantity gives Joseph the highest expected profit, and what is that profit?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "300 roses; ₹9,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "400 roses; ₹12,000"
+        },
+        {
+          "id": "C",
+          "textHtml": "500 roses; ₹10,950"
+        },
+        {
+          "id": "D",
+          "textHtml": "500 roses; ₹15,000"
+        },
+        {
+          "id": "E",
+          "textHtml": "400 roses; ₹11,100"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Profit = 50 × (roses sold) + 5 × (roses left over) − 20 × (roses ordered). For example, ordering 400 with demand 300: 50 × 300 + 5 × 100 − 8,000 = ₹7,500. Profit (₹) for each case:</p><table><tr><th>Order</th><th>Demand 300</th><th>Demand 400</th><th>Demand 500</th><th>Expected profit</th></tr><tr><td>300</td><td>9,000</td><td>9,000</td><td>9,000</td><td>9,000</td></tr><tr><td>400</td><td>7,500</td><td>12,000</td><td>12,000</td><td>11,100</td></tr><tr><td>500</td><td>6,000</td><td>10,500</td><td>15,000</td><td>10,950</td></tr></table><p>Expected profit for 400 = 0.2 × 7,500 + 0.8 × 12,000 = ₹11,100; for 500 = 0.2 × 6,000 + 0.5 × 10,500 + 0.3 × 15,000 = ₹10,950. The best is <strong>400 roses, ₹11,100</strong>. (₹12,000 and ₹15,000 are profits for a single demand level, not expectations.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-20",
+      "section": "DM",
+      "number": 20,
+      "type": "MCQ",
+      "setKey": "DM-S6",
+      "topic": "Decision Making",
+      "subtopic": "Decisions under uncertainty",
+      "difficulty": "medium",
+      "stemHtml": "<p>Joseph has a loan instalment due and wants the order whose profit in the worst case is as high as possible. Which order should he place?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "300 roses"
+        },
+        {
+          "id": "B",
+          "textHtml": "400 roses"
+        },
+        {
+          "id": "C",
+          "textHtml": "500 roses"
+        },
+        {
+          "id": "D",
+          "textHtml": "400 or 500 roses — both are equally good"
+        },
+        {
+          "id": "E",
+          "textHtml": "It cannot be determined from the information given"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Worst-case profits: ordering 300 → ₹9,000 (demand never falls below 300); ordering 400 → ₹7,500; ordering 500 → ₹6,000. The highest worst-case profit (maximin) is from ordering <strong>300 roses</strong>.</p><table><tr><th>Order</th><th>Demand 300</th><th>Demand 400</th><th>Demand 500</th><th>Expected profit</th></tr><tr><td>300</td><td>9,000</td><td>9,000</td><td>9,000</td><td>9,000</td></tr><tr><td>400</td><td>7,500</td><td>12,000</td><td>12,000</td><td>11,100</td></tr><tr><td>500</td><td>6,000</td><td>10,500</td><td>15,000</td><td>10,950</td></tr></table>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "DM-21",
+      "section": "DM",
+      "number": 21,
+      "type": "MCQ",
+      "setKey": "DM-S6",
+      "topic": "Decision Making",
+      "subtopic": "Decisions under uncertainty",
+      "difficulty": "hard",
+      "stemHtml": "<p>A market-research firm offers Joseph a perfectly accurate forecast of the day's demand, delivered before he places his order. What is the most he should pay for it, if he aims to maximise expected profit?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹150"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹1,200"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹1,350"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹3,300"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹12,300"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>With a perfect forecast Joseph orders exactly the demand and earns ₹30 per rose: 9,000 (demand 300), 12,000 (400) or 15,000 (500). Expected profit = 0.2 × 9,000 + 0.5 × 12,000 + 0.3 × 15,000 = ₹12,300.</p><p>Without the forecast his best expected profit is ₹11,100 (order 400). The forecast is worth at most 12,300 − 11,100 = <strong>₹1,200</strong> (the expected value of perfect information). ₹1,350 and ₹3,300 compare against the wrong orders (500 and 300); ₹12,300 is the expected profit itself.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  ]
+}

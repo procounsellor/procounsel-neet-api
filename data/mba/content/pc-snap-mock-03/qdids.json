@@ -1,0 +1,707 @@
+{
+  "sets": [
+    {
+      "key": "QDIDS-S1",
+      "kind": "data",
+      "title": "Enrolment in five courses",
+      "contentHtml": "<p>The table shows the number of students enrolled in five courses at a management institute in one year, and the percentage of women in each course. Every student is enrolled in exactly one course.</p><table><tr><th>Course</th><th>Students enrolled</th><th>Women (% of enrolled)</th></tr><tr><td>Analytics</td><td>480</td><td>35%</td></tr><tr><td>Finance</td><td>600</td><td>40%</td></tr><tr><td>Marketing</td><td>520</td><td>55%</td></tr><tr><td>Operations</td><td>400</td><td>20%</td></tr><tr><td>HR</td><td>300</td><td>70%</td></tr></table>",
+      "section": "QDIDS"
+    },
+    {
+      "key": "QDIDS-S2",
+      "kind": "passage",
+      "title": "Data sufficiency directions",
+      "contentHtml": "<p><strong>Directions (Data Sufficiency):</strong> Each question is followed by two statements, I and II. Decide whether the data in the statements are sufficient to answer the question, and choose:</p><ul><li><strong>A</strong> — if statement I alone is sufficient, but statement II alone is not;</li><li><strong>B</strong> — if statement II alone is sufficient, but statement I alone is not;</li><li><strong>C</strong> — if both statements together are sufficient, but neither alone is;</li><li><strong>D</strong> — if the statements are not sufficient even together.</li></ul>",
+      "section": "QDIDS"
+    }
+  ],
+  "questions": [
+    {
+      "key": "QDIDS-01",
+      "section": "QDIDS",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Percentages",
+      "difficulty": "easy",
+      "stemHtml": "<p>The price of sugar rises by 25%. By what percentage must a family reduce its sugar consumption so that its expenditure on sugar rises by only 10%?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "15%"
+        },
+        {
+          "id": "B",
+          "textHtml": "12%"
+        },
+        {
+          "id": "C",
+          "textHtml": "10%"
+        },
+        {
+          "id": "D",
+          "textHtml": "13.6%"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Expenditure = price × quantity. New expenditure factor 1.10 = 1.25 × (new quantity factor).</p><p>New quantity factor = 1.10 / 1.25 = 0.88, so consumption must fall by <strong>12%</strong>.</p><p><strong>A</strong> (15%) simply subtracts 10 from 25, which ignores that the percentages multiply.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-02",
+      "section": "QDIDS",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Profit and loss",
+      "difficulty": "medium",
+      "stemHtml": "<p>A dishonest trader uses a 900 g weight in place of a 1 kg weight and also sells his goods at 8% above cost price. What is his overall profit percentage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "18%"
+        },
+        {
+          "id": "B",
+          "textHtml": "16.7%"
+        },
+        {
+          "id": "C",
+          "textHtml": "12.5%"
+        },
+        {
+          "id": "D",
+          "textHtml": "20%"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Let the cost price of 1 kg be ₹100, so 900 g costs him ₹90.</p><p>He charges the customer for “1 kg” at 8% above cost: ₹108, but hands over only 900 g (cost ₹90).</p><p>Profit % = (108 − 90) / 90 × 100 = 18/90 × 100 = <strong>20%</strong>.</p><p><strong>A</strong> (18%) adds 8% and 10% instead of combining them multiplicatively: 1.08 × (1000/900) = 1.2.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-03",
+      "section": "QDIDS",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Simple and compound interest",
+      "difficulty": "medium",
+      "stemHtml": "<p>The difference between the compound interest (compounded annually) and the simple interest on a sum of money for 2 years at 8% per annum is ₹96. What is the sum?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹15,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹12,000"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹18,000"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹16,000"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>For 2 years, CI − SI = P × (r/100)².</p><p>96 = P × (0.08)² = P × 0.0064 ⇒ P = 96 / 0.0064 = <strong>₹15,000</strong>.</p><p>Check: SI = 15,000 × 0.16 = 2,400; CI = 15,000 × (1.08² − 1) = 15,000 × 0.1664 = 2,496; difference = 96 ✓.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-04",
+      "section": "QDIDS",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Pipes and cisterns",
+      "difficulty": "medium",
+      "stemHtml": "<p>Pipes A and B can fill an empty tank in 12 hours and 15 hours respectively, while pipe C can empty the full tank in 20 hours. A and B are opened together on the empty tank, and C is also opened after 4 hours. How many hours in all does it take to fill the tank?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10 hours"
+        },
+        {
+          "id": "B",
+          "textHtml": "9 hours"
+        },
+        {
+          "id": "C",
+          "textHtml": "8 hours"
+        },
+        {
+          "id": "D",
+          "textHtml": "7 hours 30 minutes"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Take the tank as 60 units. A fills 5 units/h, B fills 4 units/h, C empties 3 units/h.</p><p>First 4 hours (A + B): 4 × 9 = 36 units. Remaining 24 units at 5 + 4 − 3 = 6 units/h take 4 hours.</p><p>Total = 4 + 4 = <strong>8 hours</strong>.</p><p><strong>A</strong> (10 hours) is the time if all three were open from the start.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-05",
+      "section": "QDIDS",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Boats and streams",
+      "difficulty": "medium",
+      "stemHtml": "<p>A boat whose speed in still water is 8 km/h takes 2 hours longer to travel 30 km upstream than to travel 30 km downstream. What is the speed of the stream?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3 km/h"
+        },
+        {
+          "id": "B",
+          "textHtml": "2 km/h"
+        },
+        {
+          "id": "C",
+          "textHtml": "1.5 km/h"
+        },
+        {
+          "id": "D",
+          "textHtml": "4 km/h"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Let the stream speed be s. Then 30/(8 − s) − 30/(8 + s) = 2 ⇒ 30 × 2s = 2(64 − s²) ⇒ s² + 30s − 64 = 0 ⇒ (s + 32)(s − 2) = 0 ⇒ s = <strong>2 km/h</strong>.</p><p>Check: upstream 30/6 = 5 h, downstream 30/10 = 3 h, difference 2 h ✓. With s = 3 the difference would be 6 − 2.73 ≈ 3.27 h.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-06",
+      "section": "QDIDS",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Mixtures and replacement",
+      "difficulty": "medium",
+      "stemHtml": "<p>A vessel contains 60 litres of pure milk. 12 litres are taken out and replaced with water. This operation is performed three times in all. How much milk does the vessel contain at the end?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "30.72 litres"
+        },
+        {
+          "id": "B",
+          "textHtml": "24 litres"
+        },
+        {
+          "id": "C",
+          "textHtml": "32.4 litres"
+        },
+        {
+          "id": "D",
+          "textHtml": "28.8 litres"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Each operation removes 12/60 = 1/5 of whatever milk is present, leaving 4/5 of it.</p><p>Milk left = 60 × (4/5)³ = 60 × 64/125 = <strong>30.72 litres</strong>.</p><p><strong>B</strong> (24 litres) wrongly assumes 12 litres of <em>milk</em> is removed each time (60 − 36); after the first step, the 12 litres removed are part water.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-07",
+      "section": "QDIDS",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Quadratic equations",
+      "difficulty": "medium",
+      "stemHtml": "<p>If α and β are the roots of x² − 5x + 3 = 0, what is the value of α³ + β³?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "110"
+        },
+        {
+          "id": "B",
+          "textHtml": "98"
+        },
+        {
+          "id": "C",
+          "textHtml": "116"
+        },
+        {
+          "id": "D",
+          "textHtml": "80"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>α + β = 5 and αβ = 3.</p><p>α³ + β³ = (α + β)³ − 3αβ(α + β) = 125 − 3 × 3 × 5 = 125 − 45 = <strong>80</strong>.</p><p><strong>C</strong> (116) uses 3αβ instead of 3αβ(α + β).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-08",
+      "section": "QDIDS",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Progressions",
+      "difficulty": "medium",
+      "stemHtml": "<p>The second term of a geometric progression is 6 and its fifth term is 162. What is the sum of its first six terms?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1,456"
+        },
+        {
+          "id": "B",
+          "textHtml": "364"
+        },
+        {
+          "id": "C",
+          "textHtml": "728"
+        },
+        {
+          "id": "D",
+          "textHtml": "486"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>ar = 6 and ar⁴ = 162 ⇒ r³ = 27 ⇒ r = 3, a = 2.</p><p>S₆ = a(r⁶ − 1)/(r − 1) = 2(729 − 1)/2 = <strong>728</strong>.</p><p>(Terms: 2, 6, 18, 54, 162, 486.) <strong>D</strong> is just the sixth term.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-09",
+      "section": "QDIDS",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Inequalities and modulus",
+      "difficulty": "hard",
+      "stemHtml": "<p>How many ordered pairs of integers (x, y) satisfy |x| + |y| ≤ 3?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "25"
+        },
+        {
+          "id": "B",
+          "textHtml": "24"
+        },
+        {
+          "id": "C",
+          "textHtml": "13"
+        },
+        {
+          "id": "D",
+          "textHtml": "49"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Count by x:</p><ul><li>x = 0: |y| ≤ 3 → 7 values.</li><li>x = ±1: |y| ≤ 2 → 5 values each → 10.</li><li>x = ±2: |y| ≤ 1 → 3 values each → 6.</li><li>x = ±3: y = 0 → 1 value each → 2.</li></ul><p>Total = 7 + 10 + 6 + 2 = <strong>25</strong>. (In general |x| + |y| ≤ n has 2n² + 2n + 1 integer solutions.)</p><p><strong>D</strong> (49) counts the full square −3 ≤ x, y ≤ 3.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-10",
+      "section": "QDIDS",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Triangles",
+      "difficulty": "medium",
+      "stemHtml": "<p>In triangle ABC, AB = 12 cm, AC = 8 cm and BC = 15 cm. The bisector of angle A meets BC at D. What is the length of BD?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "6 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "9 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "7.5 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "10 cm"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>By the angle bisector theorem, BD : DC = AB : AC = 12 : 8 = 3 : 2.</p><p>BD = 15 × 3/5 = <strong>9 cm</strong> (and DC = 6 cm).</p><p><strong>A</strong> is DC; <strong>C</strong> would be the midpoint, which is where the median, not the angle bisector, meets BC.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-11",
+      "section": "QDIDS",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Circles",
+      "difficulty": "hard",
+      "stemHtml": "<p>Two circles of radii 8 cm and 3 cm have their centres 13 cm apart. What is the length of a direct (external) common tangent to the two circles?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "13 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "4√3 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "10 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "12 cm"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Length of a direct common tangent = √(d² − (r₁ − r₂)²) = √(13² − 5²) = √(169 − 25) = √144 = <strong>12 cm</strong>.</p><p><strong>B</strong> (4√3 = √48) is the <em>transverse</em> common tangent, √(d² − (r₁ + r₂)²) = √(169 − 121).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-12",
+      "section": "QDIDS",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Permutations and Combinations",
+      "subtopic": "Selections with conditions",
+      "difficulty": "medium",
+      "stemHtml": "<p>A committee of 4 is to be chosen from 6 men and 5 women. In how many ways can this be done if the committee must include at least 2 women?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "360"
+        },
+        {
+          "id": "B",
+          "textHtml": "210"
+        },
+        {
+          "id": "C",
+          "textHtml": "215"
+        },
+        {
+          "id": "D",
+          "textHtml": "225"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<ul><li>2 women, 2 men: C(5,2) × C(6,2) = 10 × 15 = 150</li><li>3 women, 1 man: C(5,3) × C(6,1) = 10 × 6 = 60</li><li>4 women: C(5,4) = 5</li></ul><p>Total = 150 + 60 + 5 = <strong>215</strong>.</p><p>Check by complement: C(11,4) − [C(6,4) + C(5,1)C(6,3)] = 330 − (15 + 100) = 215 ✓.</p><p><strong>A</strong> (360 = C(5,2) × C(9,2)) “fixes 2 women and picks any 2 others”, which counts many committees more than once.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-13",
+      "section": "QDIDS",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Probability",
+      "subtopic": "Drawing without replacement",
+      "difficulty": "medium",
+      "stemHtml": "<p>A box contains 5 red and 4 blue balls. Three balls are drawn at random without replacement. What is the probability that at least one of them is blue?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "37/42"
+        },
+        {
+          "id": "B",
+          "textHtml": "5/42"
+        },
+        {
+          "id": "C",
+          "textHtml": "20/21"
+        },
+        {
+          "id": "D",
+          "textHtml": "31/42"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>P(no blue) = P(all three red) = C(5,3)/C(9,3) = 10/84 = 5/42.</p><p>P(at least one blue) = 1 − 5/42 = <strong>37/42</strong>.</p><p><strong>B</strong> is the probability of the complement (all red).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-14",
+      "section": "QDIDS",
+      "number": 14,
+      "type": "MCQ",
+      "setKey": "QDIDS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Table – totals",
+      "difficulty": "easy",
+      "stemHtml": "<p>What is the total number of women enrolled across the five courses?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "946"
+        },
+        {
+          "id": "B",
+          "textHtml": "984"
+        },
+        {
+          "id": "C",
+          "textHtml": "1,016"
+        },
+        {
+          "id": "D",
+          "textHtml": "1,050"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Women and men in each course (women = enrolled × %):</p><table><tr><th>Course</th><th>Women</th><th>Men</th></tr><tr><td>Analytics</td><td>168</td><td>312</td></tr><tr><td>Finance</td><td>240</td><td>360</td></tr><tr><td>Marketing</td><td>286</td><td>234</td></tr><tr><td>Operations</td><td>80</td><td>320</td></tr><tr><td>HR</td><td>210</td><td>90</td></tr><tr><td><strong>Total</strong></td><td>984</td><td>1,316</td></tr></table><p>Total women = 168 + 240 + 286 + 80 + 210 = <strong>984</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-15",
+      "section": "QDIDS",
+      "number": 15,
+      "type": "MCQ",
+      "setKey": "QDIDS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Table – comparison",
+      "difficulty": "medium",
+      "stemHtml": "<p>In which course is the number of men the highest?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Operations"
+        },
+        {
+          "id": "B",
+          "textHtml": "Analytics"
+        },
+        {
+          "id": "C",
+          "textHtml": "Finance"
+        },
+        {
+          "id": "D",
+          "textHtml": "Marketing"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Women and men in each course (women = enrolled × %):</p><table><tr><th>Course</th><th>Women</th><th>Men</th></tr><tr><td>Analytics</td><td>168</td><td>312</td></tr><tr><td>Finance</td><td>240</td><td>360</td></tr><tr><td>Marketing</td><td>286</td><td>234</td></tr><tr><td>Operations</td><td>80</td><td>320</td></tr><tr><td>HR</td><td>210</td><td>90</td></tr><tr><td><strong>Total</strong></td><td>984</td><td>1,316</td></tr></table><p>Men: Finance 360 &gt; Operations 320 &gt; Analytics 312 &gt; Marketing 234 &gt; HR 90. The answer is <strong>Finance</strong>.</p><p>Operations has the highest <em>percentage</em> of men (80%), but Finance has the most men because its enrolment is larger.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-16",
+      "section": "QDIDS",
+      "number": 16,
+      "type": "MCQ",
+      "setKey": "QDIDS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Table – percentage difference",
+      "difficulty": "hard",
+      "stemHtml": "<p>The number of women in Marketing is approximately what percentage more than the number of women in Analytics?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "57.1%"
+        },
+        {
+          "id": "B",
+          "textHtml": "41.3%"
+        },
+        {
+          "id": "C",
+          "textHtml": "63.5%"
+        },
+        {
+          "id": "D",
+          "textHtml": "70.2%"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Women and men in each course (women = enrolled × %):</p><table><tr><th>Course</th><th>Women</th><th>Men</th></tr><tr><td>Analytics</td><td>168</td><td>312</td></tr><tr><td>Finance</td><td>240</td><td>360</td></tr><tr><td>Marketing</td><td>286</td><td>234</td></tr><tr><td>Operations</td><td>80</td><td>320</td></tr><tr><td>HR</td><td>210</td><td>90</td></tr><tr><td><strong>Total</strong></td><td>984</td><td>1,316</td></tr></table><p>Women: Marketing = 520 × 55% = 286; Analytics = 480 × 35% = 168.</p><p>(286 − 168) / 168 × 100 = 118/168 × 100 ≈ <strong>70.2%</strong>.</p><p><strong>A</strong> (57.1%) compares the percentages 55% and 35% directly, ignoring the different enrolments. <strong>B</strong> (41.3%) is how much <em>fewer</em> Analytics has than Marketing (118/286).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-17",
+      "section": "QDIDS",
+      "number": 17,
+      "type": "MCQ",
+      "setKey": "QDIDS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Table – share",
+      "difficulty": "hard",
+      "stemHtml": "<p>Women form approximately what percentage of the total enrolment of the five courses taken together?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "42.8%"
+        },
+        {
+          "id": "B",
+          "textHtml": "44.0%"
+        },
+        {
+          "id": "C",
+          "textHtml": "40.5%"
+        },
+        {
+          "id": "D",
+          "textHtml": "45.2%"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Women and men in each course (women = enrolled × %):</p><table><tr><th>Course</th><th>Women</th><th>Men</th></tr><tr><td>Analytics</td><td>168</td><td>312</td></tr><tr><td>Finance</td><td>240</td><td>360</td></tr><tr><td>Marketing</td><td>286</td><td>234</td></tr><tr><td>Operations</td><td>80</td><td>320</td></tr><tr><td>HR</td><td>210</td><td>90</td></tr><tr><td><strong>Total</strong></td><td>984</td><td>1,316</td></tr></table><p>Total enrolment = 480 + 600 + 520 + 400 + 300 = 2,300.</p><p>Share of women = 984 / 2,300 × 100 ≈ <strong>42.8%</strong>.</p><p><strong>B</strong> (44%) is the simple average of the five percentages, which is wrong because the courses have different sizes.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-18",
+      "section": "QDIDS",
+      "number": 18,
+      "type": "MCQ",
+      "setKey": "QDIDS-S2",
+      "topic": "Data Sufficiency",
+      "subtopic": "Ages",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is Ravi’s present age?</p><p>I. Ravi is 4 years older than Sunil.</p><p>II. Five years ago, Ravi’s age was twice Sunil’s age.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither alone is"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>I alone:</strong> R = S + 4 — one equation, two unknowns. Not sufficient.</p><p><strong>II alone:</strong> R − 5 = 2(S − 5) — again two unknowns. Not sufficient.</p><p><strong>Together:</strong> S + 4 − 5 = 2S − 10 ⇒ S = 9, R = 13. Sufficient. (Check: five years ago 8 = 2 × 4 ✓.)</p><p>Hence <strong>C</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-19",
+      "section": "QDIDS",
+      "number": 19,
+      "type": "MCQ",
+      "setKey": "QDIDS-S2",
+      "topic": "Data Sufficiency",
+      "subtopic": "Number system",
+      "difficulty": "hard",
+      "stemHtml": "<p>n is an integer. Is n odd?</p><p>I. n² + n is even.</p><p>II. n² + 2n + 1 is even.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither alone is"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>I alone:</strong> n² + n = n(n + 1) is a product of two consecutive integers, which is even for <em>every</em> integer n. It tells us nothing. Not sufficient.</p><p><strong>II alone:</strong> n² + 2n + 1 = (n + 1)². A square is even only when the number itself is even, so n + 1 is even and n is odd. The answer is a definite “yes”. Sufficient.</p><p>Hence <strong>B</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-20",
+      "section": "QDIDS",
+      "number": 20,
+      "type": "MCQ",
+      "setKey": "QDIDS-S2",
+      "topic": "Data Sufficiency",
+      "subtopic": "Algebra",
+      "difficulty": "medium",
+      "stemHtml": "<p>x and y are positive integers. What is the value of x?</p><p>I. xy = 24</p><p>II. x &gt; y</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither alone is"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>I alone:</strong> x could be 1, 2, 3, 4, 6, 8, 12 or 24. Not sufficient. <strong>II alone</strong> clearly does not fix x.</p><p><strong>Together:</strong> (x, y) can be (24, 1), (12, 2), (8, 3) or (6, 4) — still four values of x. Not sufficient.</p><p>Hence <strong>D</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1061 @@
+{
+  "sets": [
+    {
+      "key": "VALR-S1",
+      "kind": "passage",
+      "section": "VALR",
+      "title": "The ribbon and the wrench",
+      "contentHtml": "<p>Read the passage and answer the questions that follow.</p><p>Every city has a few structures that its officials love to open and many that they would rather not have to repair. A new flyover arrives with a ribbon, a plaque and a photograph in the next morning's paper; the resurfacing of an old one arrives with a diversion sign and a stream of complaints. It is not surprising, then, that public budgets in many countries show a persistent tilt: money for new assets is found with relative ease, while money to keep existing assets working is deferred, trimmed or quietly diverted. Engineers have a rule of thumb for what this costs. A rupee of maintenance skipped today tends to become several rupees of rehabilitation a decade later, and a structure that is allowed to cross a certain threshold of decay often has to be rebuilt rather than repaired.</p><p>The usual explanation is political: maintenance is invisible, and invisible work wins no votes. That is true but incomplete. The tilt appears even in organisations that face no elections — in companies, universities and hospitals — and its roots lie partly in how such organisations keep their accounts. A new asset appears on the books as something the organisation owns; spending on maintenance appears as an expense that reduces this year's surplus. A manager judged on the year's numbers therefore has every reason to postpone the expense, and the deterioration he leaves behind appears nowhere on the books until it becomes a crisis, by which time he has usually moved on.</p><p>There is also a quieter cause. Maintenance is the work of people whose success consists of nothing happening. A water-supply engineer who spends a career preventing pipe bursts produces, as her main achievement, a long series of uneventful years. Organisations are poor at noticing absences, and so they are poor at rewarding the people who produce them. Over time the ambitious learn to seek out projects that leave something to point at.</p><p>None of this is an argument against building. Growing cities need new roads and growing firms need new plants. The argument is against a way of accounting — financial and moral — in which creation is credited and care is not. Some cities have begun to publish, alongside their budgets, an estimate of the maintenance they have deferred, treating it as a debt owed to the future. It is a modest step, but it makes visible a cost that used to accumulate in silence. The more radical step would be to celebrate, occasionally, the bridge that did not fall down.</p>"
+    },
+    {
+      "key": "VALR-S2",
+      "kind": "passage",
+      "section": "VALR",
+      "title": "Why waiting feels long",
+      "contentHtml": "<p>Read the passage and answer the questions that follow.</p><p>Operations researchers have spent a century learning how to shorten queues: add a counter, split the line, let customers book a slot. Less attention went, until fairly recently, to a stranger finding — that how long a wait feels and how long it lasts are only loosely related, and that customers' satisfaction tracks the first far more closely than the second. A wait of ten minutes in a line that moves steadily is often remembered as shorter than a wait of seven minutes in a line that stalls and lurches.</p><p>Several regularities have emerged. Unoccupied time feels longer than occupied time, which is why a hotel that installed mirrors beside its lifts heard fewer complaints about slow lifts without making them any faster. Uncertain waits feel longer than known ones: a passenger told that the train is twenty minutes late is calmer than one told nothing for fifteen. Unexplained waits feel longer than explained ones, and waits that seem unfair — someone who arrived later being served first — feel longest of all. Indeed, people will often accept a longer average wait in a single serpentine line over a shorter average wait in several parallel lines, because the single line guarantees that no one overtakes them.</p><p>It is tempting to treat these findings as a licence for manipulation, and some firms have done so: progress bars that advance quickly at first and slowly at the end, or estimated waiting times deliberately inflated so that service always seems to arrive early. These tricks work, for a while. But they borrow against a resource that is hard to rebuild. A customer who discovers that the displayed estimate is padded learns to discount every estimate, and the calming effect of information — which depended on its being believed — disappears.</p><p>The more durable lesson is that a queue is not only a mechanical problem of arrival and service rates but also a social arrangement, judged by the standards people apply to social arrangements: honesty, fairness, respect for their time. A firm that cannot shorten a wait can still make it truthful and fair, and that is frequently what customers were asking for all along.</p>"
+    },
+    {
+      "key": "VALR-S3",
+      "kind": "passage",
+      "section": "VALR",
+      "title": "In defence of boredom",
+      "contentHtml": "<p>Read the passage and answer the questions that follow.</p><p>Boredom has a poor reputation. It is treated as a failure — of the bored person, who ought to have found something to do, or of whoever was supposed to keep him entertained. A whole industry now exists to make sure that no one need endure it for more than a few seconds: a phone in the pocket guarantees that every queue, every commute and every pause in conversation can be filled.</p><p>Psychologists who study boredom describe it differently. On their account it is a signal, much like hunger or pain: an unpleasant state that tells us that our current activity is failing to engage our capacities and that we should look for something else. Like other signals, it is useful precisely because it is unpleasant. A person who never felt hungry would starve not for lack of food but for lack of the prompt to look for it.</p><p>Seen this way, the trouble with constant distraction is not that it is idle but that it silences the signal without answering it. Scrolling relieves the discomfort of boredom much as a painkiller relieves a toothache: the feeling goes, the cause remains. The bored person who reaches for a phone does not discover what she would rather be doing; she merely stops wanting to know. Several writers have described their best ideas as arriving during long stretches of tedium — on train journeys, in waiting rooms — not because tedium is creative in itself, but because it eventually drove them to make something with which to fill it.</p><p>The argument should not be pressed too far. Some boredom is simply the cost of doing necessary but repetitive work, and nothing much is learned by sitting with it. But a culture that treats every flicker of boredom as a malfunction to be fixed may be losing one of the few prompts that sends people looking for what they actually care about.</p>"
+    },
+    {
+      "key": "VALR-S4",
+      "kind": "passage",
+      "section": "VALR",
+      "title": "Poem: Mending",
+      "contentHtml": "<p>Read the following poem and answer the questions that follow.</p><p><strong>Mending</strong></p><p>My mother mended nets on the harbour wall<br>each evening when the boats came in,<br>her needle quick, her eyes on the water,<br>counting the hulls the way some people pray.</p><p>She never spoke of the ones that did not return.<br>She only mended — knot over knot,<br>pulling each hole shut as if the sea<br>could be taught to hold what it was given.</p><p>Now the boats have engines, and the nets are nylon,<br>bought new each season, thrown away when torn.<br>I keep her needle in a kitchen drawer.<br>Some nights I take it out and turn it in my hand,<br>a small bone key to a door no longer there.</p>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "VALR-01",
+      "section": "VALR",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "VALR-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main Idea",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following best captures the central argument of the passage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "New infrastructure projects are usually unnecessary and should be postponed in favour of repairs."
+        },
+        {
+          "id": "B",
+          "textHtml": "Politicians alone are responsible for the neglect of public assets."
+        },
+        {
+          "id": "C",
+          "textHtml": "Engineers, rather than managers, should decide how organisations divide their budgets."
+        },
+        {
+          "id": "D",
+          "textHtml": "Organisations tend to credit the creation of new assets and neglect their upkeep, partly because of how costs and achievements are recorded and noticed, and this bias proves expensive."
+        },
+        {
+          "id": "E",
+          "textHtml": "Accounting rules should be changed so that maintenance spending is recorded as an asset."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. The passage explains the tilt towards new assets (paragraph 1), traces it to accounting and to the invisibility of prevented failures (paragraphs 2–3), and argues against a way of accounting 'in which creation is credited and care is not' (paragraph 4).</p><p><strong>A</strong>: the author says plainly, 'None of this is an argument against building.' <strong>B</strong>: the political explanation is called 'true but incomplete'; the tilt also appears in organisations that face no elections. <strong>C</strong>: the passage never proposes transferring budget control to engineers. <strong>E</strong>: the passage mentions publishing an estimate of deferred maintenance, not reclassifying maintenance as an asset; this is too narrow and not what the author argues.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-02",
+      "section": "VALR",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "VALR-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Detail",
+      "difficulty": "easy",
+      "stemHtml": "<p>According to the passage, why does the bias towards new assets appear even in organisations that face no elections?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Maintenance spending reduces the current year's reported surplus, while the cost of skipping it does not show on the books until much later, so managers judged on annual numbers postpone it."
+        },
+        {
+          "id": "B",
+          "textHtml": "Such organisations usually have more money available for new projects than governments do."
+        },
+        {
+          "id": "C",
+          "textHtml": "Engineers in such organisations prefer designing new structures to repairing old ones."
+        },
+        {
+          "id": "D",
+          "textHtml": "Maintenance work in companies and hospitals is technically more difficult than new construction."
+        },
+        {
+          "id": "E",
+          "textHtml": "Regulators require these organisations to invest a fixed share of their budgets in new assets."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. Paragraph 2: a new asset 'appears on the books as something the organisation owns', maintenance 'appears as an expense that reduces this year's surplus', and the deterioration 'appears nowhere on the books until it becomes a crisis'.</p><p><strong>B</strong>: the passage says nothing about relative budgets. <strong>C</strong>: the passage speaks of ambitious people seeking visible projects, but does not give engineers' preferences as the reason the tilt appears without elections. <strong>D</strong>: difficulty is never mentioned. <strong>E</strong>: no such regulation is mentioned.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-03",
+      "section": "VALR",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "VALR-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "hard",
+      "stemHtml": "<p>The author's remark that organisations 'are poor at noticing absences' most directly implies that:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "maintenance engineers should publicise their achievements more aggressively."
+        },
+        {
+          "id": "B",
+          "textHtml": "uneventful years usually indicate that an engineer has not been working hard."
+        },
+        {
+          "id": "C",
+          "textHtml": "organisations should stop rewarding people who complete new projects."
+        },
+        {
+          "id": "D",
+          "textHtml": "water-supply engineers are, on the whole, less ambitious than other professionals."
+        },
+        {
+          "id": "E",
+          "textHtml": "work whose success consists of preventing failures is likely to be under-rewarded compared with work that produces visible results."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> is correct. The remark is followed by 'and so they are poor at rewarding the people who produce them' (absences = bursts that never happened), and 'the ambitious learn to seek out projects that leave something to point at'.</p><p><strong>A</strong>: the author diagnoses a bias in the organisation; he does not prescribe self-promotion by engineers. <strong>B</strong>: this reverses the point: the uneventful years are the engineer's achievement. <strong>C</strong>: the author does not argue against building or against rewarding it; he wants care to be credited as well. <strong>D</strong>: the passage says ambitious people move towards visible projects, not that maintenance engineers lack ambition.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-04",
+      "section": "VALR",
+      "number": 4,
+      "type": "MCQ",
+      "setKey": "VALR-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Tone",
+      "difficulty": "medium",
+      "stemHtml": "<p>The final sentence of the passage ('The more radical step would be to celebrate, occasionally, the bridge that did not fall down') is best described as:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a sarcastic dismissal of the idea of publishing deferred-maintenance estimates."
+        },
+        {
+          "id": "B",
+          "textHtml": "a wry suggestion that organisations should deliberately give recognition to failures prevented, extending the argument that care deserves credit."
+        },
+        {
+          "id": "C",
+          "textHtml": "a literal proposal that cities hold a ceremony for every bridge that remains standing."
+        },
+        {
+          "id": "D",
+          "textHtml": "an admission that the author's argument cannot be put into practice."
+        },
+        {
+          "id": "E",
+          "textHtml": "a warning that many bridges are about to collapse."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. The sentence is gently ironic in form (one does not normally celebrate a non-event) but serious in intent: it pushes the passage's argument — make the value of maintenance visible — one step further than publishing deferred-maintenance estimates.</p><p><strong>A</strong>: the author calls that 'a modest step' that 'makes visible a cost', which is approval, not dismissal. <strong>C</strong>: 'occasionally' and the playful phrasing show it is not a literal programme of ceremonies. <strong>D</strong>: the sentence offers a further step, not a concession of impracticality. <strong>E</strong>: no imminent collapse is predicted; the bridge 'did not fall down'.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-05",
+      "section": "VALR",
+      "number": 5,
+      "type": "MCQ",
+      "setKey": "VALR-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Detail",
+      "difficulty": "easy",
+      "stemHtml": "<p>According to the passage, why do many people prefer a single serpentine line to several parallel lines?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The single line always has a shorter average waiting time."
+        },
+        {
+          "id": "B",
+          "textHtml": "The single line takes up less floor space."
+        },
+        {
+          "id": "C",
+          "textHtml": "The single line guarantees that no one who arrived later is served before them."
+        },
+        {
+          "id": "D",
+          "textHtml": "The single line allows customers to book a time slot."
+        },
+        {
+          "id": "E",
+          "textHtml": "The single line hides from customers how many people are ahead of them."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. Paragraph 2: people accept a longer average wait in a single line 'because the single line guarantees that no one overtakes them'.</p><p><strong>A</strong>: the passage says the opposite: people accept a <em>longer</em> average wait in it. <strong>B</strong>: space is never mentioned. <strong>D</strong>: booking slots is listed as a separate queue-shortening technique. <strong>E</strong>: nothing is said about hiding queue length; the stated reason is fairness.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-06",
+      "section": "VALR",
+      "number": 6,
+      "type": "MCQ",
+      "setKey": "VALR-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Author's Attitude",
+      "difficulty": "medium",
+      "stemHtml": "<p>The author's attitude towards firms that deliberately inflate their estimated waiting times is best described as:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "critical, because the tactic erodes the trust on which the calming effect of waiting information depends."
+        },
+        {
+          "id": "B",
+          "textHtml": "approving, since the tactic makes service seem to arrive early and so raises satisfaction."
+        },
+        {
+          "id": "C",
+          "textHtml": "neutral, since the passage reports the practice without evaluating it."
+        },
+        {
+          "id": "D",
+          "textHtml": "outraged, since the practice is illegal and should be punished."
+        },
+        {
+          "id": "E",
+          "textHtml": "dismissive, since the tactic never has any effect on customers."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. Paragraph 3: such tricks 'work, for a while' but 'borrow against a resource that is hard to rebuild'; once customers discover the padding they 'discount every estimate' and the calming effect of information 'disappears'.</p><p><strong>B</strong>: the author concedes it works briefly but argues it backfires; he does not approve. <strong>C</strong>: the author clearly evaluates it as self-defeating. <strong>D</strong>: legality and punishment are never raised; the tone is reasoned, not outraged. <strong>E</strong>: the author explicitly says 'These tricks work, for a while.'</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-07",
+      "section": "VALR",
+      "number": 7,
+      "type": "MCQ",
+      "setKey": "VALR-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Purpose",
+      "difficulty": "medium",
+      "stemHtml": "<p>The example of the hotel that installed mirrors beside its lifts is used primarily to illustrate that:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "hotels care more about appearance than about service."
+        },
+        {
+          "id": "B",
+          "textHtml": "mechanical improvements to queues are of no value."
+        },
+        {
+          "id": "C",
+          "textHtml": "uncertainty makes waits feel longer than they are."
+        },
+        {
+          "id": "D",
+          "textHtml": "customers prefer to be told the reason for a delay."
+        },
+        {
+          "id": "E",
+          "textHtml": "giving people something to occupy them can reduce how long a wait feels without reducing how long it actually lasts."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> is correct. It follows directly from 'Unoccupied time feels longer than occupied time': complaints fell 'without making them [the lifts] any faster'.</p><p><strong>A</strong>: the example is about perceived waiting, not hotel priorities. <strong>B</strong>: the passage never says this; it says perception matters as well. <strong>C</strong>: that is a separate regularity illustrated by the train example. <strong>D</strong>: that is the 'unexplained waits' regularity, not the point of the mirror example.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-08",
+      "section": "VALR",
+      "number": 8,
+      "type": "MCQ",
+      "setKey": "VALR-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Application",
+      "difficulty": "hard",
+      "stemHtml": "<p>A government passport office cannot add counters or staff this year. Which of the following measures is most consistent with the passage's recommendations?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Display a waiting estimate about double the real figure, so that applicants are pleasantly surprised when they are called early."
+        },
+        {
+          "id": "B",
+          "textHtml": "Display each applicant's position in the queue with an honest, regularly updated waiting estimate, and serve tokens strictly in the order they were issued."
+        },
+        {
+          "id": "C",
+          "textHtml": "Let applicants who pay an extra fee move to the front of the queue."
+        },
+        {
+          "id": "D",
+          "textHtml": "Remove the token display and install television screens, so that applicants watch programmes instead of the queue."
+        },
+        {
+          "id": "E",
+          "textHtml": "Ask applicants to wait outside the building so that the hall does not look crowded."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. The passage's 'durable lesson' is that a firm that cannot shorten a wait 'can still make it truthful and fair'. This option makes the wait known (reducing uncertainty), honest (no padding) and fair (no overtaking).</p><p><strong>A</strong>: this is exactly the padding the author warns destroys the credibility of all estimates. <strong>C</strong>: being overtaken by later arrivals is what makes waits 'feel longest of all'. <strong>D</strong>: occupying time helps, but removing the display makes the wait uncertain, which the passage says makes it feel longer; it is weaker than an honest, fair display. <strong>E</strong>: this does nothing for honesty, fairness or occupied time and is not supported by the passage.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-09",
+      "section": "VALR",
+      "number": 9,
+      "type": "MCQ",
+      "setKey": "VALR-S3",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "easy",
+      "stemHtml": "<p>The comparison between boredom and hunger is used mainly to suggest that:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "boredom is as physically dangerous as starvation."
+        },
+        {
+          "id": "B",
+          "textHtml": "people often eat when they are bored."
+        },
+        {
+          "id": "C",
+          "textHtml": "boredom is a physical illness that needs treatment."
+        },
+        {
+          "id": "D",
+          "textHtml": "the unpleasantness of boredom is part of what makes it useful."
+        },
+        {
+          "id": "E",
+          "textHtml": "hunger is a more reliable signal than boredom."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. The passage says boredom, like other signals, 'is useful precisely because it is unpleasant'; a person who never felt hungry would lack 'the prompt to look for' food.</p><p><strong>A</strong>: the comparison concerns how signals work, not the degree of danger. <strong>B</strong>: no link between boredom and eating is made. <strong>C</strong>: the passage calls it a signal, and warns against treating it as 'a malfunction to be fixed'. <strong>E</strong>: no ranking of signals is offered.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-10",
+      "section": "VALR",
+      "number": 10,
+      "type": "MCQ",
+      "setKey": "VALR-S3",
+      "topic": "Reading Comprehension",
+      "subtopic": "Detail",
+      "difficulty": "medium",
+      "stemHtml": "<p>According to the passage, what is the main problem with relieving boredom through constant distraction?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "It wastes time that could have been spent on productive work."
+        },
+        {
+          "id": "B",
+          "textHtml": "It is ineffective at relieving the discomfort of boredom."
+        },
+        {
+          "id": "C",
+          "textHtml": "It removes the discomfort without responding to what the discomfort was signalling."
+        },
+        {
+          "id": "D",
+          "textHtml": "It makes people less willing to talk to one another."
+        },
+        {
+          "id": "E",
+          "textHtml": "It is promoted by an industry that profits from it."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. Paragraph 3: distraction 'silences the signal without answering it' — like a painkiller for a toothache, 'the feeling goes, the cause remains'.</p><p><strong>A</strong>: the author explicitly says the trouble is 'not that it is idle'. <strong>B</strong>: the passage says scrolling does relieve the discomfort; that is the problem. <strong>D</strong>: sociability is not discussed. <strong>E</strong>: the industry is mentioned, but the passage does not give its profits as the problem with distraction.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-11",
+      "section": "VALR",
+      "number": 11,
+      "type": "MCQ",
+      "setKey": "VALR-S3",
+      "topic": "Reading Comprehension",
+      "subtopic": "Application",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following situations best illustrates the value of boredom as the passage describes it?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A retired teacher, restless during a month without television after moving house, begins teaching neighbourhood children to read and finds it the most absorbing work she has done in years."
+        },
+        {
+          "id": "B",
+          "textHtml": "A clerk patiently endures hours of repetitive data entry because the work must be done."
+        },
+        {
+          "id": "C",
+          "textHtml": "A student watches short videos throughout a long wait at the dentist's and leaves feeling relaxed."
+        },
+        {
+          "id": "D",
+          "textHtml": "A novelist spends afternoons in railway waiting rooms because she believes tedium itself generates ideas."
+        },
+        {
+          "id": "E",
+          "textHtml": "A manager fills every idle minute of his team's day with online training modules so that no one is ever bored."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. The teacher's boredom is not silenced; it pushes her to look for something else, and she discovers what she cares about — exactly the 'prompt' the passage values.</p><p><strong>B</strong>: the author says such boredom is 'simply the cost' of repetitive work and 'nothing much is learned by sitting with it'. <strong>C</strong>: this is distraction that silences the signal without answering it. <strong>D</strong>: the passage says ideas came 'not because tedium is creative in itself'; the novelist misreads the mechanism. <strong>E</strong>: this treats boredom as a malfunction to be fixed, which the author criticises.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-12",
+      "section": "VALR",
+      "number": 12,
+      "type": "MCQ",
+      "setKey": "VALR-S4",
+      "topic": "Reading Comprehension",
+      "subtopic": "Poetry",
+      "difficulty": "easy",
+      "stemHtml": "<p>The line 'counting the hulls the way some people pray' suggests that the mother's counting was:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a routine part of a job keeping an inventory of the harbour's boats."
+        },
+        {
+          "id": "B",
+          "textHtml": "a sign that she was deeply religious and prayed every evening at the harbour."
+        },
+        {
+          "id": "C",
+          "textHtml": "an expression of indifference towards the fishermen."
+        },
+        {
+          "id": "D",
+          "textHtml": "a way of checking which boats needed their nets repaired."
+        },
+        {
+          "id": "E",
+          "textHtml": "an anxious, almost devotional act of hoping that every boat had come back safely."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> is correct. Counting the boats 'the way some people pray', with 'her eyes on the water', and the next stanza's reference to 'the ones that did not return', show that the counting expressed hope and fear for the boats' safe return.</p><p><strong>A</strong>: nothing suggests she was employed to keep records; the simile points to feeling, not bookkeeping. <strong>B</strong>: the line is a simile ('the way some people pray'), not a statement that she prayed. <strong>C</strong>: watching the water and counting every hull shows concern, not indifference. <strong>D</strong>: the poem connects counting with safe return, not with the condition of the nets.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-13",
+      "section": "VALR",
+      "number": 13,
+      "type": "MCQ",
+      "setKey": "VALR-S4",
+      "topic": "Reading Comprehension",
+      "subtopic": "Poetry",
+      "difficulty": "medium",
+      "stemHtml": "<p>The image of the needle as 'a small bone key to a door no longer there' best conveys that:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "the speaker wishes to give up her present life and return to fishing."
+        },
+        {
+          "id": "B",
+          "textHtml": "the needle still gives the speaker a way into memories of her mother and of a way of life that has vanished."
+        },
+        {
+          "id": "C",
+          "textHtml": "the needle is a valuable antique that the speaker plans to sell."
+        },
+        {
+          "id": "D",
+          "textHtml": "the speaker regrets that nylon nets are now cheaper than mended ones."
+        },
+        {
+          "id": "E",
+          "textHtml": "the speaker has lost the key to her mother's old house."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. A key opens a door; here the door — the mother's world of mending, the old boats and nets — is 'no longer there', yet holding the needle lets the speaker reach back towards it.</p><p><strong>A</strong>: nothing in the poem says the speaker wants to fish. <strong>C</strong>: the needle is kept, not valued for money. <strong>D</strong>: the change is noted, but the closing image is about memory and loss, not cost. <strong>E</strong>: this reads a metaphor literally.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-14",
+      "section": "VALR",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Assumption",
+      "difficulty": "medium",
+      "stemHtml": "<p>A pharmacy chain plans to cut the prices of all the generic medicines it sells by 15%. Its management argues that the resulting increase in the number of prescriptions filled at its stores will raise the chain's total profit from generic medicines.</p><p>The management's argument depends on which of the following assumptions?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Competing pharmacies will not cut their own prices of generic medicines."
+        },
+        {
+          "id": "B",
+          "textHtml": "Customers now buying branded medicines will switch to generics."
+        },
+        {
+          "id": "C",
+          "textHtml": "The increase in the number of prescriptions filled will be large enough that the profit on the additional sales exceeds the profit given up on sales the chain would have made anyway."
+        },
+        {
+          "id": "D",
+          "textHtml": "Generic medicines are as effective as the branded medicines they replace."
+        },
+        {
+          "id": "E",
+          "textHtml": "The chain's purchase cost of generic medicines will also fall by 15%."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. A 15% price cut lowers the margin on every existing sale. Total profit rises only if the extra volume more than makes up for this. If the volume increase were small, profit would fall — negating the option destroys the argument.</p><p><strong>A</strong>: a competitor's price cut might reduce the gain, but the argument does not require that competitors do nothing; the volume could still rise enough. <strong>B</strong>: this is one possible source of extra volume, not a necessary one. <strong>D</strong>: effectiveness is irrelevant to whether the chain's profit rises. <strong>E</strong>: if this were required the volume argument would be unnecessary; management relies on volume, not on lower costs.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-15",
+      "section": "VALR",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Weaken",
+      "difficulty": "easy",
+      "stemHtml": "<p>A city introduced free Wi-Fi in all its public libraries in January 2024. During 2024 the number of library visits rose by 35% over 2023. The city council concluded that free Wi-Fi drew more people to the libraries.</p><p>Which of the following, if true, most seriously weakens the council's conclusion?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A survey found that many library visitors in 2024 used the free Wi-Fi."
+        },
+        {
+          "id": "B",
+          "textHtml": "Installing the Wi-Fi network cost the city more than it had budgeted."
+        },
+        {
+          "id": "C",
+          "textHtml": "Many libraries in other countries also offer free Wi-Fi."
+        },
+        {
+          "id": "D",
+          "textHtml": "In 2024 library visits rose by about the same percentage in a neighbouring city with similar libraries that did not offer Wi-Fi."
+        },
+        {
+          "id": "E",
+          "textHtml": "The number of books borrowed rose by less than the number of visits."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. If a comparable city without Wi-Fi saw the same rise, something other than Wi-Fi (a common cause) probably explains the increase.</p><p><strong>A</strong>: this, if anything, supports the conclusion. <strong>B</strong>: cost is irrelevant to the cause of the rise. <strong>C</strong>: irrelevant to what caused this city's rise. <strong>E</strong>: this is consistent with people visiting for something other than books, such as Wi-Fi, so it does not weaken.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-16",
+      "section": "VALR",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Strengthen",
+      "difficulty": "medium",
+      "stemHtml": "<p>A study of villages in a district found that school enrolment among children was higher in villages that had a women-run savings group than in villages that did not. The researchers concluded that the savings groups raise enrolment because women with access to savings spend more on their children's education.</p><p>Which of the following, if true, most strengthens the researchers' conclusion?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "In villages where savings groups were set up in the last five years, enrolment rose after the groups began, while in nearby villages of similar income without groups it stayed flat."
+        },
+        {
+          "id": "B",
+          "textHtml": "The first savings groups were set up in villages that already had better roads and more schools."
+        },
+        {
+          "id": "C",
+          "textHtml": "Members of the savings groups say they are satisfied with how the groups are run."
+        },
+        {
+          "id": "D",
+          "textHtml": "Enrolment of boys and girls is about equal in the district."
+        },
+        {
+          "id": "E",
+          "textHtml": "A few villages with savings groups have below-average enrolment."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. A before-and-after comparison against similar villages addresses the main alternative explanation — that villages with groups were already different — and supports the causal claim.</p><p><strong>B</strong>: this suggests the villages differed beforehand, which weakens the conclusion. <strong>C</strong>: satisfaction says nothing about enrolment. <strong>D</strong>: irrelevant to the effect of savings groups. <strong>E</strong>: this, if anything, slightly weakens the claim.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-17",
+      "section": "VALR",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Inference / Deduction",
+      "difficulty": "hard",
+      "stemHtml": "<p>In a certain company:</p><ul><li>Every employee who works on Project Atlas has security clearance.</li><li>No employee with security clearance works from home.</li><li>Some employees who work from home are data analysts.</li><li>Every data analyst either works on Project Atlas or works from home.</li></ul><p>Which of the following must be true?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "No data analyst has security clearance."
+        },
+        {
+          "id": "B",
+          "textHtml": "Some data analysts work on Project Atlas."
+        },
+        {
+          "id": "C",
+          "textHtml": "Every data analyst who has security clearance works on Project Atlas."
+        },
+        {
+          "id": "D",
+          "textHtml": "Some employees who work on Project Atlas work from home."
+        },
+        {
+          "id": "E",
+          "textHtml": "Every employee with security clearance works on Project Atlas."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. A data analyst with clearance cannot work from home (statement 2). Since every analyst works on Atlas or from home (statement 4), such an analyst must work on Atlas.</p><p><strong>A</strong>: analysts on Project Atlas would have clearance; nothing rules out their existence. <strong>B</strong>: possible, but the statements allow every analyst to work from home. <strong>D</strong>: impossible: Atlas employees have clearance, and no one with clearance works from home. <strong>E</strong>: the statements say Atlas implies clearance, not the reverse.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-18",
+      "section": "VALR",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Paradox",
+      "difficulty": "hard",
+      "stemHtml": "<p>After a state made helmets compulsory for pillion riders on two-wheelers, compliance among pillion riders was high. Yet in the following year the number of pillion riders treated in the state's hospitals for head injuries was higher than in the year before the law.</p><p>Which of the following, if true, best explains this apparent discrepancy?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Two-wheeler riders, as opposed to pillion riders, were already required to wear helmets before the law."
+        },
+        {
+          "id": "B",
+          "textHtml": "The law also imposed heavy fines on pillion riders found without helmets."
+        },
+        {
+          "id": "C",
+          "textHtml": "Many of the state's main roads were repaired in the year the law came into force."
+        },
+        {
+          "id": "D",
+          "textHtml": "Helmet prices in the state rose after the law was passed."
+        },
+        {
+          "id": "E",
+          "textHtml": "Before the law, many pillion riders who suffered severe head injuries died at the scene and were never taken to hospital; with helmets, more of them survive and are treated."
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>E</strong> is correct. Helmets turn some fatal injuries into survivable ones. Those survivors now appear in hospital records, so treated head injuries can rise even as helmets save lives.</p><p><strong>A</strong>: this concerns riders, not pillion passengers, and explains nothing. <strong>B</strong>: fines explain the high compliance, not the rise in treated injuries. <strong>C</strong>: better roads would reduce injuries, deepening the puzzle. <strong>D</strong>: with compliance already high, prices do not explain more treated head injuries.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-19",
+      "section": "VALR",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Flaw",
+      "difficulty": "medium",
+      "stemHtml": "<p>“Each member of our new advisory board is an outstanding specialist in her own field — finance, law, technology and marketing. Therefore the board will give outstanding advice on the company's overall strategy.”</p><p>Which of the following best describes the flaw in this reasoning?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "It draws a general conclusion from too small a sample of board members."
+        },
+        {
+          "id": "B",
+          "textHtml": "It assumes that what is true of each member individually must also be true of the board acting as a whole."
+        },
+        {
+          "id": "C",
+          "textHtml": "It mistakes a correlation for a cause."
+        },
+        {
+          "id": "D",
+          "textHtml": "It attacks the character of the board members instead of addressing their views."
+        },
+        {
+          "id": "E",
+          "textHtml": "It uses its conclusion as one of its premises."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. Excellent specialists may still work poorly together or lack expertise in overall strategy; the quality of the parts does not guarantee the quality of the whole (fallacy of composition).</p><p><strong>A</strong>: the claim is about this board, not a generalisation from a sample. <strong>C</strong>: no correlation is cited. <strong>D</strong>: the speaker praises the members; there is no personal attack. <strong>E</strong>: the premise (individual excellence) is distinct from the conclusion (the board's advice will be excellent).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-20",
+      "section": "VALR",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Para Jumbles",
+      "subtopic": "Sentence Ordering",
+      "difficulty": "medium",
+      "stemHtml": "<p>The sentences given below, labelled P, Q, R, S and T, form a coherent paragraph when arranged in the right order. Choose the most logical order.</p><ul><li>P. When it does, every plant of that species across a wide area flowers at once, and then dies.</li><li>Q. The sudden glut of seed feeds an explosion in the population of rats.</li><li>R. Some species of bamboo flower only once in several decades.</li><li>S. When the seed runs out, the rats turn to the grain stored by farmers, and famine can follow.</li><li>T. This is why, in parts of north-east India, the flowering of bamboo has long been regarded with dread.</li></ul>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "PRQST"
+        },
+        {
+          "id": "B",
+          "textHtml": "RQPST"
+        },
+        {
+          "id": "C",
+          "textHtml": "RPSQT"
+        },
+        {
+          "id": "D",
+          "textHtml": "RPQST"
+        },
+        {
+          "id": "E",
+          "textHtml": "TRPQS"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>RPQST</strong> is correct. R introduces bamboo that flowers rarely; P ('When it does') continues it; Q follows from the mass flowering ('glut of seed'); S follows Q ('When the seed runs out, the rats…'); T draws the conclusion ('This is why…').</p><p>A starts with P, whose 'it' has no antecedent. B puts the glut of seed (Q) before the flowering (P). C puts the rats turning to grain (S) before the rats are introduced (Q). E opens with T, whose 'This' refers to nothing.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-21",
+      "section": "VALR",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Para Jumbles",
+      "subtopic": "Sentence Ordering",
+      "difficulty": "medium",
+      "stemHtml": "<p>The sentences given below, labelled P, Q, R, S and T, form a coherent paragraph when arranged in the right order. Choose the most logical order.</p><ul><li>P. Each copy was written out by hand, so a passage that fell on the tenth leaf of one copy might fall on the twelfth of another.</li><li>Q. Yet for readers of manuscripts it was of limited use, because there were no page numbers that held good across copies.</li><li>R. Printing changed this by making every copy of an edition identical.</li><li>S. The alphabetical index at the back of a book seems so obvious that it is hard to imagine reading without one.</li><li>T. Only then could an index send every reader reliably to the same page, and the tool spread rapidly.</li></ul>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "SQPRT"
+        },
+        {
+          "id": "B",
+          "textHtml": "QPSRT"
+        },
+        {
+          "id": "C",
+          "textHtml": "SPQRT"
+        },
+        {
+          "id": "D",
+          "textHtml": "SQRPT"
+        },
+        {
+          "id": "E",
+          "textHtml": "RSQPT"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>SQPRT</strong> is correct. S introduces the index; Q ('Yet… it was of limited use') qualifies S; P explains why page numbers did not hold across copies; R ('Printing changed this') answers the problem in P; T ('Only then') states the consequence.</p><p>B opens with Q, whose 'it' has no antecedent. C puts P's explanation before Q's claim that it explains. D places 'Printing changed this' before the problem (P) is described. E opens with R, whose 'this' refers to nothing.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-22",
+      "section": "VALR",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Grammar and Usage",
+      "subtopic": "Sentence Correction",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following sentences is grammatically correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Neither the manager nor the employees was informed about the change."
+        },
+        {
+          "id": "B",
+          "textHtml": "Each of the candidates have submitted their documents."
+        },
+        {
+          "id": "C",
+          "textHtml": "The committee has submitted its report, which will be discussed tomorrow."
+        },
+        {
+          "id": "D",
+          "textHtml": "One of the reasons for the delays are the shortage of staff."
+        },
+        {
+          "id": "E",
+          "textHtml": "The data from the two surveys were compared, and it show a clear trend."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct: 'committee' acting as a single body takes 'has' and 'its', and 'which' refers clearly to 'report'.</p><p>A: with 'neither… nor', the verb agrees with the nearer subject ('employees'), so it should be 'were'. B: 'Each' is singular — 'Each of the candidates has submitted'. D: the subject is 'One', so 'is the shortage'. E: 'it show' is wrong; it should be 'they show' (or 'it shows').</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-23",
+      "section": "VALR",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Grammar and Usage",
+      "subtopic": "Fill in the Blank (Tense)",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the option that correctly completes the sentence:</p><p>“By the time the auditors arrive next Monday, the accounts team ______ all the pending reconciliations.”</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "will complete"
+        },
+        {
+          "id": "B",
+          "textHtml": "will have completed"
+        },
+        {
+          "id": "C",
+          "textHtml": "has completed"
+        },
+        {
+          "id": "D",
+          "textHtml": "completes"
+        },
+        {
+          "id": "E",
+          "textHtml": "would complete"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>will have completed</strong> is correct. The future perfect describes an action that will be finished before a stated future moment ('By the time the auditors arrive next Monday').</p><p>'will complete' and 'completes' do not convey completion before that moment; 'has completed' (present perfect) does not fit a future reference point; 'would complete' is conditional.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-24",
+      "section": "VALR",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Word in Context",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the word closest in meaning to the word in bold as used in the sentence:</p><p>“The negotiator's <strong>conciliatory</strong> remarks helped to defuse the tension in the room.”</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "provocative"
+        },
+        {
+          "id": "B",
+          "textHtml": "placatory"
+        },
+        {
+          "id": "C",
+          "textHtml": "evasive"
+        },
+        {
+          "id": "D",
+          "textHtml": "sarcastic"
+        },
+        {
+          "id": "E",
+          "textHtml": "hesitant"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> is correct. 'Conciliatory' means intended to placate or pacify — consistent with remarks that 'defuse the tension'.</p><p><strong>A</strong>: the opposite: provocative remarks would raise tension. <strong>C</strong>: evasive means avoiding the issue, not calming it. <strong>D</strong>: sarcasm usually increases tension. <strong>E</strong>: describes manner of speaking, not the intent to calm.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-25",
+      "section": "VALR",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Fill in the Blanks",
+      "difficulty": "hard",
+      "stemHtml": "<p>Choose the pair of words that best completes the sentence:</p><p>“Far from being ______, the manager's decision to delay the launch was ______: she had seen early signs that the product had a safety flaw.”</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "capricious … prudent"
+        },
+        {
+          "id": "B",
+          "textHtml": "cautious … reckless"
+        },
+        {
+          "id": "C",
+          "textHtml": "prudent … arbitrary"
+        },
+        {
+          "id": "D",
+          "textHtml": "impulsive … rash"
+        },
+        {
+          "id": "E",
+          "textHtml": "deliberate … considered"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> is correct. 'Far from being X, it was Y' needs a contrast, with Y justified by the reason given. Delaying because of early signs of a safety flaw is prudent, not capricious (whimsical).</p><p><strong>B</strong>: reverses the logic: the reason given shows caution, not recklessness. <strong>C</strong>: reverses the logic: a decision based on evidence is not arbitrary. <strong>D</strong>: no contrast: both words mean the same thing. <strong>E</strong>: no contrast: both words are near-synonyms.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "VALR-26",
+      "section": "VALR",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Fill in the Blank",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the word that best completes the sentence:</p><p>“The CEO's speech was so ______ that even analysts who usually parse every phrase could not tell whether the company intended to sell the division.”</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "lucid"
+        },
+        {
+          "id": "B",
+          "textHtml": "candid"
+        },
+        {
+          "id": "C",
+          "textHtml": "equivocal"
+        },
+        {
+          "id": "D",
+          "textHtml": "emphatic"
+        },
+        {
+          "id": "E",
+          "textHtml": "effusive"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. 'Equivocal' means open to more than one interpretation, which explains why analysts could not tell what the company intended.</p><p><strong>A</strong>: a lucid speech would be clear, the opposite of what the sentence describes. <strong>B</strong>: a candid speech would state the intention openly. <strong>D</strong>: emphatic statements are forceful and clear. <strong>E</strong>: effusive means gushing; it does not explain why the meaning was unclear.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  ]
+}

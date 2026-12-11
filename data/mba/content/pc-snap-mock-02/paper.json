@@ -1,0 +1,13 @@
+{
+  "id": "pc-snap-mock-02",
+  "examId": "snap",
+  "title": "ProCounsel SNAP Mock 02",
+  "examVersionYear": 2026,
+  "year": null,
+  "slot": null,
+  "source": {
+    "kind": "original",
+    "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review",
+    "retrievedAt": "2026-12-11"
+  }
+}

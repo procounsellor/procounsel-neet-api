@@ -1,0 +1,707 @@
+{
+  "sets": [
+    {
+      "key": "QDIDS-S1",
+      "kind": "data",
+      "title": "Production of four plants",
+      "contentHtml": "<p>The table shows the annual production (in thousand tonnes) of four plants of a fertiliser company from 2019 to 2023.</p><table><tr><th>Plant</th><th>2019</th><th>2020</th><th>2021</th><th>2022</th><th>2023</th></tr><tr><td>North</td><td>240</td><td>270</td><td>255</td><td>290</td><td>310</td></tr><tr><td>South</td><td>180</td><td>210</td><td>230</td><td>225</td><td>250</td></tr><tr><td>East</td><td>300</td><td>285</td><td>320</td><td>340</td><td>335</td></tr><tr><td>West</td><td>150</td><td>175</td><td>190</td><td>205</td><td>240</td></tr></table>",
+      "section": "QDIDS"
+    },
+    {
+      "key": "QDIDS-S2",
+      "kind": "passage",
+      "title": "Data sufficiency directions",
+      "contentHtml": "<p><strong>Directions (Data Sufficiency):</strong> Each question is followed by two statements, I and II. Decide whether the data in the statements are sufficient to answer the question, and choose:</p><ul><li><strong>A</strong> — if statement I alone is sufficient, but statement II alone is not;</li><li><strong>B</strong> — if statement II alone is sufficient, but statement I alone is not;</li><li><strong>C</strong> — if both statements together are sufficient, but neither alone is;</li><li><strong>D</strong> — if the statements are not sufficient even together.</li></ul>",
+      "section": "QDIDS"
+    }
+  ],
+  "questions": [
+    {
+      "key": "QDIDS-01",
+      "section": "QDIDS",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Percentages",
+      "difficulty": "medium",
+      "stemHtml": "<p>In an election between two candidates, 10% of the registered voters did not vote and 60 of the votes cast were invalid. The winner received 52% of the valid votes and won by 300 votes. How many voters were registered?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "8,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "8,400"
+        },
+        {
+          "id": "C",
+          "textHtml": "8,333"
+        },
+        {
+          "id": "D",
+          "textHtml": "8,600"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The winner got 52% and the loser 48% of the valid votes, so the margin is 4% of the valid votes: 0.04 × V = 300 ⇒ V = 7,500 valid votes.</p><p>Votes cast = 7,500 + 60 invalid = 7,560. These are 90% of the registered voters: N = 7,560 ÷ 0.9 = <strong>8,400</strong>.</p><p>Check: 0.9 × 8,400 = 7,560; 7,560 − 60 = 7,500; 52% = 3,900 and 48% = 3,600; margin 300 ✓. (8,333 comes from ignoring the 60 invalid votes: 7,500 ÷ 0.9.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-02",
+      "section": "QDIDS",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Profit and loss",
+      "difficulty": "easy",
+      "stemHtml": "<p>By selling 33 metres of cloth, a trader gains an amount equal to the selling price of 11 metres. What is his gain percentage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "33⅓%"
+        },
+        {
+          "id": "B",
+          "textHtml": "25%"
+        },
+        {
+          "id": "C",
+          "textHtml": "50%"
+        },
+        {
+          "id": "D",
+          "textHtml": "66⅔%"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Gain = SP of 33 m − CP of 33 m = SP of 11 m, so CP of 33 m = SP of 22 m.</p><p>Let the SP of 1 m be ₹1. Then CP of 33 m = ₹22 and SP of 33 m = ₹33. Gain = 11 on a cost of 22 = <strong>50%</strong>.</p><p>33⅓% (A) is the gain as a fraction of the selling price (11/33), not of the cost price.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-03",
+      "section": "QDIDS",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Simple interest",
+      "difficulty": "easy",
+      "stemHtml": "<p>A sum of money at simple interest amounts to ₹9,800 in 5 years and to ₹12,005 in 8 years. What is the rate of interest per annum?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "12%"
+        },
+        {
+          "id": "B",
+          "textHtml": "10%"
+        },
+        {
+          "id": "C",
+          "textHtml": "11%"
+        },
+        {
+          "id": "D",
+          "textHtml": "12.5%"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Interest for the 3 years between year 5 and year 8 = 12,005 − 9,800 = ₹2,205, i.e. ₹735 per year.</p><p>Interest for 5 years = 5 × 735 = ₹3,675, so principal = 9,800 − 3,675 = ₹6,125.</p><p>Rate = 735 ÷ 6,125 × 100 = <strong>12%</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-04",
+      "section": "QDIDS",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Pipes and cisterns",
+      "difficulty": "medium",
+      "stemHtml": "<p>Pipe A can fill a tank in 20 hours and pipe B in 30 hours. An outlet pipe C can empty the full tank in 60 hours. If all three pipes are opened together when the tank is empty, how long will it take to fill the tank?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "12 hours"
+        },
+        {
+          "id": "B",
+          "textHtml": "18 hours"
+        },
+        {
+          "id": "C",
+          "textHtml": "20 hours"
+        },
+        {
+          "id": "D",
+          "textHtml": "15 hours"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Take the tank as 60 units (LCM of 20, 30, 60). A fills 3 units/hour, B fills 2 units/hour, C empties 1 unit/hour.</p><p>Net rate = 3 + 2 − 1 = 4 units/hour, so time = 60 ÷ 4 = <strong>15 hours</strong>.</p><p>12 hours (A) is the time if the outlet C is ignored.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-05",
+      "section": "QDIDS",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Boats and streams",
+      "difficulty": "easy",
+      "stemHtml": "<p>A boat covers 36 km downstream in 3 hours and the same distance upstream in 4.5 hours. What is the speed of the stream?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2.5 km/h"
+        },
+        {
+          "id": "B",
+          "textHtml": "2 km/h"
+        },
+        {
+          "id": "C",
+          "textHtml": "4 km/h"
+        },
+        {
+          "id": "D",
+          "textHtml": "10 km/h"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Downstream speed = 36 ÷ 3 = 12 km/h; upstream speed = 36 ÷ 4.5 = 8 km/h.</p><p>Speed of stream = (12 − 8) ÷ 2 = <strong>2 km/h</strong>. (The boat’s speed in still water is (12 + 8) ÷ 2 = 10 km/h, option D; 4 km/h, option C, forgets to halve the difference.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-06",
+      "section": "QDIDS",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Partnership",
+      "difficulty": "medium",
+      "stemHtml": "<p>A, B and C start a business with ₹40,000, ₹60,000 and ₹50,000 respectively. After 4 months A invests a further ₹20,000, and after 6 months B withdraws ₹10,000. If the profit at the end of the year is ₹95,000, what is A’s share?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹33,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹32,000"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹30,000"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹31,500"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Profit is shared in the ratio of (capital × months):</p><ul><li>A: 40,000 × 4 + 60,000 × 8 = 1,60,000 + 4,80,000 = 6,40,000</li><li>B: 60,000 × 6 + 50,000 × 6 = 3,60,000 + 3,00,000 = 6,60,000</li><li>C: 50,000 × 12 = 6,00,000</li></ul><p>Ratio A : B : C = 640 : 660 : 600 = 32 : 33 : 30 (total 95).</p><p>A’s share = 32/95 × 95,000 = <strong>₹32,000</strong>. (₹33,000 is B’s share and ₹30,000 is C’s.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-07",
+      "section": "QDIDS",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Ages",
+      "difficulty": "medium",
+      "stemHtml": "<p>Six years ago, a mother was four times as old as her daughter. Four years from now, she will be two and a half times as old as her daughter. What is the mother’s present age?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "46 years"
+        },
+        {
+          "id": "B",
+          "textHtml": "42 years"
+        },
+        {
+          "id": "C",
+          "textHtml": "48 years"
+        },
+        {
+          "id": "D",
+          "textHtml": "44 years"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Let the present ages be M and D.</p><p>M − 6 = 4(D − 6) ⇒ M = 4D − 18.</p><p>M + 4 = 2.5(D + 4) ⇒ 4D − 14 = 2.5D + 10 ⇒ 1.5D = 24 ⇒ D = 16.</p><p>M = 4 × 16 − 18 = <strong>46 years</strong>.</p><p>Check: six years ago 40 and 10 (4 times) ✓; in four years 50 and 20 (2.5 times) ✓.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-08",
+      "section": "QDIDS",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Geometric progression",
+      "difficulty": "medium",
+      "stemHtml": "<p>The sum to infinity of a geometric progression is 32 and its first term is 24. What is the sum of its first three terms?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "32"
+        },
+        {
+          "id": "B",
+          "textHtml": "30"
+        },
+        {
+          "id": "C",
+          "textHtml": "31.875"
+        },
+        {
+          "id": "D",
+          "textHtml": "31.5"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>For an infinite GP, S = a ÷ (1 − r): 32 = 24 ÷ (1 − r) ⇒ 1 − r = 3/4 ⇒ r = 1/4.</p><p>The first three terms are 24, 6 and 1.5; their sum is <strong>31.5</strong>.</p><p>31.875 (C) is the sum of the first <em>four</em> terms (adding 0.375).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-09",
+      "section": "QDIDS",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Number System",
+      "subtopic": "LCM and remainders",
+      "difficulty": "hard",
+      "stemHtml": "<p>What is the smallest number that leaves a remainder of 7 when divided by 12, by 15 and by 20, and is also exactly divisible by 11?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "247"
+        },
+        {
+          "id": "B",
+          "textHtml": "127"
+        },
+        {
+          "id": "C",
+          "textHtml": "187"
+        },
+        {
+          "id": "D",
+          "textHtml": "307"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>LCM(12, 15, 20) = 60, so the number has the form 60k + 7.</p><p>For divisibility by 11: 60k + 7 ≡ 5k + 7 ≡ 0 (mod 11) ⇒ 5k ≡ 4 (mod 11). Trying k = 1, 2, 3: 5k + 7 = 12, 17, 22 — the first multiple of 11 is at k = 3.</p><p>Number = 60 × 3 + 7 = <strong>187</strong> = 11 × 17.</p><p>The other options (127 = 60×2 + 7, 247 = 60×4 + 7, 307 = 60×5 + 7) leave remainder 7 but are not divisible by 11 (247 = 13 × 19; 127 and 307 are prime).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-10",
+      "section": "QDIDS",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Mensuration",
+      "subtopic": "Volume and surface",
+      "difficulty": "medium",
+      "stemHtml": "<p>A solid metal cylinder of radius 6 cm and height 15 cm is melted and recast into solid cones, each of radius 3 cm and height 5 cm. How many cones are obtained? (Assume no metal is wasted.)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "36"
+        },
+        {
+          "id": "B",
+          "textHtml": "18"
+        },
+        {
+          "id": "C",
+          "textHtml": "12"
+        },
+        {
+          "id": "D",
+          "textHtml": "54"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Volume of cylinder = π × 6² × 15 = 540π cm³.</p><p>Volume of one cone = (1/3) × π × 3² × 5 = 15π cm³.</p><p>Number of cones = 540π ÷ 15π = <strong>36</strong>.</p><p>12 (C) results from forgetting the 1/3 in the cone formula (540π ÷ 45π).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-11",
+      "section": "QDIDS",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Coordinate geometry",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which point on the x-axis is equidistant from the points (2, −5) and (−2, 9)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(7, 0)"
+        },
+        {
+          "id": "B",
+          "textHtml": "(−7, 0)"
+        },
+        {
+          "id": "C",
+          "textHtml": "(0, −7)"
+        },
+        {
+          "id": "D",
+          "textHtml": "(−5, 0)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Let the point be (x, 0). Equate squared distances:</p><p>(x − 2)² + 25 = (x + 2)² + 81</p><p>x² − 4x + 29 = x² + 4x + 85 ⇒ −8x = 56 ⇒ x = −7.</p><p>The point is <strong>(−7, 0)</strong>. Check: distance² to (2, −5) = 81 + 25 = 106; to (−2, 9) = 25 + 81 = 106 ✓. (0, −7) is on the y-axis, not the x-axis.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-12",
+      "section": "QDIDS",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Permutations and Combinations",
+      "subtopic": "Selection with conditions",
+      "difficulty": "medium",
+      "stemHtml": "<p>A committee of 4 is to be chosen from 6 men and 4 women. In how many ways can this be done if the committee must include at least 2 women?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "195"
+        },
+        {
+          "id": "B",
+          "textHtml": "90"
+        },
+        {
+          "id": "C",
+          "textHtml": "120"
+        },
+        {
+          "id": "D",
+          "textHtml": "115"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<ul><li>2 women, 2 men: C(4,2) × C(6,2) = 6 × 15 = 90</li><li>3 women, 1 man: C(4,3) × C(6,1) = 4 × 6 = 24</li><li>4 women: C(4,4) = 1</li></ul><p>Total = 90 + 24 + 1 = <strong>115</strong>.</p><p>Check by complement: C(10,4) = 210; committees with 0 women = C(6,4) = 15 and with exactly 1 woman = 4 × C(6,3) = 80; 210 − 15 − 80 = 115 ✓. (195 counts “at least one woman”.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-13",
+      "section": "QDIDS",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Probability",
+      "subtopic": "Drawing without replacement",
+      "difficulty": "medium",
+      "stemHtml": "<p>A bag contains 5 red balls and 4 blue balls. Two balls are drawn at random without replacement. What is the probability that both balls are of the same colour?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5/9"
+        },
+        {
+          "id": "B",
+          "textHtml": "1/2"
+        },
+        {
+          "id": "C",
+          "textHtml": "4/9"
+        },
+        {
+          "id": "D",
+          "textHtml": "5/18"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Total ways to draw 2 balls = C(9,2) = 36.</p><p>Both red: C(5,2) = 10; both blue: C(4,2) = 6. Favourable = 16.</p><p>Probability = 16/36 = <strong>4/9</strong>.</p><p>5/9 (A) is the probability of drawing two <em>different</em> colours; 5/18 (D) is the probability of two reds only.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-14",
+      "section": "QDIDS",
+      "number": 14,
+      "type": "MCQ",
+      "setKey": "QDIDS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Table – average",
+      "difficulty": "easy",
+      "stemHtml": "<p>What was the average annual production of the West plant over the five years (in thousand tonnes)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "190"
+        },
+        {
+          "id": "B",
+          "textHtml": "192"
+        },
+        {
+          "id": "C",
+          "textHtml": "196"
+        },
+        {
+          "id": "D",
+          "textHtml": "188"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>West: 150 + 175 + 190 + 205 + 240 = 960. Average = 960 ÷ 5 = <strong>192</strong> thousand tonnes.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-15",
+      "section": "QDIDS",
+      "number": 15,
+      "type": "MCQ",
+      "setKey": "QDIDS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Table – percentage change",
+      "difficulty": "medium",
+      "stemHtml": "<p>In which year did the total production of the four plants show the highest percentage increase over the previous year?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2020"
+        },
+        {
+          "id": "B",
+          "textHtml": "2021"
+        },
+        {
+          "id": "C",
+          "textHtml": "2022"
+        },
+        {
+          "id": "D",
+          "textHtml": "2023"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Totals (thousand tonnes): 2019 = 870, 2020 = 940, 2021 = 995, 2022 = 1,060, 2023 = 1,135.</p><ul><li>2020: +70 on 870 ≈ 8.05%</li><li>2021: +55 on 940 ≈ 5.85%</li><li>2022: +65 on 995 ≈ 6.53%</li><li>2023: +75 on 1,060 ≈ 7.08%</li></ul><p>Highest: <strong>2020</strong>. Note the trap: the largest <em>absolute</em> increase is in 2023 (+75), but on a bigger base it is a smaller percentage.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-16",
+      "section": "QDIDS",
+      "number": 16,
+      "type": "MCQ",
+      "setKey": "QDIDS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Table – share",
+      "difficulty": "hard",
+      "stemHtml": "<p>The South plant’s total production over the five years is what percentage of the combined production of all four plants over the five years?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "23.4%"
+        },
+        {
+          "id": "B",
+          "textHtml": "20.6%"
+        },
+        {
+          "id": "C",
+          "textHtml": "21.9%"
+        },
+        {
+          "id": "D",
+          "textHtml": "25.0%"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Five-year totals: North 1,365; South 1,095; East 1,580; West 960. Combined = 5,000 (also = 870 + 940 + 995 + 1,060 + 1,135).</p><p>South’s share = 1,095 ÷ 5,000 × 100 = <strong>21.9%</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-17",
+      "section": "QDIDS",
+      "number": 17,
+      "type": "MCQ",
+      "setKey": "QDIDS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Table – comparison",
+      "difficulty": "easy",
+      "stemHtml": "<p>In how many of the five years did the North plant produce at least 50 thousand tonnes more than the South plant?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3"
+        },
+        {
+          "id": "B",
+          "textHtml": "5"
+        },
+        {
+          "id": "C",
+          "textHtml": "2"
+        },
+        {
+          "id": "D",
+          "textHtml": "4"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>North − South: 2019: 60; 2020: 60; 2021: 25; 2022: 65; 2023: 60.</p><p>The gap is at least 50 in every year except 2021, i.e. in <strong>4</strong> years.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-18",
+      "section": "QDIDS",
+      "number": 18,
+      "type": "MCQ",
+      "setKey": "QDIDS-S2",
+      "topic": "Data Sufficiency",
+      "subtopic": "Linear equations",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the value of x + y?</p><p>I. 2x + 3y = 12</p><p>II. 4x + 6y = 24</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither alone is"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>I alone:</strong> one equation in two unknowns; x + y varies (x = 6, y = 0 gives 6; x = 0, y = 4 gives 4). Not sufficient.</p><p><strong>II alone:</strong> the same situation. Not sufficient.</p><p><strong>Together:</strong> II is just I multiplied by 2, so it adds no new information; the same two examples still give different values of x + y. Not sufficient.</p><p>Hence <strong>D</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-19",
+      "section": "QDIDS",
+      "number": 19,
+      "type": "MCQ",
+      "setKey": "QDIDS-S2",
+      "topic": "Data Sufficiency",
+      "subtopic": "Geometry",
+      "difficulty": "easy",
+      "stemHtml": "<p>Is triangle PQR right-angled?</p><p>I. The angles of the triangle are in the ratio 1 : 2 : 3.</p><p>II. PQ = 5 cm and QR = 12 cm.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither alone is"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>I alone:</strong> the angles are k, 2k, 3k with 6k = 180°, so k = 30° and the angles are 30°, 60° and 90°. The triangle is right-angled — a definite answer. Sufficient.</p><p><strong>II alone:</strong> two sides do not fix the third side or any angle; PR could be 13 cm (right-angled) or, say, 10 cm (not right-angled). Not sufficient.</p><p>Hence <strong>A</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QDIDS-20",
+      "section": "QDIDS",
+      "number": 20,
+      "type": "MCQ",
+      "setKey": "QDIDS-S2",
+      "topic": "Data Sufficiency",
+      "subtopic": "Ages",
+      "difficulty": "easy",
+      "stemHtml": "<p>What is Ravi’s present age?</p><p>I. Ravi is 4 years older than Sunita.</p><p>II. The sum of the present ages of Ravi and Sunita is 40 years.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither alone is"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>I alone:</strong> gives only the difference R − S = 4. Not sufficient.</p><p><strong>II alone:</strong> gives only the sum R + S = 40. Not sufficient.</p><p><strong>Together:</strong> R − S = 4 and R + S = 40 ⇒ 2R = 44 ⇒ R = 22 years. Sufficient.</p><p>Hence <strong>C</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (SNAP pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

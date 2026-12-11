@@ -1,0 +1,785 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "GK-01",
+      "section": "GK",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Banking History",
+      "difficulty": "medium",
+      "stemHtml": "<p>In which year did the Government of India nationalise 14 major commercial banks?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1955"
+        },
+        {
+          "id": "B",
+          "textHtml": "1966"
+        },
+        {
+          "id": "C",
+          "textHtml": "1969"
+        },
+        {
+          "id": "D",
+          "textHtml": "1980"
+        },
+        {
+          "id": "E",
+          "textHtml": "1991"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Fourteen major commercial banks were nationalised in July <strong>1969</strong>. A second round, of six banks, followed in 1980. (1955 is the year the Imperial Bank of India became the State Bank of India.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-02",
+      "section": "GK",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Economic Concepts",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Laffer curve depicts the relationship between:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "tax rates and total tax revenue"
+        },
+        {
+          "id": "B",
+          "textHtml": "inflation and unemployment"
+        },
+        {
+          "id": "C",
+          "textHtml": "income and consumption"
+        },
+        {
+          "id": "D",
+          "textHtml": "interest rates and investment"
+        },
+        {
+          "id": "E",
+          "textHtml": "exchange rates and exports"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The Laffer curve shows how <strong>total tax revenue varies with the tax rate</strong>: revenue is zero at a 0% rate and also at a 100% rate (no one has an incentive to earn taxable income), so beyond some point higher rates can reduce revenue. Inflation and unemployment are linked by the Phillips curve.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-03",
+      "section": "GK",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Economic Concepts",
+      "difficulty": "easy",
+      "stemHtml": "<p>The term 'stagflation' describes an economy experiencing:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "rapid growth with falling prices"
+        },
+        {
+          "id": "B",
+          "textHtml": "a fall in the general price level"
+        },
+        {
+          "id": "C",
+          "textHtml": "high growth with high inflation"
+        },
+        {
+          "id": "D",
+          "textHtml": "a sudden collapse of the stock market"
+        },
+        {
+          "id": "E",
+          "textHtml": "high inflation together with stagnant output and high unemployment"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Stagflation = stagnation + inflation: <strong>rising prices together with weak or stagnant growth and high unemployment</strong>, as many economies experienced after the oil shocks of the 1970s. A fall in the general price level is deflation.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-04",
+      "section": "GK",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Planning and Policy Institutions",
+      "difficulty": "easy",
+      "stemHtml": "<p>NITI Aayog, set up in 2015, replaced which body?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The Finance Commission"
+        },
+        {
+          "id": "B",
+          "textHtml": "The Planning Commission"
+        },
+        {
+          "id": "C",
+          "textHtml": "The National Development Council"
+        },
+        {
+          "id": "D",
+          "textHtml": "The Reserve Bank of India's Monetary Policy Department"
+        },
+        {
+          "id": "E",
+          "textHtml": "The Inter-State Council"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NITI Aayog (National Institution for Transforming India) replaced the <strong>Planning Commission</strong> with effect from 1 January 2015. The Finance Commission is a separate constitutional body under Article 280 and continues to exist.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-05",
+      "section": "GK",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Business Law",
+      "difficulty": "medium",
+      "stemHtml": "<p>In which year did India enact the Insolvency and Bankruptcy Code?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2002"
+        },
+        {
+          "id": "B",
+          "textHtml": "2013"
+        },
+        {
+          "id": "C",
+          "textHtml": "2014"
+        },
+        {
+          "id": "D",
+          "textHtml": "2016"
+        },
+        {
+          "id": "E",
+          "textHtml": "2019"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The Insolvency and Bankruptcy Code was enacted in <strong>2016</strong>. (2002 is the year of the SARFAESI Act; 2013 that of the current Companies Act.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-06",
+      "section": "GK",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "International Institutions",
+      "difficulty": "medium",
+      "stemHtml": "<p>The World Trade Organization, which came into existence on 1 January 1995, succeeded which arrangement?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The General Agreement on Tariffs and Trade (GATT)"
+        },
+        {
+          "id": "B",
+          "textHtml": "The United Nations Conference on Trade and Development (UNCTAD)"
+        },
+        {
+          "id": "C",
+          "textHtml": "The Bretton Woods system of fixed exchange rates"
+        },
+        {
+          "id": "D",
+          "textHtml": "The Organisation for Economic Co-operation and Development (OECD)"
+        },
+        {
+          "id": "E",
+          "textHtml": "The European Free Trade Association (EFTA)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The WTO was created by the Marrakesh Agreement at the end of the Uruguay Round and replaced the <strong>GATT</strong> framework of 1947 as the main institution governing world trade. UNCTAD, OECD and EFTA still exist separately.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-07",
+      "section": "GK",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Indian Polity",
+      "subtopic": "Making of the Constitution",
+      "difficulty": "medium",
+      "stemHtml": "<p>On which date did the Constituent Assembly adopt the Constitution of India?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "15 August 1947"
+        },
+        {
+          "id": "B",
+          "textHtml": "26 January 1950"
+        },
+        {
+          "id": "C",
+          "textHtml": "26 November 1949"
+        },
+        {
+          "id": "D",
+          "textHtml": "9 December 1946"
+        },
+        {
+          "id": "E",
+          "textHtml": "24 January 1950"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The Constitution was adopted on <strong>26 November 1949</strong> (now observed as Constitution Day) and came fully into force on 26 January 1950. The Assembly first met on 9 December 1946 and held its last session on 24 January 1950.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-08",
+      "section": "GK",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Indian Polity",
+      "subtopic": "Parliament",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which Article of the Constitution of India defines a 'Money Bill'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Article 108"
+        },
+        {
+          "id": "B",
+          "textHtml": "Article 112"
+        },
+        {
+          "id": "C",
+          "textHtml": "Article 117"
+        },
+        {
+          "id": "D",
+          "textHtml": "Article 123"
+        },
+        {
+          "id": "E",
+          "textHtml": "Article 110"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>Article 110</strong> defines a Money Bill. Article 108 provides for a joint sitting of the Houses, Article 112 for the annual financial statement (Budget), Article 117 for financial bills, and Article 123 for the President's power to promulgate ordinances.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-09",
+      "section": "GK",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Indian Polity",
+      "subtopic": "Constitutional Bodies",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Finance Commission of India is constituted under which Article of the Constitution?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Article 148"
+        },
+        {
+          "id": "B",
+          "textHtml": "Article 280"
+        },
+        {
+          "id": "C",
+          "textHtml": "Article 315"
+        },
+        {
+          "id": "D",
+          "textHtml": "Article 324"
+        },
+        {
+          "id": "E",
+          "textHtml": "Article 356"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The Finance Commission is constituted by the President under <strong>Article 280</strong>. Article 148 relates to the Comptroller and Auditor General, 315 to Public Service Commissions, 324 to the Election Commission, and 356 to President's Rule in a state.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-10",
+      "section": "GK",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Indian Polity",
+      "subtopic": "Making of the Constitution",
+      "difficulty": "hard",
+      "stemHtml": "<p>Who was elected the permanent President of the Constituent Assembly of India?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Sachchidananda Sinha"
+        },
+        {
+          "id": "B",
+          "textHtml": "B. R. Ambedkar"
+        },
+        {
+          "id": "C",
+          "textHtml": "Jawaharlal Nehru"
+        },
+        {
+          "id": "D",
+          "textHtml": "Rajendra Prasad"
+        },
+        {
+          "id": "E",
+          "textHtml": "H. C. Mukherjee"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Dr Rajendra Prasad</strong> was elected permanent President of the Constituent Assembly in December 1946. Sachchidananda Sinha was its temporary (interim) President, B. R. Ambedkar chaired the Drafting Committee, and H. C. Mukherjee was a Vice-President.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-11",
+      "section": "GK",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Geography",
+      "subtopic": "Indian Geography",
+      "difficulty": "medium",
+      "stemHtml": "<p>Loktak Lake, known for its floating 'phumdis' and the Keibul Lamjao National Park, is located in:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Manipur"
+        },
+        {
+          "id": "B",
+          "textHtml": "Assam"
+        },
+        {
+          "id": "C",
+          "textHtml": "Mizoram"
+        },
+        {
+          "id": "D",
+          "textHtml": "Meghalaya"
+        },
+        {
+          "id": "E",
+          "textHtml": "Tripura"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Loktak Lake is in <strong>Manipur</strong>. Its floating masses of vegetation and soil are called phumdis, and Keibul Lamjao, on the lake, is described as the world's only floating national park.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-12",
+      "section": "GK",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Geography",
+      "subtopic": "Indian Geography",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Hirakud Dam is built across which river?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Godavari"
+        },
+        {
+          "id": "B",
+          "textHtml": "Krishna"
+        },
+        {
+          "id": "C",
+          "textHtml": "Mahanadi"
+        },
+        {
+          "id": "D",
+          "textHtml": "Narmada"
+        },
+        {
+          "id": "E",
+          "textHtml": "Damodar"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The Hirakud Dam, near Sambalpur in Odisha, is built across the <strong>Mahanadi</strong>. It is one of the longest earthen dams in the world.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-13",
+      "section": "GK",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "General Science",
+      "subtopic": "Biology",
+      "difficulty": "easy",
+      "stemHtml": "<p>Insulin, the hormone that lowers blood-glucose levels, is secreted by the:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "liver"
+        },
+        {
+          "id": "B",
+          "textHtml": "pancreas"
+        },
+        {
+          "id": "C",
+          "textHtml": "thyroid gland"
+        },
+        {
+          "id": "D",
+          "textHtml": "adrenal glands"
+        },
+        {
+          "id": "E",
+          "textHtml": "pituitary gland"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Insulin is secreted by the beta cells of the islets of Langerhans in the <strong>pancreas</strong>. The liver stores glucose as glycogen in response to insulin but does not produce it.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-14",
+      "section": "GK",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "General Science",
+      "subtopic": "Chemistry",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which gas makes up the largest share of the Earth's atmosphere by volume?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Oxygen"
+        },
+        {
+          "id": "B",
+          "textHtml": "Carbon dioxide"
+        },
+        {
+          "id": "C",
+          "textHtml": "Argon"
+        },
+        {
+          "id": "D",
+          "textHtml": "Hydrogen"
+        },
+        {
+          "id": "E",
+          "textHtml": "Nitrogen"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>Nitrogen</strong> makes up about 78% of dry air by volume, oxygen about 21%, argon about 0.9% and carbon dioxide a small fraction of a per cent.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-15",
+      "section": "GK",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "General Science",
+      "subtopic": "Physics",
+      "difficulty": "easy",
+      "stemHtml": "<p>What is the SI unit of force?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Joule"
+        },
+        {
+          "id": "B",
+          "textHtml": "Watt"
+        },
+        {
+          "id": "C",
+          "textHtml": "Pascal"
+        },
+        {
+          "id": "D",
+          "textHtml": "Newton"
+        },
+        {
+          "id": "E",
+          "textHtml": "Dyne"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The SI unit of force is the <strong>newton</strong> (1 N = 1 kg·m/s²). The joule is the unit of energy, the watt of power and the pascal of pressure; the dyne is the CGS unit of force, not the SI unit.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-16",
+      "section": "GK",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Modern Indian History",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Partition of Bengal in 1905 was carried out when the Viceroy of India was:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Lord Curzon"
+        },
+        {
+          "id": "B",
+          "textHtml": "Lord Minto"
+        },
+        {
+          "id": "C",
+          "textHtml": "Lord Ripon"
+        },
+        {
+          "id": "D",
+          "textHtml": "Lord Dufferin"
+        },
+        {
+          "id": "E",
+          "textHtml": "Lord Hardinge"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The Partition of Bengal was announced and carried out in 1905 under Viceroy <strong>Lord Curzon</strong>. It provoked the Swadeshi movement and was annulled in 1911, under Lord Hardinge.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-17",
+      "section": "GK",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Modern Indian History",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who founded the Servants of India Society in 1905?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Bal Gangadhar Tilak"
+        },
+        {
+          "id": "B",
+          "textHtml": "Dadabhai Naoroji"
+        },
+        {
+          "id": "C",
+          "textHtml": "Gopal Krishna Gokhale"
+        },
+        {
+          "id": "D",
+          "textHtml": "Mahadev Govind Ranade"
+        },
+        {
+          "id": "E",
+          "textHtml": "Lala Lajpat Rai"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The Servants of India Society was founded in Pune in 1905 by <strong>Gopal Krishna Gokhale</strong>, to train dedicated workers for public service.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-18",
+      "section": "GK",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Medieval Indian History",
+      "difficulty": "medium",
+      "stemHtml": "<p>In the First Battle of Panipat (1526), Babur defeated:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Hemu"
+        },
+        {
+          "id": "B",
+          "textHtml": "Rana Sanga"
+        },
+        {
+          "id": "C",
+          "textHtml": "Sher Shah Suri"
+        },
+        {
+          "id": "D",
+          "textHtml": "Ahmad Shah Abdali"
+        },
+        {
+          "id": "E",
+          "textHtml": "Ibrahim Lodi"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>At the First Battle of Panipat in 1526, Babur defeated <strong>Ibrahim Lodi</strong>, the Sultan of Delhi, founding the Mughal empire. He defeated Rana Sanga at Khanwa in 1527; Hemu lost the Second Battle of Panipat (1556) and the Marathas lost the Third (1761) to Ahmad Shah Abdali.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-19",
+      "section": "GK",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Business Basics",
+      "subtopic": "Accounting Concepts",
+      "difficulty": "medium",
+      "stemHtml": "<p>The accounting principle that a business is treated as separate from its owner, so that the owner's personal transactions are kept out of the business's books, is called the:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "going concern concept"
+        },
+        {
+          "id": "B",
+          "textHtml": "business entity concept"
+        },
+        {
+          "id": "C",
+          "textHtml": "matching concept"
+        },
+        {
+          "id": "D",
+          "textHtml": "money measurement concept"
+        },
+        {
+          "id": "E",
+          "textHtml": "accrual concept"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The <strong>business entity concept</strong> treats the business as distinct from its owner; that is why the capital an owner brings in is shown as a liability of the business to the owner. Going concern assumes the business will continue; matching pairs expenses with the revenues they generate; money measurement records only items measurable in money; accrual records items when earned or incurred.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-20",
+      "section": "GK",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Awards",
+      "subtopic": "Nobel Prize",
+      "difficulty": "medium",
+      "stemHtml": "<p>In which year was Amartya Sen awarded the Nobel Memorial Prize in Economic Sciences?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1979"
+        },
+        {
+          "id": "B",
+          "textHtml": "1991"
+        },
+        {
+          "id": "C",
+          "textHtml": "1995"
+        },
+        {
+          "id": "D",
+          "textHtml": "1998"
+        },
+        {
+          "id": "E",
+          "textHtml": "2001"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Amartya Sen received the economics Nobel in <strong>1998</strong> for his contributions to welfare economics. He was later awarded the Bharat Ratna, in 1999.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  ]
+}

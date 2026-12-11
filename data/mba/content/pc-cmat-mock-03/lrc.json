@@ -1,0 +1,697 @@
+{
+  "sets": [
+    {
+      "key": "LRC-S1",
+      "kind": "dilr_set",
+      "section": "LRC",
+      "title": "Eight friends at a round table",
+      "contentHtml": "<p>Eight friends — A, B, C, D, E, F, G and H — sit around a circular table at equal distances from one another, all facing the centre. The following is known:</p><ol><li>E sits fourth to the left of A.</li><li>C sits second to the right of E.</li><li>B is an immediate neighbour of E.</li><li>B sits second to the left of H.</li><li>G sits third to the right of F.</li></ol><p>(When people face the centre, a person's left is the clockwise direction as seen from above.)</p>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "LRC-01",
+      "section": "LRC",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "LRC-S1",
+      "topic": "Arrangements",
+      "subtopic": "Circular Arrangement",
+      "difficulty": "easy",
+      "stemHtml": "<p>Who sits directly opposite C?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "B"
+        },
+        {
+          "id": "B",
+          "textHtml": "D"
+        },
+        {
+          "id": "C",
+          "textHtml": "G"
+        },
+        {
+          "id": "D",
+          "textHtml": "H"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Solving the arrangement.</strong> Number the seats 1–8 clockwise (seen from above) with A in seat 1. Facing the centre, 'to the left' means clockwise.</p><ul><li>E is fourth to the left of A ⇒ E is in seat 5, directly opposite A.</li><li>C is second to the right of E (two seats anticlockwise) ⇒ C is in seat 3.</li><li>B is next to E ⇒ B is in seat 4 or seat 6.</li><li>B is second to the left of H ⇒ H is two seats anticlockwise of B. If B = 4, H = 2; if B = 6, H = 4.</li><li>Case B = 4, H = 2: free seats are 6, 7, 8 for D, F, G. G must be three seats anticlockwise of F; from 6, 7 or 8 that lands on seat 3, 4 or 5, all taken. Impossible.</li><li>Case B = 6, H = 4: free seats 2, 7, 8. F = 2 gives G = 7 (free); F = 7 or 8 gives G = 4 or 5 (taken). So F = 2, G = 7 and D = 8.</li></ul><p>Clockwise from A: <strong>A, F, C, H, E, B, G, D</strong>.</p><p>C is in seat 3; the seat opposite is seat 7, which is <strong>G</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-02",
+      "section": "LRC",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "LRC-S1",
+      "topic": "Arrangements",
+      "subtopic": "Circular Arrangement",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who sits immediately to the left of D?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A"
+        },
+        {
+          "id": "B",
+          "textHtml": "G"
+        },
+        {
+          "id": "C",
+          "textHtml": "F"
+        },
+        {
+          "id": "D",
+          "textHtml": "B"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Solving the arrangement.</strong> Number the seats 1–8 clockwise (seen from above) with A in seat 1. Facing the centre, 'to the left' means clockwise.</p><ul><li>E is fourth to the left of A ⇒ E is in seat 5, directly opposite A.</li><li>C is second to the right of E (two seats anticlockwise) ⇒ C is in seat 3.</li><li>B is next to E ⇒ B is in seat 4 or seat 6.</li><li>B is second to the left of H ⇒ H is two seats anticlockwise of B. If B = 4, H = 2; if B = 6, H = 4.</li><li>Case B = 4, H = 2: free seats are 6, 7, 8 for D, F, G. G must be three seats anticlockwise of F; from 6, 7 or 8 that lands on seat 3, 4 or 5, all taken. Impossible.</li><li>Case B = 6, H = 4: free seats 2, 7, 8. F = 2 gives G = 7 (free); F = 7 or 8 gives G = 4 or 5 (taken). So F = 2, G = 7 and D = 8.</li></ul><p>Clockwise from A: <strong>A, F, C, H, E, B, G, D</strong>.</p><p>D is in seat 8. Its left is the next seat clockwise, seat 1, which is <strong>A</strong>. (G, in seat 7, is D's immediate right.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-03",
+      "section": "LRC",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "LRC-S1",
+      "topic": "Arrangements",
+      "subtopic": "Circular Arrangement",
+      "difficulty": "medium",
+      "stemHtml": "<p>Counting in the clockwise direction from F, how many people sit between F and B?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2"
+        },
+        {
+          "id": "B",
+          "textHtml": "4"
+        },
+        {
+          "id": "C",
+          "textHtml": "5"
+        },
+        {
+          "id": "D",
+          "textHtml": "3"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Solving the arrangement.</strong> Number the seats 1–8 clockwise (seen from above) with A in seat 1. Facing the centre, 'to the left' means clockwise.</p><ul><li>E is fourth to the left of A ⇒ E is in seat 5, directly opposite A.</li><li>C is second to the right of E (two seats anticlockwise) ⇒ C is in seat 3.</li><li>B is next to E ⇒ B is in seat 4 or seat 6.</li><li>B is second to the left of H ⇒ H is two seats anticlockwise of B. If B = 4, H = 2; if B = 6, H = 4.</li><li>Case B = 4, H = 2: free seats are 6, 7, 8 for D, F, G. G must be three seats anticlockwise of F; from 6, 7 or 8 that lands on seat 3, 4 or 5, all taken. Impossible.</li><li>Case B = 6, H = 4: free seats 2, 7, 8. F = 2 gives G = 7 (free); F = 7 or 8 gives G = 4 or 5 (taken). So F = 2, G = 7 and D = 8.</li></ul><p>Clockwise from A: <strong>A, F, C, H, E, B, G, D</strong>.</p><p>Going clockwise from F (seat 2) to B (seat 6), the people in between are C, H and E — <strong>3</strong> people. (Anticlockwise there would be A, D and G, also 3, but the question fixes the direction.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-04",
+      "section": "LRC",
+      "number": 4,
+      "type": "MCQ",
+      "setKey": "LRC-S1",
+      "topic": "Arrangements",
+      "subtopic": "Circular Arrangement",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following statements is FALSE?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A and E sit directly opposite each other."
+        },
+        {
+          "id": "B",
+          "textHtml": "H sits immediately to the left of C."
+        },
+        {
+          "id": "C",
+          "textHtml": "G sits between B and D."
+        },
+        {
+          "id": "D",
+          "textHtml": "F sits second to the left of H."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Solving the arrangement.</strong> Number the seats 1–8 clockwise (seen from above) with A in seat 1. Facing the centre, 'to the left' means clockwise.</p><ul><li>E is fourth to the left of A ⇒ E is in seat 5, directly opposite A.</li><li>C is second to the right of E (two seats anticlockwise) ⇒ C is in seat 3.</li><li>B is next to E ⇒ B is in seat 4 or seat 6.</li><li>B is second to the left of H ⇒ H is two seats anticlockwise of B. If B = 4, H = 2; if B = 6, H = 4.</li><li>Case B = 4, H = 2: free seats are 6, 7, 8 for D, F, G. G must be three seats anticlockwise of F; from 6, 7 or 8 that lands on seat 3, 4 or 5, all taken. Impossible.</li><li>Case B = 6, H = 4: free seats 2, 7, 8. F = 2 gives G = 7 (free); F = 7 or 8 gives G = 4 or 5 (taken). So F = 2, G = 7 and D = 8.</li></ul><p>Clockwise from A: <strong>A, F, C, H, E, B, G, D</strong>.</p><p>Check each: A (seat 1) and E (seat 5) are opposite — true. C is in seat 3 and the next seat clockwise (C's left) is H — true. G (seat 7) lies between B (6) and D (8) — true. Second to the left of H (seat 4) is seat 6, which is B, not F; F is second to the <em>right</em> of H. So the false statement is <strong>'F sits second to the left of H'</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-05",
+      "section": "LRC",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Series",
+      "subtopic": "Number Series",
+      "difficulty": "medium",
+      "stemHtml": "<p>Find the next term in the series: 2, 3, 8, 27, 112, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "560"
+        },
+        {
+          "id": "B",
+          "textHtml": "565"
+        },
+        {
+          "id": "C",
+          "textHtml": "575"
+        },
+        {
+          "id": "D",
+          "textHtml": "545"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Each term = previous term × n + n, with n = 1, 2, 3, …</p><p>2 × 1 + 1 = 3; 3 × 2 + 2 = 8; 8 × 3 + 3 = 27; 27 × 4 + 4 = 112; 112 × 5 + 5 = <strong>565</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-06",
+      "section": "LRC",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Series",
+      "subtopic": "Wrong Term",
+      "difficulty": "hard",
+      "stemHtml": "<p>One term in the following series is wrong. Find it.</p><p>7, 15, 32, 66, 138, 281</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "15"
+        },
+        {
+          "id": "B",
+          "textHtml": "32"
+        },
+        {
+          "id": "C",
+          "textHtml": "66"
+        },
+        {
+          "id": "D",
+          "textHtml": "138"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The rule is ×2 + 1, ×2 + 2, ×2 + 3, …:</p><p>7 × 2 + 1 = 15; 15 × 2 + 2 = 32; 32 × 2 + 3 = <strong>67</strong>; 67 × 2 + 4 = 138; 138 × 2 + 5 = 281.</p><p>The series shows 66 in place of 67, so <strong>66</strong> is wrong. (From 66 the next term would be 66 × 2 + 4 = 136, not 138, which confirms it.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-07",
+      "section": "LRC",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Series",
+      "subtopic": "Letter Series",
+      "difficulty": "medium",
+      "stemHtml": "<p>Find the next term in the series: AZ, CX, FU, JQ, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "OL"
+        },
+        {
+          "id": "B",
+          "textHtml": "OK"
+        },
+        {
+          "id": "C",
+          "textHtml": "PL"
+        },
+        {
+          "id": "D",
+          "textHtml": "NL"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>First letters: A(1), C(3), F(6), J(10) — the gaps are +2, +3, +4, so the next is +5: 15 = O.</p><p>Second letters: Z(26), X(24), U(21), Q(17) — the gaps are −2, −3, −4, so the next is −5: 12 = L.</p><p>Next term: <strong>OL</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-08",
+      "section": "LRC",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Coding-Decoding",
+      "subtopic": "Letter Coding",
+      "difficulty": "hard",
+      "stemHtml": "<p>In a certain code language, PLANET is written as QNDRJZ. How will ORANGE be written in that code language?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "PTDQLK"
+        },
+        {
+          "id": "B",
+          "textHtml": "PSDRLK"
+        },
+        {
+          "id": "C",
+          "textHtml": "PTERLK"
+        },
+        {
+          "id": "D",
+          "textHtml": "PTDRLK"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Compare PLANET with QNDRJZ letter by letter: P+1 = Q, L+2 = N, A+3 = D, N+4 = R, E+5 = J, T+6 = Z. The k-th letter moves forward by k places.</p><p>ORANGE: O+1 = P, R+2 = T, A+3 = D, N+4 = R, G+5 = L, E+6 = K ⇒ <strong>PTDRLK</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-09",
+      "section": "LRC",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Coding-Decoding",
+      "subtopic": "Word Coding",
+      "difficulty": "easy",
+      "stemHtml": "<p>In a certain code language:</p><p>'sky is blue' is written as '47 12 89',<br>'blue water flows' is written as '12 56 33', and<br>'water is deep' is written as '56 89 71'.</p><p>What is the code for 'sky'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "47"
+        },
+        {
+          "id": "B",
+          "textHtml": "12"
+        },
+        {
+          "id": "C",
+          "textHtml": "89"
+        },
+        {
+          "id": "D",
+          "textHtml": "71"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>'blue' is the only word common to the first two sentences, and 12 is the only code common to them ⇒ blue = 12.</p><p>'is' is common to the first and third sentences, and so is 89 ⇒ is = 89.</p><p>In the first sentence the remaining word 'sky' must have the remaining code: <strong>47</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-10",
+      "section": "LRC",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree",
+      "difficulty": "easy",
+      "stemHtml": "<p>Pointing to a young man, Neha said, “His mother is the only daughter of my mother.” How is the young man related to Neha?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Brother"
+        },
+        {
+          "id": "B",
+          "textHtml": "Son"
+        },
+        {
+          "id": "C",
+          "textHtml": "Nephew"
+        },
+        {
+          "id": "D",
+          "textHtml": "Cousin"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Neha is a daughter of her mother. If her mother has only one daughter, that daughter must be Neha herself.</p><p>So the young man's mother is Neha, and he is Neha's <strong>son</strong>.</p><p>'Nephew' would require the young man's mother to be Neha's sister, but Neha's mother has no other daughter.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-11",
+      "section": "LRC",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Blood Relations",
+      "subtopic": "Coded Relations",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a certain code: 'P @ Q' means P is the father of Q; 'P # Q' means P is the sister of Q; 'P $ Q' means P is the wife of Q; 'P % Q' means P is the son of Q.</p><p>If K @ L # M $ N, how is K related to N?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Father"
+        },
+        {
+          "id": "B",
+          "textHtml": "Brother-in-law"
+        },
+        {
+          "id": "C",
+          "textHtml": "Father-in-law"
+        },
+        {
+          "id": "D",
+          "textHtml": "Uncle"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>K @ L: K is the father of L.</p><p>L # M: L is the sister of M, so K is also the father of M.</p><p>M $ N: M is the wife of N.</p><p>K is the father of N's wife, so K is N's <strong>father-in-law</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-12",
+      "section": "LRC",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Direction Sense",
+      "subtopic": "Distance and Direction",
+      "difficulty": "medium",
+      "stemHtml": "<p>A delivery rider leaves the warehouse and rides 12 km north. He turns right and rides 7 km, turns right again and rides 7 km, and then turns left and rides 5 km. How far is he now from the warehouse, and in which general direction?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "13 km, north-east"
+        },
+        {
+          "id": "B",
+          "textHtml": "13 km, south-east"
+        },
+        {
+          "id": "C",
+          "textHtml": "12 km, east"
+        },
+        {
+          "id": "D",
+          "textHtml": "17 km, north-east"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Take the warehouse as the origin, with east and north positive.</p><ul><li>12 km north ⇒ (0, 12)</li><li>Facing north, a right turn faces east; 7 km ⇒ (7, 12)</li><li>Facing east, a right turn faces south; 7 km ⇒ (7, 5)</li><li>Facing south, a left turn faces east; 5 km ⇒ (12, 5)</li></ul><p>He is 12 km east and 5 km north of the warehouse. Distance = √(12² + 5²) = √169 = 13 km, towards the <strong>north-east</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-13",
+      "section": "LRC",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Direction Sense",
+      "subtopic": "Shadows",
+      "difficulty": "hard",
+      "stemHtml": "<p>Shortly after sunrise, Ravi and Sunil stand in an open field facing each other. Ravi's shadow falls exactly to his right. In which direction is Sunil facing?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "South"
+        },
+        {
+          "id": "B",
+          "textHtml": "East"
+        },
+        {
+          "id": "C",
+          "textHtml": "West"
+        },
+        {
+          "id": "D",
+          "textHtml": "North"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Shortly after sunrise the sun is in the east, so shadows fall towards the west.</p><p>Ravi's shadow is on his right, so his right is west. A person whose right is west is facing south.</p><p>Sunil faces Ravi, i.e. the opposite way, so Sunil is facing <strong>north</strong>. (Check: facing north, Sunil's shadow falls to his left.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-14",
+      "section": "LRC",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Syllogisms",
+      "subtopic": "Two Conclusions",
+      "difficulty": "medium",
+      "stemHtml": "<p><strong>Statements:</strong> Some lamps are bulbs. No bulb is cheap. All cheap items are durable.</p><p><strong>Conclusions:</strong></p><p>I. Some lamps are not cheap.</p><p>II. Some durable items are not bulbs.</p><p>Which conclusion(s) follow?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both I and II follow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither I nor II follows"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Conclusion I:</strong> The lamps that are bulbs cannot be cheap (no bulb is cheap). So some lamps are not cheap — I follows.</p><p><strong>Conclusion II:</strong> All cheap items are durable, so some durable items are cheap; those durable items cannot be bulbs (no bulb is cheap). Hence some durable items are not bulbs — II follows.</p><p><strong>Both</strong> conclusions follow.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-15",
+      "section": "LRC",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Syllogisms",
+      "subtopic": "Possibility Conclusions",
+      "difficulty": "hard",
+      "stemHtml": "<p><strong>Statements:</strong> All managers are graduates. Some graduates are engineers. No engineer is a lawyer.</p><p><strong>Conclusions:</strong></p><p>I. Some managers being engineers is a possibility.</p><p>II. Some lawyers are not graduates.</p><p>Which conclusion(s) follow?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both I and II follow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither I nor II follows"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Conclusion I:</strong> Managers lie inside graduates, and some graduates are engineers. Nothing prevents the managers from overlapping those engineers, so the overlap is possible — I follows.</p><p><strong>Conclusion II:</strong> Lawyers are only kept apart from engineers. All lawyers could still lie inside graduates (in the part that is not engineers), so 'some lawyers are not graduates' is not certain — II does not follow.</p><p>Hence <strong>only I</strong> follows.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-16",
+      "section": "LRC",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Course of Action",
+      "difficulty": "medium",
+      "stemHtml": "<p><strong>Statement:</strong> After the monsoon, cases of dengue have risen sharply in four wards of a city, and inspectors have found water collecting in construction sites and discarded containers in those wards.</p><p><strong>Courses of action:</strong></p><p>I. The municipal corporation should step up drives in the affected wards to remove stagnant water and fine sites where mosquitoes are found breeding.</p><p>II. All schools in the state should be closed for a month.</p><p>Which course(s) of action logically follow?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only II follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only I follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both I and II follow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither I nor II follows"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>A suitable course of action tackles the stated cause of the problem, in proportion to it.</p><p><strong>I</strong> follows: stagnant water is where dengue mosquitoes breed, and the statement says such water was found in the affected wards.</p><p><strong>II</strong> does not follow: the outbreak is in four wards of one city; closing every school in the state is out of proportion and does not address the breeding sites.</p><p>Hence <strong>only I</strong> follows.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-17",
+      "section": "LRC",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Weaken the Argument",
+      "difficulty": "hard",
+      "stemHtml": "<p>A city launched a public bicycle-sharing scheme in January. Between January and June, the number of road accidents involving cyclists rose by 30% compared with the same months of the previous year. A councillor argues that the scheme has made cycling in the city more dangerous.</p><p>Which of the following, if true, most seriously weakens the councillor's argument?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "In each of the five years before the scheme was launched, the number of accidents involving cyclists had stayed roughly constant."
+        },
+        {
+          "id": "B",
+          "textHtml": "Several other cities that launched similar schemes also reported more cycling accidents."
+        },
+        {
+          "id": "C",
+          "textHtml": "The number of cycle trips in the city more than doubled over the same period."
+        },
+        {
+          "id": "D",
+          "textHtml": "The scheme's bicycles are inspected for faults every week."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The argument treats a rise in the <em>number</em> of accidents as a rise in <em>danger</em>. Danger is better measured by the risk per trip.</p><p>If cycle trips more than doubled while accidents rose by only 30%, accidents per trip actually fell — cycling became safer, not more dangerous. This most seriously weakens the argument.</p><p>The earlier stable trend makes the jump after the launch look linked to the scheme, so it strengthens the councillor. Other cities reporting more accidents after similar schemes also supports the councillor. Weekly inspections concern faulty bicycles, which is not what the argument is about, and they do not explain away the rise in accidents.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-18",
+      "section": "LRC",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Analogies",
+      "subtopic": "Word Analogy",
+      "difficulty": "easy",
+      "stemHtml": "<p>Cartographer : Maps :: Lexicographer : ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Novels"
+        },
+        {
+          "id": "B",
+          "textHtml": "Dictionaries"
+        },
+        {
+          "id": "C",
+          "textHtml": "Speeches"
+        },
+        {
+          "id": "D",
+          "textHtml": "Inscriptions"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>A cartographer compiles maps; a lexicographer compiles <strong>dictionaries</strong>. The relationship is 'professional : what the professional produces'.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-19",
+      "section": "LRC",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "difficulty": "medium",
+      "stemHtml": "<p>Find the odd one out: 121, 169, 225, 289</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "121"
+        },
+        {
+          "id": "B",
+          "textHtml": "169"
+        },
+        {
+          "id": "C",
+          "textHtml": "225"
+        },
+        {
+          "id": "D",
+          "textHtml": "289"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>All four are perfect squares: 121 = 11², 169 = 13², 225 = 15², 289 = 17².</p><p>11, 13 and 17 are prime, but 15 is not. So <strong>225</strong> is the odd one out — it is the only one that is the square of a composite number.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-20",
+      "section": "LRC",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Analogies",
+      "subtopic": "Number Analogy",
+      "difficulty": "medium",
+      "stemHtml": "<p>12 : 156 :: 15 : ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "225"
+        },
+        {
+          "id": "B",
+          "textHtml": "255"
+        },
+        {
+          "id": "C",
+          "textHtml": "210"
+        },
+        {
+          "id": "D",
+          "textHtml": "240"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>156 = 12 × 13, i.e. n × (n + 1).</p><p>For 15: 15 × 16 = <strong>240</strong>. (225 = 15² and 255 = 15 × 17 follow different rules that do not fit 12 : 156.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

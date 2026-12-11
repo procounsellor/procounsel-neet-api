@@ -1,0 +1,706 @@
+{
+  "sets": [
+    {
+      "key": "QTDI-S1",
+      "kind": "data",
+      "section": "QTDI",
+      "title": "Revenue and expenses of five branches",
+      "contentHtml": "<p>The table below gives the revenue and the expenses (both in ₹ lakh) of the five branches of a retail chain in 2023 and 2024. Profit = Revenue − Expenses, and profit margin = Profit ÷ Revenue. Study the table and answer the questions that follow.</p><table><thead><tr><th rowspan=\"2\">Branch</th><th colspan=\"2\">2023</th><th colspan=\"2\">2024</th></tr><tr><th>Revenue</th><th>Expenses</th><th>Revenue</th><th>Expenses</th></tr></thead><tbody><tr><td>North</td><td>420</td><td>336</td><td>480</td><td>372</td></tr><tr><td>South</td><td>360</td><td>306</td><td>450</td><td>369</td></tr><tr><td>East</td><td>500</td><td>410</td><td>540</td><td>432</td></tr><tr><td>West</td><td>280</td><td>210</td><td>336</td><td>252</td></tr><tr><td>Central</td><td>300</td><td>255</td><td>375</td><td>300</td></tr></tbody></table>"
+    },
+    {
+      "key": "QTDI-S2",
+      "kind": "data",
+      "section": "QTDI",
+      "title": "An investor's portfolio",
+      "contentHtml": "<p>At the start of a year an investor divided a portfolio of ₹40 lakh among five asset classes as shown below. The table also gives the return each asset class earned over that year. Assume no money was added or withdrawn during the year. Study the table and answer the questions that follow.</p><table><thead><tr><th>Asset class</th><th>Share of portfolio</th><th>Return for the year</th></tr></thead><tbody><tr><td>Equity</td><td>35%</td><td>14%</td></tr><tr><td>Debt funds</td><td>25%</td><td>7%</td></tr><tr><td>Gold</td><td>15%</td><td>10%</td></tr><tr><td>Fixed deposits</td><td>20%</td><td>6.5%</td></tr><tr><td>Savings account (cash)</td><td>5%</td><td>3%</td></tr></tbody></table>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "QTDI-01",
+      "section": "QTDI",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Successive Percentage Change",
+      "difficulty": "easy",
+      "stemHtml": "<p>The population of a town rose by 20% in the first year, fell by 15% in the second year and rose by 10% in the third year. What was the net percentage change in the population over the three years?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "An increase of 15%"
+        },
+        {
+          "id": "B",
+          "textHtml": "An increase of 12.2%"
+        },
+        {
+          "id": "C",
+          "textHtml": "An increase of 13.1%"
+        },
+        {
+          "id": "D",
+          "textHtml": "An increase of 11.6%"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Successive changes multiply. Take the starting population as 100.</p><ul><li>After year 1: 100 × 1.20 = 120</li><li>After year 2: 120 × 0.85 = 102</li><li>After year 3: 102 × 1.10 = 112.2</li></ul><p>Net change = 112.2 − 100 = 12.2, i.e. an <strong>increase of 12.2%</strong>.</p><p>Adding the rates (20 − 15 + 10 = 15%) is wrong because each year's change acts on a different base.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-02",
+      "section": "QTDI",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Profit and Loss",
+      "difficulty": "medium",
+      "stemHtml": "<p>A shopkeeper claims to sell rice at 10% above his cost price, but he uses a weight of 900 g in place of 1 kg. What is his actual profit percentage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "20%"
+        },
+        {
+          "id": "B",
+          "textHtml": "21%"
+        },
+        {
+          "id": "C",
+          "textHtml": "22.2%"
+        },
+        {
+          "id": "D",
+          "textHtml": "11.1%"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Let the cost price of 1 kg be ₹100. He charges the customer ₹110 for what he calls 1 kg, but hands over only 900 g, which cost him ₹90.</p><p>Profit = 110 − 90 = ₹20 on a cost of ₹90 ⇒ 20/90 × 100 = 22.2% (exactly 22<sup>2</sup>/<sub>9</sub>%).</p><p>Adding the two gains (10% + 10% = 20%) or using 10/90 (11.1%) gives the wrong answer; the gain must be measured on what the goods actually cost him.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-03",
+      "section": "QTDI",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Simple and Compound Interest",
+      "difficulty": "medium",
+      "stemHtml": "<p>A sum of money invested at compound interest (compounded annually) amounts to ₹8,820 in 2 years and to ₹9,261 in 3 years. What would be the simple interest on the same sum at the same rate of interest for 4 years?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹1,600"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹1,764"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹1,680"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹2,000"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The amount in year 3 is the amount in year 2 plus one year's interest on it, so</p><p>1 + r = 9261 / 8820 = 1.05 ⇒ r = 5% per annum.</p><p>Principal P = 8820 / (1.05)² = 8820 / 1.1025 = ₹8,000.</p><p>Simple interest for 4 years = 8000 × 5 × 4 / 100 = <strong>₹1,600</strong>.</p><p>(Compound interest for 4 years would be about ₹1,724; ₹1,764 is the 2-year interest on ₹8,820 at 10%, not what is asked.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-04",
+      "section": "QTDI",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Time and Work",
+      "difficulty": "medium",
+      "stemHtml": "<p>A and B together can finish a job in 10 days, B and C together in 15 days, and C and A together in 18 days. In how many days can A alone finish the job?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "18"
+        },
+        {
+          "id": "B",
+          "textHtml": "24"
+        },
+        {
+          "id": "C",
+          "textHtml": "20"
+        },
+        {
+          "id": "D",
+          "textHtml": "22.5"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Daily work: (A + B) = 1/10, (B + C) = 1/15, (C + A) = 1/18.</p><p>Adding: 2(A + B + C) = 1/10 + 1/15 + 1/18 = (9 + 6 + 5)/90 = 20/90 = 2/9, so A + B + C = 1/9 per day.</p><p>A = (A + B + C) − (B + C) = 1/9 − 1/15 = (5 − 3)/45 = 2/45 per day.</p><p>A alone takes 45/2 = <strong>22.5 days</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-05",
+      "section": "QTDI",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Boats and Streams",
+      "difficulty": "hard",
+      "stemHtml": "<p>A motorboat takes 8 hours to travel 24 km upstream and 56 km downstream. It takes 9 hours to travel 36 km upstream and 42 km downstream. What is the speed of the stream?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3 km/h"
+        },
+        {
+          "id": "B",
+          "textHtml": "5 km/h"
+        },
+        {
+          "id": "C",
+          "textHtml": "4 km/h"
+        },
+        {
+          "id": "D",
+          "textHtml": "6 km/h"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Let the upstream speed be u km/h and the downstream speed d km/h, and write x = 1/u, y = 1/d.</p><p>24x + 56y = 8 &nbsp;…(1)<br>36x + 42y = 9 &nbsp;…(2)</p><p>Multiply (1) by 3 and (2) by 2: 72x + 168y = 24 and 72x + 84y = 18. Subtracting, 84y = 6 ⇒ y = 1/14, so d = 14 km/h.</p><p>From (1): 24x = 8 − 4 = 4 ⇒ x = 1/6, so u = 6 km/h.</p><p>Speed of the stream = (d − u)/2 = (14 − 6)/2 = <strong>4 km/h</strong> (the boat's speed in still water is 10 km/h).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-06",
+      "section": "QTDI",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Mixtures and Alligation",
+      "difficulty": "medium",
+      "stemHtml": "<p>Alloy X contains copper and zinc in the ratio 3 : 2, and alloy Y contains them in the ratio 1 : 3. In what ratio (by weight) must X and Y be melted together to obtain a new alloy with equal amounts of copper and zinc?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5 : 2"
+        },
+        {
+          "id": "B",
+          "textHtml": "2 : 5"
+        },
+        {
+          "id": "C",
+          "textHtml": "3 : 2"
+        },
+        {
+          "id": "D",
+          "textHtml": "5 : 3"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Fraction of copper: in X = 3/5 = 0.60; in Y = 1/4 = 0.25; required = 1/2 = 0.50.</p><p>By alligation, X : Y = (0.50 − 0.25) : (0.60 − 0.50) = 0.25 : 0.10 = <strong>5 : 2</strong>.</p><p>Check: 5 kg of X has 3 kg copper and 2 kg of Y has 0.5 kg copper; total copper 3.5 kg out of 7 kg = 1/2.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-07",
+      "section": "QTDI",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Quadratic Equations",
+      "difficulty": "hard",
+      "stemHtml": "<p>If α and β are the roots of the equation 2x² − 5x + 1 = 0, what is the value of α²/β + β²/α?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "85/4"
+        },
+        {
+          "id": "B",
+          "textHtml": "95/8"
+        },
+        {
+          "id": "C",
+          "textHtml": "105/4"
+        },
+        {
+          "id": "D",
+          "textHtml": "95/4"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>α + β = 5/2 and αβ = 1/2.</p><p>α²/β + β²/α = (α³ + β³)/(αβ).</p><p>α³ + β³ = (α + β)³ − 3αβ(α + β) = 125/8 − 3 × (1/2) × (5/2) = 125/8 − 30/8 = 95/8.</p><p>Dividing by αβ = 1/2: (95/8) × 2 = <strong>95/4</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-08",
+      "section": "QTDI",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Geometric Progressions",
+      "difficulty": "hard",
+      "stemHtml": "<p>The sum of an infinite geometric progression is 24, and the sum of the squares of its terms is 192. What is the first term of the progression?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "8"
+        },
+        {
+          "id": "B",
+          "textHtml": "12"
+        },
+        {
+          "id": "C",
+          "textHtml": "16"
+        },
+        {
+          "id": "D",
+          "textHtml": "6"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Let the first term be a and the common ratio r (|r| &lt; 1).</p><p>a/(1 − r) = 24 &nbsp;…(1) and a²/(1 − r²) = 192 &nbsp;…(2)</p><p>Divide (2) by (1): a/(1 + r) = 8 &nbsp;…(3)</p><p>From (1) and (3): 24(1 − r) = 8(1 + r) ⇒ 24 − 24r = 8 + 8r ⇒ r = 1/2, and a = 24 × 1/2 = <strong>12</strong>.</p><p>Check: 12 + 6 + 3 + … = 24 and 144 + 36 + 9 + … = 144/(3/4) = 192.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-09",
+      "section": "QTDI",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Similar Triangles",
+      "difficulty": "easy",
+      "stemHtml": "<p>The areas of two similar triangles are 144 cm² and 81 cm². If an altitude of the larger triangle is 8 cm, what is the corresponding altitude of the smaller triangle?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "6 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "4.5 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "7 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "5 cm"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>For similar triangles, the ratio of areas equals the square of the ratio of corresponding lengths (sides, altitudes, medians).</p><p>Ratio of lengths = √(81/144) = 9/12 = 3/4.</p><p>Corresponding altitude = 8 × 3/4 = <strong>6 cm</strong>.</p><p>4.5 cm comes from using the area ratio (81/144) directly instead of its square root.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-10",
+      "section": "QTDI",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Mensuration",
+      "subtopic": "Surface Area of Solids",
+      "difficulty": "medium",
+      "stemHtml": "<p>A right circular cone has a base radius of 7 cm and a height of 24 cm. What is its curved surface area? (Take π = 22/7.)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "528 cm²"
+        },
+        {
+          "id": "B",
+          "textHtml": "550 cm²"
+        },
+        {
+          "id": "C",
+          "textHtml": "616 cm²"
+        },
+        {
+          "id": "D",
+          "textHtml": "704 cm²"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Slant height l = √(r² + h²) = √(49 + 576) = √625 = 25 cm.</p><p>Curved surface area = πrl = (22/7) × 7 × 25 = <strong>550 cm²</strong>.</p><p>704 cm² is the total surface area (it adds the base, πr² = 154 cm²); 528 cm² wrongly uses the height instead of the slant height.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-11",
+      "section": "QTDI",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Number System",
+      "subtopic": "Remainders",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the remainder when 17<sup>23</sup> + 23<sup>23</sup> is divided by 40?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "17"
+        },
+        {
+          "id": "B",
+          "textHtml": "23"
+        },
+        {
+          "id": "C",
+          "textHtml": "0"
+        },
+        {
+          "id": "D",
+          "textHtml": "6"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>For an odd power n, aⁿ + bⁿ is always divisible by (a + b), because aⁿ + bⁿ = (a + b)(aⁿ⁻¹ − aⁿ⁻²b + … + bⁿ⁻¹).</p><p>Here n = 23 is odd and a + b = 17 + 23 = 40, so 17<sup>23</sup> + 23<sup>23</sup> is a multiple of 40. The remainder is <strong>0</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-12",
+      "section": "QTDI",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Number System",
+      "subtopic": "LCM and HCF",
+      "difficulty": "hard",
+      "stemHtml": "<p>What is the smallest number that leaves a remainder of 7 when divided by 12, by 18 and by 30, but is exactly divisible by 13?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1,447"
+        },
+        {
+          "id": "B",
+          "textHtml": "1,627"
+        },
+        {
+          "id": "C",
+          "textHtml": "2,167"
+        },
+        {
+          "id": "D",
+          "textHtml": "1,807"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>LCM(12, 18, 30) = 180, so the number has the form 180k + 7.</p><p>180 = 13 × 13 + 11, so 180k + 7 ≡ 11k + 7 (mod 13). We need 11k + 7 ≡ 0, i.e. 11k ≡ 6 (mod 13), equivalently −2k ≡ 6 ⇒ k ≡ −3 ≡ 10 (mod 13).</p><p>Smallest k = 10, giving 180 × 10 + 7 = <strong>1,807</strong> = 13 × 139.</p><p>The other options also leave remainder 7 on division by 12, 18 and 30 (k = 8, 9, 12) but are not multiples of 13.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-13",
+      "section": "QTDI",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Permutations and Combinations",
+      "subtopic": "Arrangements with Restrictions",
+      "difficulty": "hard",
+      "stemHtml": "<p>In how many ways can 5 boys and 3 girls sit in a row of 8 chairs so that no two girls sit next to each other?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "14,400"
+        },
+        {
+          "id": "B",
+          "textHtml": "2,400"
+        },
+        {
+          "id": "C",
+          "textHtml": "4,320"
+        },
+        {
+          "id": "D",
+          "textHtml": "7,200"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>First seat the 5 boys: 5! = 120 ways.</p><p>The boys create 6 gaps (one before each boy and one at the end): _ B _ B _ B _ B _ B _. Placing the girls in different gaps keeps them apart.</p><p>Choose and arrange 3 of these 6 gaps for the 3 distinct girls: <sup>6</sup>P<sub>3</sub> = 6 × 5 × 4 = 120 ways.</p><p>Total = 120 × 120 = <strong>14,400</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-14",
+      "section": "QTDI",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Probability",
+      "subtopic": "Independent Events",
+      "difficulty": "medium",
+      "stemHtml": "<p>Three students, working independently, try to solve a puzzle. Their probabilities of solving it are 1/3, 1/4 and 1/5 respectively. What is the probability that the puzzle is solved (by at least one of them)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "47/60"
+        },
+        {
+          "id": "B",
+          "textHtml": "2/5"
+        },
+        {
+          "id": "C",
+          "textHtml": "3/5"
+        },
+        {
+          "id": "D",
+          "textHtml": "1/60"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The puzzle stays unsolved only if all three fail: (2/3) × (3/4) × (4/5) = 24/60 = 2/5.</p><p>P(solved) = 1 − 2/5 = <strong>3/5</strong>.</p><p>Adding the probabilities (47/60) double-counts the cases where more than one solves it; 2/5 is the probability that it is <em>not</em> solved; 1/60 is the chance that all three solve it.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-15",
+      "section": "QTDI",
+      "number": 15,
+      "type": "MCQ",
+      "setKey": "QTDI-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Profit Margin",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which branch had the highest profit margin in 2024?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "North"
+        },
+        {
+          "id": "B",
+          "textHtml": "West"
+        },
+        {
+          "id": "C",
+          "textHtml": "East"
+        },
+        {
+          "id": "D",
+          "textHtml": "Central"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Profit and margin in 2024:</p><ul><li>North: 480 − 372 = 108; 108/480 = 22.5%</li><li>South: 450 − 369 = 81; 81/450 = 18%</li><li>East: 540 − 432 = 108; 108/540 = 20%</li><li>West: 336 − 252 = 84; 84/336 = 25%</li><li>Central: 375 − 300 = 75; 75/375 = 20%</li></ul><p>Highest margin: <strong>West</strong> (25%). North and East earn the largest absolute profit (₹108 lakh each) but on much larger revenue.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-16",
+      "section": "QTDI",
+      "number": 16,
+      "type": "MCQ",
+      "setKey": "QTDI-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Percentage Change",
+      "difficulty": "medium",
+      "stemHtml": "<p>By approximately what percentage did the total profit of the five branches increase from 2023 to 2024?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "25%"
+        },
+        {
+          "id": "B",
+          "textHtml": "29%"
+        },
+        {
+          "id": "C",
+          "textHtml": "33%"
+        },
+        {
+          "id": "D",
+          "textHtml": "37%"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Profit in 2023: North 84, South 54, East 90, West 70, Central 45 ⇒ total ₹343 lakh.</p><p>Profit in 2024: 108 + 81 + 108 + 84 + 75 = ₹456 lakh.</p><p>Increase = 113/343 × 100 ≈ 32.9% ≈ <strong>33%</strong>.</p><p>(Total revenue grew from 1,860 to 2,181, only about 17%; the question asks about profit.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-17",
+      "section": "QTDI",
+      "number": 17,
+      "type": "MCQ",
+      "setKey": "QTDI-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Growth Rates",
+      "difficulty": "hard",
+      "stemHtml": "<p>For how many of the five branches did the profit increase by more than 25% from 2023 to 2024?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "4"
+        },
+        {
+          "id": "D",
+          "textHtml": "5"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Profit 2023 → 2024 and growth:</p><ul><li>North: 84 → 108, +28.6% ✔</li><li>South: 54 → 81, +50% ✔</li><li>East: 90 → 108, +20% ✘</li><li>West: 70 → 84, +20% ✘</li><li>Central: 45 → 75, +66.7% ✔</li></ul><p>So <strong>3</strong> branches (North, South and Central).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-18",
+      "section": "QTDI",
+      "number": 18,
+      "type": "MCQ",
+      "setKey": "QTDI-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Weighted Average",
+      "difficulty": "medium",
+      "stemHtml": "<p>What was the overall return on the whole portfolio for the year?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10.1%"
+        },
+        {
+          "id": "B",
+          "textHtml": "8.1%"
+        },
+        {
+          "id": "C",
+          "textHtml": "9.1%"
+        },
+        {
+          "id": "D",
+          "textHtml": "9.6%"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Amounts invested: Equity ₹14 lakh, Debt ₹10 lakh, Gold ₹6 lakh, FDs ₹8 lakh, Cash ₹2 lakh.</p><p>Returns: 14 × 14% = 1.96; 10 × 7% = 0.70; 6 × 10% = 0.60; 8 × 6.5% = 0.52; 2 × 3% = 0.06. Total = ₹3.84 lakh.</p><p>Overall return = 3.84/40 = <strong>9.6%</strong>.</p><p>(The simple average of the five returns, 8.1%, ignores how much is invested in each class.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-19",
+      "section": "QTDI",
+      "number": 19,
+      "type": "MCQ",
+      "setKey": "QTDI-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Share of Total",
+      "difficulty": "easy",
+      "stemHtml": "<p>Approximately what percentage of the portfolio's total return (in rupees) for the year came from equity?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "35%"
+        },
+        {
+          "id": "B",
+          "textHtml": "51%"
+        },
+        {
+          "id": "C",
+          "textHtml": "46%"
+        },
+        {
+          "id": "D",
+          "textHtml": "56%"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Return from equity = 14% of ₹14 lakh = ₹1.96 lakh. Total return = ₹3.84 lakh (see the previous question).</p><p>Share = 1.96/3.84 ≈ 0.510 ⇒ <strong>about 51%</strong>.</p><p>35% is equity's share of the money invested, not of the return earned.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-20",
+      "section": "QTDI",
+      "number": 20,
+      "type": "MCQ",
+      "setKey": "QTDI-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Scenario Analysis",
+      "difficulty": "hard",
+      "stemHtml": "<p>Suppose that at the start of the year the investor had moved the entire savings-account money and half of the fixed-deposit money into equity, leaving everything else unchanged. With the same returns for each asset class, what would the overall portfolio return have been?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10.9%"
+        },
+        {
+          "id": "B",
+          "textHtml": "10.4%"
+        },
+        {
+          "id": "C",
+          "textHtml": "11.3%"
+        },
+        {
+          "id": "D",
+          "textHtml": "9.9%"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>New amounts: Equity = 14 + 2 + 4 = ₹20 lakh; Debt ₹10 lakh; Gold ₹6 lakh; FDs ₹4 lakh; Cash ₹0.</p><p>Returns: 20 × 14% = 2.80; 10 × 7% = 0.70; 6 × 10% = 0.60; 4 × 6.5% = 0.26. Total = ₹4.36 lakh.</p><p>Overall return = 4.36/40 = <strong>10.9%</strong>.</p><p>Shortcut: ₹2 lakh gains 14 − 3 = 11 points (₹0.22 lakh) and ₹4 lakh gains 14 − 6.5 = 7.5 points (₹0.30 lakh); extra ₹0.52 lakh on ₹40 lakh = +1.3 points, so 9.6% + 1.3% = 10.9%.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

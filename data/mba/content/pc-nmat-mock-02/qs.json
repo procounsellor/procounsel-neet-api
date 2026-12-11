@@ -1,0 +1,1395 @@
+{
+  "sets": [
+    {
+      "key": "QS-S1",
+      "kind": "data",
+      "section": "QS",
+      "title": "Passenger traffic at five airports",
+      "contentHtml": "<p>The table below shows the number of passengers (in lakh) handled by five airports, V, W, X, Y and Z, in 2024 and 2025, and the percentage of each airport's 2025 passengers who were international passengers. All other passengers were domestic.</p><table><thead><tr><th>Airport</th><th>Passengers 2024 (lakh)</th><th>Passengers 2025 (lakh)</th><th>International share in 2025</th></tr></thead><tbody><tr><td>V</td><td>120</td><td>138</td><td>25%</td></tr><tr><td>W</td><td>85</td><td>102</td><td>20%</td></tr><tr><td>X</td><td>64</td><td>80</td><td>15%</td></tr><tr><td>Y</td><td>150</td><td>165</td><td>30%</td></tr><tr><td>Z</td><td>48</td><td>54</td><td>10%</td></tr></tbody></table>"
+    },
+    {
+      "key": "QS-S2",
+      "kind": "data",
+      "section": "QS",
+      "title": "Employees by department and work mode",
+      "contentHtml": "<p>The table below shows how the 800 employees of a company are distributed across five departments and three work modes. Every employee belongs to exactly one department and follows exactly one work mode.</p><table><thead><tr><th>Department</th><th>Office</th><th>Hybrid</th><th>Remote</th></tr></thead><tbody><tr><td>Sales</td><td>60</td><td>50</td><td>30</td></tr><tr><td>Tech</td><td>40</td><td>120</td><td>80</td></tr><tr><td>Finance</td><td>70</td><td>30</td><td>20</td></tr><tr><td>HR</td><td>30</td><td>20</td><td>10</td></tr><tr><td>Operations</td><td>150</td><td>60</td><td>30</td></tr></tbody></table>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "QS-01",
+      "section": "QS",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "Indices and Powers",
+      "difficulty": "easy",
+      "stemHtml": "<p>If 2<sup>x + 3</sup> × 4<sup>x − 1</sup> = 128, what is the value of x?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "3"
+        },
+        {
+          "id": "D",
+          "textHtml": "5/3"
+        },
+        {
+          "id": "E",
+          "textHtml": "4"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Write every term as a power of 2: 4<sup>x − 1</sup> = 2<sup>2x − 2</sup> and 128 = 2<sup>7</sup>.</p><p>So 2<sup>(x + 3) + (2x − 2)</sup> = 2<sup>7</sup>, giving 3x + 1 = 7, i.e. 3x = 6 and <strong>x = 2</strong>.</p><p>Check: 2<sup>5</sup> × 4<sup>1</sup> = 32 × 4 = 128.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-02",
+      "section": "QS",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "Unit Digit",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the units digit of 7<sup>95</sup> × 3<sup>58</sup>?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1"
+        },
+        {
+          "id": "B",
+          "textHtml": "3"
+        },
+        {
+          "id": "C",
+          "textHtml": "9"
+        },
+        {
+          "id": "D",
+          "textHtml": "7"
+        },
+        {
+          "id": "E",
+          "textHtml": "0"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Units digits of powers of 7 repeat in the cycle 7, 9, 3, 1 (length 4). 95 = 4 × 23 + 3, so 7<sup>95</sup> ends in the 3rd term of the cycle: <strong>3</strong>.</p><p>Units digits of powers of 3 repeat as 3, 9, 7, 1. 58 = 4 × 14 + 2, so 3<sup>58</sup> ends in <strong>9</strong>.</p><p>The product ends in the units digit of 3 × 9 = 27, i.e. <strong>7</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-03",
+      "section": "QS",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "Trailing Zeros",
+      "difficulty": "medium",
+      "stemHtml": "<p>How many zeros are there at the end of 250! (the product 1 × 2 × 3 × … × 250)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "62"
+        },
+        {
+          "id": "B",
+          "textHtml": "50"
+        },
+        {
+          "id": "C",
+          "textHtml": "60"
+        },
+        {
+          "id": "D",
+          "textHtml": "61"
+        },
+        {
+          "id": "E",
+          "textHtml": "63"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Each trailing zero needs a factor 10 = 2 × 5. Factors of 2 are far more plentiful, so count the factors of 5 in 250!.</p><p>Multiples of 5: ⌊250/5⌋ = 50; multiples of 25 add one more each: ⌊250/25⌋ = 10; multiples of 125 add another: ⌊250/125⌋ = 2; ⌊250/625⌋ = 0.</p><p>Total = 50 + 10 + 2 = <strong>62</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-04",
+      "section": "QS",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "HCF and LCM",
+      "difficulty": "easy",
+      "stemHtml": "<p>Three ropes of lengths 84 m, 126 m and 210 m are to be cut into pieces that are all of the same length, with nothing left over. If each piece is to be as long as possible, how many pieces will there be in all?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "8"
+        },
+        {
+          "id": "B",
+          "textHtml": "12"
+        },
+        {
+          "id": "C",
+          "textHtml": "15"
+        },
+        {
+          "id": "D",
+          "textHtml": "42"
+        },
+        {
+          "id": "E",
+          "textHtml": "10"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>The longest possible piece is the HCF of 84, 126 and 210.</p><p>84 = 2² × 3 × 7, 126 = 2 × 3² × 7, 210 = 2 × 3 × 5 × 7, so HCF = 2 × 3 × 7 = 42 m.</p><p>Number of pieces = 84/42 + 126/42 + 210/42 = 2 + 3 + 5 = <strong>10</strong>. (42 is the length of a piece, not the number of pieces.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-05",
+      "section": "QS",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "Divisibility",
+      "difficulty": "medium",
+      "stemHtml": "<p>The five-digit number 3a64b (where a and b are digits) is divisible by 72. What is the largest such number?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "35640"
+        },
+        {
+          "id": "B",
+          "textHtml": "39648"
+        },
+        {
+          "id": "C",
+          "textHtml": "36648"
+        },
+        {
+          "id": "D",
+          "textHtml": "36640"
+        },
+        {
+          "id": "E",
+          "textHtml": "38648"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>72 = 8 × 9, and 8 and 9 are co-prime, so the number must be divisible by both.</p><p><strong>By 8:</strong> the last three digits 64b must be divisible by 8. 640 = 8 × 80 and 648 = 8 × 81, so b = 0 or b = 8.</p><p><strong>By 9:</strong> the digit sum 3 + a + 6 + 4 + b = 13 + a + b must be a multiple of 9.</p><p>If b = 0: 13 + a is a multiple of 9 → a = 5 (number 35640). If b = 8: 21 + a is a multiple of 9 → a = 6 (number 36648).</p><p>The largest is <strong>36648</strong>. (39648, 36640 and 38648 fail the test for 9.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-06",
+      "section": "QS",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Number Properties",
+      "subtopic": "Remainders",
+      "difficulty": "hard",
+      "stemHtml": "<p>What is the smallest number greater than 1,000 that leaves a remainder of 3 when divided by 4, by 5 and by 6, and is exactly divisible by 7?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1263"
+        },
+        {
+          "id": "B",
+          "textHtml": "1383"
+        },
+        {
+          "id": "C",
+          "textHtml": "1443"
+        },
+        {
+          "id": "D",
+          "textHtml": "1323"
+        },
+        {
+          "id": "E",
+          "textHtml": "1023"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>A number leaving remainder 3 on division by 4, 5 and 6 has the form LCM(4, 5, 6) × k + 3 = 60k + 3.</p><p>For divisibility by 7: 60k + 3 leaves the same remainder as 4k + 3 (since 60 = 56 + 4). We need 4k + 3 to be a multiple of 7, i.e. 4k leaves remainder 4, so k leaves remainder 1 on division by 7: k = 1, 8, 15, 22, …</p><p>These give 63, 483, 903, <strong>1323</strong>, … The first value above 1,000 is 1323 = 7 × 189.</p><p>(1263, 1383, 1443 and 1023 are all of the form 60k + 3 but none is a multiple of 7.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-07",
+      "section": "QS",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Percentages",
+      "difficulty": "easy",
+      "stemHtml": "<p>In an election between two candidates, 20% of the registered voters did not vote, and every vote cast was valid. The winner received 55% of the votes cast and won by 1,500 votes. How many voters were registered?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "15,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "18,750"
+        },
+        {
+          "id": "C",
+          "textHtml": "16,500"
+        },
+        {
+          "id": "D",
+          "textHtml": "18,000"
+        },
+        {
+          "id": "E",
+          "textHtml": "17,250"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The winner got 55% and the loser 45% of the votes cast, so the margin is 10% of the votes cast.</p><p>10% of votes cast = 1,500 → votes cast = 15,000.</p><p>Votes cast are 80% of registered voters, so registered voters = 15,000 / 0.8 = <strong>18,750</strong>. (15,000 is the number of votes cast, not of registered voters.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-08",
+      "section": "QS",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Compound Interest",
+      "difficulty": "medium",
+      "stemHtml": "<p>A sum of money invested at compound interest (compounded annually) amounts to ₹13,310 in 3 years and to ₹14,641 in 4 years. What is the sum invested?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹10,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹11,000"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹9,500"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹10,500"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹12,100"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The amount after 4 years is the amount after 3 years grown by one year's interest: 14,641 / 13,310 = 1.1, so the rate is <strong>10%</strong> per annum.</p><p>Then P × 1.1<sup>3</sup> = 13,310 → P = 13,310 / 1.331 = <strong>₹10,000</strong>.</p><p>(₹11,000 and ₹12,100 are the amounts after 1 and 2 years.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-09",
+      "section": "QS",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Profit and Loss",
+      "difficulty": "medium",
+      "stemHtml": "<p>A retailer marks an article 40% above its cost price and then allows two successive discounts of 10% and 5% on the marked price. What is his profit percentage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "25%"
+        },
+        {
+          "id": "B",
+          "textHtml": "21%"
+        },
+        {
+          "id": "C",
+          "textHtml": "20.3%"
+        },
+        {
+          "id": "D",
+          "textHtml": "18.5%"
+        },
+        {
+          "id": "E",
+          "textHtml": "19.7%"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Take the cost price as 100. Marked price = 140.</p><p>After a 10% discount: 140 × 0.9 = 126. After a further 5% discount: 126 × 0.95 = 119.7.</p><p>Profit = 119.7 − 100 = 19.7, i.e. <strong>19.7%</strong>. (Subtracting the discounts directly, 40 − 15 = 25%, is the common mistake.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-10",
+      "section": "QS",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Partnership",
+      "difficulty": "easy",
+      "stemHtml": "<p>A and B start a business with capitals of ₹40,000 and ₹60,000 respectively. After 4 months, A invests a further ₹20,000. At the end of the year the profit is ₹1,02,000. What is A's share of the profit?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹54,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹51,000"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹40,800"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹48,000"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹45,000"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Profit is shared in the ratio of capital × time.</p><p>A: 40,000 × 4 + 60,000 × 8 = 1,60,000 + 4,80,000 = 6,40,000. B: 60,000 × 12 = 7,20,000.</p><p>Ratio A : B = 640 : 720 = 8 : 9. A's share = 1,02,000 × 8/17 = <strong>₹48,000</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-11",
+      "section": "QS",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Averages",
+      "difficulty": "easy",
+      "stemHtml": "<p>The average age of a family of five is 24 years. The youngest member is 8 years old. What was the average age of the family just before the youngest member was born?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "16 years"
+        },
+        {
+          "id": "B",
+          "textHtml": "18 years"
+        },
+        {
+          "id": "C",
+          "textHtml": "20 years"
+        },
+        {
+          "id": "D",
+          "textHtml": "21 years"
+        },
+        {
+          "id": "E",
+          "textHtml": "22.4 years"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Present total age = 5 × 24 = 120 years. The other four members total 120 − 8 = 112 years.</p><p>Eight years ago each of those four was 8 years younger: 112 − 4 × 8 = 80 years, and the family then had <em>four</em> members.</p><p>Average = 80 / 4 = <strong>20 years</strong>. (Dividing by 5 gives the wrong figure of 16.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-12",
+      "section": "QS",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Time and Work",
+      "difficulty": "medium",
+      "stemHtml": "<p>A, B and C together complete a job in 8 days. A alone could do it in 24 days and B alone in 20 days. The three are paid ₹9,600 in all for the job, shared in proportion to the work each did. What is C's share?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹3,200"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹2,560"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹3,840"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹2,400"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹2,880"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Per day, A does 1/24 and B does 1/20 of the job; together all three do 1/8.</p><p>C's rate = 1/8 − 1/24 − 1/20 = (15 − 5 − 6)/120 = 4/120 = 1/30 per day.</p><p>In 8 days C does 8/30 = 4/15 of the job, so C's share = 9,600 × 4/15 = <strong>₹2,560</strong>.</p><p>(Check: A does 8/24 = 1/3 → ₹3,200; B does 8/20 = 2/5 → ₹3,840; total ₹9,600.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-13",
+      "section": "QS",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Boats and Streams",
+      "difficulty": "hard",
+      "stemHtml": "<p>A boat covers 30 km upstream and 44 km downstream in 10 hours. It covers 40 km upstream and 55 km downstream in 13 hours. What is the speed of the boat in still water?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "8 km/h"
+        },
+        {
+          "id": "B",
+          "textHtml": "3 km/h"
+        },
+        {
+          "id": "C",
+          "textHtml": "7 km/h"
+        },
+        {
+          "id": "D",
+          "textHtml": "9 km/h"
+        },
+        {
+          "id": "E",
+          "textHtml": "6.5 km/h"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Let the upstream speed be U and the downstream speed D (km/h). Then 30/U + 44/D = 10 and 40/U + 55/D = 13.</p><p>Put u = 1/U and d = 1/D: 30u + 44d = 10 … (1) and 40u + 55d = 13 … (2).</p><p>Multiply (1) by 4 and (2) by 3: 120u + 176d = 40 and 120u + 165d = 39. Subtracting, 11d = 1, so d = 1/11 and D = 11 km/h.</p><p>From (1): 30u = 10 − 4 = 6, so u = 1/5 and U = 5 km/h.</p><p>Boat speed = (D + U)/2 = (11 + 5)/2 = <strong>8 km/h</strong>; the stream flows at (11 − 5)/2 = 3 km/h.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-14",
+      "section": "QS",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Races",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a 1 km race, A beats B by 40 metres or by 8 seconds. How long does A take to run the race?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "200 seconds"
+        },
+        {
+          "id": "B",
+          "textHtml": "180 seconds"
+        },
+        {
+          "id": "C",
+          "textHtml": "188 seconds"
+        },
+        {
+          "id": "D",
+          "textHtml": "192 seconds"
+        },
+        {
+          "id": "E",
+          "textHtml": "196 seconds"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>'By 40 m or by 8 s' means B needs 8 more seconds to cover the 40 m he still has to run when A finishes.</p><p>B's speed = 40/8 = 5 m/s, so B takes 1,000/5 = 200 seconds.</p><p>A finishes 8 seconds earlier: <strong>192 seconds</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-15",
+      "section": "QS",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Time, Speed and Distance",
+      "difficulty": "easy",
+      "stemHtml": "<p>Walking at four-fifths of her usual speed, Meera reaches her office 15 minutes later than usual. What is her usual time to reach the office?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "45 minutes"
+        },
+        {
+          "id": "B",
+          "textHtml": "75 minutes"
+        },
+        {
+          "id": "C",
+          "textHtml": "50 minutes"
+        },
+        {
+          "id": "D",
+          "textHtml": "90 minutes"
+        },
+        {
+          "id": "E",
+          "textHtml": "60 minutes"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>For a fixed distance, time is inversely proportional to speed. At 4/5 of the speed she takes 5/4 of the usual time T.</p><p>Extra time = 5T/4 − T = T/4 = 15 minutes, so T = <strong>60 minutes</strong>. (75 minutes is the time taken at the slower speed.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-16",
+      "section": "QS",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Mixtures and Alligation",
+      "difficulty": "hard",
+      "stemHtml": "<p>A vessel contains 80 litres of pure milk. 16 litres are taken out and replaced with water. This operation is carried out two more times (three times in all). How much milk does the vessel now contain?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "48 litres"
+        },
+        {
+          "id": "B",
+          "textHtml": "40.96 litres"
+        },
+        {
+          "id": "C",
+          "textHtml": "51.2 litres"
+        },
+        {
+          "id": "D",
+          "textHtml": "38.4 litres"
+        },
+        {
+          "id": "E",
+          "textHtml": "43.52 litres"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Each operation removes 16/80 = 1/5 of the liquid, and with it 1/5 of the milk present, so the milk is multiplied by 4/5 each time while the volume stays at 80 litres.</p><p>Milk left = 80 × (4/5)<sup>3</sup> = 80 × 64/125 = <strong>40.96 litres</strong>.</p><p>(51.2 litres is the amount after two operations; 32 litres would wrongly assume pure milk is removed every time.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-17",
+      "section": "QS",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Linear Equations",
+      "difficulty": "easy",
+      "stemHtml": "<p>The sum of the digits of a two-digit number is 11. When the digits are reversed, the number increases by 27. What is the number?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "74"
+        },
+        {
+          "id": "B",
+          "textHtml": "38"
+        },
+        {
+          "id": "C",
+          "textHtml": "47"
+        },
+        {
+          "id": "D",
+          "textHtml": "56"
+        },
+        {
+          "id": "E",
+          "textHtml": "29"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Let the number be 10x + y. Then x + y = 11, and (10y + x) − (10x + y) = 9(y − x) = 27, so y − x = 3.</p><p>Solving, x = 4 and y = 7: the number is <strong>47</strong> (reversed, 74 = 47 + 27). 74 itself would <em>decrease</em> on reversal.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-18",
+      "section": "QS",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Quadratic Equations",
+      "difficulty": "medium",
+      "stemHtml": "<p>If α and β are the roots of x<sup>2</sup> − 5x + 3 = 0, what is the value of α<sup>3</sup> + β<sup>3</sup>?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "80"
+        },
+        {
+          "id": "B",
+          "textHtml": "98"
+        },
+        {
+          "id": "C",
+          "textHtml": "125"
+        },
+        {
+          "id": "D",
+          "textHtml": "110"
+        },
+        {
+          "id": "E",
+          "textHtml": "70"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>From the equation, α + β = 5 and αβ = 3.</p><p>α<sup>3</sup> + β<sup>3</sup> = (α + β)<sup>3</sup> − 3αβ(α + β) = 125 − 3 × 3 × 5 = 125 − 45 = <strong>80</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-19",
+      "section": "QS",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Inequalities",
+      "difficulty": "medium",
+      "stemHtml": "<p>How many integers x satisfy x<sup>2</sup> − 9x + 14 &lt; 0?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5"
+        },
+        {
+          "id": "B",
+          "textHtml": "6"
+        },
+        {
+          "id": "C",
+          "textHtml": "3"
+        },
+        {
+          "id": "D",
+          "textHtml": "4"
+        },
+        {
+          "id": "E",
+          "textHtml": "7"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Factorise: x<sup>2</sup> − 9x + 14 = (x − 2)(x − 7). The product is negative only between the roots, i.e. for 2 &lt; x &lt; 7.</p><p>The integers strictly between 2 and 7 are 3, 4, 5 and 6: <strong>4</strong> integers. (Including 2 and 7 would give 6, but there the expression equals 0, which is not less than 0.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-20",
+      "section": "QS",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Geometric Progressions",
+      "difficulty": "medium",
+      "stemHtml": "<p>The third term of a geometric progression is 12 and its sixth term is 96. What is the sum of its first six terms?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "192"
+        },
+        {
+          "id": "B",
+          "textHtml": "186"
+        },
+        {
+          "id": "C",
+          "textHtml": "381"
+        },
+        {
+          "id": "D",
+          "textHtml": "93"
+        },
+        {
+          "id": "E",
+          "textHtml": "189"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Let the first term be a and the common ratio r. Then ar<sup>2</sup> = 12 and ar<sup>5</sup> = 96.</p><p>Dividing, r<sup>3</sup> = 8, so r = 2 and a = 12/4 = 3. The terms are 3, 6, 12, 24, 48, 96.</p><p>Sum = 3(2<sup>6</sup> − 1)/(2 − 1) = 3 × 63 = <strong>189</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-21",
+      "section": "QS",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Geometry and Mensuration",
+      "subtopic": "Triangles",
+      "difficulty": "medium",
+      "stemHtml": "<p>In triangle ABC, ∠B = 90°, AB = 9 cm and BC = 12 cm. BD is drawn perpendicular to AC, meeting it at D. What is the length of BD?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "6 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "7.2 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "7.5 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "8 cm"
+        },
+        {
+          "id": "E",
+          "textHtml": "6.4 cm"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>AC = √(9<sup>2</sup> + 12<sup>2</sup>) = √225 = 15 cm.</p><p>Twice the area of the triangle equals AB × BC and also AC × BD, so 9 × 12 = 15 × BD.</p><p>BD = 108/15 = <strong>7.2 cm</strong>. (7.5 cm is half the hypotenuse, i.e. the median from B, not the altitude.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-22",
+      "section": "QS",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Geometry and Mensuration",
+      "subtopic": "Circles",
+      "difficulty": "medium",
+      "stemHtml": "<p>A square is inscribed in a circle of radius 7 cm. What is the area of the part of the circle that lies outside the square? (Take π = 22/7.)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "42 sq. cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "98 sq. cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "56 sq. cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "49 sq. cm"
+        },
+        {
+          "id": "E",
+          "textHtml": "63 sq. cm"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Area of the circle = (22/7) × 7 × 7 = 154 sq. cm.</p><p>The diagonal of the inscribed square is the diameter, 14 cm, so the square's area = (diagonal)<sup>2</sup>/2 = 196/2 = 98 sq. cm.</p><p>Area outside the square = 154 − 98 = <strong>56 sq. cm</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-23",
+      "section": "QS",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Geometry and Mensuration",
+      "subtopic": "Volume and Surface Area",
+      "difficulty": "medium",
+      "stemHtml": "<p>Water flows at 5 km/h through a cylindrical pipe of internal diameter 14 cm into a rectangular tank that is 50 m long and 44 m wide. In how many hours will the water level in the tank rise by 21 cm? (Take π = 22/7.)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5 hours"
+        },
+        {
+          "id": "B",
+          "textHtml": "7.5 hours"
+        },
+        {
+          "id": "C",
+          "textHtml": "4.5 hours"
+        },
+        {
+          "id": "D",
+          "textHtml": "6 hours"
+        },
+        {
+          "id": "E",
+          "textHtml": "8 hours"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>In one hour the pipe delivers a cylinder of water of radius 0.07 m and length 5,000 m: (22/7) × 0.07 × 0.07 × 5,000 = 77 m<sup>3</sup>.</p><p>Volume needed = 50 × 44 × 0.21 = 462 m<sup>3</sup>.</p><p>Time = 462 / 77 = <strong>6 hours</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-24",
+      "section": "QS",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Geometry and Mensuration",
+      "subtopic": "Coordinate Geometry",
+      "difficulty": "easy",
+      "stemHtml": "<p>What are the coordinates of the point that divides the line segment joining A(−2, 5) and B(8, −10) internally in the ratio 2 : 3?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(2, −1)"
+        },
+        {
+          "id": "B",
+          "textHtml": "(4, −4)"
+        },
+        {
+          "id": "C",
+          "textHtml": "(3, −2)"
+        },
+        {
+          "id": "D",
+          "textHtml": "(−1, 2)"
+        },
+        {
+          "id": "E",
+          "textHtml": "(2, 1)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>By the section formula, the point dividing AB internally in the ratio m : n = 2 : 3 is ((m·x<sub>2</sub> + n·x<sub>1</sub>)/(m + n), (m·y<sub>2</sub> + n·y<sub>1</sub>)/(m + n)).</p><p>x = (2 × 8 + 3 × (−2))/5 = 10/5 = 2; y = (2 × (−10) + 3 × 5)/5 = −5/5 = −1.</p><p>The point is <strong>(2, −1)</strong>. ((4, −4) divides AB in the ratio 3 : 2.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-25",
+      "section": "QS",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Permutation, Combination and Probability",
+      "subtopic": "Selections",
+      "difficulty": "medium",
+      "stemHtml": "<p>A committee of 5 is to be chosen from 6 men and 4 women. In how many ways can this be done if the committee must include at least 2 women?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "180"
+        },
+        {
+          "id": "B",
+          "textHtml": "186"
+        },
+        {
+          "id": "C",
+          "textHtml": "192"
+        },
+        {
+          "id": "D",
+          "textHtml": "120"
+        },
+        {
+          "id": "E",
+          "textHtml": "246"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Count all committees and subtract those with fewer than 2 women.</p><p>All committees: C(10, 5) = 252. With no woman: C(6, 5) = 6. With exactly one woman: C(4, 1) × C(6, 4) = 4 × 15 = 60.</p><p>Required number = 252 − 6 − 60 = <strong>186</strong>.</p><p>(Direct check: 2 women: 6 × 20 = 120; 3 women: 4 × 15 = 60; 4 women: 1 × 6 = 6; total 186.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-26",
+      "section": "QS",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Permutation, Combination and Probability",
+      "subtopic": "Conditional Probability",
+      "difficulty": "hard",
+      "stemHtml": "<p>Two fair six-sided dice are rolled. Given that the sum of the two numbers is at least 9, what is the probability that at least one of the dice shows a 6?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1/2"
+        },
+        {
+          "id": "B",
+          "textHtml": "3/5"
+        },
+        {
+          "id": "C",
+          "textHtml": "11/36"
+        },
+        {
+          "id": "D",
+          "textHtml": "4/5"
+        },
+        {
+          "id": "E",
+          "textHtml": "7/10"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>The condition restricts the sample space to outcomes with sum 9, 10, 11 or 12:</p><p>Sum 9: (3,6), (4,5), (5,4), (6,3); sum 10: (4,6), (5,5), (6,4); sum 11: (5,6), (6,5); sum 12: (6,6) — 10 outcomes in all.</p><p>Those with at least one 6: (3,6), (6,3), (4,6), (6,4), (5,6), (6,5), (6,6) — 7 outcomes.</p><p>Probability = <strong>7/10</strong>. (11/36 is the probability of at least one 6 without the condition.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-27",
+      "section": "QS",
+      "number": 27,
+      "type": "MCQ",
+      "setKey": "QS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which airport recorded the highest percentage increase in passengers from 2024 to 2025?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "V"
+        },
+        {
+          "id": "B",
+          "textHtml": "W"
+        },
+        {
+          "id": "C",
+          "textHtml": "X"
+        },
+        {
+          "id": "D",
+          "textHtml": "Y"
+        },
+        {
+          "id": "E",
+          "textHtml": "Z"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Percentage increase = (2025 − 2024)/2024 × 100:</p><p>V: 18/120 = 15%; W: 17/85 = 20%; X: 16/64 = 25%; Y: 15/150 = 10%; Z: 6/48 = 12.5%.</p><p>The highest is <strong>X</strong> (25%). V had the largest increase in absolute numbers (18 lakh) but not in percentage terms.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-28",
+      "section": "QS",
+      "number": 28,
+      "type": "MCQ",
+      "setKey": "QS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "medium",
+      "stemHtml": "<p>What was the total number of international passengers handled by the five airports together in 2025?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "118.6 lakh"
+        },
+        {
+          "id": "B",
+          "textHtml": "124.2 lakh"
+        },
+        {
+          "id": "C",
+          "textHtml": "109.5 lakh"
+        },
+        {
+          "id": "D",
+          "textHtml": "121.8 lakh"
+        },
+        {
+          "id": "E",
+          "textHtml": "130.4 lakh"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>International passengers in 2025 = passengers × international share:</p><p>V: 138 × 0.25 = 34.5; W: 102 × 0.20 = 20.4; X: 80 × 0.15 = 12.0; Y: 165 × 0.30 = 49.5; Z: 54 × 0.10 = 5.4.</p><p>Total = 34.5 + 20.4 + 12.0 + 49.5 + 5.4 = <strong>121.8 lakh</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-29",
+      "section": "QS",
+      "number": 29,
+      "type": "MCQ",
+      "setKey": "QS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "medium",
+      "stemHtml": "<p>In 2025, by how many passengers did the number of domestic passengers at Y exceed the number of domestic passengers at V?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "27.0 lakh"
+        },
+        {
+          "id": "B",
+          "textHtml": "15.0 lakh"
+        },
+        {
+          "id": "C",
+          "textHtml": "10.5 lakh"
+        },
+        {
+          "id": "D",
+          "textHtml": "9.0 lakh"
+        },
+        {
+          "id": "E",
+          "textHtml": "12.0 lakh"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Domestic share = 100% − international share.</p><p>Y: 165 × 0.70 = 115.5 lakh. V: 138 × 0.75 = 103.5 lakh.</p><p>Difference = 115.5 − 103.5 = <strong>12.0 lakh</strong>. (27 lakh is the difference in <em>total</em> passengers.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-30",
+      "section": "QS",
+      "number": 30,
+      "type": "MCQ",
+      "setKey": "QS-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "hard",
+      "stemHtml": "<p>Suppose that from 2025 to 2026 the number of international passengers at W increases by 50%, while the number of domestic passengers at W stays the same. Approximately what percentage of W's passengers in 2026 will be international?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "27.3%"
+        },
+        {
+          "id": "B",
+          "textHtml": "30.0%"
+        },
+        {
+          "id": "C",
+          "textHtml": "25.0%"
+        },
+        {
+          "id": "D",
+          "textHtml": "28.6%"
+        },
+        {
+          "id": "E",
+          "textHtml": "26.1%"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>In 2025, W had 102 × 0.20 = 20.4 lakh international and 102 − 20.4 = 81.6 lakh domestic passengers.</p><p>In 2026: international = 20.4 × 1.5 = 30.6 lakh; domestic = 81.6 lakh; total = 112.2 lakh.</p><p>International share = 30.6 / 112.2 × 100 ≈ <strong>27.3%</strong>. (30% wrongly applies the 50% increase to the share itself, ignoring that the total also grows.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-31",
+      "section": "QS",
+      "number": 31,
+      "type": "MCQ",
+      "setKey": "QS-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "medium",
+      "stemHtml": "<p>What percentage of the company's remote employees work in the Tech department?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "33.3%"
+        },
+        {
+          "id": "B",
+          "textHtml": "40.0%"
+        },
+        {
+          "id": "C",
+          "textHtml": "47.1%"
+        },
+        {
+          "id": "D",
+          "textHtml": "30.0%"
+        },
+        {
+          "id": "E",
+          "textHtml": "52.9%"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Total remote employees = 30 + 80 + 20 + 10 + 30 = 170.</p><p>Tech has 80 remote employees: 80/170 × 100 ≈ <strong>47.1%</strong>. (33.3% is the share of Tech's own employees who are remote; 30% is Tech's share of all 800 employees.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-32",
+      "section": "QS",
+      "number": 32,
+      "type": "MCQ",
+      "setKey": "QS-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "easy",
+      "stemHtml": "<p>In which department is the proportion of employees who work from the office the highest?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Sales"
+        },
+        {
+          "id": "B",
+          "textHtml": "Tech"
+        },
+        {
+          "id": "C",
+          "textHtml": "Finance"
+        },
+        {
+          "id": "D",
+          "textHtml": "HR"
+        },
+        {
+          "id": "E",
+          "textHtml": "Operations"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Office share of each department: Sales 60/140 ≈ 42.9%; Tech 40/240 ≈ 16.7%; Finance 70/120 ≈ 58.3%; HR 30/60 = 50%; Operations 150/240 = 62.5%.</p><p>The highest is <strong>Operations</strong>, ahead of Finance.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-33",
+      "section": "QS",
+      "number": 33,
+      "type": "MCQ",
+      "setKey": "QS-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Tables",
+      "difficulty": "hard",
+      "stemHtml": "<p>If 25% of Tech's hybrid employees and 50% of Operations' remote employees switch to working from the office, and nobody else changes mode, approximately what percentage of all employees will then work from the office?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "47.5%"
+        },
+        {
+          "id": "B",
+          "textHtml": "50.6%"
+        },
+        {
+          "id": "C",
+          "textHtml": "48.1%"
+        },
+        {
+          "id": "D",
+          "textHtml": "46.9%"
+        },
+        {
+          "id": "E",
+          "textHtml": "49.4%"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Current office employees = 60 + 40 + 70 + 30 + 150 = 350.</p><p>Switching: 25% of Tech's 120 hybrid = 30; 50% of Operations' 30 remote = 15. New office total = 350 + 30 + 15 = 395.</p><p>Share = 395/800 × 100 = 49.375% ≈ <strong>49.4%</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-34",
+      "section": "QS",
+      "number": 34,
+      "type": "MCQ",
+      "topic": "Data Sufficiency",
+      "subtopic": "Number Properties",
+      "difficulty": "medium",
+      "stemHtml": "<p><em>Directions: The question below is followed by two statements, I and II. Decide whether the data in the statements are sufficient to answer the question, and choose:</em></p><p>A — if statement I alone is sufficient, but statement II alone is not sufficient;</p><p>B — if statement II alone is sufficient, but statement I alone is not sufficient;</p><p>C — if both statements together are sufficient, but neither statement alone is sufficient;</p><p>D — if each statement alone is sufficient;</p><p>E — if statements I and II together are still not sufficient.</p><p><strong>Question:</strong> Is the integer k odd?</p><p>I. k<sup>2</sup> + 4k is odd.</p><p>II. k(k + 1) is even.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not sufficient"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not sufficient"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither statement alone is sufficient"
+        },
+        {
+          "id": "D",
+          "textHtml": "Each statement alone is sufficient"
+        },
+        {
+          "id": "E",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>I alone:</strong> 4k is always even, so k<sup>2</sup> + 4k has the same parity as k<sup>2</sup>, which has the same parity as k. If k<sup>2</sup> + 4k is odd, k must be odd — a definite yes. Sufficient.</p><p><strong>II alone:</strong> k(k + 1) is a product of two consecutive integers, which is <em>always</em> even (k = 2 gives 6, k = 3 gives 12). It tells us nothing about k. Not sufficient.</p><p>Answer <strong>A</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-35",
+      "section": "QS",
+      "number": 35,
+      "type": "MCQ",
+      "topic": "Data Sufficiency",
+      "subtopic": "Profit and Loss",
+      "difficulty": "easy",
+      "stemHtml": "<p><em>Directions: The question below is followed by two statements, I and II. Decide whether the data in the statements are sufficient to answer the question, and choose:</em></p><p>A — if statement I alone is sufficient, but statement II alone is not sufficient;</p><p>B — if statement II alone is sufficient, but statement I alone is not sufficient;</p><p>C — if both statements together are sufficient, but neither statement alone is sufficient;</p><p>D — if each statement alone is sufficient;</p><p>E — if statements I and II together are still not sufficient.</p><p><strong>Question:</strong> What is the cost price of a particular chair?</p><p>I. The chair was sold at a profit of 20%.</p><p>II. The profit made by selling the chair for ₹1,380 would equal the loss made by selling it for ₹1,020.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not sufficient"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not sufficient"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither statement alone is sufficient"
+        },
+        {
+          "id": "D",
+          "textHtml": "Each statement alone is sufficient"
+        },
+        {
+          "id": "E",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>I alone:</strong> a profit percentage without any rupee amount cannot fix the cost price. Not sufficient.</p><p><strong>II alone:</strong> 1,380 − CP = CP − 1,020, so 2 × CP = 2,400 and CP = ₹1,200. Sufficient.</p><p>Answer <strong>B</strong>. (Statement I is not needed to find the cost price.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QS-36",
+      "section": "QS",
+      "number": 36,
+      "type": "MCQ",
+      "topic": "Data Sufficiency",
+      "subtopic": "Geometry",
+      "difficulty": "hard",
+      "stemHtml": "<p><em>Directions: The question below is followed by two statements, I and II. Decide whether the data in the statements are sufficient to answer the question, and choose:</em></p><p>A — if statement I alone is sufficient, but statement II alone is not sufficient;</p><p>B — if statement II alone is sufficient, but statement I alone is not sufficient;</p><p>C — if both statements together are sufficient, but neither statement alone is sufficient;</p><p>D — if each statement alone is sufficient;</p><p>E — if statements I and II together are still not sufficient.</p><p><strong>Question:</strong> What is the area of rectangle ABCD?</p><p>I. The length of a diagonal of ABCD is 13 cm.</p><p>II. The perimeter of ABCD is 34 cm.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient, but statement II alone is not sufficient"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient, but statement I alone is not sufficient"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both statements together are sufficient, but neither statement alone is sufficient"
+        },
+        {
+          "id": "D",
+          "textHtml": "Each statement alone is sufficient"
+        },
+        {
+          "id": "E",
+          "textHtml": "Statements I and II together are not sufficient"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Let the sides be l and w.</p><p><strong>I alone:</strong> l<sup>2</sup> + w<sup>2</sup> = 169 allows many rectangles (5 × 12 has area 60; 8 × √105 has area ≈ 82). Not sufficient.</p><p><strong>II alone:</strong> l + w = 17 also allows many (5 × 12 → 60; 8 × 9 → 72). Not sufficient.</p><p><strong>Together:</strong> (l + w)<sup>2</sup> = l<sup>2</sup> + w<sup>2</sup> + 2lw, so 289 = 169 + 2lw and lw = 60 sq. cm. The area is fixed even without finding l and w separately. Sufficient.</p><p>Answer <strong>C</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

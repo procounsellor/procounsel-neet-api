@@ -1,0 +1,697 @@
+{
+  "sets": [
+    {
+      "key": "LRC-S1",
+      "kind": "dilr_set",
+      "section": "LRC",
+      "title": "Six presentations in a week",
+      "contentHtml": "<p>Six managers — Arjun, Bela, Chetan, Divya, Eshan and Farah — each make one presentation at a weekly review, on six different days from Monday to Saturday (one presentation per day). Each manager belongs to exactly one of three departments — Sales, Finance and HR — and each department has exactly two of these managers. The following is known:</p><ol><li>Chetan presents on Wednesday.</li><li>Exactly two presentations take place between Arjun's presentation and Farah's presentation.</li><li>Farah presents on some day after Chetan.</li><li>Eshan presents on some day before Arjun.</li><li>Divya presents on some day before Bela.</li><li>Farah is in HR and Bela is in Sales.</li><li>The Sales manager other than Bela presents earlier in the week than both the Finance managers.</li><li>Divya is not in Finance.</li></ol>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "LRC-01",
+      "section": "LRC",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "LRC-S1",
+      "topic": "Arrangements",
+      "subtopic": "Scheduling",
+      "difficulty": "easy",
+      "stemHtml": "<p>Who presents on Thursday?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Divya"
+        },
+        {
+          "id": "B",
+          "textHtml": "Farah"
+        },
+        {
+          "id": "C",
+          "textHtml": "Arjun"
+        },
+        {
+          "id": "D",
+          "textHtml": "Bela"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Solving the schedule:</strong> Chetan is on Wednesday and Farah is later, so Farah is on Thursday, Friday or Saturday. With exactly two presentations between Arjun and Farah: Farah on Thursday would put Arjun on Monday, leaving no day for Eshan before Arjun — impossible; Farah on Saturday would put Arjun on Wednesday, which is Chetan's day — impossible. So Farah is on Friday and Arjun on Tuesday, and Eshan (before Arjun) is on Monday. Thursday and Saturday remain for Divya and Bela; Divya is before Bela, so Divya is on Thursday and Bela on Saturday.</p><p><strong>Departments:</strong> Farah is HR and Bela is Sales. The other Sales manager presents before both Finance managers. If Eshan (Monday) were in Finance, no Sales manager could present before him, so Eshan is not in Finance; Divya is not in Finance either. So the two Finance managers are Arjun and Chetan. The other Sales manager must present before Tuesday, so Eshan is in Sales, leaving Divya in HR.</p><p><strong>Final schedule:</strong> Mon – Eshan (Sales), Tue – Arjun (Finance), Wed – Chetan (Finance), Thu – Divya (HR), Fri – Farah (HR), Sat – Bela (Sales). This is the only schedule that satisfies all the conditions.</p><p>Thursday's presentation is made by <strong>Divya</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-02",
+      "section": "LRC",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "LRC-S1",
+      "topic": "Arrangements",
+      "subtopic": "Scheduling",
+      "difficulty": "medium",
+      "stemHtml": "<p>To which department does Arjun belong?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Sales"
+        },
+        {
+          "id": "B",
+          "textHtml": "Finance"
+        },
+        {
+          "id": "C",
+          "textHtml": "HR"
+        },
+        {
+          "id": "D",
+          "textHtml": "Cannot be determined"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Solving the schedule:</strong> Chetan is on Wednesday and Farah is later, so Farah is on Thursday, Friday or Saturday. With exactly two presentations between Arjun and Farah: Farah on Thursday would put Arjun on Monday, leaving no day for Eshan before Arjun — impossible; Farah on Saturday would put Arjun on Wednesday, which is Chetan's day — impossible. So Farah is on Friday and Arjun on Tuesday, and Eshan (before Arjun) is on Monday. Thursday and Saturday remain for Divya and Bela; Divya is before Bela, so Divya is on Thursday and Bela on Saturday.</p><p><strong>Departments:</strong> Farah is HR and Bela is Sales. The other Sales manager presents before both Finance managers. If Eshan (Monday) were in Finance, no Sales manager could present before him, so Eshan is not in Finance; Divya is not in Finance either. So the two Finance managers are Arjun and Chetan. The other Sales manager must present before Tuesday, so Eshan is in Sales, leaving Divya in HR.</p><p><strong>Final schedule:</strong> Mon – Eshan (Sales), Tue – Arjun (Finance), Wed – Chetan (Finance), Thu – Divya (HR), Fri – Farah (HR), Sat – Bela (Sales). This is the only schedule that satisfies all the conditions.</p><p>Arjun is in <strong>Finance</strong> (along with Chetan).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-03",
+      "section": "LRC",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "LRC-S1",
+      "topic": "Arrangements",
+      "subtopic": "Scheduling",
+      "difficulty": "easy",
+      "stemHtml": "<p>How many presentations take place between Eshan's presentation and Bela's presentation?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3"
+        },
+        {
+          "id": "B",
+          "textHtml": "5"
+        },
+        {
+          "id": "C",
+          "textHtml": "4"
+        },
+        {
+          "id": "D",
+          "textHtml": "2"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Solving the schedule:</strong> Chetan is on Wednesday and Farah is later, so Farah is on Thursday, Friday or Saturday. With exactly two presentations between Arjun and Farah: Farah on Thursday would put Arjun on Monday, leaving no day for Eshan before Arjun — impossible; Farah on Saturday would put Arjun on Wednesday, which is Chetan's day — impossible. So Farah is on Friday and Arjun on Tuesday, and Eshan (before Arjun) is on Monday. Thursday and Saturday remain for Divya and Bela; Divya is before Bela, so Divya is on Thursday and Bela on Saturday.</p><p><strong>Departments:</strong> Farah is HR and Bela is Sales. The other Sales manager presents before both Finance managers. If Eshan (Monday) were in Finance, no Sales manager could present before him, so Eshan is not in Finance; Divya is not in Finance either. So the two Finance managers are Arjun and Chetan. The other Sales manager must present before Tuesday, so Eshan is in Sales, leaving Divya in HR.</p><p><strong>Final schedule:</strong> Mon – Eshan (Sales), Tue – Arjun (Finance), Wed – Chetan (Finance), Thu – Divya (HR), Fri – Farah (HR), Sat – Bela (Sales). This is the only schedule that satisfies all the conditions.</p><p>Eshan is on Monday and Bela on Saturday; the presentations on Tuesday, Wednesday, Thursday and Friday lie between them, i.e. <strong>4</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-04",
+      "section": "LRC",
+      "number": 4,
+      "type": "MCQ",
+      "setKey": "LRC-S1",
+      "topic": "Arrangements",
+      "subtopic": "Scheduling",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following pairs of managers present on consecutive days <em>and</em> belong to the same department?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Eshan and Arjun"
+        },
+        {
+          "id": "B",
+          "textHtml": "Chetan and Divya"
+        },
+        {
+          "id": "C",
+          "textHtml": "Farah and Bela"
+        },
+        {
+          "id": "D",
+          "textHtml": "Arjun and Chetan"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Solving the schedule:</strong> Chetan is on Wednesday and Farah is later, so Farah is on Thursday, Friday or Saturday. With exactly two presentations between Arjun and Farah: Farah on Thursday would put Arjun on Monday, leaving no day for Eshan before Arjun — impossible; Farah on Saturday would put Arjun on Wednesday, which is Chetan's day — impossible. So Farah is on Friday and Arjun on Tuesday, and Eshan (before Arjun) is on Monday. Thursday and Saturday remain for Divya and Bela; Divya is before Bela, so Divya is on Thursday and Bela on Saturday.</p><p><strong>Departments:</strong> Farah is HR and Bela is Sales. The other Sales manager presents before both Finance managers. If Eshan (Monday) were in Finance, no Sales manager could present before him, so Eshan is not in Finance; Divya is not in Finance either. So the two Finance managers are Arjun and Chetan. The other Sales manager must present before Tuesday, so Eshan is in Sales, leaving Divya in HR.</p><p><strong>Final schedule:</strong> Mon – Eshan (Sales), Tue – Arjun (Finance), Wed – Chetan (Finance), Thu – Divya (HR), Fri – Farah (HR), Sat – Bela (Sales). This is the only schedule that satisfies all the conditions.</p><p>Check each pair: Eshan (Sales) and Arjun (Finance) — different departments; Chetan (Finance) and Divya (HR) — different; Farah (HR) and Bela (Sales) — different; Arjun and Chetan present on Tuesday and Wednesday and are both in Finance. Answer: <strong>Arjun and Chetan</strong>. (Divya and Farah are the other such pair, but they are not offered.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-05",
+      "section": "LRC",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Series",
+      "subtopic": "Number Series",
+      "difficulty": "easy",
+      "stemHtml": "<p>Find the next term: 5, 11, 23, 47, 95, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "189"
+        },
+        {
+          "id": "B",
+          "textHtml": "191"
+        },
+        {
+          "id": "C",
+          "textHtml": "190"
+        },
+        {
+          "id": "D",
+          "textHtml": "193"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Each term is double the previous term plus 1: 5 × 2 + 1 = 11, 11 × 2 + 1 = 23, 23 × 2 + 1 = 47, 47 × 2 + 1 = 95.</p><p>Next: 95 × 2 + 1 = <strong>191</strong>.</p><p>(The differences 6, 12, 24, 48 also double, giving 95 + 96 = 191.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-06",
+      "section": "LRC",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Series",
+      "subtopic": "Wrong Term",
+      "difficulty": "medium",
+      "stemHtml": "<p>One number in the following series does not fit the pattern. Find it.</p><p>1, 8, 27, 64, 124, 216</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "8"
+        },
+        {
+          "id": "B",
+          "textHtml": "27"
+        },
+        {
+          "id": "C",
+          "textHtml": "124"
+        },
+        {
+          "id": "D",
+          "textHtml": "216"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The series is made of perfect cubes: 1³ = 1, 2³ = 8, 3³ = 27, 4³ = 64, 5³ = 125, 6³ = 216.</p><p>The fifth term should be 125, so the wrong number is <strong>124</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-07",
+      "section": "LRC",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "difficulty": "medium",
+      "stemHtml": "<p>Three of the following four numbers are alike in a certain way and one is different. Find the odd one out.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "97"
+        },
+        {
+          "id": "B",
+          "textHtml": "91"
+        },
+        {
+          "id": "C",
+          "textHtml": "87"
+        },
+        {
+          "id": "D",
+          "textHtml": "51"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Factorise each number: 91 = 7 × 13, 87 = 3 × 29, 51 = 3 × 17 — all three are composite. <strong>97</strong> has no divisor other than 1 and itself, so it is the only prime and is the odd one out.</p><p>(91, 87 and 51 look prime at first glance, which is what makes this a trap.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-08",
+      "section": "LRC",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Coding-Decoding",
+      "subtopic": "Letter Coding",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a certain code language, each letter of a word is replaced by the letter that occupies the same position when the English alphabet is counted from the other end (A ↔ Z, B ↔ Y, C ↔ X, and so on). How is FIRM written in that code?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "UQIN"
+        },
+        {
+          "id": "B",
+          "textHtml": "URIN"
+        },
+        {
+          "id": "C",
+          "textHtml": "URJN"
+        },
+        {
+          "id": "D",
+          "textHtml": "TRIN"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>A letter at position n from the start is replaced by the letter at position 27 − n.</p><ul><li>F (6) → 21 = U</li><li>I (9) → 18 = R</li><li>R (18) → 9 = I</li><li>M (13) → 14 = N</li></ul><p>So FIRM is written as <strong>URIN</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-09",
+      "section": "LRC",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Calendar",
+      "subtopic": "Day of the Week",
+      "difficulty": "medium",
+      "stemHtml": "<p>15 August 2021 was a Sunday. On which day of the week did 15 August 2024 fall?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Wednesday"
+        },
+        {
+          "id": "B",
+          "textHtml": "Tuesday"
+        },
+        {
+          "id": "C",
+          "textHtml": "Friday"
+        },
+        {
+          "id": "D",
+          "textHtml": "Thursday"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Count the odd days from 15 August of one year to 15 August of the next:</p><ul><li>2021 → 2022: 365 days, 1 odd day</li><li>2022 → 2023: 365 days, 1 odd day</li><li>2023 → 2024: this period includes 29 February 2024, so 366 days, 2 odd days</li></ul><p>Total = 4 odd days. Sunday + 4 = <strong>Thursday</strong>.</p><p>(Wednesday results if the leap day in 2024 is overlooked.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-10",
+      "section": "LRC",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Clocks",
+      "subtopic": "Angle Between Hands",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the angle between the hour hand and the minute hand of a clock at 4:40?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "100°"
+        },
+        {
+          "id": "B",
+          "textHtml": "110°"
+        },
+        {
+          "id": "C",
+          "textHtml": "120°"
+        },
+        {
+          "id": "D",
+          "textHtml": "90°"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> The minute hand moves 6° per minute: at 40 minutes it is at 40 × 6 = 240° from 12.</p><p><strong>Step 2:</strong> The hour hand moves 30° per hour plus 0.5° per minute: 4 × 30 + 40 × 0.5 = 140°.</p><p><strong>Step 3:</strong> Angle = 240 − 140 = <strong>100°</strong>.</p><p>(Formula: |30H − 5.5M| = |120 − 220| = 100°. 120° results from ignoring the hour hand's movement during the 40 minutes.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-11",
+      "section": "LRC",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree",
+      "difficulty": "medium",
+      "stemHtml": "<p>P is the son of Q. Q is the sister of R. R is the father of S. How is P related to S?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Brother"
+        },
+        {
+          "id": "B",
+          "textHtml": "Nephew"
+        },
+        {
+          "id": "C",
+          "textHtml": "Cousin"
+        },
+        {
+          "id": "D",
+          "textHtml": "Uncle"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> Q (a woman) and R (a man) are siblings.</p><p><strong>Step 2:</strong> P is Q's son and S is R's child.</p><p><strong>Step 3:</strong> Children of two siblings are cousins, so P is S's <strong>cousin</strong>.</p><p>(P would be R's nephew, not S's.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-12",
+      "section": "LRC",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Direction Sense",
+      "subtopic": "Distance and Direction",
+      "difficulty": "medium",
+      "stemHtml": "<p>Ravi starts from point X and walks 8 m towards the south. He then turns left and walks 6 m, then turns left again and walks 16 m. How far is he from X, and in which direction?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10 m south-east"
+        },
+        {
+          "id": "B",
+          "textHtml": "10 m north-east"
+        },
+        {
+          "id": "C",
+          "textHtml": "14 m north-east"
+        },
+        {
+          "id": "D",
+          "textHtml": "8 m north"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Place X at the origin.</p><ul><li>8 m south: (0, −8).</li><li>Facing south, a left turn means facing east: 6 m east → (6, −8).</li><li>Facing east, a left turn means facing north: 16 m north → (6, 8).</li></ul><p>He is 6 m east and 8 m north of X. Distance = √(6² + 8²) = 10 m, direction <strong>north-east</strong>. Answer: <strong>10 m north-east</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-13",
+      "section": "LRC",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Ranking and Order",
+      "subtopic": "Position in a Row",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a row of 40 students facing the same direction, Kiran is 14th from the left end and Mohan is 17th from the right end. How many students stand between Kiran and Mohan?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10"
+        },
+        {
+          "id": "B",
+          "textHtml": "8"
+        },
+        {
+          "id": "C",
+          "textHtml": "11"
+        },
+        {
+          "id": "D",
+          "textHtml": "9"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Mohan's position from the left = 40 − 17 + 1 = 24th.</p><p><strong>Step 2:</strong> Kiran is 14th, so the students between them occupy positions 15 to 23.</p><p><strong>Step 3:</strong> Number between = 24 − 14 − 1 = <strong>9</strong>. (10 is the difference in positions, which wrongly counts one of the two students.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-14",
+      "section": "LRC",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Syllogisms",
+      "subtopic": "Two Conclusions",
+      "difficulty": "medium",
+      "stemHtml": "<p><strong>Statements:</strong> Some apps are games. All games are puzzles. No puzzle is boring.</p><p><strong>Conclusions:</strong></p><p>I. Some apps are puzzles.</p><p>II. No game is boring.</p><p>Which conclusion(s) follow?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both I and II follow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither I nor II follows"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Conclusion I:</strong> The apps that are games lie inside 'games', which lies wholly inside 'puzzles'. So those apps are puzzles — I follows.</p><p><strong>Conclusion II:</strong> All games are puzzles and no puzzle is boring, so no game can be boring — II follows.</p><p>Hence <strong>both I and II</strong> follow.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-15",
+      "section": "LRC",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Syllogisms",
+      "subtopic": "Complementary Pair",
+      "difficulty": "hard",
+      "stemHtml": "<p><strong>Statements:</strong> Some coins are medals. Some medals are trophies.</p><p><strong>Conclusions:</strong></p><p>I. Some coins are trophies.</p><p>II. No coin is a trophy.</p><p>Which conclusion(s) follow?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Either I or II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Neither I nor II follows"
+        },
+        {
+          "id": "D",
+          "textHtml": "Both I and II follow"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Two 'some' statements give no definite link between coins and trophies: the medals that are coins may or may not overlap with the medals that are trophies. So neither I nor II follows on its own.</p><p>However, I ('some coins are trophies') and II ('no coin is a trophy') are contradictory: exactly one of them must be true for any arrangement, and they are about the same two terms. In such a complementary pair the answer is <strong>either I or II follows</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-16",
+      "section": "LRC",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Course of Action",
+      "difficulty": "medium",
+      "stemHtml": "<p><strong>Statement:</strong> Several guests fell ill with food poisoning after a wedding feast at a banquet hall in the city.</p><p><strong>Courses of action:</strong></p><p>I. The health department should collect samples of the food and water used at the hall and get them tested.</p><p>II. All banquet halls in the city should be closed permanently.</p><p>Which course(s) of action follow?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Only I follows"
+        },
+        {
+          "id": "B",
+          "textHtml": "Only II follows"
+        },
+        {
+          "id": "C",
+          "textHtml": "Both I and II follow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Neither I nor II follows"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>I</strong> is a practical, proportionate step: testing samples identifies the cause and helps prevent a repeat. It follows.</p><p><strong>II</strong> is an extreme reaction: one incident at one hall does not justify permanently closing every banquet hall, which would harm many businesses that did nothing wrong. It does not follow.</p><p>Hence <strong>only I</strong> follows.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-17",
+      "section": "LRC",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Critical Reasoning",
+      "subtopic": "Weaken the Argument",
+      "difficulty": "hard",
+      "stemHtml": "<p>A year after speed cameras were installed along a state highway, the number of accidents on the highway fell by 30%. Transport officials concluded that the cameras caused the fall in accidents.</p><p>Which of the following, if true, most seriously weakens the officials' conclusion?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Most drivers on the highway said they knew where the cameras were located."
+        },
+        {
+          "id": "B",
+          "textHtml": "Accident numbers on nearby roads without cameras did not change during the year."
+        },
+        {
+          "id": "C",
+          "textHtml": "Speed cameras have been installed in several other states as well."
+        },
+        {
+          "id": "D",
+          "textHtml": "During the same year the highway was resurfaced and street lights were installed along its entire length."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The conclusion attributes the fall to the cameras. The best weakener offers another cause for the same fall.</p><p><strong>D</strong> does exactly that: resurfacing and new lighting along the whole highway could by themselves reduce accidents, so the fall cannot confidently be credited to the cameras.</p><p><strong>A</strong> does not show the cameras were ineffective (knowing where they are can still make drivers slow down). <strong>B</strong> actually strengthens the conclusion, since roads without cameras saw no improvement. <strong>C</strong> is irrelevant to whether the cameras worked on this highway.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-18",
+      "section": "LRC",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Analogies",
+      "subtopic": "Word Analogy",
+      "difficulty": "easy",
+      "stemHtml": "<p>Pen : Writer :: Scalpel : ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Surgeon"
+        },
+        {
+          "id": "B",
+          "textHtml": "Hospital"
+        },
+        {
+          "id": "C",
+          "textHtml": "Knife"
+        },
+        {
+          "id": "D",
+          "textHtml": "Patient"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>A pen is the tool used by a writer in their work. Similarly, a scalpel is the tool used by a <strong>surgeon</strong>.</p><p>(Hospital is a workplace, a knife is a similar object, and a patient is the person treated — none is the user of the tool.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-19",
+      "section": "LRC",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Series",
+      "subtopic": "Alphanumeric Series",
+      "difficulty": "medium",
+      "stemHtml": "<p>Find the next term: 2B, 4E, 8H, 16K, ?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "32M"
+        },
+        {
+          "id": "B",
+          "textHtml": "30N"
+        },
+        {
+          "id": "C",
+          "textHtml": "32N"
+        },
+        {
+          "id": "D",
+          "textHtml": "32O"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Numbers:</strong> 2, 4, 8, 16 double each time ⇒ next is 32.</p><p><strong>Letters:</strong> B, E, H, K move forward by 3 (B +3 = E, E +3 = H, H +3 = K) ⇒ next is K + 3 = N.</p><p>Next term = <strong>32N</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LRC-20",
+      "section": "LRC",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Data Sufficiency",
+      "subtopic": "Two Statements",
+      "difficulty": "medium",
+      "stemHtml": "<p><strong>Question:</strong> What is Rohit's present age?</p><p><strong>Statement I:</strong> Rohit is 4 years older than Sunil.</p><p><strong>Statement II:</strong> The sum of the present ages of Rohit and Sunil is 36 years.</p><p>Choose the correct option.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Statement I alone is sufficient"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement II alone is sufficient"
+        },
+        {
+          "id": "C",
+          "textHtml": "Even both statements together are not sufficient"
+        },
+        {
+          "id": "D",
+          "textHtml": "Both statements together are sufficient, but neither alone is sufficient"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>I alone:</strong> R = S + 4 — one equation in two unknowns, not sufficient.</p><p><strong>II alone:</strong> R + S = 36 — again one equation in two unknowns, not sufficient.</p><p><strong>Together:</strong> (S + 4) + S = 36 ⇒ S = 16, R = 20. A unique answer.</p><p>Hence <strong>both statements together are sufficient, but neither alone</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

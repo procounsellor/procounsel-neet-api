@@ -1,0 +1,785 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "GK-01",
+      "section": "GK",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "International Institutions",
+      "difficulty": "easy",
+      "stemHtml": "<p>The headquarters of the World Trade Organization (WTO) is located in:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "New York"
+        },
+        {
+          "id": "B",
+          "textHtml": "Washington, D.C."
+        },
+        {
+          "id": "C",
+          "textHtml": "Paris"
+        },
+        {
+          "id": "D",
+          "textHtml": "Geneva"
+        },
+        {
+          "id": "E",
+          "textHtml": "Brussels"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The WTO, set up on 1 January 1995 as the successor to GATT, is headquartered in <strong>Geneva</strong>, Switzerland. Washington, D.C. hosts the IMF and the World Bank; Paris hosts the OECD.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-02",
+      "section": "GK",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Public Finance",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Finance Commission of India, which recommends how tax revenues are shared between the Union and the States, is constituted under which Article of the Constitution?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Article 280"
+        },
+        {
+          "id": "B",
+          "textHtml": "Article 312"
+        },
+        {
+          "id": "C",
+          "textHtml": "Article 324"
+        },
+        {
+          "id": "D",
+          "textHtml": "Article 352"
+        },
+        {
+          "id": "E",
+          "textHtml": "Article 360"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Article 280</strong> provides for a Finance Commission to be constituted by the President every five years (or earlier). Article 312 deals with the All-India Services, 324 with the Election Commission, 352 with a national emergency and 360 with a financial emergency.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-03",
+      "section": "GK",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Taxation",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following is a direct tax?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Goods and Services Tax"
+        },
+        {
+          "id": "B",
+          "textHtml": "Customs duty"
+        },
+        {
+          "id": "C",
+          "textHtml": "Corporation tax"
+        },
+        {
+          "id": "D",
+          "textHtml": "Central excise duty"
+        },
+        {
+          "id": "E",
+          "textHtml": "Value Added Tax (VAT) on the sale of goods"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>A direct tax is paid by the person or entity on whom it is levied. <strong>Corporation tax</strong>, levied on company profits, is a direct tax. GST, customs duty, excise duty and VAT are indirect taxes, whose burden is passed on to consumers through prices.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-04",
+      "section": "GK",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Economic Concepts",
+      "difficulty": "medium",
+      "stemHtml": "<p>'Stagflation' refers to a situation in which an economy experiences:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "rapid growth with falling prices"
+        },
+        {
+          "id": "B",
+          "textHtml": "high inflation together with stagnant output and high unemployment"
+        },
+        {
+          "id": "C",
+          "textHtml": "falling prices together with falling output"
+        },
+        {
+          "id": "D",
+          "textHtml": "a sudden collapse of the currency's exchange rate"
+        },
+        {
+          "id": "E",
+          "textHtml": "high growth with low unemployment"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Stagflation combines <strong>high inflation with stagnant growth and high unemployment</strong> — a combination that conventional policy finds hard to fix, since measures against inflation tend to deepen the slowdown. It is most associated with the oil shocks of the 1970s. Falling prices with falling output describes deflation in a recession.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-05",
+      "section": "GK",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Economic Concepts",
+      "difficulty": "medium",
+      "stemHtml": "<p>The 'Big Mac Index', published by <em>The Economist</em>, is an informal way of comparing:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "the profitability of fast-food chains"
+        },
+        {
+          "id": "B",
+          "textHtml": "the nutritional value of diets in different countries"
+        },
+        {
+          "id": "C",
+          "textHtml": "wage levels in the restaurant industry"
+        },
+        {
+          "id": "D",
+          "textHtml": "the stock-market value of multinational companies"
+        },
+        {
+          "id": "E",
+          "textHtml": "the purchasing power of currencies (purchasing power parity)"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>The index compares the price of a McDonald's Big Mac in different countries to judge whether currencies are over- or under-valued relative to <strong>purchasing power parity</strong>, the idea that exchange rates should move towards equalising the price of an identical basket of goods.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-06",
+      "section": "GK",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Capital Markets",
+      "difficulty": "easy",
+      "stemHtml": "<p>The SENSEX is the benchmark stock-market index of:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "the National Stock Exchange"
+        },
+        {
+          "id": "B",
+          "textHtml": "the BSE (formerly the Bombay Stock Exchange)"
+        },
+        {
+          "id": "C",
+          "textHtml": "the Multi Commodity Exchange"
+        },
+        {
+          "id": "D",
+          "textHtml": "the Reserve Bank of India"
+        },
+        {
+          "id": "E",
+          "textHtml": "the Calcutta Stock Exchange"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The SENSEX (short for 'Sensitive Index') is the benchmark index of <strong>the BSE</strong>, the stock exchange founded in Bombay in 1875. The NIFTY 50 is the benchmark index of the National Stock Exchange.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-07",
+      "section": "GK",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Indian Polity",
+      "subtopic": "Directive Principles",
+      "difficulty": "easy",
+      "stemHtml": "<p>The Directive Principles of State Policy are contained in which Part of the Constitution of India?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Part II"
+        },
+        {
+          "id": "B",
+          "textHtml": "Part III"
+        },
+        {
+          "id": "C",
+          "textHtml": "Part IV"
+        },
+        {
+          "id": "D",
+          "textHtml": "Part IV-A"
+        },
+        {
+          "id": "E",
+          "textHtml": "Part V"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The Directive Principles are in <strong>Part IV</strong> (Articles 36–51). Part III contains the Fundamental Rights, Part IV-A the Fundamental Duties, Part II citizenship and Part V the Union government.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-08",
+      "section": "GK",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Indian Polity",
+      "subtopic": "Schedules",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which Schedule of the Constitution of India lists the languages recognised by the Constitution?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Seventh Schedule"
+        },
+        {
+          "id": "B",
+          "textHtml": "Eighth Schedule"
+        },
+        {
+          "id": "C",
+          "textHtml": "Ninth Schedule"
+        },
+        {
+          "id": "D",
+          "textHtml": "Tenth Schedule"
+        },
+        {
+          "id": "E",
+          "textHtml": "Eleventh Schedule"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The <strong>Eighth Schedule</strong> lists the languages recognised by the Constitution. The Seventh Schedule contains the Union, State and Concurrent Lists, the Ninth Schedule laws protected from certain challenges, the Tenth the anti-defection provisions and the Eleventh the powers of panchayats.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-09",
+      "section": "GK",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Indian Polity",
+      "subtopic": "Parliament",
+      "difficulty": "medium",
+      "stemHtml": "<p>Who presides over a joint sitting of the two Houses of Parliament?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The President of India"
+        },
+        {
+          "id": "B",
+          "textHtml": "The Vice-President of India"
+        },
+        {
+          "id": "C",
+          "textHtml": "The Prime Minister"
+        },
+        {
+          "id": "D",
+          "textHtml": "The Speaker of the Lok Sabha"
+        },
+        {
+          "id": "E",
+          "textHtml": "The Chief Justice of India"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Under Article 108 the President summons a joint sitting to resolve a deadlock on a bill, and under Article 118(4) it is presided over by <strong>the Speaker of the Lok Sabha</strong> (in the Speaker's absence, the Deputy Speaker, then the Deputy Chairman of the Rajya Sabha). The Vice-President chairs the Rajya Sabha but not joint sittings.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-10",
+      "section": "GK",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Indian Polity",
+      "subtopic": "Parliament",
+      "difficulty": "easy",
+      "stemHtml": "<p>What is the minimum age prescribed by the Constitution for a person to become a member of the Rajya Sabha?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "18 years"
+        },
+        {
+          "id": "B",
+          "textHtml": "21 years"
+        },
+        {
+          "id": "C",
+          "textHtml": "25 years"
+        },
+        {
+          "id": "D",
+          "textHtml": "30 years"
+        },
+        {
+          "id": "E",
+          "textHtml": "35 years"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Article 84 sets the minimum age at <strong>30 years</strong> for the Rajya Sabha and 25 years for the Lok Sabha. 35 years is the minimum age for the President and Vice-President.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-11",
+      "section": "GK",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Geography",
+      "subtopic": "Indian Geography",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which river is often called the 'Sorrow of Bihar' because of its frequent floods and shifting course?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Gandak"
+        },
+        {
+          "id": "B",
+          "textHtml": "Son"
+        },
+        {
+          "id": "C",
+          "textHtml": "Kosi"
+        },
+        {
+          "id": "D",
+          "textHtml": "Ghaghara"
+        },
+        {
+          "id": "E",
+          "textHtml": "Damodar"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The <strong>Kosi</strong>, which flows from Nepal into north Bihar, carries heavy silt, floods often and has shifted its course westward many times. The Damodar was called the 'Sorrow of Bengal'.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-12",
+      "section": "GK",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Geography",
+      "subtopic": "Indian Geography",
+      "difficulty": "medium",
+      "stemHtml": "<p>The highest peak of the Western Ghats, and of peninsular India, is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Doddabetta"
+        },
+        {
+          "id": "B",
+          "textHtml": "Mahendragiri"
+        },
+        {
+          "id": "C",
+          "textHtml": "Kalsubai"
+        },
+        {
+          "id": "D",
+          "textHtml": "Mullayanagiri"
+        },
+        {
+          "id": "E",
+          "textHtml": "Anamudi"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>Anamudi</strong> (about 2,695 m) in Kerala's Idukki district is the highest peak in the Western Ghats and in India south of the Himalayas. Doddabetta is the highest point of the Nilgiris, Mullayanagiri of Karnataka and Kalsubai of Maharashtra.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-13",
+      "section": "GK",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "General Science",
+      "subtopic": "Earth Science",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which gas makes up the largest share of the Earth's atmosphere by volume?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Oxygen"
+        },
+        {
+          "id": "B",
+          "textHtml": "Nitrogen"
+        },
+        {
+          "id": "C",
+          "textHtml": "Carbon dioxide"
+        },
+        {
+          "id": "D",
+          "textHtml": "Argon"
+        },
+        {
+          "id": "E",
+          "textHtml": "Hydrogen"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Nitrogen</strong> makes up about 78% of dry air by volume, oxygen about 21% and argon about 0.9%; carbon dioxide is a small fraction of 1%.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-14",
+      "section": "GK",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "General Science",
+      "subtopic": "Biology",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which component of human blood plays the main role in clotting?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Platelets"
+        },
+        {
+          "id": "B",
+          "textHtml": "Red blood cells"
+        },
+        {
+          "id": "C",
+          "textHtml": "White blood cells"
+        },
+        {
+          "id": "D",
+          "textHtml": "Plasma proteins called antibodies"
+        },
+        {
+          "id": "E",
+          "textHtml": "Haemoglobin"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Platelets</strong> (thrombocytes) gather at the site of an injury and, together with clotting factors in the plasma, form a clot. Red blood cells carry oxygen using haemoglobin; white blood cells and antibodies fight infection.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-15",
+      "section": "GK",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "General Science",
+      "subtopic": "Earth Science",
+      "difficulty": "medium",
+      "stemHtml": "<p>Most of the ozone that protects life on Earth from harmful ultraviolet radiation is found in the:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "troposphere"
+        },
+        {
+          "id": "B",
+          "textHtml": "mesosphere"
+        },
+        {
+          "id": "C",
+          "textHtml": "thermosphere"
+        },
+        {
+          "id": "D",
+          "textHtml": "stratosphere"
+        },
+        {
+          "id": "E",
+          "textHtml": "exosphere"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>About 90% of atmospheric ozone lies in the <strong>stratosphere</strong>, roughly 15–35 km above the surface, where it absorbs most of the Sun's harmful ultraviolet-B radiation.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-16",
+      "section": "GK",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Modern Indian History",
+      "difficulty": "easy",
+      "stemHtml": "<p>The Indian National Congress held its first session in which year?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1857"
+        },
+        {
+          "id": "B",
+          "textHtml": "1875"
+        },
+        {
+          "id": "C",
+          "textHtml": "1885"
+        },
+        {
+          "id": "D",
+          "textHtml": "1905"
+        },
+        {
+          "id": "E",
+          "textHtml": "1920"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The first session of the Indian National Congress was held in Bombay in December <strong>1885</strong>, presided over by W. C. Bonnerjee. 1857 is the year of the great revolt and 1905 of the partition of Bengal.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-17",
+      "section": "GK",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Social Reform Movements",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Arya Samaj was founded in 1875 by:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Raja Ram Mohan Roy"
+        },
+        {
+          "id": "B",
+          "textHtml": "Swami Vivekananda"
+        },
+        {
+          "id": "C",
+          "textHtml": "Ishwar Chandra Vidyasagar"
+        },
+        {
+          "id": "D",
+          "textHtml": "Jyotirao Phule"
+        },
+        {
+          "id": "E",
+          "textHtml": "Swami Dayananda Saraswati"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>Swami Dayananda Saraswati</strong> founded the Arya Samaj in Bombay in 1875. Raja Ram Mohan Roy founded the Brahmo Samaj (1828), Swami Vivekananda the Ramakrishna Mission (1897) and Jyotirao Phule the Satyashodhak Samaj (1873).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-18",
+      "section": "GK",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Freedom Struggle",
+      "difficulty": "easy",
+      "stemHtml": "<p>The Jallianwala Bagh massacre in Amritsar took place in:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1905"
+        },
+        {
+          "id": "B",
+          "textHtml": "1911"
+        },
+        {
+          "id": "C",
+          "textHtml": "1919"
+        },
+        {
+          "id": "D",
+          "textHtml": "1922"
+        },
+        {
+          "id": "E",
+          "textHtml": "1930"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>On 13 April <strong>1919</strong>, troops under Brigadier-General Reginald Dyer fired on an unarmed crowd gathered at Jallianwala Bagh, Amritsar. The massacre followed protests against the Rowlatt Act and deeply influenced the non-cooperation movement that followed.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-19",
+      "section": "GK",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Business Basics",
+      "subtopic": "Accounting",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which financial statement reports a company's revenues and expenses, and hence its profit or loss, over a period of time?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Balance sheet"
+        },
+        {
+          "id": "B",
+          "textHtml": "Statement of profit and loss (income statement)"
+        },
+        {
+          "id": "C",
+          "textHtml": "Cash flow statement"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement of changes in equity"
+        },
+        {
+          "id": "E",
+          "textHtml": "Trial balance"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The <strong>statement of profit and loss</strong> (income statement) covers a period and shows revenues, expenses and the resulting profit or loss. The balance sheet shows assets, liabilities and equity at a point in time; the cash flow statement shows cash movements; a trial balance is an internal bookkeeping check, not a financial statement.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "GK-20",
+      "section": "GK",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Economy and Business",
+      "subtopic": "Awards",
+      "difficulty": "medium",
+      "stemHtml": "<p>In which year was Amartya Sen awarded the Nobel Memorial Prize in Economic Sciences?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1998"
+        },
+        {
+          "id": "B",
+          "textHtml": "1992"
+        },
+        {
+          "id": "C",
+          "textHtml": "2001"
+        },
+        {
+          "id": "D",
+          "textHtml": "2006"
+        },
+        {
+          "id": "E",
+          "textHtml": "1979"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Amartya Sen received the prize in <strong>1998</strong> for his contributions to welfare economics, including his work on famines, poverty and social choice. He was awarded the Bharat Ratna in 1999.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  ]
+}

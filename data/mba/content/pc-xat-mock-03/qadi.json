@@ -1,0 +1,1120 @@
+{
+  "sets": [
+    {
+      "key": "QADI-S1",
+      "kind": "data",
+      "section": "QADI",
+      "title": "Sales of a tea company's five brands",
+      "contentHtml": "<p>The table gives the sales volume (in tonnes) and the average selling price (in ₹ per kg) of the five brands of a packaged-tea company in 2024 and 2025. Revenue = volume × price. (1 tonne = 1,000 kg.)</p><table><tr><th rowspan=\"2\">Brand</th><th colspan=\"2\">Volume (tonnes)</th><th colspan=\"2\">Price (₹ per kg)</th></tr><tr><th>2024</th><th>2025</th><th>2024</th><th>2025</th></tr><tr><td>Ambar</td><td>420</td><td>462</td><td>300</td><td>315</td></tr><tr><td>Bela</td><td>260</td><td>299</td><td>450</td><td>432</td></tr><tr><td>Chandni</td><td>380</td><td>361</td><td>220</td><td>253</td></tr><tr><td>Dhara</td><td>150</td><td>195</td><td>600</td><td>570</td></tr><tr><td>Ekta</td><td>510</td><td>520</td><td>180</td><td>189</td></tr></table>"
+    },
+    {
+      "key": "QADI-S2",
+      "kind": "data",
+      "section": "QADI",
+      "title": "One morning trip on a metro line",
+      "contentHtml": "<p>A metro train runs from station A to station F, stopping at B, C, D and E in that order. The table gives, for one morning trip, the distance of each station from the previous station and the number of passengers who boarded and alighted there. No passenger alights at the station where he or she boarded, and everyone still on board alights at F.</p><table><tr><th>Station</th><th>Distance from previous station (km)</th><th>Boarded</th><th>Alighted</th></tr><tr><td>A</td><td>—</td><td>900</td><td>0</td></tr><tr><td>B</td><td>3</td><td>300</td><td>120</td></tr><tr><td>C</td><td>4</td><td>350</td><td>200</td></tr><tr><td>D</td><td>2</td><td>200</td><td>250</td></tr><tr><td>E</td><td>5</td><td>100</td><td>380</td></tr><tr><td>F</td><td>6</td><td>0</td><td>900</td></tr></table><p>The fare for a journey is ₹10 plus ₹2 per km travelled.</p>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "QADI-01",
+      "section": "QADI",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Percentages",
+      "difficulty": "medium",
+      "stemHtml": "<p>In an election between two candidates, 85% of the registered voters cast their votes, and 250 of the votes cast were declared invalid. The winner received 52% of the valid votes and won by 1,180 votes. How many registered voters were there?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "34,500"
+        },
+        {
+          "id": "B",
+          "textHtml": "34,706"
+        },
+        {
+          "id": "C",
+          "textHtml": "35,000"
+        },
+        {
+          "id": "D",
+          "textHtml": "35,294"
+        },
+        {
+          "id": "E",
+          "textHtml": "36,000"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The winner got 52% and the loser 48% of the valid votes, so the margin is 4% of the valid votes: 0.04 × V = 1,180, giving V = 29,500 valid votes.</p><p>Votes cast = 29,500 + 250 invalid = 29,750. These are 85% of the registered voters, so registered voters = 29,750 ÷ 0.85 = <strong>35,000</strong>.</p><p>34,706 is the trap of dividing the valid votes (29,500) by 0.85 and forgetting the invalid votes.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-02",
+      "section": "QADI",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Profit and loss",
+      "difficulty": "medium",
+      "stemHtml": "<p>A grocer buys rice from a wholesaler at a quoted price of ₹p per kg, but his rigged scale lets him receive 10% more rice than he pays for. He sells the rice at a quoted price of ₹0.95p per kg (5% below his purchase price), but the same scale makes each customer receive 10% less rice than the customer pays for. What, approximately, is his percentage profit?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "16.1%"
+        },
+        {
+          "id": "B",
+          "textHtml": "15.0%"
+        },
+        {
+          "id": "C",
+          "textHtml": "22.2%"
+        },
+        {
+          "id": "D",
+          "textHtml": "11.1%"
+        },
+        {
+          "id": "E",
+          "textHtml": "14.5%"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Buying:</strong> paying for 1 kg (₹p) he gets 1.1 kg, so his true cost is p ÷ 1.1 per kg.</p><p><strong>Selling:</strong> a customer pays for 1 kg (₹0.95p) but gets only 0.9 kg, so he really receives 0.95p ÷ 0.9 per kg.</p><p>Profit factor = (0.95p ÷ 0.9) ÷ (p ÷ 1.1) = 0.95 × 1.1 ÷ 0.9 = 1.1611, i.e. a profit of about <strong>16.1%</strong>.</p><p>15.0% treats '10% less' as 'pay 10% more' (0.95 × 1.1 × 1.1 ≈ 1.15); 22.2% ignores the 5% price cut.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-03",
+      "section": "QADI",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Mixtures and alligation",
+      "difficulty": "medium",
+      "stemHtml": "<p>An 80-litre vessel is full of pure milk. A certain quantity of the contents is drawn off and replaced with water. This operation (drawing off the same quantity and replacing it with water) is carried out three times in all. At the end, the ratio of milk to water in the vessel is 27 : 37. How many litres were drawn off each time?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "12"
+        },
+        {
+          "id": "B",
+          "textHtml": "15"
+        },
+        {
+          "id": "C",
+          "textHtml": "16"
+        },
+        {
+          "id": "D",
+          "textHtml": "20"
+        },
+        {
+          "id": "E",
+          "textHtml": "24"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>After n replacements of x litres from a V-litre vessel, milk left = V(1 − x/V)<sup>n</sup>.</p><p>Milk is 27 parts out of 27 + 37 = 64, so (1 − x/80)<sup>3</sup> = 27/64, giving 1 − x/80 = 3/4 and x = <strong>20 litres</strong>.</p><p>Check: milk = 80 × 27/64 = 33.75 L, water = 46.25 L, ratio 33.75 : 46.25 = 27 : 37.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-04",
+      "section": "QADI",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Time and work",
+      "difficulty": "medium",
+      "stemHtml": "<p>A and B together can finish a job in 12 days, B and C together in 15 days, and C and A together in 20 days. All three start the job together. After 4 days A leaves, and 2 days after that B also leaves. C finishes the remaining work alone. In how many days, from the start, is the job completed?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "30"
+        },
+        {
+          "id": "B",
+          "textHtml": "32"
+        },
+        {
+          "id": "C",
+          "textHtml": "34"
+        },
+        {
+          "id": "D",
+          "textHtml": "36"
+        },
+        {
+          "id": "E",
+          "textHtml": "38"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Adding the three pair-rates: 2(A + B + C) = 1/12 + 1/15 + 1/20 = 12/60, so A + B + C = 1/10 of the job per day. Hence A = 1/10 − 1/15 = 1/30, B = 1/10 − 1/20 = 1/20, C = 1/10 − 1/12 = 1/60.</p><p>First 4 days (all three): 4/10. Next 2 days (B + C = 1/15): 2/15. Work done = 2/5 + 2/15 = 8/15.</p><p>Remaining 7/15 by C alone at 1/60 per day = 28 days. Total = 4 + 2 + 28 = <strong>34 days</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-05",
+      "section": "QADI",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Time, speed and distance",
+      "difficulty": "hard",
+      "stemHtml": "<p>Ankit, Bina and Charu start together from point O on a circular track 1 km long. Ankit runs at 9 km/h and Bina cycles at 15 km/h, both clockwise; Charu walks at 3 km/h anticlockwise. After how many minutes will all three be at the same point of the track for the first time after the start?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5"
+        },
+        {
+          "id": "B",
+          "textHtml": "10"
+        },
+        {
+          "id": "C",
+          "textHtml": "15"
+        },
+        {
+          "id": "D",
+          "textHtml": "20"
+        },
+        {
+          "id": "E",
+          "textHtml": "30"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Two people are together whenever the distance by which one has gained on the other is a whole number of laps.</p><p>Ankit and Bina (same direction): relative speed 15 − 9 = 6 km/h, so they are together every 1/6 h = 10 min.</p><p>Ankit and Charu (opposite directions): relative speed 9 + 3 = 12 km/h, so they are together every 1/12 h = 5 min.</p><p>All three are together when both conditions hold: at the LCM of 10 and 5 = <strong>10 minutes</strong>. (At that moment Ankit has run 1.5 km, so they meet halfway round, 500 m from O — not at O.)</p><p>20 min is the first time all three are back at O (lap times 6⅔, 4 and 20 minutes), which is a different question.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-06",
+      "section": "QADI",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Simple and compound interest",
+      "difficulty": "medium",
+      "stemHtml": "<p>A loan of ₹1,00,000 at 10% per annum compound interest (compounded annually) is to be repaid in two equal instalments, paid at the end of the first and the second year. What is the amount of each instalment, to the nearest rupee?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹55,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹52,381"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹57,000"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹60,500"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹57,619"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>The present values of the two instalments X must add up to the loan: X/1.1 + X/1.1<sup>2</sup> = 1,00,000.</p><p>X(1/1.1 + 1/1.21) = X × 2.1/1.21 = 1,00,000, so X = 1,21,000/2.1 = <strong>₹57,619</strong> (approx.).</p><p>Check: after year 1 the balance is 1,10,000 − 57,619 = 52,381; after year 2 it is 52,381 × 1.1 = 57,619, cleared by the second instalment. ₹55,000 wrongly splits 1,10,000 in two; ₹60,500 splits 1,21,000.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-07",
+      "section": "QADI",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Averages",
+      "difficulty": "medium",
+      "stemHtml": "<p>Section P of a course has 40 students whose average score is 62, and Section Q has an average score of 70. After 5 students are transferred from Q to P, the average score of P becomes 63 and that of Q becomes 69.8. How many students were there in Section Q originally?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "25"
+        },
+        {
+          "id": "B",
+          "textHtml": "30"
+        },
+        {
+          "id": "C",
+          "textHtml": "35"
+        },
+        {
+          "id": "D",
+          "textHtml": "40"
+        },
+        {
+          "id": "E",
+          "textHtml": "45"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> In P, 40 × 62 + (sum of the 5 transferred) = 45 × 63, so the 5 students scored 2,835 − 2,480 = 355 in total.</p><p><strong>Step 2:</strong> If Q had n students, then 70n − 355 = 69.8(n − 5) → 0.2n = 355 − 349 = 6 → n = <strong>30</strong>.</p><p>Check: (2,100 − 355)/25 = 1,745/25 = 69.8.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-08",
+      "section": "QADI",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Linear equations",
+      "difficulty": "easy",
+      "stemHtml": "<p>A box contains 60 coins of ₹1, ₹2 and ₹5, worth ₹168 in all. The number of ₹2 coins is twice the number of ₹5 coins. How many ₹1 coins are there?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "6"
+        },
+        {
+          "id": "B",
+          "textHtml": "8"
+        },
+        {
+          "id": "C",
+          "textHtml": "10"
+        },
+        {
+          "id": "D",
+          "textHtml": "12"
+        },
+        {
+          "id": "E",
+          "textHtml": "18"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Let the number of ₹5 coins be c; then ₹2 coins = 2c and ₹1 coins = 60 − 3c.</p><p>Value: (60 − 3c) + 2(2c) + 5c = 168 → 60 + 6c = 168 → c = 18.</p><p>So ₹5 coins = 18, ₹2 coins = 36 and ₹1 coins = 60 − 54 = <strong>6</strong>. Check: 6 + 72 + 90 = 168.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-09",
+      "section": "QADI",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Quadratic equations",
+      "difficulty": "hard",
+      "stemHtml": "<p>For how many real values of k are both roots of the equation x² − kx + 2k = 0 positive integers?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "0"
+        },
+        {
+          "id": "B",
+          "textHtml": "1"
+        },
+        {
+          "id": "C",
+          "textHtml": "2"
+        },
+        {
+          "id": "D",
+          "textHtml": "3"
+        },
+        {
+          "id": "E",
+          "textHtml": "4"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Let the roots be r and s. Then r + s = k and rs = 2k, so rs = 2(r + s), i.e. rs − 2r − 2s + 4 = 4, or (r − 2)(s − 2) = 4.</p><p>For positive integers r, s, the factor pairs of 4 give (r − 2, s − 2) = (1, 4), (2, 2), (4, 1) → roots {3, 6} or {4, 4}. Negative pairs fail: (−1, −4) gives s = −2, (−2, −2) gives roots 0, (−4, −1) gives r = −2.</p><p>So k = 3 + 6 = 9 or k = 4 + 4 = 8: <strong>2 values</strong>. Check: x² − 9x + 18 = (x − 3)(x − 6); x² − 8x + 16 = (x − 4)².</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-10",
+      "section": "QADI",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Modulus and inequalities",
+      "difficulty": "medium",
+      "stemHtml": "<p>How many ordered pairs of integers (x, y) satisfy |x| + 2|y| ≤ 8?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "65"
+        },
+        {
+          "id": "B",
+          "textHtml": "69"
+        },
+        {
+          "id": "C",
+          "textHtml": "73"
+        },
+        {
+          "id": "D",
+          "textHtml": "77"
+        },
+        {
+          "id": "E",
+          "textHtml": "81"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Count by the value of y:</p><ul><li>y = 0: |x| ≤ 8 → 17 values.</li><li>y = ±1: |x| ≤ 6 → 13 each → 26.</li><li>y = ±2: |x| ≤ 4 → 9 each → 18.</li><li>y = ±3: |x| ≤ 2 → 5 each → 10.</li><li>y = ±4: |x| ≤ 0 → 1 each → 2.</li></ul><p>Total = 17 + 26 + 18 + 10 + 2 = <strong>73</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-11",
+      "section": "QADI",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Logarithms",
+      "difficulty": "medium",
+      "stemHtml": "<p>If log<sub>a</sub> b = 2 and log<sub>b</sub> c = 3, where a &gt; 1, what is the value of log<sub>ab</sub> (ac)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "7/3"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "5/2"
+        },
+        {
+          "id": "D",
+          "textHtml": "3"
+        },
+        {
+          "id": "E",
+          "textHtml": "7/2"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>From the given values, b = a² and c = b³ = a⁶.</p><p>Then ab = a³ and ac = a⁷, so log<sub>ab</sub>(ac) = log<sub>a³</sub>(a⁷) = <strong>7/3</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-12",
+      "section": "QADI",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Progressions",
+      "difficulty": "medium",
+      "stemHtml": "<p>The sum of an infinite geometric progression of positive terms is 12, and the sum of the squares of its terms is 48. What is the third term of the progression?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "1"
+        },
+        {
+          "id": "D",
+          "textHtml": "1.5"
+        },
+        {
+          "id": "E",
+          "textHtml": "0.75"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>With first term a and ratio r: a/(1 − r) = 12 and a²/(1 − r²) = 48.</p><p>Dividing the second by the first: a/(1 + r) = 4. So a = 12(1 − r) = 4(1 + r), giving 12 − 12r = 4 + 4r, r = 1/2 and a = 6.</p><p>Third term = ar² = 6 × 1/4 = <strong>1.5</strong>. Check: 6/(1/2) = 12 and 36/(3/4) = 48.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-13",
+      "section": "QADI",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Triangles",
+      "difficulty": "hard",
+      "stemHtml": "<p>In triangle ABC, AB = 10 cm, AC = 17 cm and BC = 21 cm. D is the foot of the perpendicular from A to BC, and E is the point where the bisector of angle BAC meets BC. What is the length of DE?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "4/3 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "7/9 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "2 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "14/9 cm"
+        },
+        {
+          "id": "E",
+          "textHtml": "16/9 cm"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p><strong>Altitude:</strong> s = (10 + 17 + 21)/2 = 24, area = √(24 × 14 × 7 × 3) = √7056 = 84. So AD = 2 × 84/21 = 8 cm, and BD = √(10² − 8²) = 6 cm.</p><p><strong>Angle bisector:</strong> BE/EC = AB/AC = 10/17, so BE = 21 × 10/27 = 70/9 cm.</p><p>Both D and E lie on BC on the same side (B to D = 6, B to E ≈ 7.78), so DE = 70/9 − 6 = <strong>16/9 cm</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-14",
+      "section": "QADI",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Circles",
+      "difficulty": "hard",
+      "stemHtml": "<p>Two circles of radii 9 cm and 4 cm touch each other externally, and both touch a straight line L. A third circle lies in the region enclosed by the two circles and L, and touches both circles and the line L. What is the radius of the third circle?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1.2 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "1.44 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "1.5 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "1.69 cm"
+        },
+        {
+          "id": "E",
+          "textHtml": "2 cm"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>If two circles of radii R and r touch each other externally and both touch a line, the distance between their points of contact with the line is 2√(Rr) (from the right triangle with hypotenuse R + r and vertical side R − r).</p><p>For the big circles: 2√(9 × 4) = 12. If the small circle has radius x, its contact point lies between, at distances 2√(9x) = 6√x and 2√(4x) = 4√x from the other two. So 6√x + 4√x = 12 → √x = 1.2 → x = <strong>1.44 cm</strong>.</p><p>(Equivalently 1/√x = 1/√9 + 1/√4 = 1/3 + 1/2 = 5/6.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-15",
+      "section": "QADI",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Mensuration",
+      "difficulty": "easy",
+      "stemHtml": "<p>A cylindrical tank with internal radius 1.4 m and depth 2 m is filled through a pipe of internal diameter 7 cm, in which water flows at 5 m/s. How long does it take to fill the empty tank?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "8 min"
+        },
+        {
+          "id": "B",
+          "textHtml": "9 min 20 s"
+        },
+        {
+          "id": "C",
+          "textHtml": "10 min"
+        },
+        {
+          "id": "D",
+          "textHtml": "10 min 40 s"
+        },
+        {
+          "id": "E",
+          "textHtml": "12 min 48 s"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Tank volume = π × 1.4² × 2 = 3.92π m³.</p><p>Flow per second = π × (0.035)² × 5 = 0.006125π m³ (the radius of the pipe is 3.5 cm = 0.035 m).</p><p>Time = 3.92/0.006125 = 640 s = <strong>10 min 40 s</strong>. (Using the diameter 0.07 m as the radius would give a quarter of this time, 160 s — a common slip.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-16",
+      "section": "QADI",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Coordinate geometry",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the reflection (mirror image) of the point (3, 5) in the line x + 2y = 3?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(−1, −3)"
+        },
+        {
+          "id": "B",
+          "textHtml": "(1, 1)"
+        },
+        {
+          "id": "C",
+          "textHtml": "(−3, −1)"
+        },
+        {
+          "id": "D",
+          "textHtml": "(1, −3)"
+        },
+        {
+          "id": "E",
+          "textHtml": "(−1, 3)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>For the line x + 2y − 3 = 0, compute d = (3 + 2 × 5 − 3)/(1² + 2²) = 10/5 = 2.</p><p>Foot of the perpendicular = (3 − 1 × 2, 5 − 2 × 2) = (1, 1). The image is twice as far along the same direction: (3 − 2 × 1 × 2, 5 − 2 × 2 × 2) = <strong>(−1, −3)</strong>.</p><p>Check: the midpoint of (3, 5) and (−1, −3) is (1, 1), which lies on the line, and the segment has slope 2, perpendicular to the line's slope −1/2. (1, 1) is the foot, not the image.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-17",
+      "section": "QADI",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Number system",
+      "subtopic": "Remainders",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the remainder when 2<sup>100</sup> + 3<sup>100</sup> is divided by 13?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "0"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "3"
+        },
+        {
+          "id": "D",
+          "textHtml": "5"
+        },
+        {
+          "id": "E",
+          "textHtml": "6"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>2<sup>12</sup> ≡ 1 (mod 13) (Fermat), and 100 = 12 × 8 + 4, so 2<sup>100</sup> ≡ 2⁴ = 16 ≡ 3.</p><p>3³ = 27 ≡ 1 (mod 13), and 100 = 3 × 33 + 1, so 3<sup>100</sup> ≡ 3.</p><p>Sum ≡ 3 + 3 = <strong>6</strong> (mod 13).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-18",
+      "section": "QADI",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Number system",
+      "subtopic": "Factors and divisors",
+      "difficulty": "hard",
+      "stemHtml": "<p>How many ordered pairs of natural numbers (a, b) have LCM(a, b) = 72?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "15"
+        },
+        {
+          "id": "B",
+          "textHtml": "18"
+        },
+        {
+          "id": "C",
+          "textHtml": "30"
+        },
+        {
+          "id": "D",
+          "textHtml": "35"
+        },
+        {
+          "id": "E",
+          "textHtml": "36"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>72 = 2³ × 3². Write a = 2<sup>p</sup>3<sup>q</sup>, b = 2<sup>r</sup>3<sup>s</sup>. The LCM condition needs max(p, r) = 3 and max(q, s) = 2.</p><p>Pairs (p, r) from {0..3} with maximum 3: 4² − 3² = 7. Pairs (q, s) from {0..2} with maximum 2: 3² − 2² = 5.</p><p>Total = 7 × 5 = <strong>35</strong> ordered pairs. (In general, (2e₁ + 1)(2e₂ + 1)… for exponents e₁, e₂, ….)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-19",
+      "section": "QADI",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Modern math",
+      "subtopic": "Permutations and combinations",
+      "difficulty": "medium",
+      "stemHtml": "<p>In how many ways can 6 different books be distributed among 3 children so that every child gets at least one book? (All books must be given away.)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "729"
+        },
+        {
+          "id": "B",
+          "textHtml": "540"
+        },
+        {
+          "id": "C",
+          "textHtml": "480"
+        },
+        {
+          "id": "D",
+          "textHtml": "360"
+        },
+        {
+          "id": "E",
+          "textHtml": "90"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Without restriction each book can go to any of 3 children: 3⁶ = 729.</p><p>By inclusion–exclusion, subtract distributions that leave some child out: 729 − 3 × 2⁶ + 3 × 1⁶ = 729 − 192 + 3 = <strong>540</strong>.</p><p>(90 is the number of ways to split the books into three non-empty <em>unlabelled</em> groups; since the children are distinct, multiply by 3! = 6 to get 540. 729 ignores the 'at least one' condition.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-20",
+      "section": "QADI",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Modern math",
+      "subtopic": "Probability",
+      "difficulty": "hard",
+      "stemHtml": "<p>A bag contains 4 red and 6 blue balls. Balls are drawn one at a time, at random and without replacement, until the bag is empty. What is the probability that the last red ball is drawn on the 7th draw?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1/7"
+        },
+        {
+          "id": "B",
+          "textHtml": "4/35"
+        },
+        {
+          "id": "C",
+          "textHtml": "1/10"
+        },
+        {
+          "id": "D",
+          "textHtml": "3/35"
+        },
+        {
+          "id": "E",
+          "textHtml": "2/21"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>All C(10, 4) = 210 sets of positions for the red balls are equally likely.</p><p>The last red ball is 7th exactly when one red is in position 7 and the other three are among positions 1–6: C(6, 3) = 20 ways.</p><p>Probability = 20/210 = <strong>2/21</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-21",
+      "section": "QADI",
+      "number": 21,
+      "type": "MCQ",
+      "setKey": "QADI-S1",
+      "topic": "Data interpretation",
+      "subtopic": "Growth rates",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which brand recorded the highest percentage growth in revenue from 2024 to 2025?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Ambar"
+        },
+        {
+          "id": "B",
+          "textHtml": "Bela"
+        },
+        {
+          "id": "C",
+          "textHtml": "Chandni"
+        },
+        {
+          "id": "D",
+          "textHtml": "Dhara"
+        },
+        {
+          "id": "E",
+          "textHtml": "Ekta"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Revenue growth factor = (volume factor) × (price factor):</p><ul><li>Ambar: 1.10 × 1.05 = 1.155 (+15.5%)</li><li>Bela: 1.15 × 0.96 = 1.104 (+10.4%)</li><li>Chandni: 0.95 × 1.15 = 1.0925 (+9.25%)</li><li>Dhara: 1.30 × 0.95 = 1.235 (+23.5%)</li><li>Ekta: (520/510) × 1.05 ≈ 1.071 (+7.1%)</li></ul><p><strong>Dhara</strong> grew the most, despite a fall in its price.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-22",
+      "section": "QADI",
+      "number": 22,
+      "type": "MCQ",
+      "setKey": "QADI-S1",
+      "topic": "Data interpretation",
+      "subtopic": "Totals",
+      "difficulty": "medium",
+      "stemHtml": "<p>By approximately what percentage did the company's total revenue increase from 2024 to 2025?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "11.6%"
+        },
+        {
+          "id": "B",
+          "textHtml": "13.2%"
+        },
+        {
+          "id": "C",
+          "textHtml": "14.8%"
+        },
+        {
+          "id": "D",
+          "textHtml": "12.4%"
+        },
+        {
+          "id": "E",
+          "textHtml": "15.5%"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Revenue in ₹ lakh = tonnes × price ÷ 100. 2024 → 2025: Ambar 1,260 → 1,455.3; Bela 1,170 → 1,291.68; Chandni 836 → 913.33; Dhara 900 → 1,111.5; Ekta 918 → 982.8. Totals: 5,084 → 5,754.61.</p><p>Growth = 5,754.61/5,084 − 1 ≈ 0.132, i.e. about <strong>13.2%</strong>.</p><p>15.5% is Ambar's own growth, not the company's. Total growth must be computed from total revenues, because the brands carry different revenue weights.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-23",
+      "section": "QADI",
+      "number": 23,
+      "type": "MCQ",
+      "setKey": "QADI-S1",
+      "topic": "Data interpretation",
+      "subtopic": "Percentage change comparison",
+      "difficulty": "medium",
+      "stemHtml": "<p>For how many brands did the percentage change in price per kg from 2024 to 2025 exceed the percentage change in volume?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2"
+        },
+        {
+          "id": "B",
+          "textHtml": "1"
+        },
+        {
+          "id": "C",
+          "textHtml": "3"
+        },
+        {
+          "id": "D",
+          "textHtml": "4"
+        },
+        {
+          "id": "E",
+          "textHtml": "0"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>(price change, volume change): Ambar (+5%, +10%) no; Bela (−4%, +15%) no; Chandni (+15%, −5%) yes; Dhara (−5%, +30%) no; Ekta (+5%, +1.96%) yes.</p><p>So <strong>2</strong> brands (Chandni and Ekta).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-24",
+      "section": "QADI",
+      "number": 24,
+      "type": "MCQ",
+      "setKey": "QADI-S1",
+      "topic": "Data interpretation",
+      "subtopic": "Projections and share",
+      "difficulty": "hard",
+      "stemHtml": "<p>Suppose that in 2026 Dhara's volume grows by the same percentage as it did from 2024 to 2025 and its price falls by the same percentage as it did from 2024 to 2025, while every other brand's volume and price remain at their 2025 levels. Dhara's share of the company's total revenue in 2026 would then be approximately:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "19.3%"
+        },
+        {
+          "id": "B",
+          "textHtml": "21.4%"
+        },
+        {
+          "id": "C",
+          "textHtml": "22.8%"
+        },
+        {
+          "id": "D",
+          "textHtml": "23.9%"
+        },
+        {
+          "id": "E",
+          "textHtml": "25.3%"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Dhara 2026: volume 195 × 1.30 = 253.5 t, price 570 × 0.95 = ₹541.5/kg → revenue = 253.5 × 541.5/100 ≈ ₹1,372.7 lakh.</p><p>Other brands stay at 2025 revenue: 5,754.61 − 1,111.5 = 4,643.11. New total ≈ 4,643.11 + 1,372.70 = 6,015.81.</p><p>Share = 1,372.70/6,015.81 ≈ <strong>22.8%</strong>. (19.3% is Dhara's 2025 share; 23.9% would result from wrongly keeping the old total in the denominator: 1,372.7/5,754.6.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-25",
+      "section": "QADI",
+      "number": 25,
+      "type": "MCQ",
+      "setKey": "QADI-S2",
+      "topic": "Data interpretation",
+      "subtopic": "Load analysis",
+      "difficulty": "easy",
+      "stemHtml": "<p>On which stretch between consecutive stations was the number of passengers on board the highest?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A–B"
+        },
+        {
+          "id": "B",
+          "textHtml": "B–C"
+        },
+        {
+          "id": "C",
+          "textHtml": "D–E"
+        },
+        {
+          "id": "D",
+          "textHtml": "E–F"
+        },
+        {
+          "id": "E",
+          "textHtml": "C–D"
+        }
+      ],
+      "answer": "E",
+      "solutionHtml": "<p>Passengers on board after each station (boarded − alighted, cumulatively): A–B 900; B–C 900 + 300 − 120 = 1,080; C–D 1,080 + 350 − 200 = 1,230; D–E 1,230 + 200 − 250 = 1,180; E–F 1,180 + 100 − 380 = 900 (all alight at F).</p><p>The maximum, 1,230, is on <strong>C–D</strong>. D–E (1,180) is close but lower, because 250 alighted and only 200 boarded at D.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-26",
+      "section": "QADI",
+      "number": 26,
+      "type": "MCQ",
+      "setKey": "QADI-S2",
+      "topic": "Data interpretation",
+      "subtopic": "Derived quantities",
+      "difficulty": "medium",
+      "stemHtml": "<p>What was the average distance travelled per passenger on this trip, approximately?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "11.2 km"
+        },
+        {
+          "id": "B",
+          "textHtml": "10.4 km"
+        },
+        {
+          "id": "C",
+          "textHtml": "12.6 km"
+        },
+        {
+          "id": "D",
+          "textHtml": "9.8 km"
+        },
+        {
+          "id": "E",
+          "textHtml": "13.1 km"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Passengers on board after each station (boarded − alighted, cumulatively): A–B 900; B–C 900 + 300 − 120 = 1,080; C–D 1,080 + 350 − 200 = 1,230; D–E 1,230 + 200 − 250 = 1,180; E–F 1,180 + 100 − 380 = 900 (all alight at F).</p><p>Passenger-km = 900 × 3 + 1,080 × 4 + 1,230 × 2 + 1,180 × 5 + 900 × 6 = 2,700 + 4,320 + 2,460 + 5,900 + 5,400 = 20,780.</p><p>Total passengers = 900 + 300 + 350 + 200 + 100 = 1,850. Average = 20,780/1,850 ≈ <strong>11.2 km</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-27",
+      "section": "QADI",
+      "number": 27,
+      "type": "MCQ",
+      "setKey": "QADI-S2",
+      "topic": "Data interpretation",
+      "subtopic": "Derived quantities",
+      "difficulty": "medium",
+      "stemHtml": "<p>What was the total fare collected from the passengers on this trip?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹55,700"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹58,300"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹62,000"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹60,060"
+        },
+        {
+          "id": "E",
+          "textHtml": "₹59,400"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Total fare = ₹10 × (number of passengers) + ₹2 × (total passenger-km). Individual journeys are not needed, because passenger-km can be found from the loads on each stretch.</p><p>Passengers on board after each station (boarded − alighted, cumulatively): A–B 900; B–C 900 + 300 − 120 = 1,080; C–D 1,080 + 350 − 200 = 1,230; D–E 1,230 + 200 − 250 = 1,180; E–F 1,180 + 100 − 380 = 900 (all alight at F).</p><p>Passenger-km = 20,780; passengers = 1,850. Fare = 18,500 + 41,560 = <strong>₹60,060</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    },
+    {
+      "key": "QADI-28",
+      "section": "QADI",
+      "number": 28,
+      "type": "MCQ",
+      "setKey": "QADI-S2",
+      "topic": "Data interpretation",
+      "subtopic": "Logical bounds",
+      "difficulty": "hard",
+      "stemHtml": "<p>What is the minimum possible number of passengers who boarded at A and were still on the train when it left D?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "0"
+        },
+        {
+          "id": "B",
+          "textHtml": "330"
+        },
+        {
+          "id": "C",
+          "textHtml": "450"
+        },
+        {
+          "id": "D",
+          "textHtml": "780"
+        },
+        {
+          "id": "E",
+          "textHtml": "530"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Everyone who alighted at B (120) must have boarded at A, leaving 780 A-passengers on board after B.</p><p>To make the A-group as small as possible, assume that every passenger who alighted at C (200) and at D (250) had also boarded at A. That is possible, since 780 ≥ 450.</p><p>Minimum = 780 − 200 − 250 = <strong>330</strong>. (780 would be the maximum, if all those alighting at C and D had boarded at B or C.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (XAT pattern) - AI-drafted, pending faculty review",
+        "retrievedAt": "2026-12-11"
+      }
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "sets": [
+    {
+      "key": "LC-S1",
+      "kind": "passage",
+      "section": "LC",
+      "title": "The value of slack",
+      "contentHtml": "<p>For most of the last century, managers were taught to treat idle capacity as waste. A machine standing still, a worker without a task, a warehouse half empty: each was a cost that a well-run organisation should squeeze out. The logic seemed unanswerable. Every rupee tied up in spare capacity is a rupee that earns nothing, and a competitor who runs leaner can charge less. Over decades, firms learned to schedule staff to the hour, to hold inventory for days rather than weeks, and to keep a single supplier for each part if that supplier was the cheapest.</p><p>What this logic overlooks is that slack is not only a cost; it is also a capacity to respond. A hospital ward that runs at full occupancy every night has no bed for the patient who arrives after a road accident. A team whose every hour is booked cannot help a colleague whose project has gone wrong, nor can it notice that the project was going wrong in the first place, because noticing also takes time. An organisation stretched to its limit is efficient only in the world its planners imagined. In the world that actually arrives, with its delays, surprises and sudden opportunities, it is brittle.</p><p>There is a second, less obvious cost. People who are permanently busy stop experimenting. Trying a new method means accepting, for a while, that work will go more slowly, and an organisation with no spare time cannot afford that dip. Many of the improvements that later look like strokes of genius began as side projects pursued in hours that no one had claimed. Remove those hours and the organisation does not merely lose its cushion against shocks; it gradually loses its ability to get better.</p><p>None of this is an argument for waste. Slack that no one ever uses is simply idleness, and organisations can certainly carry too much of it. The point is that the right amount of slack is not zero, and that it cannot be found by examining each cost in isolation. A spare bed looks wasteful on the night it stays empty; its value appears only across the year, on the nights it is needed. Judging slack requires asking what the organisation must be able to absorb and what it hopes to learn — questions that a spreadsheet of this month's utilisation cannot answer.</p>"
+    },
+    {
+      "key": "LC-S2",
+      "kind": "passage",
+      "section": "LC",
+      "title": "What maps leave out",
+      "contentHtml": "<p>Every map is an argument about what matters. To fit a city onto a sheet of paper or a phone screen, the mapmaker must leave out almost everything: the slope of a street, the noise of a junction, the shade of the trees, the fact that a shortcut becomes a stream every monsoon. What remains is a selection, and the selection reflects a purpose. A map drawn for motorists shows one-way streets and fuel stations; a map drawn for pilgrims shows shrines and resting places. Neither is wrong, but each is silent about what the other considers essential.</p><p>Trouble begins when a map's purpose is forgotten and its silences are mistaken for absences. A tourist map that omits the informal settlements on a city's edge does not make those settlements disappear, but a planner who relies on such a map may budget as if it did. Because maps look objective — precise lines, uniform symbols, a scale bar in the corner — their choices are easily read as facts about the world rather than decisions about what to show.</p><p>Digital maps have made this problem both smaller and larger. Smaller, because they can hold far more detail than any printed sheet and can be corrected within hours rather than years. Larger, because they increasingly decide what each user sees. Two people searching the same neighbourhood may be shown different restaurants, different routes and different landmarks, each selection tuned to what the software predicts they want. A printed map at least had the virtue of being the same for everyone who held it; its silences could be noticed, argued over and filled in. A map that quietly rearranges itself for each viewer has silences that no two people can compare.</p><p>The answer is not to distrust maps, which remain among the most useful tools ever devised, but to read them as one would read any other document: by asking who made it, for whom and to what end. A map that answers those questions openly deserves more trust than one that claims to show simply what is there.</p>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "LC-01",
+      "section": "LC",
+      "number": 1,
+      "type": "MCQ",
+      "setKey": "LC-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main Idea",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following best expresses the central idea of the passage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Organisations should abandon efficiency as a goal and keep as much spare capacity as they can afford."
+        },
+        {
+          "id": "B",
+          "textHtml": "Hospitals, unlike businesses, should never run at full capacity."
+        },
+        {
+          "id": "C",
+          "textHtml": "Some spare capacity is valuable because it lets an organisation absorb shocks and keep improving, so the right amount of slack is not zero."
+        },
+        {
+          "id": "D",
+          "textHtml": "Firms that run lean will always lose out to competitors that carry spare capacity."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>C</strong> is correct. The passage argues that slack is 'also a capacity to respond' and a source of experimentation, and concludes that 'the right amount of slack is not zero'.</p><p><strong>A</strong> is too extreme: the author says 'None of this is an argument for waste' and that organisations can carry too much slack. <strong>B</strong> is too narrow — the hospital ward is only one illustration. <strong>D</strong> is never claimed; the passage even grants that a leaner competitor 'can charge less'.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-02",
+      "section": "LC",
+      "number": 2,
+      "type": "MCQ",
+      "setKey": "LC-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Detail",
+      "difficulty": "easy",
+      "stemHtml": "<p>According to the passage, why do people who are permanently busy stop experimenting?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Because trying a new method usually slows work down for a while, and an organisation with no spare time cannot afford that slowdown."
+        },
+        {
+          "id": "B",
+          "textHtml": "Because their managers punish any mistake made while trying new methods."
+        },
+        {
+          "id": "C",
+          "textHtml": "Because experiments are usually too expensive for organisations that hold little inventory."
+        },
+        {
+          "id": "D",
+          "textHtml": "Because busy people are less creative by nature than people with free time."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> restates the third paragraph: 'Trying a new method means accepting, for a while, that work will go more slowly, and an organisation with no spare time cannot afford that dip.'</p><p><strong>B</strong> (punishment) and <strong>C</strong> (cost of experiments, inventory) are not mentioned as reasons. <strong>D</strong> makes a claim about people's nature; the passage blames the lack of time, not a lack of creativity.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-03",
+      "section": "LC",
+      "number": 3,
+      "type": "MCQ",
+      "setKey": "LC-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Function of a Detail",
+      "difficulty": "medium",
+      "stemHtml": "<p>The author mentions that 'a spare bed looks wasteful on the night it stays empty' primarily in order to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "argue that hospitals waste money on beds that are rarely used."
+        },
+        {
+          "id": "B",
+          "textHtml": "show that unused capacity is always a sign of poor planning."
+        },
+        {
+          "id": "C",
+          "textHtml": "suggest that spreadsheets should be replaced by nightly bed counts."
+        },
+        {
+          "id": "D",
+          "textHtml": "illustrate that the value of slack can be judged only over a period of time, not at a single moment."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct. The sentence continues: 'its value appears only across the year, on the nights it is needed', supporting the point that slack 'cannot be found by examining each cost in isolation'.</p><p><strong>A</strong> and <strong>B</strong> reverse the author's point. <strong>C</strong> misreads the reference to spreadsheets, which the author uses to show that a single month's utilisation figures are the wrong tool — not to propose nightly counts.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-04",
+      "section": "LC",
+      "number": 4,
+      "type": "MCQ",
+      "setKey": "LC-S1",
+      "topic": "Reading Comprehension",
+      "subtopic": "Inference",
+      "difficulty": "hard",
+      "stemHtml": "<p>With which of the following statements would the author most likely agree?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Any amount of idle capacity is justified, since no one can predict when it will be needed."
+        },
+        {
+          "id": "B",
+          "textHtml": "A manager who removes all unscheduled time from a team to raise this quarter's utilisation may weaken the team's ability to improve."
+        },
+        {
+          "id": "C",
+          "textHtml": "Keeping a single, cheapest supplier for each part is always an unwise policy."
+        },
+        {
+          "id": "D",
+          "textHtml": "Monthly utilisation figures are useless and should no longer be collected."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>B</strong> follows from the third paragraph: removing unclaimed hours means the organisation 'gradually loses its ability to get better', and the last paragraph warns against judging slack by a short-period utilisation figure.</p><p><strong>A</strong> contradicts 'Slack that no one ever uses is simply idleness, and organisations can certainly carry too much of it'. <strong>C</strong> and <strong>D</strong> use absolute words ('always', 'useless') that go beyond the passage, which only says such measures cannot answer the question of how much slack to keep.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-05",
+      "section": "LC",
+      "number": 5,
+      "type": "MCQ",
+      "setKey": "LC-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Main Idea",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following best summarises the author's argument?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Maps are necessarily selective, so they should be read with attention to who made them and for what purpose."
+        },
+        {
+          "id": "B",
+          "textHtml": "Printed maps are more trustworthy than digital maps and should be preferred by planners."
+        },
+        {
+          "id": "C",
+          "textHtml": "Maps are so misleading that they should not be relied on for planning decisions."
+        },
+        {
+          "id": "D",
+          "textHtml": "Digital maps have solved the problems of accuracy that affected printed maps."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A</strong> captures both the premise ('Every map is an argument about what matters') and the conclusion (read maps 'by asking who made it, for whom and to what end').</p><p><strong>B</strong> overstates one advantage of printed maps; the author also says digital maps made the problem 'smaller'. <strong>C</strong> contradicts 'The answer is not to distrust maps'. <strong>D</strong> ignores the ways in which the author says digital maps made the problem 'larger'.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-06",
+      "section": "LC",
+      "number": 6,
+      "type": "MCQ",
+      "setKey": "LC-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Meaning in Context",
+      "difficulty": "medium",
+      "stemHtml": "<p>In the passage, the phrase 'its silences are mistaken for absences' means that</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "maps are often printed without labels for many places."
+        },
+        {
+          "id": "B",
+          "textHtml": "people forget to use a map when it is not in front of them."
+        },
+        {
+          "id": "C",
+          "textHtml": "a map's lack of sound and colour makes it hard to understand."
+        },
+        {
+          "id": "D",
+          "textHtml": "things a map chooses not to show are wrongly assumed not to exist."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The author's example makes the meaning clear: a tourist map that leaves out informal settlements 'does not make those settlements disappear', yet a planner may 'budget as if it did'. So a <em>silence</em> (an omission) is taken to be an <em>absence</em> (non-existence) — option <strong>D</strong>.</p><p>The other options take 'silences' literally or attach it to unrelated ideas.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-07",
+      "section": "LC",
+      "number": 7,
+      "type": "MCQ",
+      "setKey": "LC-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Detail",
+      "difficulty": "hard",
+      "stemHtml": "<p>According to the passage, in what way have digital maps made the problem of misleading maps 'larger'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "They are corrected so frequently that users cannot keep track of the changes."
+        },
+        {
+          "id": "B",
+          "textHtml": "They tailor what each user sees, so different users cannot compare what has been left out."
+        },
+        {
+          "id": "C",
+          "textHtml": "They contain so much detail that important features are hidden among unimportant ones."
+        },
+        {
+          "id": "D",
+          "textHtml": "They are produced by companies that deliberately leave out poor neighbourhoods."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The third paragraph says digital maps 'increasingly decide what each user sees' and that a map that 'quietly rearranges itself for each viewer has silences that no two people can compare' — option <strong>B</strong>.</p><p><strong>A</strong> and <strong>C</strong> turn the advantages the author lists (quick correction, more detail) into problems the passage never mentions. <strong>D</strong> alleges a deliberate motive that the passage does not state.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-08",
+      "section": "LC",
+      "number": 8,
+      "type": "MCQ",
+      "setKey": "LC-S2",
+      "topic": "Reading Comprehension",
+      "subtopic": "Tone / Attitude",
+      "difficulty": "medium",
+      "stemHtml": "<p>The author's attitude towards maps can best be described as</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "dismissive, since maps are shown to distort reality."
+        },
+        {
+          "id": "B",
+          "textHtml": "uncritically enthusiastic about digital mapping technology."
+        },
+        {
+          "id": "C",
+          "textHtml": "appreciative of their usefulness but alert to the choices hidden in them."
+        },
+        {
+          "id": "D",
+          "textHtml": "nostalgic for printed maps and hostile to digital ones."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The author calls maps 'among the most useful tools ever devised' (appreciative) while insisting that every map reflects choices that readers should question (alert, critical) — option <strong>C</strong>.</p><p><strong>A</strong> ignores the praise; <strong>B</strong> ignores the criticism of personalised maps; <strong>D</strong> overlooks that the author credits digital maps with greater detail and faster correction.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-09",
+      "section": "LC",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Synonym in Context",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the word closest in meaning to the word in bold as used in the sentence.</p><p>The union leader remained <strong>obdurate</strong>, rejecting every compromise the management offered.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "flexible"
+        },
+        {
+          "id": "B",
+          "textHtml": "anxious"
+        },
+        {
+          "id": "C",
+          "textHtml": "courteous"
+        },
+        {
+          "id": "D",
+          "textHtml": "stubborn"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><em>Obdurate</em> means stubbornly refusing to change one's opinion or course of action. The context — 'rejecting every compromise' — confirms it. The closest word is <strong>stubborn</strong>.</p><p><em>Flexible</em> is nearly the opposite; <em>anxious</em> and <em>courteous</em> do not fit the context.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-10",
+      "section": "LC",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Antonym in Context",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the word most nearly OPPOSITE in meaning to the word in bold.</p><p>Her grandfather was famously <strong>frugal</strong>, mending old clothes rather than buying new ones.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "thrifty"
+        },
+        {
+          "id": "B",
+          "textHtml": "economical"
+        },
+        {
+          "id": "C",
+          "textHtml": "extravagant"
+        },
+        {
+          "id": "D",
+          "textHtml": "careful"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><em>Frugal</em> means sparing or economical with money. Its opposite is <strong>extravagant</strong> (spending much more than necessary).</p><p><em>Thrifty</em>, <em>economical</em> and <em>careful</em> are close to the meaning of frugal, not opposite to it.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-11",
+      "section": "LC",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Word Meaning in Context",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the option that best gives the meaning of the word in bold as used in the sentence.</p><p>Cutting the maintenance budget will only <strong>exacerbate</strong> the problems with the city's water supply.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "make worse"
+        },
+        {
+          "id": "B",
+          "textHtml": "solve permanently"
+        },
+        {
+          "id": "C",
+          "textHtml": "bring to light"
+        },
+        {
+          "id": "D",
+          "textHtml": "put off"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><em>Exacerbate</em> means to make a problem, a bad situation or a feeling worse. Cutting maintenance would aggravate the water-supply problems, so the answer is <strong>make worse</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-12",
+      "section": "LC",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Error Spotting",
+      "difficulty": "medium",
+      "stemHtml": "<p>Identify the part of the sentence that contains an error. If there is no error, choose D.</p><p>(A) One of the main reasons / (B) for the project's delays / (C) are the shortage of skilled workers. / (D) No error</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "One of the main reasons"
+        },
+        {
+          "id": "B",
+          "textHtml": "for the project's delays"
+        },
+        {
+          "id": "C",
+          "textHtml": "are the shortage of skilled workers."
+        },
+        {
+          "id": "D",
+          "textHtml": "No error"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The subject of the sentence is 'One' (of the main reasons), which is singular. The plural noun 'reasons' and 'delays' are inside phrases and do not decide the verb. So the verb must be singular: '...<strong>is</strong> the shortage of skilled workers.'</p><p>The error is in part <strong>C</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-13",
+      "section": "LC",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Error Spotting",
+      "difficulty": "medium",
+      "stemHtml": "<p>Identify the part of the sentence that contains an error. If there is no error, choose D.</p><p>(A) My cousin has been living / (B) in Pune since / (C) the last six years. / (D) No error</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "My cousin has been living"
+        },
+        {
+          "id": "B",
+          "textHtml": "in Pune since"
+        },
+        {
+          "id": "C",
+          "textHtml": "the last six years."
+        },
+        {
+          "id": "D",
+          "textHtml": "No error"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>'Since' is used with a point in time (since 2019, since Monday); 'for' is used with a period of time (for six years). 'The last six years' is a period, so the sentence should read '...in Pune <strong>for</strong> the last six years.'</p><p>The error is in part <strong>B</strong>. The present perfect continuous 'has been living' in part A is correct.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-14",
+      "section": "LC",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Sentence Correction",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the grammatically correct sentence.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Between you and I, the plan is risky."
+        },
+        {
+          "id": "B",
+          "textHtml": "Each of the players have signed the contract."
+        },
+        {
+          "id": "C",
+          "textHtml": "Neither of the answers are correct."
+        },
+        {
+          "id": "D",
+          "textHtml": "The manager, along with his team, was invited to the ceremony."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>D</strong> is correct: the subject is 'The manager' (singular); a phrase introduced by 'along with' does not change the number of the subject, so 'was' is right.</p><p><strong>A</strong> should be 'between you and <em>me</em>' (a preposition takes the object form). <strong>B</strong> should be 'Each of the players <em>has</em> signed'. <strong>C</strong> should be 'Neither of the answers <em>is</em> correct'.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-15",
+      "section": "LC",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Grammar",
+      "subtopic": "Sentence Improvement",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the option that best replaces the underlined part. If no improvement is needed, choose D.</p><p><u>Despite of</u> the heavy rain, the match continued.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "In spite"
+        },
+        {
+          "id": "B",
+          "textHtml": "Despite"
+        },
+        {
+          "id": "C",
+          "textHtml": "Although"
+        },
+        {
+          "id": "D",
+          "textHtml": "No improvement"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>'Despite' is never followed by 'of'; the correct forms are 'despite the heavy rain' or 'in spite of the heavy rain'. Among the options, <strong>Despite</strong> is correct.</p><p>'In spite the heavy rain' drops the needed 'of', and 'Although' must be followed by a clause (e.g. 'Although it rained heavily'), not a noun phrase.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-16",
+      "section": "LC",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Verbal Ability",
+      "subtopic": "Para Jumbles",
+      "difficulty": "medium",
+      "stemHtml": "<p>Arrange the following sentences in the most logical order.</p><p>P. As a result, they can charge more than a shop in town without losing customers.</p><p>Q. Vendors on a railway platform face little competition from sellers outside the station.</p><p>R. Travellers, moreover, have limited time and cannot walk away to compare prices.</p><p>S. Economists call this a captive market, and it explains why platform prices tend to be higher.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "RQPS"
+        },
+        {
+          "id": "B",
+          "textHtml": "QPRS"
+        },
+        {
+          "id": "C",
+          "textHtml": "QRPS"
+        },
+        {
+          "id": "D",
+          "textHtml": "SQRP"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Q</strong> introduces the situation (little competition). <strong>R</strong> adds a second reason with 'moreover' (travellers cannot compare prices). <strong>P</strong> states the consequence of both with 'As a result' (they can charge more). <strong>S</strong> names the phenomenon and draws the general conclusion.</p><p>Order: <strong>QRPS</strong>. (R cannot open the paragraph because 'moreover' needs a preceding point; P must follow both reasons.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-17",
+      "section": "LC",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Idioms and Phrases",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the option that best expresses the meaning of the idiom in bold.</p><p>The contractor was accused of <strong>cutting corners</strong> while building the flyover.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "taking the shortest route to the site"
+        },
+        {
+          "id": "B",
+          "textHtml": "finishing the work ahead of schedule"
+        },
+        {
+          "id": "C",
+          "textHtml": "reducing the size of the project"
+        },
+        {
+          "id": "D",
+          "textHtml": "doing something cheaply or carelessly by skipping proper steps"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>To <em>cut corners</em> is to do something in the easiest or cheapest way, ignoring rules or quality standards. Being 'accused' of it signals something improper — option <strong>D</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-18",
+      "section": "LC",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Vocabulary",
+      "subtopic": "Idioms and Phrases",
+      "difficulty": "easy",
+      "stemHtml": "<p>Choose the option that best expresses the meaning of the idiom in bold.</p><p>Losing that large contract turned out to be <strong>a blessing in disguise</strong>, because it forced the firm to find new customers.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "something that seems unfortunate at first but has good results"
+        },
+        {
+          "id": "B",
+          "textHtml": "a gift received from an unknown person"
+        },
+        {
+          "id": "C",
+          "textHtml": "a secret plan that is hidden from competitors"
+        },
+        {
+          "id": "D",
+          "textHtml": "a loss that can never be recovered"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><em>A blessing in disguise</em> is an apparent misfortune that eventually brings benefits. The sentence shows exactly this: losing the contract pushed the firm to find new customers — option <strong>A</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-19",
+      "section": "LC",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Verbal Ability",
+      "subtopic": "Fill in the Blanks",
+      "difficulty": "medium",
+      "stemHtml": "<p>Choose the word that best fills the blank.</p><p>The minister's statement was deliberately ______, allowing both sides of the dispute to claim that she supported them.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "unequivocal"
+        },
+        {
+          "id": "B",
+          "textHtml": "equivocal"
+        },
+        {
+          "id": "C",
+          "textHtml": "emphatic"
+        },
+        {
+          "id": "D",
+          "textHtml": "candid"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>If both sides could claim her support, the statement must have been open to more than one interpretation, i.e. <strong>equivocal</strong> (ambiguous, often deliberately).</p><p><em>Unequivocal</em>, <em>emphatic</em> and <em>candid</em> all suggest a clear, direct statement, which would have favoured only one side.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "LC-20",
+      "section": "LC",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Verbal Ability",
+      "subtopic": "Fill in the Blanks",
+      "difficulty": "hard",
+      "stemHtml": "<p>Choose the pair of words that best fills the blanks.</p><p>Far from being ______, the new leave policy was ______ by almost every employee, who saw it as long overdue.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "contentious … welcomed"
+        },
+        {
+          "id": "B",
+          "textHtml": "popular … rejected"
+        },
+        {
+          "id": "C",
+          "textHtml": "controversial … opposed"
+        },
+        {
+          "id": "D",
+          "textHtml": "unnoticed … resented"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>'Far from being X' sets up a contrast with what follows, and 'who saw it as long overdue' shows the reaction was positive. So the second blank must be positive (<em>welcomed</em>) and the first its opposite in spirit (<em>contentious</em>): <strong>contentious … welcomed</strong>.</p><p><strong>B</strong>, <strong>C</strong> and <strong>D</strong> all give a negative second word, which clashes with 'long overdue'; <strong>C</strong> also has no contrast between its two words.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

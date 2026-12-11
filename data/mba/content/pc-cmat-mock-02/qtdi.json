@@ -1,0 +1,706 @@
+{
+  "sets": [
+    {
+      "key": "QTDI-S1",
+      "kind": "data",
+      "section": "QTDI",
+      "title": "Annual expenditure of a manufacturing firm",
+      "contentHtml": "<p>A small manufacturing firm spent a total of ₹48 lakh in a year. The table below shows how this expenditure was distributed among six heads (as a percentage of the total). Study it and answer the questions that follow.</p><table><thead><tr><th>Head of expenditure</th><th>Share of total expenditure</th></tr></thead><tbody><tr><td>Salaries</td><td>30%</td></tr><tr><td>Raw materials</td><td>25%</td></tr><tr><td>Marketing</td><td>15%</td></tr><tr><td>Others</td><td>12%</td></tr><tr><td>Rent</td><td>10%</td></tr><tr><td>Transport</td><td>8%</td></tr></tbody></table>"
+    },
+    {
+      "key": "QTDI-S2",
+      "kind": "data",
+      "section": "QTDI",
+      "title": "Candidates at five test centres",
+      "contentHtml": "<p>The table below gives the number of candidates who appeared for, and the number who qualified in, a certification test at five centres (P, Q, R, S and T) in 2023 and 2024. Study it and answer the questions that follow.</p><table><thead><tr><th rowspan=\"2\">Centre</th><th colspan=\"2\">2023</th><th colspan=\"2\">2024</th></tr><tr><th>Appeared</th><th>Qualified</th><th>Appeared</th><th>Qualified</th></tr></thead><tbody><tr><td>P</td><td>800</td><td>240</td><td>1,000</td><td>320</td></tr><tr><td>Q</td><td>1,200</td><td>420</td><td>1,250</td><td>400</td></tr><tr><td>R</td><td>950</td><td>285</td><td>1,100</td><td>374</td></tr><tr><td>S</td><td>600</td><td>210</td><td>750</td><td>240</td></tr><tr><td>T</td><td>1,500</td><td>375</td><td>1,600</td><td>544</td></tr></tbody></table>"
+    }
+  ],
+  "questions": [
+    {
+      "key": "QTDI-01",
+      "section": "QTDI",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Averages",
+      "difficulty": "easy",
+      "stemHtml": "<p>The average weight of the 24 students in a class is 52 kg. When the weight of the class teacher is also included, the average weight rises by 1 kg. What is the weight of the teacher?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "77 kg"
+        },
+        {
+          "id": "B",
+          "textHtml": "76 kg"
+        },
+        {
+          "id": "C",
+          "textHtml": "78 kg"
+        },
+        {
+          "id": "D",
+          "textHtml": "53 kg"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Total weight of the 24 students = 24 × 52 = 1,248 kg.</p><p><strong>Step 2:</strong> With the teacher there are 25 people with an average of 53 kg, so the total = 25 × 53 = 1,325 kg.</p><p><strong>Step 3:</strong> Teacher's weight = 1,325 − 1,248 = <strong>77 kg</strong>.</p><p><strong>Shortcut:</strong> The teacher must supply the old average (52) plus 1 kg for each of the 25 people now counted: 52 + 25 × 1 = 77 kg. (76 kg adds only 24 × 1, forgetting the teacher's own share; 53 kg is just the new average.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-02",
+      "section": "QTDI",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Discounts and Marked Price",
+      "difficulty": "medium",
+      "stemHtml": "<p>A trader marks his goods 40% above the cost price and then allows two successive discounts of 10% and 5% on the marked price. What is his profit percentage?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "25%"
+        },
+        {
+          "id": "B",
+          "textHtml": "21%"
+        },
+        {
+          "id": "C",
+          "textHtml": "19.7%"
+        },
+        {
+          "id": "D",
+          "textHtml": "18.5%"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> Let the cost price be ₹100. Marked price = ₹140.</p><p><strong>Step 2:</strong> After a 10% discount: 140 × 0.90 = ₹126. After a further 5% discount: 126 × 0.95 = ₹119.70.</p><p><strong>Step 3:</strong> Profit = 119.70 − 100 = ₹19.70 on ₹100, i.e. <strong>19.7%</strong>.</p><p>(25% comes from simply subtracting 10 + 5 from 40; successive discounts act on reducing bases, and the markup and discounts multiply rather than add.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-03",
+      "section": "QTDI",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Partnership",
+      "difficulty": "medium",
+      "stemHtml": "<p>Kavya starts a business with ₹45,000. Four months later Rohan joins her with ₹60,000. At the end of the year (12 months from the start) the business earns a profit of ₹34,000, which is shared in proportion to capital and time invested. What is Rohan's share?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹18,000"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹16,000"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹17,000"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹15,000"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Kavya's capital-months = 45,000 × 12 = 5,40,000.</p><p><strong>Step 2:</strong> Rohan is in the business for 12 − 4 = 8 months: 60,000 × 8 = 4,80,000.</p><p><strong>Step 3:</strong> Ratio = 5,40,000 : 4,80,000 = 9 : 8, a total of 17 parts. One part = 34,000 ÷ 17 = ₹2,000.</p><p><strong>Step 4:</strong> Rohan's share = 8 × 2,000 = <strong>₹16,000</strong>. (₹18,000 is Kavya's share.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-04",
+      "section": "QTDI",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Pipes and Cisterns",
+      "difficulty": "medium",
+      "stemHtml": "<p>Pipe A can fill an empty tank in 10 hours and pipe B can fill it in 15 hours. Pipe C, fitted at the bottom, can empty the full tank in 20 hours. If all three pipes are opened together when the tank is empty, how long will it take to fill the tank?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "6 hours"
+        },
+        {
+          "id": "B",
+          "textHtml": "9 1/7 hours"
+        },
+        {
+          "id": "C",
+          "textHtml": "7 1/2 hours"
+        },
+        {
+          "id": "D",
+          "textHtml": "8 4/7 hours"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Take the tank as LCM(10, 15, 20) = 60 units. A fills 6 units/hour, B fills 4 units/hour, C empties 3 units/hour.</p><p><strong>Step 2:</strong> Net filling rate = 6 + 4 − 3 = 7 units/hour.</p><p><strong>Step 3:</strong> Time = 60 ÷ 7 = <strong>8 4/7 hours</strong> (about 8 hours 34 minutes).</p><p>(6 hours is the time for A and B alone, ignoring the outlet C.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-05",
+      "section": "QTDI",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Boats and Streams",
+      "difficulty": "easy",
+      "stemHtml": "<p>A boat covers 36 km downstream in 3 hours and 24 km upstream in 4 hours. What is the speed of the stream?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3 km/h"
+        },
+        {
+          "id": "B",
+          "textHtml": "4.5 km/h"
+        },
+        {
+          "id": "C",
+          "textHtml": "6 km/h"
+        },
+        {
+          "id": "D",
+          "textHtml": "9 km/h"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Downstream speed = 36 ÷ 3 = 12 km/h; upstream speed = 24 ÷ 4 = 6 km/h.</p><p><strong>Step 2:</strong> Speed of stream = (downstream − upstream) ÷ 2 = (12 − 6) ÷ 2 = <strong>3 km/h</strong>.</p><p>(The speed of the boat in still water is (12 + 6) ÷ 2 = 9 km/h, which is the trap option; 6 km/h forgets to halve the difference.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-06",
+      "section": "QTDI",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Arithmetic",
+      "subtopic": "Ages",
+      "difficulty": "easy",
+      "stemHtml": "<p>The present ages of a father and his son are in the ratio 7 : 2. Ten years from now, the ratio of their ages will be 9 : 4. What is the father's present age?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "42 years"
+        },
+        {
+          "id": "B",
+          "textHtml": "35 years"
+        },
+        {
+          "id": "C",
+          "textHtml": "28 years"
+        },
+        {
+          "id": "D",
+          "textHtml": "40 years"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Let the present ages be 7x and 2x.</p><p><strong>Step 2:</strong> (7x + 10)/(2x + 10) = 9/4 ⇒ 28x + 40 = 18x + 90 ⇒ 10x = 50 ⇒ x = 5.</p><p><strong>Step 3:</strong> Father's present age = 7 × 5 = <strong>35 years</strong> (son is 10).</p><p><strong>Check:</strong> In 10 years: 45 and 20, and 45 : 20 = 9 : 4. ✓</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-07",
+      "section": "QTDI",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Arithmetic Progression",
+      "difficulty": "medium",
+      "stemHtml": "<p>The 4th term of an arithmetic progression is 14 and its 10th term is 38. What is the sum of the first 15 terms of the progression?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "420"
+        },
+        {
+          "id": "B",
+          "textHtml": "480"
+        },
+        {
+          "id": "C",
+          "textHtml": "450"
+        },
+        {
+          "id": "D",
+          "textHtml": "465"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> a + 3d = 14 and a + 9d = 38. Subtracting, 6d = 24 ⇒ d = 4, and a = 14 − 12 = 2.</p><p><strong>Step 2:</strong> S<sub>15</sub> = (15/2) × [2a + 14d] = 7.5 × (4 + 56) = 7.5 × 60 = <strong>450</strong>.</p><p><strong>Check:</strong> The 8th (middle) term is 2 + 7 × 4 = 30, and 15 × 30 = 450. ✓</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-08",
+      "section": "QTDI",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Algebra",
+      "subtopic": "Logarithms",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given that log<sub>10</sub> 2 = 0.3010, how many digits does 2<sup>50</sup> have?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "15"
+        },
+        {
+          "id": "B",
+          "textHtml": "16"
+        },
+        {
+          "id": "C",
+          "textHtml": "17"
+        },
+        {
+          "id": "D",
+          "textHtml": "14"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> log<sub>10</sub>(2<sup>50</sup>) = 50 × 0.3010 = 15.05.</p><p><strong>Step 2:</strong> A positive number whose logarithm (base 10) has integer part n has n + 1 digits. Here the integer part is 15.</p><p><strong>Step 3:</strong> So 2<sup>50</sup> has <strong>16 digits</strong>. (Indeed 2<sup>50</sup> = 1,125,899,906,842,624.)</p><p>(15 is the common slip of reading the characteristic as the digit count.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-09",
+      "section": "QTDI",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Geometry",
+      "subtopic": "Circles",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a circle, a chord of length 16 cm is at a distance of 6 cm from the centre. What is the length of another chord of the same circle that is at a distance of 8 cm from the centre?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "14 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "8 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "12 cm"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> The perpendicular from the centre bisects a chord. For the first chord: r² = 8² + 6² = 100 ⇒ r = 10 cm.</p><p><strong>Step 2:</strong> For the second chord, half-length = √(10² − 8²) = √36 = 6 cm.</p><p><strong>Step 3:</strong> Chord length = 2 × 6 = <strong>12 cm</strong>.</p><p>(Forgetting to double the half-chord gives 6 cm; 10 cm is the radius.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-10",
+      "section": "QTDI",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Mensuration",
+      "subtopic": "Area of Paths",
+      "difficulty": "medium",
+      "stemHtml": "<p>A rectangular park measures 60 m by 40 m. A path 2.5 m wide runs all around it on the outside. What is the cost of paving the path at ₹50 per square metre?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "₹26,250"
+        },
+        {
+          "id": "B",
+          "textHtml": "₹25,000"
+        },
+        {
+          "id": "C",
+          "textHtml": "₹24,750"
+        },
+        {
+          "id": "D",
+          "textHtml": "₹27,500"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Outer dimensions including the path: (60 + 2 × 2.5) × (40 + 2 × 2.5) = 65 m × 45 m = 2,925 m².</p><p><strong>Step 2:</strong> Area of the park = 60 × 40 = 2,400 m². Area of path = 2,925 − 2,400 = 525 m².</p><p><strong>Step 3:</strong> Cost = 525 × 50 = <strong>₹26,250</strong>.</p><p>(₹25,000 uses inner perimeter × width and misses the four corner squares; ₹27,500 uses outer perimeter × width and counts the corners twice.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-11",
+      "section": "QTDI",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Number System",
+      "subtopic": "LCM and HCF",
+      "difficulty": "medium",
+      "stemHtml": "<p>What is the largest four-digit number that is exactly divisible by each of 12, 15 and 18?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "9720"
+        },
+        {
+          "id": "B",
+          "textHtml": "9990"
+        },
+        {
+          "id": "C",
+          "textHtml": "9900"
+        },
+        {
+          "id": "D",
+          "textHtml": "9960"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> A number divisible by 12, 15 and 18 must be a multiple of LCM(12, 15, 18). 12 = 2² × 3, 15 = 3 × 5, 18 = 2 × 3², so LCM = 2² × 3² × 5 = 180.</p><p><strong>Step 2:</strong> 9999 ÷ 180 = 55 remainder 99. So the largest four-digit multiple of 180 is 9999 − 99 = <strong>9900</strong> (= 55 × 180).</p><p>(9720 = 54 × 180 is also divisible but is not the largest; 9990 is not divisible by 12, and 9960 is not divisible by 18.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-12",
+      "section": "QTDI",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Number System",
+      "subtopic": "Factorials",
+      "difficulty": "medium",
+      "stemHtml": "<p>How many zeros are there at the end of 125! (125 factorial)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "31"
+        },
+        {
+          "id": "B",
+          "textHtml": "25"
+        },
+        {
+          "id": "C",
+          "textHtml": "30"
+        },
+        {
+          "id": "D",
+          "textHtml": "32"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Each trailing zero needs a factor 10 = 2 × 5, and factors of 2 are far more plentiful, so count the factors of 5 in 125!.</p><p><strong>Step 2:</strong> ⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ = 25 + 5 + 1 = 31.</p><p>So 125! ends in <strong>31 zeros</strong>. (25 counts only the multiples of 5; 30 forgets that 125 = 5³ contributes a third 5.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-13",
+      "section": "QTDI",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Permutations and Combinations",
+      "subtopic": "Selections",
+      "difficulty": "hard",
+      "stemHtml": "<p>A committee of 5 is to be chosen from 6 men and 5 women. In how many ways can this be done if the committee must include at least 3 women?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "150"
+        },
+        {
+          "id": "B",
+          "textHtml": "281"
+        },
+        {
+          "id": "C",
+          "textHtml": "462"
+        },
+        {
+          "id": "D",
+          "textHtml": "181"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Count the cases separately and add.</p><ul><li>3 women, 2 men: C(5,3) × C(6,2) = 10 × 15 = 150</li><li>4 women, 1 man: C(5,4) × C(6,1) = 5 × 6 = 30</li><li>5 women: C(5,5) = 1</li></ul><p>Total = 150 + 30 + 1 = <strong>181</strong>.</p><p><strong>Check by complement:</strong> all committees C(11,5) = 462; those with at most 2 women = C(6,5) + C(5,1)C(6,4) + C(5,2)C(6,3) = 6 + 75 + 200 = 281; 462 − 281 = 181. ✓</p><p>(150 counts only the 'exactly 3 women' case; 281 is the complementary count of at most 2 women; 462 ignores the condition altogether.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-14",
+      "section": "QTDI",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Probability",
+      "subtopic": "Drawing Without Replacement",
+      "difficulty": "medium",
+      "stemHtml": "<p>A bag contains 5 red, 4 blue and 3 green balls. Two balls are drawn at random together (without replacement). What is the probability that both balls are of the same colour?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1/3"
+        },
+        {
+          "id": "B",
+          "textHtml": "19/66"
+        },
+        {
+          "id": "C",
+          "textHtml": "25/72"
+        },
+        {
+          "id": "D",
+          "textHtml": "17/66"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Total ways to choose 2 of the 12 balls = C(12,2) = 66.</p><p><strong>Step 2:</strong> Same colour: both red C(5,2) = 10; both blue C(4,2) = 6; both green C(3,2) = 3. Total favourable = 19.</p><p><strong>Step 3:</strong> Probability = <strong>19/66</strong>.</p><p>(25/72 = (25 + 16 + 9)/144 is the answer if the first ball were put back before the second draw.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-15",
+      "section": "QTDI",
+      "number": 15,
+      "type": "MCQ",
+      "setKey": "QTDI-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Pie Chart / Central Angle",
+      "difficulty": "easy",
+      "stemHtml": "<p>If the expenditure data were shown as a pie chart, what would be the central angle of the sector representing Marketing?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "45°"
+        },
+        {
+          "id": "B",
+          "textHtml": "60°"
+        },
+        {
+          "id": "C",
+          "textHtml": "54°"
+        },
+        {
+          "id": "D",
+          "textHtml": "48°"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>A full circle (360°) represents 100% of expenditure, so each 1% corresponds to 3.6°.</p><p>Marketing = 15% ⇒ 15 × 3.6 = <strong>54°</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-16",
+      "section": "QTDI",
+      "number": 16,
+      "type": "MCQ",
+      "setKey": "QTDI-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Percentage Share",
+      "difficulty": "hard",
+      "stemHtml": "<p>Suppose the firm increases its spending on Marketing by 20% and keeps every other head of expenditure unchanged. Approximately what percentage of the new total expenditure will Marketing then account for?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "17.5%"
+        },
+        {
+          "id": "B",
+          "textHtml": "18.0%"
+        },
+        {
+          "id": "C",
+          "textHtml": "16.7%"
+        },
+        {
+          "id": "D",
+          "textHtml": "17.0%"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Marketing = 15% of ₹48 lakh = ₹7.2 lakh. After a 20% rise: 7.2 × 1.2 = ₹8.64 lakh (an increase of ₹1.44 lakh).</p><p><strong>Step 2:</strong> New total = 48 + 1.44 = ₹49.44 lakh.</p><p><strong>Step 3:</strong> New share = 8.64 ÷ 49.44 × 100 ≈ 17.48% ≈ <strong>17.5%</strong>.</p><p>(18.0% = 15% × 1.2 forgets that the total also grows.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-17",
+      "section": "QTDI",
+      "number": 17,
+      "type": "MCQ",
+      "setKey": "QTDI-S1",
+      "topic": "Data Interpretation",
+      "subtopic": "Absolute Values",
+      "difficulty": "easy",
+      "stemHtml": "<p>By how much (in ₹ lakh) did the firm's expenditure on Salaries exceed its combined expenditure on Rent and Transport?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "6.24"
+        },
+        {
+          "id": "B",
+          "textHtml": "5.28"
+        },
+        {
+          "id": "C",
+          "textHtml": "4.80"
+        },
+        {
+          "id": "D",
+          "textHtml": "5.76"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Salaries − (Rent + Transport) = 30% − (10% + 8%) = 12% of the total.</p><p><strong>Step 2:</strong> 12% of ₹48 lakh = <strong>₹5.76 lakh</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-18",
+      "section": "QTDI",
+      "number": 18,
+      "type": "MCQ",
+      "setKey": "QTDI-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Overall Percentage",
+      "difficulty": "medium",
+      "stemHtml": "<p>Taking all five centres together, approximately what percentage of the candidates who appeared in 2024 qualified?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "31.8%"
+        },
+        {
+          "id": "B",
+          "textHtml": "32.9%"
+        },
+        {
+          "id": "C",
+          "textHtml": "34.0%"
+        },
+        {
+          "id": "D",
+          "textHtml": "30.5%"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Total appeared in 2024 = 1,000 + 1,250 + 1,100 + 750 + 1,600 = 5,700.</p><p><strong>Step 2:</strong> Total qualified in 2024 = 320 + 400 + 374 + 240 + 544 = 1,878.</p><p><strong>Step 3:</strong> 1,878 ÷ 5,700 × 100 ≈ <strong>32.9%</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-19",
+      "section": "QTDI",
+      "number": 19,
+      "type": "MCQ",
+      "setKey": "QTDI-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Growth Rates",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which centre recorded the highest percentage increase in the number of candidates who qualified, from 2023 to 2024?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "P"
+        },
+        {
+          "id": "B",
+          "textHtml": "R"
+        },
+        {
+          "id": "C",
+          "textHtml": "T"
+        },
+        {
+          "id": "D",
+          "textHtml": "S"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Percentage change in qualified candidates, 2023 → 2024:</p><ul><li>P: 240 → 320, +80/240 ≈ +33.3%</li><li>Q: 420 → 400, a fall of about 4.8%</li><li>R: 285 → 374, +89/285 ≈ +31.2%</li><li>S: 210 → 240, +30/210 ≈ +14.3%</li><li>T: 375 → 544, +169/375 ≈ +45.1%</li></ul><p>Highest: <strong>T</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "QTDI-20",
+      "section": "QTDI",
+      "number": 20,
+      "type": "MCQ",
+      "setKey": "QTDI-S2",
+      "topic": "Data Interpretation",
+      "subtopic": "Comparison of Ratios",
+      "difficulty": "hard",
+      "stemHtml": "<p>For how many of the five centres was the qualifying percentage (qualified as a percentage of appeared) higher in 2024 than in 2023?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "4"
+        },
+        {
+          "id": "D",
+          "textHtml": "3"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Qualifying percentages (2023 → 2024):</p><ul><li>P: 240/800 = 30% → 320/1000 = 32% (up)</li><li>Q: 420/1200 = 35% → 400/1250 = 32% (down)</li><li>R: 285/950 = 30% → 374/1100 = 34% (up)</li><li>S: 210/600 = 35% → 240/750 = 32% (down)</li><li>T: 375/1500 = 25% → 544/1600 = 34% (up)</li></ul><p>The percentage rose at P, R and T, i.e. <strong>3</strong> centres. (Q's number of candidates appearing rose, but its qualifying percentage fell.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}

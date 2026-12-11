@@ -1,0 +1,685 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "GA-01",
+      "section": "GA",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Indian Economy and Banking",
+      "subtopic": "Financial Institutions",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following is the principal financial institution set up for the promotion, financing and development of the micro, small and medium enterprise (MSME) sector in India?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "National Housing Bank (NHB)"
+        },
+        {
+          "id": "B",
+          "textHtml": "Export-Import Bank of India (EXIM Bank)"
+        },
+        {
+          "id": "C",
+          "textHtml": "Small Industries Development Bank of India (SIDBI)"
+        },
+        {
+          "id": "D",
+          "textHtml": "National Bank for Agriculture and Rural Development (NABARD)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>SIDBI</strong>, set up in 1990 under an Act of Parliament, is the principal financial institution for the promotion, financing and development of the MSME sector.</p><p>NHB regulates and refinances housing finance; EXIM Bank finances foreign trade; NABARD is the apex institution for agriculture and rural development.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-02",
+      "section": "GA",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Indian Economy and Banking",
+      "subtopic": "Banking History",
+      "difficulty": "easy",
+      "stemHtml": "<p>In which year did the Government of India nationalise 14 major commercial banks?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1969"
+        },
+        {
+          "id": "B",
+          "textHtml": "1955"
+        },
+        {
+          "id": "C",
+          "textHtml": "1980"
+        },
+        {
+          "id": "D",
+          "textHtml": "1949"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Fourteen major commercial banks were nationalised in July <strong>1969</strong>. A second round, covering six more banks, followed in 1980. (1955: the Imperial Bank of India became the State Bank of India; 1949: the RBI was nationalised.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-03",
+      "section": "GA",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Indian Economy and Banking",
+      "subtopic": "Monetary Policy",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following correctly describes the Cash Reserve Ratio (CRR)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The share of deposits that a bank must invest in government securities, gold or cash in its own vaults"
+        },
+        {
+          "id": "B",
+          "textHtml": "The rate at which the RBI lends short-term money to banks against government securities"
+        },
+        {
+          "id": "C",
+          "textHtml": "The share of its loans that a bank must give to priority sectors such as agriculture"
+        },
+        {
+          "id": "D",
+          "textHtml": "The share of a bank's net demand and time liabilities that it must keep as a cash balance with the RBI"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>CRR is the percentage of a bank's net demand and time liabilities (essentially its deposits) that it must <strong>keep as a cash balance with the RBI</strong>; banks earn no interest on it.</p><p>The first distractor describes the Statutory Liquidity Ratio (SLR), the second the repo rate, and the third priority sector lending targets.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-04",
+      "section": "GA",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Indian Economy and Banking",
+      "subtopic": "Economic Concepts",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Laffer curve depicts the relationship between</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "inflation and unemployment"
+        },
+        {
+          "id": "B",
+          "textHtml": "tax rates and total tax revenue"
+        },
+        {
+          "id": "C",
+          "textHtml": "income and consumption"
+        },
+        {
+          "id": "D",
+          "textHtml": "interest rates and investment"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The <strong>Laffer curve</strong> shows how total tax revenue changes as the tax rate rises: revenue is zero at a 0% rate and also at a 100% rate (when no one has a reason to earn taxable income), so beyond some point higher rates can reduce revenue.</p><p>Inflation and unemployment are linked by the Phillips curve; income and consumption by the consumption function.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-05",
+      "section": "GA",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Indian Economy and Banking",
+      "subtopic": "Public Finance",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Finance Commission of India is constituted under which Article of the Constitution?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Article 280"
+        },
+        {
+          "id": "B",
+          "textHtml": "Article 112"
+        },
+        {
+          "id": "C",
+          "textHtml": "Article 324"
+        },
+        {
+          "id": "D",
+          "textHtml": "Article 360"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The President constitutes a Finance Commission under <strong>Article 280</strong>, every five years or earlier, mainly to recommend how tax revenue is shared between the Union and the states.</p><p>Article 112 deals with the annual financial statement (Budget), Article 324 with the Election Commission, and Article 360 with financial emergency.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-06",
+      "section": "GA",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Indian Economy and Banking",
+      "subtopic": "Public Finance",
+      "difficulty": "easy",
+      "stemHtml": "<p>In the context of the Indian economy, 'disinvestment' refers to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "the withdrawal of foreign investment from Indian stock markets"
+        },
+        {
+          "id": "B",
+          "textHtml": "a fall in the total investment in the economy"
+        },
+        {
+          "id": "C",
+          "textHtml": "the government selling part or all of its shareholding in public sector enterprises"
+        },
+        {
+          "id": "D",
+          "textHtml": "the closure of loss-making private companies"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Disinvestment</strong> is the sale by the government of part or all of its equity in public sector enterprises, for example through public offers or strategic sales. It raises resources for the government and can bring in private management.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-07",
+      "section": "GA",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Indian Economy and Banking",
+      "subtopic": "Economic Concepts",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Gini coefficient is a measure of</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "the rate of inflation in an economy"
+        },
+        {
+          "id": "B",
+          "textHtml": "the openness of an economy to foreign trade"
+        },
+        {
+          "id": "C",
+          "textHtml": "the share of agriculture in national income"
+        },
+        {
+          "id": "D",
+          "textHtml": "inequality in the distribution of income or wealth"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The Gini coefficient measures <strong>inequality in the distribution of income or wealth</strong>. It ranges from 0 (perfect equality, everyone has the same income) to 1 (one person has everything), and is derived from the Lorenz curve.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-08",
+      "section": "GA",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Indian Polity and Constitution",
+      "subtopic": "Local Government",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which Part of the Constitution of India deals with the Panchayats?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Part IX-A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Part IX"
+        },
+        {
+          "id": "C",
+          "textHtml": "Part X"
+        },
+        {
+          "id": "D",
+          "textHtml": "Part XI"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Part IX</strong> (Articles 243 to 243-O), inserted by the 73rd Amendment Act, 1992, deals with the Panchayats. Part IX-A (74th Amendment) deals with the Municipalities, Part X with the Scheduled and Tribal Areas, and Part XI with relations between the Union and the States.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-09",
+      "section": "GA",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Indian Polity and Constitution",
+      "subtopic": "Parliament",
+      "difficulty": "medium",
+      "stemHtml": "<p>If a question arises whether a Bill is a Money Bill, whose decision on it is final?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The Speaker of the Lok Sabha"
+        },
+        {
+          "id": "B",
+          "textHtml": "The President of India"
+        },
+        {
+          "id": "C",
+          "textHtml": "The Chairman of the Rajya Sabha"
+        },
+        {
+          "id": "D",
+          "textHtml": "The Union Finance Minister"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Under Article 110(3), if any question arises whether a Bill is a Money Bill, the decision of <strong>the Speaker of the Lok Sabha</strong> is final, and the Speaker certifies it as a Money Bill before it goes to the Rajya Sabha.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-10",
+      "section": "GA",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Indian Polity and Constitution",
+      "subtopic": "Fundamental Duties",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Fundamental Duties of citizens are listed in which Article of the Constitution of India?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Article 21A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Article 39A"
+        },
+        {
+          "id": "C",
+          "textHtml": "Article 48A"
+        },
+        {
+          "id": "D",
+          "textHtml": "Article 51A"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The Fundamental Duties are listed in <strong>Article 51A</strong> (Part IV-A), added by the 42nd Amendment Act, 1976.</p><p>Article 21A is the right to education; Article 39A deals with equal justice and free legal aid; Article 48A with protection of the environment, forests and wildlife (both Directive Principles).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-11",
+      "section": "GA",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Indian Polity and Constitution",
+      "subtopic": "Fundamental Rights",
+      "difficulty": "medium",
+      "stemHtml": "<p>Dr B. R. Ambedkar described which Article of the Constitution as its 'very soul' and 'very heart'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Article 14"
+        },
+        {
+          "id": "B",
+          "textHtml": "Article 21"
+        },
+        {
+          "id": "C",
+          "textHtml": "Article 32"
+        },
+        {
+          "id": "D",
+          "textHtml": "Article 368"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Ambedkar called <strong>Article 32</strong> — the Right to Constitutional Remedies, which lets a person move the Supreme Court directly to enforce Fundamental Rights — the very soul and heart of the Constitution, because without it the other rights could not be enforced.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-12",
+      "section": "GA",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Geography",
+      "subtopic": "Mountain Passes",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which mountain pass lies on the road connecting Srinagar with Leh?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Nathu La"
+        },
+        {
+          "id": "B",
+          "textHtml": "Zoji La"
+        },
+        {
+          "id": "C",
+          "textHtml": "Shipki La"
+        },
+        {
+          "id": "D",
+          "textHtml": "Bomdi La"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Zoji La</strong>, in the Great Himalaya, links the Kashmir valley with Ladakh on the Srinagar–Kargil–Leh road.</p><p>Nathu La is in Sikkim, Shipki La in Himachal Pradesh, and Bomdi La in Arunachal Pradesh.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-13",
+      "section": "GA",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Geography",
+      "subtopic": "Rivers",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which river is traditionally called the 'Sorrow of Bihar' because of its frequent floods and changes of course?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Kosi"
+        },
+        {
+          "id": "B",
+          "textHtml": "Damodar"
+        },
+        {
+          "id": "C",
+          "textHtml": "Gandak"
+        },
+        {
+          "id": "D",
+          "textHtml": "Son"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The <strong>Kosi</strong> carries a heavy load of sediment from the Himalaya, floods frequently and has shifted its course many times, earning the name 'Sorrow of Bihar'. (The Damodar was historically called the 'Sorrow of Bengal'.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-14",
+      "section": "GA",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Geography",
+      "subtopic": "Rivers",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following rivers flows westward through a rift valley and drains into the Arabian Sea?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Godavari"
+        },
+        {
+          "id": "B",
+          "textHtml": "Krishna"
+        },
+        {
+          "id": "C",
+          "textHtml": "Mahanadi"
+        },
+        {
+          "id": "D",
+          "textHtml": "Narmada"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The <strong>Narmada</strong> flows west through a rift valley between the Vindhya and Satpura ranges and enters the Arabian Sea through the Gulf of Khambhat. Because of this it forms an estuary rather than a delta.</p><p>The Godavari, Krishna and Mahanadi all flow east into the Bay of Bengal.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-15",
+      "section": "GA",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "International Organisations",
+      "subtopic": "Multilateral Banks",
+      "difficulty": "medium",
+      "stemHtml": "<p>The New Development Bank, headquartered in Shanghai, was established by which group of countries?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "G7"
+        },
+        {
+          "id": "B",
+          "textHtml": "SAARC"
+        },
+        {
+          "id": "C",
+          "textHtml": "BRICS"
+        },
+        {
+          "id": "D",
+          "textHtml": "ASEAN"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The New Development Bank was set up by the <strong>BRICS</strong> countries (Brazil, Russia, India, China and South Africa) to fund infrastructure and sustainable development projects. Its headquarters is in Shanghai, China.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-16",
+      "section": "GA",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "International Organisations",
+      "subtopic": "Reports and Indices",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Human Development Index (HDI) is published every year in a report by</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "the United Nations Development Programme (UNDP)"
+        },
+        {
+          "id": "B",
+          "textHtml": "the World Bank"
+        },
+        {
+          "id": "C",
+          "textHtml": "the International Monetary Fund (IMF)"
+        },
+        {
+          "id": "D",
+          "textHtml": "the World Economic Forum (WEF)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The HDI appears in the Human Development Report published by <strong>the UNDP</strong> since 1990. It combines life expectancy, education and per-capita income.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-17",
+      "section": "GA",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "General Science",
+      "subtopic": "Biology",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which components of human blood play the main role in the clotting of blood?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Red blood cells"
+        },
+        {
+          "id": "B",
+          "textHtml": "Platelets"
+        },
+        {
+          "id": "C",
+          "textHtml": "White blood cells"
+        },
+        {
+          "id": "D",
+          "textHtml": "Plasma proteins such as albumin"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Platelets</strong> (thrombocytes) gather at the site of an injury and release factors that start the clotting process. Red blood cells carry oxygen; white blood cells fight infection; albumin mainly maintains the osmotic balance of the blood.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-18",
+      "section": "GA",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "General Science",
+      "subtopic": "Environment",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Montreal Protocol of 1987 is an international agreement to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "cut emissions of greenhouse gases from industrialised countries"
+        },
+        {
+          "id": "B",
+          "textHtml": "protect wetlands of international importance"
+        },
+        {
+          "id": "C",
+          "textHtml": "control the movement of hazardous wastes across borders"
+        },
+        {
+          "id": "D",
+          "textHtml": "phase out substances that deplete the ozone layer"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The Montreal Protocol aims to <strong>phase out ozone-depleting substances</strong> such as chlorofluorocarbons (CFCs).</p><p>The other options describe the Kyoto Protocol (greenhouse gases), the Ramsar Convention (wetlands) and the Basel Convention (hazardous wastes).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-19",
+      "section": "GA",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Modern Indian History",
+      "difficulty": "medium",
+      "stemHtml": "<p>The Permanent Settlement of land revenue in Bengal (1793) was introduced by</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Lord Cornwallis"
+        },
+        {
+          "id": "B",
+          "textHtml": "Warren Hastings"
+        },
+        {
+          "id": "C",
+          "textHtml": "Lord Wellesley"
+        },
+        {
+          "id": "D",
+          "textHtml": "Lord Dalhousie"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The Permanent Settlement was introduced in 1793 by Governor-General <strong>Lord Cornwallis</strong>. It fixed the land revenue payable by zamindars permanently, making them owners of the land in return for a fixed payment.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    },
+    {
+      "key": "GA-20",
+      "section": "GA",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "History",
+      "subtopic": "Indian National Movement",
+      "difficulty": "hard",
+      "stemHtml": "<p>At which session of the Indian National Congress was the resolution for 'Purna Swaraj' (complete independence) adopted?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Calcutta, 1928"
+        },
+        {
+          "id": "B",
+          "textHtml": "Karachi, 1931"
+        },
+        {
+          "id": "C",
+          "textHtml": "Lahore, 1929"
+        },
+        {
+          "id": "D",
+          "textHtml": "Lucknow, 1916"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The Purna Swaraj resolution was passed at the <strong>Lahore session of December 1929</strong>, presided over by Jawaharlal Nehru; 26 January 1930 was then observed as Independence Day.</p><p>The Calcutta session (1928) gave the British a deadline to accept dominion status; the Karachi session (1931) adopted the resolution on Fundamental Rights and Economic Policy; the Lucknow session (1916) saw the Congress–League pact.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (CMAT pattern) - AI-drafted, pending faculty review"
+      }
+    }
+  ]
+}
