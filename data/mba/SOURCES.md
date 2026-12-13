@@ -78,7 +78,7 @@ Notes on 2017–2023:
 | Ahmedabad | https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf | PGP 2027-29 (CAT 2026) | **Yes.** Table 4 gives non-PwD and PwD cutoffs: General/EWS overall 95 and sectional 85; NC-OBC 90/80; SC 85/75; ST 75/65. PwD: 85/75, 80/70, 75/65, 65/55. Verified from the PDF. |
 | Bangalore | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf (process page: https://www.iimb.ac.in/admissions/pgp-admissions/admission-process) | PGP 2027-29 | **Yes**: Annexure I gives the cut-offs used for the 2026-28 batch (CAT 2025), e.g. General VARC 80 / DILR 75 / QA 75 / aggregate 85. Verified in Phase D: the PDF downloads with a browser User-Agent (see §5). |
 | Calcutta | https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates (HTML page; no PDF link found) | MBA 2027-29 (CAT 2026) | **Yes.** Table 1, for example OPEN: VARC ≥80, DILR ≥80, QA ≥75, overall ≥85; also EWS, NC-OBC, SC, ST and PwD rows. The policy says actual cutoffs may be much higher. |
-| Lucknow | https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf | MBA / MBA-ABM / MBA-SM 2026-28 (CAT 2025). **The 2027-29 policy was not found.** | **Yes**, in the 2026-28 policy (Table 1). Example: MBA General VARC/DILR/QA 85 each, total 90. |
+| Lucknow | https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf | MBA / MBA-ABM / MBA-SM 2027-29 (CAT 2026), checked 2026-12-13. | **Yes**, in the 2027-29 policy (Table 1), unchanged from 2026-28. Example: MBA General VARC/DILR/QA 85 each, total 90. |
 | Kozhikode | https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf | PGP 2026-28 (CAT 2025). **The 2027-29 policy was not found.** | **Yes**, in the 2026-28 policy. Overall and sectional by category, for example GEN 85/75, OBC-NCL/EWS 75/65, SC 65/55, ST/PwD 55/45, plus Class X and XII minimums. |
 | Indore | https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf | PGP 2026-28 (CAT 2025). **The 2027-29 policy was not found.** | **Yes**, in the 2026-28 policy (Table 1). Example: General and EWS QA/DILR/VARC 80 each, overall 90. |
 
@@ -110,7 +110,7 @@ Retrieved **2026-11-11** from each IIM's own admission policy, fee page, or fina
 | IIM Jammu | 2026-28 | https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php | yes | overall + sectional; 30 records |
 | IIM Kashipur | 2026-28 | https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf | no | overall + sectional; 10 records |
 | IIM Kozhikode | 2026-28 | https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf | no | overall + sectional; 10 records |
-| IIM Lucknow | 2026-28 | https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf | no | overall + sectional; 30 records |
+| IIM Lucknow | 2027-29 | https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf | no | overall + sectional; 30 records |
 | IIM Mumbai | 2026-28 | https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf | no | overall + sectional; 10 records |
 | IIM Nagpur | 2026-28 | https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/ | no | overall + sectional; 10 records |
 | IIM Raipur | 2026-28 | https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf | no | overall + sectional; 10 records |
@@ -722,7 +722,7 @@ run `python -m scripts.mba.validate_composite`.
 | `iim-jammu` | previous_policy | 2026-28 | https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php |
 | `iim-kashipur` | previous_policy | 2026-28 | https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf |
 | `iim-kozhikode` | previous_policy | 2026-28 | https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf |
-| `iim-lucknow` | previous_policy | 2026-28 | https://www.iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf |
+| `iim-lucknow` | published | 2027-29 | https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf |
 | `iim-mumbai` | previous_policy | 2026-28 | https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf |
 | `iim-nagpur` | not_published | 2026-28 | https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/ |
 | `iim-raipur` | previous_policy | 2026-28 | https://iimraipur.ac.in/admission-policy-4/ |
