@@ -163,19 +163,49 @@ Returns whether MCC cutoffs are loaded, generated timestamp, row counts, years, 
 
 ## State Cutoff PDF Import
 
-Official state allotment PDFs should be imported once into normalized JSON. Maharashtra CAP allotment PDFs are currently supported:
+Official state allotment PDFs are imported once into normalized JSON (`data/official/normalized/state-cutoffs.json`). Maharashtra CET Cell "Provisional Selection List only for MBBS/BDS courses" PDFs are supported (CAP rounds and stray vacancy rounds share one fixed-width layout):
 
-```powershell
-python -m api.state_cutoff_import `
-  --state maharashtra `
-  --pdf "data\official\raw\maharashtra\2025\r1-admissions-to-health-science-courses-neet-ug-2025-2026-provisional-selection-list-only-for-mbbs-bds-courses-cap-round-1.pdf" `
-  --year 2025 `
-  --round R1 `
-  --source-url "https://dmer.maharashtra.gov.in/english/admission/medical-admission/" `
-  --out data\official\normalized\state-cutoffs.json
+```bash
+python -m api.state_cutoff_import \
+  --state maharashtra \
+  --pdf "/path/to/mh-neet-ug-2026-mbbs-bds-cap-round-1.pdf" \
+  --year 2026 \
+  --round R1 \
+  --source-url "https://statecetcell.s3.ap-south-1.amazonaws.com/2026/UG26/Sell_R1-mbbs.pdf" \
+  --merge
 ```
 
-The normalized records keep authority, state, year, round, quota, college code, college name, course, category, opening rank, closing rank, source file, source pages, content hash, and verification status.
+Always pass `--merge` when adding a round to the shared file: it replaces only that `state` + `year` + `round` and keeps everything else (re-running the same command is idempotent). Without it the file is overwritten with the one PDF. The importer refuses to write when a PDF yields no allotment rows.
+
+How rows are counted (parser `maharashtra-cap-pdf-v2`, used for every 2026 round):
+
+- `category` is the category of the allotted **seat**, not the candidate's own category: an OBC candidate on an `OPEN (EMD)` seat counts towards `OPEN`; `EMOBC (EMR)` counts towards `OBC`.
+- Special seats get their own categories so they never inflate the open/social closing ranks: `PWD-OPEN`, `PWD-OBC`, `PWD-SC`, ... (PwD), `HA-OPEN`, `HA-OBC`, ... (hilly area), `DEF1`/`DEF2`/`DEF3` (defence), `ORP-A`/`ORP-C` (orphan), `MKB`, `IQ` (institute quota), `MINORITY` (minority-quota seats in minority colleges), `NRI`, and `AIQ` (private-university all-India-quota seats allotted in the state CAP; `counsellingType` is `Private university AIQ (state CAP)` for these, `State quota` for everything else).
+- Women-reserved seats keep the same `category` with `quota` = `"<category> (W)"`, e.g. `OPEN (W)`; general seats have `quota` = `category`.
+- `course` comes from the college code: `1xxx` = `MBBS`, `2xxx` = `BDS` (dental).
+- Round 2 onwards: rows marked `(Ret.)`, `(No Pref)` or `(No Change)` hold an earlier round's seat and are not counted again; only seats allotted in that round set its opening/closing rank (`--include-carry-over` counts them too).
+- "Choice Not Available" and "Disqualified-Joined by MCC" rows are skipped.
+
+The 2025 R1 rows (parser `maharashtra-cap-pdf-v1`) predate these rules: their `category` is the candidate's category, `quota` is the raw PDF text (e.g. `OBC OPEN (EMD)`, `PWD PWD-OPEN PH`), PwD/institute-quota seats of open candidates are counted as `OPEN`, and every row is labelled `MBBS` (dental colleges included). Each row's `parserVersion` says which rules apply. For like-for-like 2025 vs 2026 open-seat comparisons use 2025 rows with `quota == "OPEN"`.
+
+Loaded data:
+
+| Year | Round label | Source (CET Cell NEET-UG 2026 portal, medical2026.mahacet.org/NEET-UG-2026) | Seats counted | Cut-off groups |
+|---|---|---|---|---|
+| 2025 | `R1` | DMER Maharashtra CAP Round 1 selection list | 10724 | 3677 |
+| 2026 | `R1` | CAP Round 1 (31-08-2026) `Sell_R1-mbbs.pdf` | 10509 | 2156 |
+| 2026 | `R2` | CAP Round 2 (12-09-2026) `SelectionList_R2-Web.pdf` | 4646 | 1246 |
+| 2026 | `R3` | CAP Round 3 (11-10-2026) `MBBS_SelList+R3.pdf` | 4187 | 1250 |
+| 2026 | `SVR1` | Online Stray Vacancy Round 1 (20-10-2026) `SelectionList R4.pdf` | 924 | 310 |
+| 2026 | `SVR2` | Online Stray Vacancy Round 2 `SelectionList R5-Web.pdf` | 367 | 144 |
+| 2026 | `SVR3` | Online Stray Vacancy Round 3 (25-10-2026) `MBBS R6-SVR3.pdf` | 223 | 85 |
+| 2026 | `SSVR1` | Online Special Stray Vacancy Round 1 (08-11-2026) `SelectionList R7-Web - Only Selection R7.pdf` | 127 | 62 |
+| 2026 | `SSVR2` | Online Special Stray Vacancy Round 2 `SelectionList R8-Web - Only Selection R8.pdf` | 72 | 40 |
+| 2026 | `SSVR3` | Online Special Stray Vacancy Round 3 `SelectionList R9-Web - Only Selection R9.pdf` | 97 | 45 |
+| 2026 | `SSVR4` | BDS-only Special Stray Vacancy Round 4 (21-11-2026) `BDS_SSVR4_.pdf` | 18 | 11 |
+| 2026 | `SSVR5` | BDS-only Special Stray Vacancy Round 5 (26-11-2026) `Sell_listBDS_SVR2.pdf` | 14 | 11 |
+
+Each normalized record keeps `exam`, `year`, `authority`, `state`, `counsellingType`, `round`, `quota`, `collegeCode`, `collegeName`, `course`, `category`, `openingRank`, `closingRank`, `allottedRows`, `sourceUrl`, `sourceFile`, `sourcePages`, `contentHash`, `parserVersion`, and `verificationStatus`.
 
 ## State Cutoff Metadata
 
@@ -183,25 +213,79 @@ The normalized records keep authority, state, year, round, quota, college code, 
 GET /api/v1/state-cutoffs/metadata
 ```
 
-Returns whether official state cutoffs are loaded, generated timestamp, row counts, states, years, rounds, categories, courses, and source path.
+Auth: none. Returns whether official state cutoffs are loaded, generated timestamp, row counts, and the distinct states, years, rounds, categories and courses, plus the source path:
+
+```json
+{
+  "loaded": true,
+  "generated_at": "2026-12-13T10:53:06.987308+00:00",
+  "raw_rows": 31908,
+  "cutoff_groups": 9037,
+  "states": ["Maharashtra"],
+  "years": [2025, 2026],
+  "rounds": ["R1", "R2", "R3", "SSVR1", "SSVR2", "SSVR3", "SSVR4", "SSVR5", "SVR1", "SVR2", "SVR3"],
+  "categories": ["AIQ", "DEF1", "DEF2", "DEF3", "EWS", "HA-OBC", "HA-OPEN", "IQ", "MINORITY", "NTB", "NTC", "NTD", "OBC", "OPEN", "PWD-OBC", "PWD-OPEN", "SC", "SEBC", "ST", "VJA", "..."],
+  "courses": ["BDS", "MBBS"],
+  "source": "data/official/normalized/state-cutoffs.json"
+}
+```
 
 ## State Cutoffs
 
 ```http
-GET /api/v1/state-cutoffs?state=Maharashtra&year=2025&round=R1&category=OPEN&course=MBBS&max_closing_rank=130000&limit=20
+GET /api/v1/state-cutoffs?state=Maharashtra&year=2026&round=R1&category=OPEN&course=MBBS&max_closing_rank=130000&limit=20
 ```
 
-Query params:
+Auth: none. Query params (all optional):
 
-- `state`: optional state name
-- `year`: optional counselling year
-- `round`: optional round label such as `R1`
-- `category`: optional category; `General`, `GEN`, and `UR` map to `OPEN`
-- `course`: optional course, such as `MBBS` or `BDS`
-- `college_name`: optional partial college name search
-- `max_closing_rank`: optional rank ceiling
-- `limit`: 1 to 500
-- `offset`: pagination offset
+- `state`: state name, case-insensitive (`Maharashtra`)
+- `year`: counselling year (`2025`, `2026`)
+- `round`: round label, case-insensitive (`R1`, `R2`, `R3`, `SVR1`..`SVR3`, `SSVR1`..`SSVR5`)
+- `category`: seat category, exact match after upper-casing; `General`, `GEN` and `UR` map to `OPEN`. Use `PWD-OPEN`, `HA-OPEN`, `IQ`, ... for special seats (see metadata `categories`)
+- `course`: `MBBS` or `BDS`
+- `college_name`: partial college name search
+- `max_closing_rank`: only rows with `closingRank` at or below this (>= 1)
+- `limit`: 1 to 500 (default 50)
+- `offset`: pagination offset (default 0)
+
+Response (`items` are normalized records in file order: state, year, round, college name, category, closing rank):
+
+```json
+{
+  "total": 2,
+  "limit": 50,
+  "offset": 0,
+  "items": [
+    {
+      "exam": "NEET-UG",
+      "year": 2026,
+      "authority": "State Common Entrance Test Cell, Maharashtra",
+      "state": "Maharashtra",
+      "counsellingType": "State quota",
+      "round": "R1",
+      "quota": "OPEN",
+      "collegeCode": "1101",
+      "collegeName": "GMC MUMBAI",
+      "course": "MBBS",
+      "category": "OPEN",
+      "openingRank": 1431,
+      "closingRank": 6376,
+      "allottedRows": 35,
+      "sourceUrl": "https://statecetcell.s3.ap-south-1.amazonaws.com/2026/UG26/Sell_R1-mbbs.pdf",
+      "sourceFile": "mh-neet-ug-2026-mbbs-bds-cap-round-1.pdf",
+      "sourcePages": [2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "contentHash": "89794744cc5e39884798c79322c6329c4431641e3375dda0b0a0e1d90f684ec0",
+      "parserVersion": "maharashtra-cap-pdf-v2",
+      "verificationStatus": "parsed_from_official_state_pdf"
+    }
+  ],
+  "source": "data/official/normalized/state-cutoffs.json"
+}
+```
+
+Errors: `422` when a query param has the wrong type or is out of range (e.g. `limit=0`, `year=abc`). An unknown state/round/category returns `200` with `total: 0`.
+
+Directory colleges (`/api/v1/colleges`, `/api/v1/predict`) that match an official state row by name take that row's `OPEN`/`OPEN` closing rank per round label; when two years share a label (2025 `R1`, 2026 `R1`) the latest year is used. All matched rows, every year, stay in `official_cutoffs`.
 
 ## MHT-CET
 

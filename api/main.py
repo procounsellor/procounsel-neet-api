@@ -421,11 +421,11 @@ def college_response(college: dict[str, Any], state: str) -> dict[str, Any]:
     round_years = directory_round_years(college, cutoff_year)
     round_sources = directory_round_sources(college, cutoff_year)
     official_cutoffs = official_state_cutoffs_for_directory_college(state, college)
-    official_rounds = {
-        row.get("round"): row
-        for row in official_cutoffs
-        if row.get("round") and normalized_category(str(row.get("category", ""))) == "OPEN" and row.get("quota") == "OPEN"
-    }
+    # One OPEN row per round label; when several years share a label (2025 R1, 2026 R1) the latest year wins.
+    official_rounds: dict[Any, dict[str, Any]] = {}
+    for row in sorted(official_cutoffs, key=lambda item: item.get("year") or 0):
+        if row.get("round") and normalized_category(str(row.get("category", ""))) == "OPEN" and row.get("quota") == "OPEN":
+            official_rounds[row.get("round")] = row
     if isinstance(rounds, dict) and official_rounds:
         rounds = dict(rounds)
         for round_name, row in official_rounds.items():
