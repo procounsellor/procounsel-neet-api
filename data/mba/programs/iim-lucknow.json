@@ -82,7 +82,7 @@
   ],
   "cutoffs": [
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "General",
@@ -91,19 +91,19 @@
       "varc": 85,
       "dilr": 85,
       "qa": 85,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "EWS",
@@ -112,19 +112,19 @@
       "varc": 77,
       "dilr": 77,
       "qa": 77,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "NC-OBC",
@@ -133,19 +133,19 @@
       "varc": 77,
       "dilr": 77,
       "qa": 77,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "SC",
@@ -154,19 +154,19 @@
       "varc": 55,
       "dilr": 55,
       "qa": 55,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "ST",
@@ -175,19 +175,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "General",
@@ -196,19 +196,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "EWS",
@@ -217,19 +217,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "NC-OBC",
@@ -238,19 +238,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "SC",
@@ -259,19 +259,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "ST",
@@ -280,19 +280,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-ABM",
       "category": "General",
@@ -301,19 +301,19 @@
       "varc": 80,
       "dilr": 80,
       "qa": 80,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-ABM",
       "category": "EWS",
@@ -322,19 +322,19 @@
       "varc": 72,
       "dilr": 72,
       "qa": 72,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-ABM",
       "category": "NC-OBC",
@@ -343,19 +343,19 @@
       "varc": 72,
       "dilr": 72,
       "qa": 72,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-ABM",
       "category": "SC",
@@ -364,19 +364,19 @@
       "varc": 55,
       "dilr": 55,
       "qa": 55,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-ABM",
       "category": "ST",
@@ -385,19 +385,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-ABM",
       "category": "General",
@@ -406,19 +406,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-ABM",
       "category": "EWS",
@@ -427,19 +427,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-ABM",
       "category": "NC-OBC",
@@ -448,19 +448,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-ABM",
       "category": "SC",
@@ -469,19 +469,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-ABM",
       "category": "ST",
@@ -490,19 +490,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-SM",
       "category": "General",
@@ -511,19 +511,19 @@
       "varc": 80,
       "dilr": 80,
       "qa": 80,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-SM",
       "category": "EWS",
@@ -532,19 +532,19 @@
       "varc": 72,
       "dilr": 72,
       "qa": 72,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-SM",
       "category": "NC-OBC",
@@ -553,19 +553,19 @@
       "varc": 72,
       "dilr": 72,
       "qa": 72,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-SM",
       "category": "SC",
@@ -574,19 +574,19 @@
       "varc": 55,
       "dilr": 55,
       "qa": 55,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-SM",
       "category": "ST",
@@ -595,19 +595,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-SM",
       "category": "General",
@@ -616,19 +616,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-SM",
       "category": "EWS",
@@ -637,19 +637,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-SM",
       "category": "NC-OBC",
@@ -658,19 +658,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-SM",
       "category": "SC",
@@ -679,19 +679,19 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": "MBA-SM",
       "category": "ST",
@@ -700,14 +700,14 @@
       "varc": 50,
       "dilr": 50,
       "qa": 50,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 ... / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13",
+        "quote": "General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55"
       },
       "gender": null
     }

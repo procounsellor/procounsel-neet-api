@@ -368,7 +368,7 @@
       "name": "IIM Lucknow",
       "type": "IIM",
       "program": "MBA",
-      "batch": "2026-28",
+      "batch": "2027-29",
       "stage": "shortlisting",
       "generalOverall": 90,
       "generalSectional": {
@@ -378,7 +378,7 @@
       },
       "note": null,
       "dataFile": "programs/iim-lucknow.json",
-      "sourceUrl": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf"
+      "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf"
     },
     {
       "slug": "iim-raipur",
