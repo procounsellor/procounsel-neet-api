@@ -4,7 +4,7 @@
   "fullName": "Common Management Admission Test",
   "conductingBody": "National Testing Agency (NTA), Ministry of Education, Government of India",
   "officialUrl": "https://cmat.nta.nic.in/",
-  "cycle": "CMAT 2026 (latest completed cycle; exam held 25 Jan 2026, result 17 Feb 2026). As of 2026-11-11 the CMAT site's About page mentions CMAT-2027 for Academic Session 2027-28, but no CMAT 2027 information bulletin or public notice has been released; the Information Bulletin link still points to the CMAT 2026 bulletin.",
+  "cycle": "CMAT 2026 (latest completed cycle; exam held 25 Jan 2026, result 17 Feb 2026). CMAT-2027 (Academic Session 2027-28): the application form opened on 23 Nov 2026 and NTA's examination calendar lists the exam on 7 Feb 2027 (tentative); the CMAT 2027 information bulletin is not yet in this record.",
   "eligibility": "The candidate must hold a Bachelor's Degree in any discipline. Candidates appearing for the final year of Bachelor's Degree, whose result will be declared before commencement of admission for academic year 2026-27, can also apply. The candidate must be a citizen of India. There is no age restriction.",
   "mode": "Computer Based Test (CBT)",
   "frequency": "Once a year (single exam date). CMAT 2026 was held on 25 January 2026 in a single shift (09:00 AM to 12:00 PM). The bulletin notes the exam may be held in multiple shifts depending on candidate numbers.",
@@ -116,9 +116,16 @@
       "tentative": false
     },
     {
-      "event": "CMAT 2027 registration / exam dates",
-      "dateText": "Not yet announced by NTA as of 2026-11-11",
-      "tentative": true
+      "event": "CMAT 2027 application form opens",
+      "date": "2026-11-23",
+      "tentative": false,
+      "sourceUrl": "https://cmat.nta.nic.in/cmat-2027-application-form-is-live/"
+    },
+    {
+      "event": "CMAT 2027 exam (NTA examination calendar)",
+      "date": "2027-02-07",
+      "tentative": true,
+      "sourceUrl": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf"
     }
   ],
   "scoreValidity": null,
@@ -187,6 +194,18 @@
       "url": "https://nta.ac.in/NoticeBoardArchive",
       "retrievedAt": "2026-11-11",
       "supports": "Index of CMAT 2026 notices; no CMAT 2027 notice as of retrieval"
+    },
+    {
+      "title": "CMAT-2027 Application Form is Live! (cmat.nta.nic.in, published 23 Nov 2026)",
+      "url": "https://cmat.nta.nic.in/cmat-2027-application-form-is-live/",
+      "retrievedAt": "2026-12-14",
+      "supports": "CMAT 2027 application form opening (publish date 23 November 2026)"
+    },
+    {
+      "title": "National Testing Agency - Examination Calendar, December 2026 Cycle onwards",
+      "url": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf",
+      "retrievedAt": "2026-12-14",
+      "supports": "CMAT 2027 proposed exam day 07 Feb 2027 (1 day); NTA notes the calendar dates are tentative"
     }
   ]
 }
