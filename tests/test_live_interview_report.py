@@ -110,6 +110,32 @@ def test_every_new_area_gets_a_follow_up_before_the_next_one():
     assert _pace(4)[-1] == ("close", None)
 
 
+STOCK = ("At one client I found slow moving stock worth about forty lakh rupees. But I could only report it. I did not "
+         "know how to suggest what the company should do.")
+
+
+def test_a_new_detail_in_a_follow_up_answer_gets_a_second_follow_up():
+    """The live test on 16 Dec 2026: the forty lakh came in answer 2 and the panel moved on to theory."""
+    profile = {"workMonths": 18}
+    turns = [turn("personal", "I work in an audit firm."), turn("work", STOCK, move="probe")]
+    assert li.next_move(profile, turns, 7) == ("dig", None)
+    assert "something new and specific" in li.build_turn_messages(profile, turns, 7)[1]["content"]
+    turns.append(turn("work", "I would sell it at 30 percent off.", move="dig"))
+    assert li.next_move(profile, turns, 7) == ("new", "academics")  # never a third
+
+
+def test_no_second_follow_up_when_it_would_not_help():
+    profile = {"workMonths": 18}
+    opening = turn("personal", "I found stock worth forty lakh rupees and did not know what to do.")
+    vague = turn("work", "I worked hard and learned many things.", move="probe")
+    assert li.next_move(profile, [opening, vague], 7)[0] == "new"
+    old_news = turn("work", "Yes, it was forty lakh rupees.", move="probe")
+    assert li.next_move(profile, [opening, old_news], 7)[0] == "new"
+    imagined = turn("situational", "I would refuse, even for 5 crore.", move="probe")
+    assert li.next_move(profile, [opening, imagined], 7)[0] == "new"
+    assert li.next_move(profile, [turn("personal", "Hello."), turn("work", STOCK, move="probe")], 4)[0] == "new"
+
+
 def test_interviews_started_before_moves_were_stored_still_continue():
     old_turns = [turn("personal"), turn("work"), turn("work")]
     assert li.next_move({}, old_turns, 7) == ("probe", None)
