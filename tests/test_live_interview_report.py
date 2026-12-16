@@ -88,3 +88,91 @@ def test_old_reports_still_render():
     assert out["score100"] == round((4 + 4 + 5 + 3) / 4 * 20)
     assert out["mistakes"] == [] and out["communication"] is None and out["camera"] is None
     assert li._report_out(li.finished_report(None, []))["fallback"] is True
+
+
+# ---------------------------------------------------------------- follow-up questions
+def _pace(total, months=18):
+    """The (move, area) for every question after the opening one."""
+    turns, out = [turn("personal")], []
+    while len(turns) < total:
+        move, area = li.next_move({"workMonths": months}, turns, total)
+        out.append((move, area))
+        turns.append(turn(area or turns[-1]["questionType"], move=move, area=area))
+    return out
+
+
+def test_every_new_area_gets_a_follow_up_before_the_next_one():
+    assert _pace(5) == [("probe", None), ("new", "work"), ("probe", None), ("close", None)]
+    assert _pace(7) == [("probe", None), ("new", "work"), ("probe", None), ("new", "academics"), ("probe", None),
+                        ("close", None)]
+    assert _pace(7, months=0)[1] == ("new", "academics")
+    assert [m for m, _ in _pace(10)].count("new") == 4 and _pace(10)[-1] == ("close", None)
+    assert _pace(4)[-1] == ("close", None)
+
+
+def test_interviews_started_before_moves_were_stored_still_continue():
+    old_turns = [turn("personal"), turn("work"), turn("work")]
+    assert li.next_move({}, old_turns, 7) == ("probe", None)
+
+
+def test_an_area_is_not_repeated_when_the_model_labels_it_differently():
+    turns = [turn("personal"), turn("personal", move="probe"), turn("personal", move="new", area="work"),
+             turn("personal", move="probe")]
+    assert li.next_move({"workMonths": 18}, turns, 7) == ("new", "academics")
+
+
+def test_turn_prompt_says_what_to_do_next():
+    def ask(turns, total=7):
+        return li.build_turn_messages({"workMonths": 18}, turns, total)[1]["content"]
+
+    assert "FOLLOW UP on answer 1" in ask([turn("personal")])
+    assert 'Set questionType to "work"' in ask([turn("personal"), turn("personal", move="probe")])
+    assert "CLOSE" in ask([turn("personal")] * 6)
+
+
+def test_interview_model_falls_back_when_the_account_cannot_use_it(monkeypatch):
+    import httpx
+    import openai
+
+    from api.mba import gdpi
+
+    used = []
+
+    class Client:
+        def __init__(self, **_):
+            self.chat = self
+            self.completions = self
+
+        def create(self, model, **_):
+            used.append(model)
+            if model == "no-access":
+                raise openai.NotFoundError("no", response=httpx.Response(404, request=httpx.Request("POST", "http://x")),
+                                           body=None)
+            message = type("M", (), {"content": "{}"})
+            return type("R", (), {"choices": [type("C", (), {"message": message})]})
+
+    monkeypatch.setattr(openai, "OpenAI", Client)
+    monkeypatch.setenv("OPENAI_API_KEY", "test")
+    monkeypatch.setenv("OPENAI_MODEL", "usual")
+    assert gdpi.call_openai_json([], 10, model="no-access") == "{}"
+    assert used == ["no-access", "usual"]
+
+
+def test_question_nested_under_evaluation_is_still_read():
+    flat = {"nextQuestion": "You found six lakh rupees missing. Who did you tell first?", "questionType": "work"}
+    scores = {"structure": 4, "clarity": 4, "relevance": 4, "completeness": 4}
+    parsed = li.parse_turn(json.dumps({"evaluation": {"scores": scores, "note": "Good.", **flat}}))
+    assert parsed == {"scores": scores, "note": "Good.", **flat}
+
+
+def test_speaker_label_is_removed_from_the_question():
+    asked = li.parse_turn(json.dumps({"nextQuestion": "The panel: You play chess. Who taught you?"}))
+    assert asked["nextQuestion"] == "You play chess. Who taught you?"
+
+
+def test_nearly_the_same_question_counts_as_a_repeat():
+    asked = [{"question": "You would involve more team members in the analysis. Tell us one instance where involving "
+                          "others changed your solution approach."}]
+    assert li.is_repeat("You said you would involve more team members in the analysis. Tell us about a time when "
+                        "involving others changed your approach.", asked)
+    assert not li.is_repeat("Suppose your manager asks you to hide a small bug. What would you do?", asked)
