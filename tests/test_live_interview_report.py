@@ -184,16 +184,48 @@ def test_interview_model_falls_back_when_the_account_cannot_use_it(monkeypatch):
     assert used == ["no-access", "usual"]
 
 
-def test_question_nested_under_evaluation_is_still_read():
-    flat = {"nextQuestion": "You found six lakh rupees missing. Who did you tell first?", "questionType": "work"}
-    scores = {"structure": 4, "clarity": 4, "relevance": 4, "completeness": 4}
-    parsed = li.parse_turn(json.dumps({"evaluation": {"scores": scores, "note": "Good.", **flat}}))
-    assert parsed == {"scores": scores, "note": "Good.", **flat}
-
-
 def test_speaker_label_is_removed_from_the_question():
-    asked = li.parse_turn(json.dumps({"nextQuestion": "The panel: You play chess. Who taught you?"}))
-    assert asked["nextQuestion"] == "You play chess. Who taught you?"
+    asked = li.parse_question(json.dumps({"nextQuestion": "The panel: You play chess. Who taught you?"}))
+    assert asked == {"nextQuestion": "You play chess. Who taught you?", "questionType": "personal"}
+    assert li.parse_question("{}") is None
+
+
+def test_an_answer_is_scored_without_seeing_the_next_topic(monkeypatch):
+    """Live test on 16 Dec 2026: a good work answer got 1/1/1/1 because the next area was academics."""
+    from api.mba import gdpi
+
+    seen = []
+    scores = {"structure": 4, "clarity": 4, "relevance": 5, "completeness": 3}
+
+    def fake(messages, max_tokens=0, model=None):
+        seen.append(messages[1]["content"])
+        if messages[0]["content"] == li.EVAL_SYSTEM:
+            return json.dumps({"scores": scores, "note": "Add a number."})
+        return json.dumps({"nextQuestion": "Which accounting concept do you use most?", "questionType": "academics"})
+
+    monkeypatch.setattr(gdpi, "call_openai_json", fake)
+    turns = [turn("personal"), {**turn("work", move="probe"), "question": "What would you do about it today?"}]
+    question, evaluation = li.ask_and_score({"workMonths": 18}, turns, 7)
+    assert question["questionType"] == "academics"
+    assert evaluation == {"scores": scores, "note": "Add a number."}
+    scored = next(m for m in seen if m.startswith("Question: "))
+    assert "What would you do about it today?" in scored and "NEW AREA" not in scored and "Tell us about" not in scored
+
+
+def test_a_failed_score_does_not_stop_the_interview(monkeypatch):
+    from fastapi import HTTPException
+
+    from api.mba import gdpi
+
+    def fake(messages, max_tokens=0, model=None):
+        if messages[0]["content"] == li.EVAL_SYSTEM:
+            raise HTTPException(503, "down")
+        return json.dumps({"nextQuestion": "Who did you tell first?", "questionType": "work"})
+
+    monkeypatch.setattr(gdpi, "call_openai_json", fake)
+    question, evaluation = li.ask_and_score({}, [turn("personal")], 7)
+    assert question["nextQuestion"] == "Who did you tell first?"
+    assert evaluation == {"scores": None, "note": None}
 
 
 def test_nearly_the_same_question_counts_as_a_repeat():
