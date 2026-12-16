@@ -98,7 +98,7 @@ PANEL_SYSTEM = (
     "something they did, decided, found, admitted or left unfinished over a general opinion. Copy their exact words.\n"
     "C. Pick an 'angle', the one whose answer you cannot already find in the transcript: cause (why it happened), "
     "choice (why that option and not another), people (who disagreed, what they said), money (what it cost or saved), "
-    "proof (how they know it worked), redo (what they would change), advice (what they would recommend to the boss or "
+    "proof (how they know it worked; only for a specific result they claimed), redo (what they would change), advice (what they would recommend to the boss or "
     "client), stakes (what if it had gone wrong), example (one real instance of a vague claim).\n"
     "D. Write the next question on that hook from that angle. The user message says whether to FOLLOW UP, move to a "
     "NEW AREA or CLOSE.\n"
@@ -115,7 +115,7 @@ PANEL_SYSTEM = (
     "instance of it.\n"
     "4. Do not ask again what an earlier question or answer already covered. Never ask these stock questions: 'What "
     "specific skills...', 'What specific steps...', 'How has your experience prepared you...', 'What challenges did you "
-    "face...', 'elaborate...', 'share a specific instance...', 'What did you learn...', 'How will an MBA help...'.\n"
+    "face...', 'How do you know your work was good...', 'elaborate...', 'share a specific instance...', 'What did you learn...', 'How will an MBA help...'.\n"
     "5. Quote numbers and facts exactly as the candidate gave them. Do not invent or assume anything about them: no "
     "'you must have' or 'you likely studied'.\n"
     "6. Never state outside facts, statistics, news, names of events or dates. For current affairs, ask for the "
@@ -388,17 +388,41 @@ AREA_BRIEF = {
 }
 
 
+# An amount, a problem or something left unfinished: worth a second follow-up when it first comes up there.
+_DETAIL_RE = re.compile(
+    r"(?:\b[\w.,]+\s+)?\b(?:lakhs?|crores?|thousand|percent|per cent)\b|\d[\d,.]*"
+    r"|\b(?:could not|couldn't|did not know|didn't know|was not able|wasn't able|refused|disagreed|failed|mistake|"
+    r"complain(?:ed|t)|conflict|mismatch|shortage|loss|unhappy|angry|dropped out|shut down)\b", re.I)
+# Answers to these are opinions or imagined cases, so a detail in them is not something that happened.
+_HYPOTHETICAL = {"situational", "current_affairs"}
+
+
+def new_detail(profile: dict[str, Any], turns: list[dict[str, Any]]) -> bool:
+    """True when the last answer brings up a concrete detail that nobody has mentioned before."""
+    if turns[-1].get("questionType") in _HYPOTHETICAL or turns[-1].get("area") in _HYPOTHETICAL:
+        return False
+    before = " ".join([str(profile.get("about") or ""), *(f"{t.get('question')} {t.get('answerText') or ''}" for t in turns[:-1]),
+                       str(turns[-1].get("question"))]).lower()
+    return any(m.group(0).strip().lower() not in before for m in _DETAIL_RE.finditer(str(turns[-1].get("answerText") or "")))
+
+
 def next_move(profile: dict[str, Any], turns: list[dict[str, Any]], total: int) -> tuple[str, str | None]:
-    """("probe", None), ("new", area) or ("close", None) for the question after ``turns``.
+    """("probe", None), ("dig", None), ("new", area) or ("close", None) for the question after ``turns``.
 
     Decided here, not by the model: left to itself it either drills one topic for the whole interview or asks a
-    new stock question every time. Each area gets an opening question and one follow-up on the answer.
+    new stock question every time. Each area gets an opening question and one follow-up on the answer, plus a second
+    one ("dig") when that answer brings up something new. At most one dig (two in a long interview), and only while
+    a new area still fits before the close.
     """
     asked = len(turns)
     if asked + 1 >= total:
         return "close", None
-    if asked <= 1 or turns[-1].get("move") != "probe":
+    if asked <= 1 or turns[-1].get("move") not in ("probe", "dig"):
         return "probe", None
+    digs = sum(t.get("move") == "dig" for t in turns)
+    if turns[-1].get("move") == "probe" and asked + 2 < total and digs < (2 if total >= 8 else 1) \
+            and new_detail(profile, turns):
+        return "dig", None
     order = ["work", "academics", "situational", "current_affairs", "hobbies"]
     if int(profile.get("workMonths") or 0) == 0:
         order[:2] = ["academics", "work"]
@@ -426,6 +450,10 @@ def build_turn_messages(profile: dict[str, Any], turns: list[dict[str, Any]], to
             "hook and angle as empty strings). You may link the question to something in their profile or an earlier "
             "answer that has not been discussed yet, but the subject must be new. ")
         parts.append(head + f"NEW AREA: {area}. {leave}{AREA_BRIEF[area]} Set questionType to \"{area}\".")
+    elif move == "dig":
+        parts.append(head + f"FOLLOW UP once more on answer {len(turns)}: it brought up something new and specific (an "
+                     "amount, a problem, or something they could not do). Use that as the hook, not the subject of the "
+                     "previous question. If they left it unfinished, ask what they would do about it today.")
     else:
         parts.append(head + f"FOLLOW UP on answer {len(turns)}. Name the hook, then ask about it from your "
                      "angle.")
