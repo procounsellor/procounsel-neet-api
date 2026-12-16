@@ -399,18 +399,33 @@ def build_feedback_messages(session_kind: str, item: dict[str, Any], answer_text
     return [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": "\n\n".join(parts)}]
 
 
-def call_openai_json(messages: list[dict[str, str]], max_tokens: int = FEEDBACK_MAX_TOKENS) -> str:
-    """One JSON-mode Chat Completions call; isolated so tests can replace it."""
-    from openai import OpenAI, OpenAIError
+def call_openai_json(messages: list[dict[str, str]], max_tokens: int = FEEDBACK_MAX_TOKENS,
+                     model: str | None = None) -> str:
+    """One JSON-mode Chat Completions call; isolated so tests can replace it.
+
+    ``model`` overrides ``OPENAI_MODEL`` for this call. If the account cannot use it (no access, retired), the call
+    is repeated with the usual model, so a model setting can never take the feature down.
+    """
+    from openai import APIStatusError, OpenAI, OpenAIError
+
+    default_model = os.getenv("OPENAI_MODEL") or DEFAULT_MODEL
 
     client = OpenAI(api_key=os.environ["OPENAI_API_KEY"], timeout=OPENAI_TIMEOUT_SECONDS, max_retries=1)
     try:
-        response = client.chat.completions.create(
-            model=os.getenv("OPENAI_MODEL") or DEFAULT_MODEL,
-            messages=messages,  # type: ignore[arg-type]
-            max_completion_tokens=max_tokens,
-            response_format={"type": "json_object"},
-        )
+        def create(name: str) -> Any:
+            return client.chat.completions.create(
+                model=name,
+                messages=messages,  # type: ignore[arg-type]
+                max_completion_tokens=max_tokens,
+                response_format={"type": "json_object"},
+            )
+
+        try:
+            response = create(model or default_model)
+        except APIStatusError as error:
+            if not model or model == default_model or error.status_code not in (400, 403, 404):
+                raise
+            response = create(default_model)
     except OpenAIError as error:
         raise HTTPException(503, "AI feedback is unavailable right now. Please try again.") from error
     return (response.choices[0].message.content or "").strip() if response.choices else ""

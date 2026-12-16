@@ -764,9 +764,12 @@ interface AnswerSet { kind: "tmay" | "why_mba"; label: string; notes: string | n
 A conversational mock personal interview. The opening question is fixed; every later question is written by an AI
 "panel" from the candidate's profile and their previous answers (follow-ups, probing, moving between areas: background
 and why MBA, academics, work, goals, one opinion question, one situational question, at most one mild stress question).
+Pacing is decided in code (`next_move`): one follow-up on every area's first answer, then the next uncovered area, then
+a closing question. A follow-up names a detail from the answer and asks about it. The per-answer call uses
+`OPENAI_INTERVIEW_MODEL` (default `gpt-5.4-mini-2026-03-17`; falls back to `OPENAI_MODEL` if the account cannot use it).
 No feedback is shown during the interview; each answer is scored quietly and the last answer produces a report.
 Interviews live in `mbaLiveInterviews/{auto id}` = `{ userId, status, profile: { background, workMonths, target, about },
-totalQuestions, turns: [{ question, questionType, askedAt, answerText?, mode?, delivery?, scores?, note?, answeredAt? }],
+totalQuestions, turns: [{ question, questionType, move?, area?, askedAt, answerText?, mode?, delivery?, scores?, note?, answeredAt? }],
 report, startedAt, completedAt, updatedAt }`. AI calls share the daily AI quota (`mbaAiUsage`, `MBA_AI_DAILY_LIMIT`):
 one per answer (scoring + next question, or the final report) and one for an early finish. An unusable model reply
 falls back to a PI-bank question (or a report without scores) and is not counted. Needs `OPENAI_API_KEY` (else 503).
