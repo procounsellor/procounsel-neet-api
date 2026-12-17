@@ -79,7 +79,7 @@ Notes on 2017–2023:
 | Bangalore | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf (process page: https://www.iimb.ac.in/admissions/pgp-admissions/admission-process) | PGP 2027-29 | **Yes**: Annexure I gives the cut-offs used for the 2026-28 batch (CAT 2025), e.g. General VARC 80 / DILR 75 / QA 75 / aggregate 85. Verified in Phase D: the PDF downloads with a browser User-Agent (see §5). |
 | Calcutta | https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates (HTML page; no PDF link found) | MBA 2027-29 (CAT 2026) | **Yes.** Table 1, for example OPEN: VARC ≥80, DILR ≥80, QA ≥75, overall ≥85; also EWS, NC-OBC, SC, ST and PwD rows. The policy says actual cutoffs may be much higher. |
 | Lucknow | https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf | MBA / MBA-ABM / MBA-SM 2027-29 (CAT 2026), checked 2026-12-13. | **Yes**, in the 2027-29 policy (Table 1), unchanged from 2026-28. Example: MBA General VARC/DILR/QA 85 each, total 90. |
-| Kozhikode | https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf | PGP 2026-28 (CAT 2025). **The 2027-29 policy was not found.** | **Yes**, in the 2026-28 policy. Overall and sectional by category, for example GEN 85/75, OBC-NCL/EWS 75/65, SC 65/55, ST/PwD 55/45, plus Class X and XII minimums. |
+| Kozhikode | https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf | PGP 2027-29 (CAT 2026), uploaded 8 Dec 2026. The 2026-28 PDF now returns 404. | **Yes**, in the 2027-29 policy. Overall and sectional by category, for example GEN 85/75, OBC-NCL/EWS 75/65, SC 65/55, ST/PwD 55/45, plus Class X and XII minimums. |
 | Indore | https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf | PGP 2026-28 (CAT 2025). **The 2027-29 policy was not found.** | **Yes**, in the 2026-28 policy (Table 1). Example: General and EWS QA/DILR/VARC 80 each, overall 90. |
 
 Terms-of-use notes: the CAT Centre documents carry "© Copyright CAT IIM <year>". The mock-test document explicitly forbids reproduction (S11). I found no explicit licence for reuse of the IIM admission-policy PDFs, so link to them rather than rehost them.
@@ -109,7 +109,7 @@ Retrieved **2026-11-11** from each IIM's own admission policy, fee page, or fina
 | IIM Indore | 2026-28 | https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf | no | overall + sectional; 10 records |
 | IIM Jammu | 2026-28 | https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php | yes | overall + sectional; 30 records |
 | IIM Kashipur | 2026-28 | https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf | no | overall + sectional; 10 records |
-| IIM Kozhikode | 2026-28 | https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf | no | overall + sectional; 10 records |
+| IIM Kozhikode | 2027-29 | https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf | no | overall + sectional; 10 records |
 | IIM Lucknow | 2027-29 | https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf | no | overall + sectional; 30 records |
 | IIM Mumbai | 2026-28 | https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf | no | overall + sectional; 10 records |
 | IIM Nagpur | 2026-28 | https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/ | no | overall + sectional; 10 records |
@@ -707,6 +707,9 @@ run `python -m scripts.mba.validate_composite`.
   standardisation, or a weight published without any scoring rule.
 - CAP 2026 and JAP 2026 rank the PI shortlist on CAT alone; their institutes' weighted tables apply only after
   the PI and are mentioned in `formulaSummary`, not encoded as shortlisting parts.
+- Re-checked on 2026-12-17: IIM Kozhikode had published its 2027-29 policy (PDF uploaded 8 Dec 2026). The other
+  2026-28 institutes' admission pages showed no 2027-29 MBA policy; the JAP 2027 portal still had only a welcome
+  note. IIM Nagpur's site could not be opened that day.
 - Same pass: `programs/iim-indore.json` and `programs/iim-amritsar.json` minimums now cite the 2027-29 policies
   (values unchanged from 2026-28).
 
@@ -721,7 +724,7 @@ run `python -m scripts.mba.validate_composite`.
 | `iim-indore` | published | 2027-29 | https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf |
 | `iim-jammu` | previous_policy | 2026-28 | https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php |
 | `iim-kashipur` | previous_policy | 2026-28 | https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf |
-| `iim-kozhikode` | previous_policy | 2026-28 | https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf |
+| `iim-kozhikode` | published | 2027-29 | https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf |
 | `iim-lucknow` | published | 2027-29 | https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf |
 | `iim-mumbai` | previous_policy | 2026-28 | https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf |
 | `iim-nagpur` | not_published | 2026-28 | https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/ |

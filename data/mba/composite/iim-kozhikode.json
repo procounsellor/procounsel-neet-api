@@ -1,18 +1,18 @@
 {
   "slug": "iim-kozhikode",
   "shortName": "IIM Kozhikode",
-  "policyBatch": "2026-28",
-  "catYear": 2025,
+  "policyBatch": "2027-29",
+  "catYear": 2026,
   "stage": "shortlisting",
-  "stageLabel": "Stage 2: Aggregate Index Score (AIS) for the shortlist for Written Ability Test (WAT) and Personal Interview (PI)",
-  "status": "previous_policy",
-  "statusReason": "No 2027-29 (CAT 2026) PGP admissions policy found on iimk.ac.in on 2026-12-01: the PGP admission pages (/academic-programmes/pgp, /academic-programmes/pgp/admission, /academic-programmes/pgp/admission-pgp) still link only 'PGP Admissions Policy 26-28' (uploaded 9 Dec 2025, i.e. after CAT 2025), and a web search found no 2027-29 document.",
+  "stageLabel": "Stage 2: Aggregate Index Score (AIS) for the Personal Interview (PI) shortlist",
+  "status": "published",
+  "statusReason": null,
   "commonProcess": null,
-  "formulaSummary": "Aggregate Index Score (out of 100) = CAT Index Score 50 (from the three CAT section scaled scores, equally weighted) + Class X 15 x (your % / highest % of your board) + Class XII 20 x (your % / highest % in your board and stream) + diversity (10 for female/transgender or 5 for a non-engineering bachelor's, only one of the two) + work experience up to 5 (table by completed months, peak 5.00 at 35-36 months); only candidates meeting the Stage 1 CAT/Class X/XII minimums with positive scaled scores in all sections are scored, and the shortlist is made per category.",
+  "formulaSummary": "Aggregate Index Score (out of 100) = CAT Index Score 50 (from the three CAT section scaled scores, equally weighted) + Class X 15 x (your % / highest % of your board) + Class XII 20 x (your % / highest % in your board and stream) + diversity (7 for female candidates or 5 for a non-engineering bachelor's, only one of the two) + work experience up to 8 (table by completed months, peak 8 at 25-30 months, 0 below 13 or above 48); only candidates meeting the Stage 1 CAT/Class X/XII minimums with positive scaled scores in all sections are scored, and the shortlist is made per category.",
   "parts": [
     {
       "id": "cat",
-      "label": "CAT 2025 Index Score",
+      "label": "CAT 2026 Index Score",
       "weight": 50,
       "maxRaw": 50,
       "poolNormalisation": null,
@@ -79,25 +79,25 @@
     {
       "id": "diversity",
       "label": "Gender / academic diversity score",
-      "weight": 10,
-      "maxRaw": 10,
+      "weight": 7,
+      "maxRaw": 7,
       "poolNormalisation": null,
       "components": [
         {
           "id": "gender",
           "label": "Gender diversity",
           "input": "gender",
-          "maxPoints": 10,
+          "maxPoints": 7,
           "rule": {
             "type": "categorical",
             "map": {
               "male": 0,
-              "female": 10,
-              "transgender": 10
+              "female": 7,
+              "transgender": 0
             }
           },
           "computable": true,
-          "note": "Only female and transgender candidates get 10. A candidate may receive only one of the gender or academic diversity scores, not both, so this part never exceeds 10."
+          "note": "The 2027-29 policy gives the 7 points to female candidates only (the 2026-28 policy gave 10 to female and transgender candidates). A candidate may receive only one of the gender or academic diversity scores, not both, so this part never exceeds 7."
         },
         {
           "id": "academic_diversity",
@@ -120,300 +120,55 @@
     {
       "id": "workex",
       "label": "Work experience score",
-      "weight": 5,
-      "maxRaw": 5,
+      "weight": 8,
+      "maxRaw": 8,
       "poolNormalisation": null,
       "components": [
         {
           "id": "workex",
-          "label": "Work experience (completed months as of 31 Dec 2025)",
+          "label": "Work experience (completed months as of 31 Dec 2026)",
           "input": "workexMonths",
-          "maxPoints": 5,
+          "maxPoints": 8,
           "rule": {
             "type": "bands",
             "bands": [
               {
-                "lt": 6,
+                "lt": 13,
                 "points": 0
               },
               {
-                "gte": 6,
-                "lt": 7,
-                "points": 0.17
-              },
-              {
-                "gte": 7,
-                "lt": 8,
-                "points": 0.33
-              },
-              {
-                "gte": 8,
-                "lt": 9,
-                "points": 0.5
-              },
-              {
-                "gte": 9,
-                "lt": 10,
-                "points": 0.67
-              },
-              {
-                "gte": 10,
-                "lt": 11,
-                "points": 0.83
-              },
-              {
-                "gte": 11,
-                "lt": 12,
-                "points": 1.0
-              },
-              {
-                "gte": 12,
-                "lt": 13,
-                "points": 1.17
-              },
-              {
                 "gte": 13,
-                "lt": 14,
-                "points": 1.33
-              },
-              {
-                "gte": 14,
-                "lt": 15,
-                "points": 1.5
-              },
-              {
-                "gte": 15,
-                "lt": 16,
-                "points": 1.67
-              },
-              {
-                "gte": 16,
-                "lt": 17,
-                "points": 1.83
-              },
-              {
-                "gte": 17,
-                "lt": 18,
-                "points": 2.0
-              },
-              {
-                "gte": 18,
                 "lt": 19,
-                "points": 2.17
-              },
-              {
-                "gte": 19,
-                "lt": 20,
-                "points": 2.33
-              },
-              {
-                "gte": 20,
-                "lt": 21,
-                "points": 2.5
-              },
-              {
-                "gte": 21,
-                "lt": 22,
-                "points": 2.67
-              },
-              {
-                "gte": 22,
-                "lt": 23,
-                "points": 2.83
-              },
-              {
-                "gte": 23,
-                "lt": 24,
                 "points": 3.0
               },
               {
-                "gte": 24,
+                "gte": 19,
                 "lt": 25,
-                "points": 3.17
+                "points": 6.0
               },
               {
                 "gte": 25,
-                "lt": 26,
-                "points": 3.33
-              },
-              {
-                "gte": 26,
-                "lt": 27,
-                "points": 3.5
-              },
-              {
-                "gte": 27,
-                "lt": 28,
-                "points": 3.67
-              },
-              {
-                "gte": 28,
-                "lt": 29,
-                "points": 3.83
-              },
-              {
-                "gte": 29,
-                "lt": 30,
-                "points": 4.0
-              },
-              {
-                "gte": 30,
                 "lt": 31,
-                "points": 4.17
+                "points": 8.0
               },
               {
                 "gte": 31,
-                "lt": 32,
-                "points": 4.33
-              },
-              {
-                "gte": 32,
-                "lt": 33,
-                "points": 4.5
-              },
-              {
-                "gte": 33,
-                "lt": 34,
-                "points": 4.67
-              },
-              {
-                "gte": 34,
-                "lt": 35,
-                "points": 4.83
-              },
-              {
-                "gte": 35,
                 "lt": 37,
                 "points": 5.0
               },
               {
                 "gte": 37,
-                "lt": 38,
-                "points": 4.8
-              },
-              {
-                "gte": 38,
-                "lt": 39,
-                "points": 4.6
-              },
-              {
-                "gte": 39,
-                "lt": 40,
-                "points": 4.4
-              },
-              {
-                "gte": 40,
-                "lt": 41,
-                "points": 4.2
-              },
-              {
-                "gte": 41,
-                "lt": 42,
-                "points": 4.0
-              },
-              {
-                "gte": 42,
-                "lt": 43,
-                "points": 3.8
-              },
-              {
-                "gte": 43,
-                "lt": 44,
-                "points": 3.6
-              },
-              {
-                "gte": 44,
-                "lt": 45,
-                "points": 3.4
-              },
-              {
-                "gte": 45,
-                "lt": 46,
-                "points": 3.2
-              },
-              {
-                "gte": 46,
-                "lt": 47,
-                "points": 3.0
-              },
-              {
-                "gte": 47,
-                "lt": 48,
-                "points": 2.8
-              },
-              {
-                "gte": 48,
                 "lt": 49,
-                "points": 2.6
-              },
-              {
-                "gte": 49,
-                "lt": 50,
-                "points": 2.4
-              },
-              {
-                "gte": 50,
-                "lt": 51,
-                "points": 2.2
-              },
-              {
-                "gte": 51,
-                "lt": 52,
                 "points": 2.0
               },
               {
-                "gte": 52,
-                "lt": 53,
-                "points": 1.8
-              },
-              {
-                "gte": 53,
-                "lt": 54,
-                "points": 1.6
-              },
-              {
-                "gte": 54,
-                "lt": 55,
-                "points": 1.4
-              },
-              {
-                "gte": 55,
-                "lt": 56,
-                "points": 1.2
-              },
-              {
-                "gte": 56,
-                "lt": 57,
-                "points": 1.0
-              },
-              {
-                "gte": 57,
-                "lt": 58,
-                "points": 0.8
-              },
-              {
-                "gte": 58,
-                "lt": 59,
-                "points": 0.6
-              },
-              {
-                "gte": 59,
-                "lt": 60,
-                "points": 0.4
-              },
-              {
-                "gte": 60,
-                "lt": 61,
-                "points": 0.2
-              },
-              {
-                "gte": 61,
+                "gte": 49,
                 "points": 0
               }
             ]
           },
           "computable": true,
-          "note": "Annexure 1 table (completed months): 0 below 6 months, rising to 5.00 at 35-36 months, then falling to 0.00 at 61+ months. Full-time remunerative experience after graduation (or CA/CMA/CS) only."
+          "note": "Annexure 1 table (completed months): 0 below 13 months, 3 for 13-18, 6 for 19-24, 8 for 25-30, 5 for 31-36, 2 for 37-48 and 0 above 48. Full-time remunerative experience after graduation (or CA/CMA/CS) only."
         }
       ],
       "combine": "sum"
@@ -424,23 +179,25 @@
   "conflicts": [],
   "source": {
     "kind": "official",
-    "title": "IIM Kozhikode - PGP Admissions Policy and Procedure for 2026-2028 Batch",
-    "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-    "year": 2025,
-    "retrievedAt": "2026-12-01",
+    "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch",
+    "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+    "year": 2026,
+    "retrievedAt": "2026-12-17",
     "quotes": [
-      "PGP Admissions Policy and Procedure for 2026-2028 Batch",
-      "Only candidates obtaining a positive (greater than zero) scaled score in all sections of CAT 2025 will be considered.",
+      "PGP Admissions Policy and Procedure for 2027-2029 Batch",
+      "Only candidates obtaining a positive (greater than zero) scaled score in all sections of CAT 2026 will be considered.",
       "A shortlist is created in each category based on an Aggregate Index Score (AIS).",
-      "Component Weightage CAT 2025 Index Score 50% Class X Percentage Score* 15% Class XII Percentage Score** 20% Gender/Academic Diversity Score*** 10% / 5% Work Experience Score 5%",
-      "Scaled scores from the three sections (with equal weightage) of CAT 2025 will be considered to compute the CAT Index Score. The CAT Index Score will carry a weightage of 50%.",
+      "Component Weightage CAT 2026 Index Score 50% Class X Percentage Score* 15% Class XII Percentage Score** 20% Gender/Academic Diversity Score*** 7% / 5% Work Experience Score 8%",
+      "Scaled scores from the three sections (with equal weightage) of CAT 2026 will be considered to compute the CAT Index Score. The CAT Index Score will carry a weightage of 50%.",
       "The SSC/Class X/IB/Equivalent percentage scores are first adjusted by dividing each score by the respective board's highest percentage score, and then that adjusted score is multiplied by 15.",
       "percentage scores are first adjusted by dividing each score by the highest percentage score obtained in the stream of that Board, and then that adjusted score is multiplied by 20.",
-      "Only female and transgender candidates can receive a gender diversity score of 10. A candidate holding (or pursuing) a Bachelor's degree or equivalent in a discipline outside of engineering or technology qualifies for an academic diversity score of 5.",
+      "Only female candidates can receive a gender diversity score of 7. A candidate holding (or pursuing) a Bachelor's degree or equivalent in a discipline outside of engineering or technology qualifies for an academic diversity score of 5.",
       "A candidate with an engineering/technology degree and a bachelor's degree in a non-engineering/technology discipline is also eligible for the same academic diversity score of 5, provided the candidate scores an aggregate of 60% in the non-engineering degree. However, a candidate may receive only one of the two applicable diversity scores for gender or academic diversity, but not both.",
-      "Previous work/professional experience will carry a weightage of up to 5%, depending on the length of service as of December 31, 2025.",
-      "A candidate with work experience of 6 months or above will be eligible for a work experience score.",
-      "Months Score Months Score Below 6 0.00 33 4.67 6 0.17 34 4.83 7 0.33 35-36 5.00 8 0.50 37 4.80 9 0.67 38 4.60 10 0.83 39 4.40 11 1.00 40 4.20 12 1.17 41 4.00 13 1.33 42 3.80 14 1.50 43 3.60 15 1.67 44 3.40 16 1.83 45 3.20 17 2.00 46 3.00 18 2.17 47 2.80 19 2.33 48 2.60 20 2.50 49 2.40 21 2.67 50 2.20 22 2.83 51 2.00 23 3.00 52 1.80 24 3.17 53 1.60 25 3.33 54 1.40 26 3.50 55 1.20 27 3.67 56 1.00 28 3.83 57 0.80 29 4.00 58 0.60 30 4.17 59 0.40 31 4.33 60 0.20 32 4.50 61 and above 0.00"
+      "Previous work/professional experience will carry a weightage of up to 8%, depending on the length of service as of December 31, 2026.",
+      "A candidate with full-time remunerative work experience of 13 months or above will be eligible for a work experience score.",
+      "Annexure 1: Score for Work Experience in Completed Months (Stage 2) Months Score 0 – <13 0.00 13 – <19 3.00 19 – <25 6.00 25 – <31 8.00 31 – <37 5.00 37 - 48 2.00 >48 0.00",
+      "Table 3: Final Score Computation Component Weightage CAT 2026 Index Score 43% PI Score 40% Verbal Articulation Score* 5% Work Experience Score 12% *To be assessed by the interview panel",
+      "The Stage 2 (PI) shortlist will be made available on the IIMK registration portal around the 2nd week of January 2027."
     ]
   },
   "extraSources": []
