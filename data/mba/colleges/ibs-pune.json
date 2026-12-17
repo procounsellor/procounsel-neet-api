@@ -27,7 +27,7 @@
       "medianSalary": null,
       "averageSalary": null,
       "salaryYear": "Class of 2026 final placements",
-      "placementNote": "Campus-specific. IBS Pune campus page and the IBS Final Placements page, Class of 2026: 99% students placed, highest salary Rs 17.22 lakh, average of top 10% Rs 10.82 lakh, average of top 25% Rs 9.78 lakh ('Rs. In lakhs'). Batch-wide average and median not published, so both are null.",
+      "placementNote": "Campus-specific. IBS Pune campus page and the IBS Final Placements page, Class of 2026: 99% students placed, highest salary Rs 17.22 lakh, average of top 10% Rs 10.82 lakh, average of top 25% Rs 9.78 lakh ('Rs. In lakhs'). Batch-wide average and median are not published.",
       "sources": {
         "fee": "https://ibsindia.org/fee-details/",
         "intake": null,
@@ -56,7 +56,7 @@
     "applicationOpens": "2026-07-01",
     "applicationDeadline": "2026-12-22",
     "examDate": "2026-12-05",
-    "notes": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026 (examDate = first test date); selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
+    "notes": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026; selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
     "source": "https://ibsindia.org/admissions/"
   },
   "nirf": {

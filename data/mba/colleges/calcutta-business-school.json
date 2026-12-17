@@ -32,7 +32,7 @@
       "medianSalary": null,
       "averageSalary": null,
       "salaryYear": null,
-      "placementNote": "Official placement page states 'Average Salary Package INR 7.45 to 7.96 Lakhs Per Annum' and an international placement of Rs 25 LPA, with no batch year; a range is not a single average, so averageSalary is null. No median published.",
+      "placementNote": "Official placement page states 'Average Salary Package INR 7.45 to 7.96 Lakhs Per Annum' and an international placement of Rs 25 LPA, with no batch year; a range is not a single average, so no average is shown. No median published.",
       "sources": {
         "fee": "https://www.calcuttabusinessschool.org/fee-structure.php",
         "intake": null,

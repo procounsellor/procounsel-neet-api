@@ -1,23 +1,23 @@
 {
   "id": "mah-mba-cet",
   "name": "MAH-MBA/MMS-CET",
-  "fullName": "Maharashtra Common Entrance Test for MBA/MMS (MAH-MBA/MMS-CET)",
+  "fullName": "Maharashtra Common Entrance Test for MBA/MMS",
   "conductingBody": "State Common Entrance Test Cell, Maharashtra State, Mumbai (Competent Authority: Commissioner, State CET Cell)",
   "officialUrl": "https://cetcell.mahacet.org/",
-  "cycle": "MAH-MBA/MMS-CET 2026 (for admissions in A.Y. 2026-27). The MAH-MBA/MMS-CET 2027 notification had not been published by 2026-11-11.",
+  "cycle": "MAH-MBA/MMS-CET 2027",
   "eligibility": "To appear: passed a minimum three-year Bachelor's Degree from a UGC/AIU-recognised university in any discipline with at least 50% marks in aggregate or equivalent (at least 45% for backward class categories, EWS and PwD candidates belonging to Maharashtra State only), OR appeared for the final-year examination of any such Bachelor's degree. For CAP admission, Maharashtra State candidates need a non-zero score in MAH-MBA/MMS-CET. All India candidates may use a non-zero positive score in CET, CAT, CMAT, XAT, ATMA, MAT or GMAT.",
   "mode": "Online (computer-based); medium English",
-  "frequency": "Two attempts in the 2026 cycle (first attempt 06-08 Apr 2026, second attempt 09 May 2026). Candidates may take one or both; if both, the better of the two percentiles is used for admission.",
+  "frequency": "Two attempts in the 2027 cycle, on tentative dates: 28 to 30 January 2027 and 1 to 3 April 2027. The CET Cell says the first attempt is compulsory and the second is optional; if you take both, the better percentile is used. PGDM and PGCM admissions come under the same test for the first time.",
   "pattern": {
     "sections": [
-      { "name": "Logical Reasoning", "questions": 75, "minutes": null },
-      { "name": "Abstract Reasoning", "questions": 25, "minutes": null },
-      { "name": "Quantitative Aptitude", "questions": 50, "minutes": null },
-      { "name": "Verbal Ability / Reading Comprehension", "questions": 50, "minutes": null }
+      { "name": "Logical Reasoning", "questions": 60, "minutes": null },
+      { "name": "Abstract Reasoning", "questions": 10, "minutes": null },
+      { "name": "Quantitative Aptitude", "questions": 40, "minutes": null },
+      { "name": "Verbal Ability / Reading Comprehension", "questions": 40, "minutes": null }
     ],
-    "totalMinutes": 150,
-    "marking": "1 mark per question, 200 marks in total. There is no negative marking.",
-    "notes": "MCQs with five options. There are no sectional time limits: candidates may attempt any question at any point within the 150 minutes. Percentile scores are calculated from raw marks for each attempt, and the exam is held in multiple shifts."
+    "totalMinutes": 120,
+    "marking": "1 mark per question, 150 marks in total. There is no negative marking.",
+    "notes": "MCQs with five options. This is the 2027 pattern in the CET Cell's syllabus and marking scheme; the 2026 test had 200 questions in 150 minutes. Scores are reported as percentiles."
   },
   "syllabusAreas": [
     "Logical / Abstract Reasoning: how quickly and accurately you can think; questions on figures and diagrams and on verbal reasoning",
@@ -25,32 +25,35 @@
     "Verbal Ability and Reading Comprehension: passages, grammar, vocabulary, sentence completion, synonyms, antonyms, choice of appropriate words, phrases and expressions"
   ],
   "registrationFee": [
-    { "category": "Open category (Maharashtra State, Outside Maharashtra State, J&K Migrant), one attempt", "amount": 1500, "currency": "INR" },
-    { "category": "Backward class categories [SC, ST, VJ/DT-NT(A), NT(B), NT(C), NT(D), OBC, SBC, SEBC, EWS] and PwD of Maharashtra State only, and Orphan/Transgender candidates, one attempt", "amount": 1300, "currency": "INR" },
-    { "category": "Open/General category, both attempts", "amount": 3000, "currency": "INR" },
-    { "category": "Reserved category (Maharashtra State), both attempts", "amount": 2600, "currency": "INR" }
+    { "category": "Open category (Maharashtra State, Outside Maharashtra State, J&K Migrant), one attempt, 2026 fee", "amount": 1500, "currency": "INR" },
+    { "category": "Backward class categories [SC, ST, VJ/DT-NT(A), NT(B), NT(C), NT(D), OBC, SBC, SEBC, EWS] and PwD of Maharashtra State only, and Orphan/Transgender candidates, one attempt, 2026 fee", "amount": 1300, "currency": "INR" },
+    { "category": "Open/General category, both attempts, 2026 fee", "amount": 3000, "currency": "INR" },
+    { "category": "Reserved category (Maharashtra State), both attempts, 2026 fee", "amount": 2600, "currency": "INR" }
   ],
   "keyDates": [
     { "event": "MAH-MBA/MMS-CET 2026 online registration (original window)", "dateText": "10 Jan 2026 to 12 Feb 2026", "tentative": false },
     { "event": "Registration extension", "dateText": "13 Feb 2026 to 20 Feb 2026", "tentative": false },
     { "event": "Edit facility for registered candidates", "dateText": "28 Feb 2026 to 02 Mar 2026", "tentative": false },
-    { "event": "Exam, first attempt", "dateText": "06 Apr 2026 to 08 Apr 2026", "tentative": false },
+    { "event": "MAH-MBA/MMS-CET 2026 exam, first attempt", "dateText": "06 Apr 2026 to 08 Apr 2026", "tentative": false },
     { "event": "Objection window, first attempt", "dateText": "02 May 2026 to 04 May 2026", "tentative": false },
-    { "event": "Exam, second attempt", "date": "2026-05-09", "tentative": false },
+    { "event": "MAH-MBA/MMS-CET 2026 exam, second attempt", "date": "2026-05-09", "tentative": false },
     { "event": "Result declared, first attempt (score card in candidate login)", "date": "2026-05-30", "tentative": false },
     { "event": "Result declared, second attempt", "date": "2026-06-12", "tentative": false },
     { "event": "MBA/MMS CAP 2026-27 online registration for admission", "dateText": "02 Jul 2026 to 12 Jul 2026 (05:00 PM)", "tentative": false },
     { "event": "Last date for all admissions in A.Y. 2026-27, CAP and institute level (revised per Supreme Court order and AICTE calendar)", "date": "2026-09-14", "tentative": false },
-    { "event": "MAH-MBA/MMS-CET 2027", "dateText": "Not yet notified as of 2026-11-11", "tentative": true }
+    { "event": "MAH-MBA/MMS-CET 2027 exam, first attempt (compulsory)", "date": "2027-01-28", "dateText": "28 Jan 2027 to 30 Jan 2027", "tentative": true, "sourceUrl": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf" },
+    { "event": "MAH-MBA/MMS-CET 2027 exam, second attempt (optional)", "date": "2027-04-01", "dateText": "1 Apr 2027 to 3 Apr 2027", "tentative": true, "sourceUrl": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf" }
   ],
   "scoreValidity": "Valid for admissions in the corresponding academic year only (MAH-MBA/MMS-CET 2026 for A.Y. 2026-27).",
   "acceptingInstitutes": {
     "officialListUrl": "https://mba2026.mahacet.org.in/mba_26/home",
     "notable": [],
-    "note": "The brochure says CET scores are used by all Government of Maharashtra management education institutes, university departments of management education, university-managed management institutes, and all un-aided management education institutes covered by the Act. The CAP portal lists the participating institutes and choice codes. Institute-wise CAP Round I closing percentiles are in mah-mba-cap-cutoffs.json."
+    "note": "The brochure says CET scores are used by all Government of Maharashtra management education institutes, university departments of management education, university-managed management institutes, and all un-aided management education institutes covered by the Act. The CAP portal lists the participating institutes and choice codes. Institute-wise CAP Round I closing percentiles are in the cut-off table on this page."
   },
   "resultAndCounselling": "Results are published as percentile scores, with the score card in the candidate login. Admission is through the State CET Cell's Centralized Admission Process (CAP) on the MBA/MMS CAP portal: online registration and document e-scrutiny or physical scrutiny, then provisional and final merit lists. Merit for first-year management is based on the percentile score in CET, CAT or CMAT. Next come option-form filling and computerised allotment in CAP Rounds I, II, III and IV, with seats split into Home University, Other Than Home University and State Level seats, plus minority seats. Candidates then self-confirm, pay the seat-acceptance fee and report to the institute. After that come ACAP and Institute Level admissions for vacant seats. CAP application fee: Rs 1500 for General / Rs 1300 for reserved candidates who did not register for MAH-MBA/MMS-CET 2026. CET registrants pay no extra fee.",
   "sources": [
+    { "title": "CET Syllabus and its Marking Scheme for First Year of MBA/MMS/PGDM/PGCM, MAH-MBA/MMS/PGDM/PGCM CET 2027 (State CET Cell)", "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf", "retrievedAt": "2026-12-17", "supports": "2027 pattern: Logical 60, Abstract 10, Quantitative 40, Verbal 40 questions, 1 mark each, 150 marks, 120 minutes, five options, no negative marking; syllabus; mode online; English" },
+    { "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)", "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf", "retrievedAt": "2026-12-17", "supports": "MBA/MMS/PGDM/PGCM CET 2027 cycle dates: first attempt 28 to 30 Jan 2027 (compulsory), second attempt 1 to 3 Apr 2027 (optional), better percentile used" },
     { "title": "Information Brochure MAH-MBA/MMS-CET 2026", "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-MBA-MMS-CET-2026-Information-Brochure.pdf", "retrievedAt": "2026-11-11", "supports": "Eligibility to appear; fees (1500/1300 per attempt, 3000/2600 for both); pattern 75/25/50/50 questions, 1 mark each, 200 marks, 150 min, five options, no negative marking; online, English; percentile per attempt, best of two used; participating institute types" },
     { "title": "CET Syllabus and its Marking Scheme 2026 (Technical Education), MAH-MBA/MMS CET 2026 page", "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Syllabus-Technical-2026.pdf", "retrievedAt": "2026-11-11", "supports": "Syllabus areas and marking scheme (scanned page 2)" },
     { "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)", "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf", "retrievedAt": "2026-11-11", "supports": "Registration 10/01/2026 to 12/02/2026, extended 13/02 to 20/02/2026; 1st attempt 06-08/04/2026, 2nd attempt 09/05/2026" },

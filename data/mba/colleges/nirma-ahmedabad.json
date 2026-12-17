@@ -29,7 +29,7 @@
       "medianSalary": null,
       "averageSalary": null,
       "salaryYear": null,
-      "placementNote": "Official Nirma Placement Report 2024-25 gives only specialisation-wise average CTC (Finance 11.50 LPA, Marketing 11.30 LPA, HR 11.10 LPA; highest 20.00/20.00/70.00 LPA) for a pool that combines MBA FT and B.Tech-MBA (602 students); no batch-wide average or median published, so salary fields are null.",
+      "placementNote": "Official Nirma Placement Report 2024-25 gives only specialisation-wise average CTC (Finance 11.50 LPA, Marketing 11.30 LPA, HR 11.10 LPA; highest 20.00/20.00/70.00 LPA) for a pool that combines MBA FT and B.Tech-MBA (602 students); no batch-wide average or median published, so neither is shown.",
       "sources": {
         "fee": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/sites/24/2026/09/Information-Booklet-sep-2026.pdf",
         "intake": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/sites/24/2026/09/Information-Booklet-sep-2026.pdf",

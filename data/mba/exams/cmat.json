@@ -4,10 +4,10 @@
   "fullName": "Common Management Admission Test",
   "conductingBody": "National Testing Agency (NTA), Ministry of Education, Government of India",
   "officialUrl": "https://cmat.nta.nic.in/",
-  "cycle": "CMAT 2026 (latest completed cycle; exam held 25 Jan 2026, result 17 Feb 2026). CMAT-2027 (Academic Session 2027-28): the application form opened on 23 Nov 2026 and NTA's examination calendar lists the exam on 7 Feb 2027 (tentative); the CMAT 2027 information bulletin is not yet in this record.",
-  "eligibility": "The candidate must hold a Bachelor's Degree in any discipline. Candidates appearing for the final year of Bachelor's Degree, whose result will be declared before commencement of admission for academic year 2026-27, can also apply. The candidate must be a citizen of India. There is no age restriction.",
+  "cycle": "CMAT 2027",
+  "eligibility": "The candidate must hold a Bachelor's Degree in any discipline. Candidates appearing for the final year of Bachelor's Degree, whose result will be declared before commencement of admission for academic year 2027-28, can also apply. The candidate must be a citizen of India. There is no age restriction.",
   "mode": "Computer Based Test (CBT)",
-  "frequency": "Once a year (single exam date). CMAT 2026 was held on 25 January 2026 in a single shift (09:00 AM to 12:00 PM). The bulletin notes the exam may be held in multiple shifts depending on candidate numbers.",
+  "frequency": "Once a year (single exam date). CMAT 2027 is on 11 February 2027. The last one, CMAT 2026, was held on 25 January 2026 in a single shift (09:00 AM to 12:00 PM). The bulletin notes the exam may be held in multiple shifts depending on candidate numbers.",
   "pattern": {
     "sections": [
       {
@@ -38,7 +38,7 @@
     ],
     "totalMinutes": 180,
     "marking": "Each question carries 4 marks (+4 for a correct response); 1 mark deducted for each incorrect response; no marks for unanswered questions. Each section has a maximum of 80 marks, 400 in total (100 questions).",
-    "notes": "Medium of question paper: English only. No section-wise time limits are stated in the bulletin (minutes: null). For multi-shift papers, raw marks are converted to NTA scores (normalization, Appendix VIII). Tie-break: same score ranked by date of birth (older first). Figures are from the CMAT 2026 information bulletin."
+    "notes": "Medium of question paper: English only. No section-wise time limits are stated in the bulletin. For multi-shift papers, raw marks are converted to NTA scores (normalisation). Tie-break: same score ranked by date of birth (older first)."
   },
   "syllabusAreas": [
     "Quantitative Techniques and Data Interpretation",
@@ -119,13 +119,61 @@
       "event": "CMAT 2027 application form opens",
       "date": "2026-11-23",
       "tentative": false,
-      "sourceUrl": "https://cmat.nta.nic.in/cmat-2027-application-form-is-live/"
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf"
     },
     {
-      "event": "CMAT 2027 exam (NTA examination calendar)",
-      "date": "2027-02-07",
+      "event": "CMAT 2027 last date to apply (up to 11:50 PM)",
+      "date": "2026-12-20",
+      "tentative": false,
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf"
+    },
+    {
+      "event": "CMAT 2027 last date to pay the application fee",
+      "date": "2026-12-21",
+      "tentative": false,
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf"
+    },
+    {
+      "event": "CMAT 2027 last date to apply with a late fee of Rs 500 (late window opens 22 Dec)",
+      "date": "2026-12-25",
+      "tentative": false,
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf"
+    },
+    {
+      "event": "CMAT 2027 correction window for application particulars",
+      "dateText": "26 Dec 2026 to 28 Dec 2026",
+      "tentative": false,
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf"
+    },
+    {
+      "event": "CMAT 2027 test city announced",
+      "date": "2027-01-21",
       "tentative": true,
-      "sourceUrl": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf"
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf"
+    },
+    {
+      "event": "CMAT 2027 admit card download",
+      "date": "2027-02-04",
+      "tentative": true,
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf"
+    },
+    {
+      "event": "CMAT 2027 examination",
+      "date": "2027-02-11",
+      "tentative": true,
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf"
+    },
+    {
+      "event": "CMAT 2027 recorded responses and provisional answer key, with challenge window",
+      "dateText": "19 Feb 2027 to 21 Feb 2027",
+      "tentative": true,
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf"
+    },
+    {
+      "event": "CMAT 2027 result",
+      "date": "2027-02-25",
+      "tentative": true,
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf"
     }
   ],
   "scoreValidity": null,
@@ -135,6 +183,12 @@
   },
   "resultAndCounselling": "Result is declared on https://cmat.nta.nic.in only; candidates download score cards from the website (no dispatch, no re-evaluation). The CMAT score is accepted by all AICTE-Approved Institutions / University Departments / Constituent Colleges / Affiliated Colleges. NTA's role ends at declaring results, hosting score cards and providing result data to AICTE; NTA has no role in counselling. Candidates must apply separately to participating institutions, which release their own cut-off CMAT scores and may hold Group Discussion and Personal Interview for final selection. For institutes run/aided/recognized by State Governments, the respective state reservation policy applies. (State CAPs are not named in NTA documents.) CMAT 2026: 53,453 registered, 41,872 appeared (78.33%), 110 cities, 259 centres.",
   "sources": [
+    {
+      "title": "CMAT 2027 Information Bulletin (NTA)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
+      "retrievedAt": "2026-12-17",
+      "supports": "CMAT 2027 cycle, eligibility, no age limit, mode (CBT), duration 180 min, section pattern (5 x 20 questions, 80 marks each), marking (+4/-1), English medium, fees by category, frequency, schedule (the bulletin calls the dates tentative), normalisation, result procedure, participating institutions"
+    },
     {
       "title": "CMAT 2026 Information Bulletin (NTA)",
       "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
@@ -202,10 +256,10 @@
       "supports": "CMAT 2027 application form opening (publish date 23 November 2026)"
     },
     {
-      "title": "National Testing Agency - Examination Calendar, December 2026 Cycle onwards",
-      "url": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf",
-      "retrievedAt": "2026-12-14",
-      "supports": "CMAT 2027 proposed exam day 07 Feb 2027 (1 day); NTA notes the calendar dates are tentative"
+      "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+      "retrievedAt": "2026-12-17",
+      "supports": "CMAT 2027 schedule: applications, fee payment, late-fee window, correction window, exam city, admit card, exam date 11 Feb 2027, 180 minutes, English, answer key challenge, result 25 Feb 2027. Replaces the tentative 7 Feb 2027 in NTA's October examination calendar."
     }
   ]
 }
