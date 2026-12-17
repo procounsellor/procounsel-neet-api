@@ -38,7 +38,7 @@
       "medianSalary": 650000,
       "averageSalary": null,
       "salaryYear": "2023-25 batch (graduating year 2024-25)",
-      "placementNote": "Median from the institute's NIRF 2026 data submission (PG 2-year programmes combined, not PGDM alone): 2024-25 graduating year, 238 graduated in minimum time, 233 placed, median salary Rs. 6,50,000 (2023-24: Rs. 5,25,000). Separately, the institute's PGDM Placements 2024-26 page states highest package Rs. 26.10 LPA and average package Rs. 7.50 LPA for the 2024-26 cycle, with '300+ campus placements' (averageSalary left null because it is a different batch from the median; no audit stated).",
+      "placementNote": "Median from the institute's NIRF 2026 data submission (PG 2-year programmes combined, not PGDM alone): 2024-25 graduating year, 238 graduated in minimum time, 233 placed, median salary Rs. 6,50,000 (2023-24: Rs. 5,25,000). Separately, the institute's PGDM Placements 2024-26 page states highest package Rs. 26.10 LPA and average package Rs. 7.50 LPA for the 2024-26 cycle, with '300+ campus placements' (not shown as the average because it is a different batch from the median; no audit stated).",
       "sources": {
         "fee": "https://iimspune.edu.in/fee-structure/",
         "intake": "https://iimspune.edu.in/wp-content/uploads/2026/05/IIMS-AICTE-EOA-Letter-26-27.pdf",

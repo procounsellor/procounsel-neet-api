@@ -16,7 +16,7 @@
     ],
     "totalMinutes": 120,
     "marking": "MCQ: +3 correct, -1 wrong, 0 unattempted. Non-MCQ (type-in, 'TITA'): +3 correct, 0 wrong (no negative marking). This scheme was stated explicitly in the official CAT 2023 result release and has not been restated in the CAT 2024-2026 documents retrieved, so it is carried forward.",
-    "notes": "Exactly 40 minutes per section; candidates cannot switch between sections. Question counts for CAT 2026 are null because the CAT Centre publishes them only after the exam. CAT 2025 and CAT 2024 had VARC 24, DILR 22, QA 22 (68 in total). PwD candidates get 160 minutes. See data/mba/cat_exam.json for year-wise versions."
+    "notes": "Exactly 40 minutes per section; candidates cannot switch between sections. The CAT Centre does not publish question counts before the exam. CAT 2025 and CAT 2024 had VARC 24, DILR 22, QA 22 (68 in total). PwD candidates get 160 minutes."
   },
   "syllabusAreas": [
     "Verbal Ability and Reading Comprehension",
@@ -39,7 +39,7 @@
   "acceptingInstitutes": {
     "officialListUrl": "https://iimcat.ac.in",
     "notable": ["IIM Ahmedabad", "IIM Amritsar", "IIM Bangalore", "IIM Bodh Gaya", "IIM Calcutta", "IIM Guwahati", "IIM Indore", "IIM Jammu"],
-    "note": "The bulletin lists all IIMs and their programmes; only the first entries are reproduced here. Non-IIM member institutions may use CAT 2026 scores, and their list is on iimcat.ac.in (a JS site that was not readable). In Maharashtra, CAT percentile is one of the merit bases for MBA/MMS CAP (see mah-mba-cet.json)."
+    "note": "The bulletin lists all IIMs and their programmes; only the first entries are reproduced here. Non-IIM member institutions may use CAT 2026 scores, and their list is on iimcat.ac.in. In Maharashtra, CAT percentile is one of the merit bases for MBA/MMS CAP."
   },
   "resultAndCounselling": "Score cards are published on the CAT website, and candidates may also be told by SMS. There is no common counselling. Each IIM sets its own eligibility, academic cut-offs and weights and runs its own shortlisting (WAT/PI etc.), using CAT along with academics and work experience. See data/mba/programs for IIM-wise minimum thresholds. Some IIMs run a common admission process (CAP/JAP).",
   "sources": [

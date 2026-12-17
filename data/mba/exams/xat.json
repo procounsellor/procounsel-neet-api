@@ -34,7 +34,7 @@
   ],
   "keyDates": [
     { "event": "XAT & XLRI registration opens", "date": "2026-07-15", "tentative": false },
-    { "event": "XAT & XLRI registration closes (last date for online registration)", "date": "2026-12-06", "tentative": false },
+    { "event": "XAT & XLRI registration closes (extended from 6 Dec 2026)", "date": "2026-12-11", "tentative": false, "sourceUrl": "https://xatonline.in/" },
     { "event": "Admit card download from", "date": "2026-12-20", "tentative": true },
     { "event": "XAT 2027 exam (2:00 PM to 5:00 PM)", "date": "2027-01-03", "tentative": false },
     { "event": "XAT result", "dateText": "Last week of January 2027", "tentative": true },
@@ -67,6 +67,6 @@
     { "title": "XAT FAQs", "url": "https://xatonline.in/faq", "retrievedAt": "2026-11-11", "supports": "Eligibility wording (3-year bachelor's, final exams by June 11 2027, NRI/foreign via GMAT), exam time 2:00-5:00 PM, results ~3 weeks after exam, no sectional time limits, section order freedom" },
     { "title": "XLRI Admission Prospectus 2027", "url": "https://xatonline.in/assets/pdf/xlri-admission-prospectus-2027.pdf", "retrievedAt": "2026-11-11", "supports": "XAT conducted online, last registration date Dec 06 2026, 100+ test cities, fees, scorecard online only, XLRI shortlisting on XAT scores and selection criteria" },
     { "title": "Important Instructions XAT 2026 (previous cycle)", "url": "https://xatonline.in/assets/pdf/Important_Instructions_XAT_2026.pdf", "retrievedAt": "2026-11-11", "supports": "Computer-based mode in English, total 180 minutes, five-option MCQs (as per XAT 2026)" },
-    { "title": "XAT official website home page", "url": "https://xatonline.in/", "retrievedAt": "2026-11-11", "supports": "Official URL, '1 Entrance Test | 100+ Test Cities | 250+ B-Schools Accept XAT Score', links to Associate Institutions list" }
+    { "title": "XAT official website home page", "url": "https://xatonline.in/", "retrievedAt": "2026-12-17", "supports": "Registration closed 11 December 2026 (Important Timelines; extended from the bulletin's 6 Dec), Official URL, '1 Entrance Test | 100+ Test Cities | 250+ B-Schools Accept XAT Score', links to Associate Institutions list" }
   ]
 }

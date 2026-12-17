@@ -21,7 +21,7 @@
       "medianSalary": null,
       "averageSalary": null,
       "salaryYear": "2024-26 batch final placements",
-      "placementNote": "Official prospectus confirms 145 recruiting organisations (25 first-time) in final placements for 2024-26 BM+HRM batch (Jamshedpur + Delhi-NCR) and 42.5% PPOs, but gives no salary figures. XLRI's placement-report page is rendered client-side and its figures could not be read from an official URL, so median/average left null.",
+      "placementNote": "Official prospectus confirms 145 recruiting organisations (25 first-time) in final placements for 2024-26 BM+HRM batch (Jamshedpur + Delhi-NCR) and 42.5% PPOs, but gives no salary figures. XLRI's placement report figures could not be confirmed on the official page, so no median or average is shown.",
       "sources": {
         "fee": "https://cloud-server.xlri.ac.in/file/6ae1febe65cd3e58180bb565",
         "intake": null,
@@ -59,13 +59,14 @@
   "officialCutoffs": [],
   "keyDates": {
     "applicationOpens": null,
-    "applicationDeadline": "2026-12-06",
+    "applicationDeadline": "2026-12-11",
     "examDate": "2027-01-03",
-    "notes": "XAT 2027 online on 3 Jan 2027; last date for online registration of XAT-XLRI programmes 6 Dec 2026. XAT fee Rs 2,300 + Rs 200 per XLRI programme. Final exams must be completed by 11 June 2027; orientation June 2027.",
-    "source": "https://cloud-server.xlri.ac.in/file/6ae1febe65cd3e58180bb565"
+    "notes": "XAT 2027 online on 3 Jan 2027; last date for online registration of XAT-XLRI programmes 11 Dec 2026 (extended from 6 Dec). XAT fee Rs 2,300 + Rs 200 per XLRI programme. Final exams must be completed by 11 June 2027; orientation June 2027.",
+    "source": "https://xatonline.in/"
   },
   "nirf": {"year": 2025, "managementRank": 10, "score": 70.63, "nirfInstituteId": "IR-M-S-132", "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"},
   "sources": [
+    {"title": "XAT official website (xatonline.in): important timelines", "url": "https://xatonline.in/", "retrievedAt": "2026-12-17", "supports": "XAT and XLRI registration closed 11 Dec 2026; XAT on 3 Jan 2027"},
     {"title": "XLRI Admission Prospectus 2027 (linked as 'Admission Prospectus' from xlri.ac.in)", "url": "https://cloud-server.xlri.ac.in/file/6ae1febe65cd3e58180bb565", "retrievedAt": "2026-11-11", "supports": "fee (approx 15.3 lakh p.a.) 2027-29; exams; specialisations; selection process; XAT 2027 dates; 2024-26 recruiter count"},
     {"title": "XLRI Placement Reports (BM & HRM) page", "url": "https://xlri.ac.in/corporate-relations-and-placement/placement-reports", "retrievedAt": "2026-11-11", "supports": "existence of 2024-26 final placement report (figures not readable; salary left null)"},
     {"title": "NIRF India Rankings 2025: Management", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "retrievedAt": "2026-11-11", "supports": "NIRF 2025 rank 10, score 70.63"}

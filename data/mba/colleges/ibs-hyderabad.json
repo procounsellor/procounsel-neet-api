@@ -27,7 +27,7 @@
       "medianSalary": null,
       "averageSalary": null,
       "salaryYear": "Class of 2026 final placements",
-      "placementNote": "IBS Final Placements page, Class of 2026, Hyderabad campus: 93% placed, highest CTC Rs 33.00 LPA, top-10% average Rs 15.58 LPA, top-25% average Rs 13.66 LPA. Batch-wide average and median not published, so both are null.",
+      "placementNote": "IBS Final Placements page, Class of 2026, Hyderabad campus: 93% placed, highest CTC Rs 33.00 LPA, top-10% average Rs 15.58 LPA, top-25% average Rs 13.66 LPA. Batch-wide average and median are not published.",
       "sources": {
         "fee": "https://www.ifheindia.org/icfai-business-school-hyderabad/ibs-fee-structure",
         "intake": null,
@@ -56,7 +56,7 @@
     "applicationOpens": "2026-07-01",
     "applicationDeadline": "2026-12-22",
     "examDate": "2026-12-05",
-    "notes": "IBSAT 2026 applications 1 Jul - 22 Dec 2026; eight IBSAT test dates: 5-6, 12-13, 19-20, 26-27 Dec 2026 (examDate = first test date); selection briefings in January 2027; selection process (Micro Presentation + PI) 2nd-3rd week of February 2027 at IBS Hyderabad.",
+    "notes": "IBSAT 2026 applications 1 Jul - 22 Dec 2026; eight IBSAT test dates: 5-6, 12-13, 19-20, 26-27 Dec 2026; selection briefings in January 2027; selection process (Micro Presentation + PI) 2nd-3rd week of February 2027 at IBS Hyderabad.",
     "source": "https://ibsindia.org/admissions/"
   },
   "nirf": {

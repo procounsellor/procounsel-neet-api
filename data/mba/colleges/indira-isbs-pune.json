@@ -47,7 +47,7 @@
       "medianSalary": null,
       "averageSalary": null,
       "salaryYear": null,
-      "placementNote": "No batch-labelled median or average is published. The PGDM course page shows undated tiles (the institute states: highest CTC 16.3 LPA, average CTC 7.6 LPA, median CTC 6.78 LPA, 350+ recruiters) without naming the batch; median left null because the year is not stated. The final-placement page lists student-wise top placements for batch 2023-25 (highest listed Rs 21 lakh), which does not match the 16.3 LPA tile. The latest NIRF data on the site is the NIRF 2021 submission (graduating year 2019-20, median Rs 4,50,000 for all PG two-year programmes), which is too old to use.",
+      "placementNote": "No batch-labelled median or average is published. The PGDM course page shows undated tiles (the institute states: highest CTC 16.3 LPA, average CTC 7.6 LPA, median CTC 6.78 LPA, 350+ recruiters) without naming the batch; the median is not shown because the year is not stated. The final-placement page lists student-wise top placements for batch 2023-25 (highest listed Rs 21 lakh), which does not match the 16.3 LPA tile. The latest NIRF data on the site is the NIRF 2021 submission (graduating year 2019-20, median Rs 4,50,000 for all PG two-year programmes), which is too old to use.",
       "sources": {
         "fee": "https://indiraisbs.ac.in/pgdm-course-in-pune",
         "intake": "https://indiraisbs.ac.in/assets/images/pdf/Approval-Letter-2006-To-2024-2025.pdf",

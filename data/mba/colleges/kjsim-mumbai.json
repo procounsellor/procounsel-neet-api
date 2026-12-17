@@ -21,7 +21,7 @@
       "medianSalary": 1200000,
       "averageSalary": null,
       "salaryYear": "2024-26 batch final placements",
-      "placementNote": "MBA 2024-26 per KJSIM placement highlights page: median CTC INR 12 LPA, highest INR 29.30 LPA, 210 recruiters. Placement brochure 2026-27 gives top 10% avg 19.88 LPA, top 20% 17.85 LPA, top 30% 16.86 LPA and says the audited report is awaited. Overall average not clearly stated for this batch, so left null. Earlier batches audited by CRISIL.",
+      "placementNote": "MBA 2024-26 per KJSIM placement highlights page: median CTC INR 12 LPA, highest INR 29.30 LPA, 210 recruiters. Placement brochure 2026-27 gives top 10% avg 19.88 LPA, top 20% 17.85 LPA, top 30% 16.86 LPA and says the audited report is awaited. The overall average is not clearly stated for this batch, so it is not shown. Earlier batches audited by CRISIL.",
       "sources": {
         "fee": "https://kjsim.somaiya.edu/en/admission/mba/",
         "intake": "https://kjsim.somaiya.edu/en/admission/mba/",
