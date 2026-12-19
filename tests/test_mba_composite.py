@@ -1,6 +1,7 @@
 """IIM shortlisting composite data (data/mba/composite) and its validator (api/mba/composite_models.py)."""
 import copy
 import json
+import re
 
 import pytest
 
@@ -41,7 +42,8 @@ def test_every_iim_has_a_policy_file_and_every_file_cites_quotes():
     assert len(iims) == 21
     for policy in POLICIES.values():
         assert policy.source.kind == "official" and policy.source.quotes
-        assert policy.source.retrievedAt == "2026-12-01"
+        # Checked in the December 2026 research pass or re-verified since (scripts/mba/reverify_sources.py).
+        assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", policy.source.retrievedAt) and policy.source.retrievedAt >= "2026-12-01"
         for extra in policy.extraSources:
             assert extra.quotes
 
@@ -55,9 +57,17 @@ def test_status_matches_policy_batch():
 
 
 def test_not_published_policies_have_no_formula():
-    for slug in ("iim-nagpur", "iim-rohtak", "iim-udaipur"):
+    for slug in ("iim-nagpur", "iim-rohtak"):
         assert POLICIES[slug].status == "not_published"
         assert POLICIES[slug].parts == []
+
+
+def test_udaipur_2027_29_weights_published_without_computable_rules():
+    p = POLICIES["iim-udaipur"]
+    assert p.status == "published" and p.policyBatch == "2027-29" and p.catYear == 2026
+    assert [part.weight for part in p.parts] == [55, 20]
+    assert sum(c.maxPoints for c in p.parts[1].components) == 20
+    assert all(not c.computable for part in p.parts for c in part.components)
 
 
 # ---------------------------------------------------------------- IIM Ahmedabad 2027-29 (Tables 1-2, points 5-9)

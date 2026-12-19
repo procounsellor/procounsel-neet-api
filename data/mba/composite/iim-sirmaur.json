@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Phase 1: Shortlist for the common CAP Personal Interview (PI)",
   "status": "previous_policy",
-  "statusReason": "No IIM Sirmaur MBA admissions policy for 2027-29 found on 2026-12-01: the admissions portal (https://admissions.iimsirmaur.ac.in/) links only *-2026 policies, https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2027 returns 404, and cap2027.iimj.ac.in does not resolve. Phase 1 (PI shortlist) uses no multi-factor composite: candidates meeting category-wise cut-offs are shortlisted, with the cut-off and number of PI calls decided at the CAP Directors' meeting (the CAP 2026 notice says on CAT 2025 percentile against intake slots). The Table 1 composite (scaled CAT 35, PI 20, academics 15, work experience 20, gender 5, Trailblazer 5) is for the Phase 2 final merit list only.",
+  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on admissions.iimsirmaur.ac.in (only the 2026 policies are listed); the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Sirmaur MBA admissions policy for 2027-29 found on 2026-12-01: the admissions portal (https://admissions.iimsirmaur.ac.in/) links only *-2026 policies, https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2027 returns 404, and cap2027.iimj.ac.in does not resolve. Phase 1 (PI shortlist) uses no multi-factor composite: candidates meeting category-wise cut-offs are shortlisted, with the cut-off and number of PI calls decided at the CAP Directors' meeting (the CAP 2026 notice says on CAT 2025 percentile against intake slots). The Table 1 composite (scaled CAT 35, PI 20, academics 15, work experience 20, gender 5, Trailblazer 5) is for the Phase 2 final merit list only.",
   "commonProcess": "CAP 2026",
   "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (General 65/65/65/90 male, 85 total female) and are then shortlisted on CAT percentile against intake slots; the final merit list (not this stage) is scaled CAT 35 + PI 20 + academics 15 + work experience 20 + gender diversity 5 + Trailblazer (discipline) 5.",
   "parts": [
@@ -43,7 +43,7 @@
     "title": "IIM Sirmaur - MBA Admission Policy (AY 2026-28)",
     "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
     "year": 2026,
-    "retrievedAt": "2026-12-01",
+    "retrievedAt": "2026-12-19",
     "quotes": [
       "This document details the process that will be adopted for selecting candidates for Admission to the Master of Business Administration (MBA) at the Indian Institute of Management Sirmaur (IIMS) for AY 2026-28.",
       "The first phase of the process is applied to all eligible candidates who meet the cut-off criteria to be shortlisted for a personal interview (PI).",

@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Phase-2 pre-PI rank list (second shortlist for Personal Interview)",
   "status": "previous_policy",
-  "statusReason": "No PGP 2027-29 (CAT 2026) admission process was found on 2026-12-01: the official Admission Process / Criteria page (iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra), Important Dates, Admission Phases and Admissions FAQ pages all still describe PGP 2026-28 / CAT 2025; the only 2027-29 material on iimv.ac.in is for the separate PGPMCI programme. This file encodes the 2026-28 policy.",
+  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimv.ac.in PGP admissions page; the 2026-28 document cited below still loads and its quoted figures are unchanged. No PGP 2027-29 (CAT 2026) admission process was found on 2026-12-01: the official Admission Process / Criteria page (iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra), Important Dates, Admission Phases and Admissions FAQ pages all still describe PGP 2026-28 / CAT 2025; the only 2027-29 material on iimv.ac.in is for the separate PGPMCI programme. This file encodes the 2026-28 policy.",
   "commonProcess": null,
   "formulaSummary": "Phase-2 pre-PI score out of 100 = CAT 50 (VARC 18 + DILR 14 + QA 18) + Class 10 (10) + Class 12 (10) + bachelor's (10) + gender diversity (10, female and transgender) + work experience or professional course (10); each component is standardised against the Phase-1 shortlist as max[0, min{wt, wt/2 + ((val-mean)/sd) x wt/6}], so only the work-experience and gender points can be computed by a student; Phase 1 is a CAT 2025 sectional and overall percentile cut-off (General 70/70/70, overall 82).",
   "parts": [
@@ -207,7 +207,7 @@
     "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
     "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
     "year": 2025,
-    "retrievedAt": "2026-12-01",
+    "retrievedAt": "2026-12-19",
     "quotes": [
       "The first shortlist of candidates is based on candidates securing minimum section-wise and aggregate percentile scores in the CAT 2025. Candidates obtaining a positive (greater than zero) raw score in all sections of CAT 2025 will only be considered.",
       "Category Sec 1 (VARC) Sec 2 (DILR) Sec 3 (QA) Overall General 70 70 70 82 EWS 63 63 63 72 NC-OBC 63 63 63 72 SC 40 40 40 50 ST 30 30 30 40 PwD 30 30 30 40",

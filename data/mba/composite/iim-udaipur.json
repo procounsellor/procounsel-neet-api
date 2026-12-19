@@ -1,34 +1,134 @@
 {
   "slug": "iim-udaipur",
   "shortName": "IIM Udaipur",
-  "policyBatch": "2026-28",
-  "catYear": 2025,
+  "policyBatch": "2027-29",
+  "catYear": 2026,
   "stage": "shortlisting",
   "stageLabel": "Step-2: Short listing candidates for Personal Interview (PI) process",
-  "status": "not_published",
-  "statusReason": "No 2027-29 (CAT 2026) MBA admission policy found on 2026-12-01: mba.iimu.ac.in/admissions/ (last modified 2026-01-08) still describes the 16th MBA Batch (2026-28); a WordPress search of mba.iimu.ac.in shows only a 2027-29 fee-structure page. The 2026-28 policy says PI shortlisting is 'based on the candidate's CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details)' with no weights. Weights are published only for the post-PI final merit list: 55% normalised CAT score (CAT score / max CAT score among applicants who attended PI; score, not percentile) + 25% PI + 20% profile (academic 6, work experience 6, diversity 8).",
+  "status": "published",
+  "statusReason": "The 2027-29 (CAT 2026) MBA admission policy is on mba.iimu.ac.in/admissions/ (page last modified 2026-12-19). It publishes the pre-PI shortlisting weights (75 marks: 55% of normalised CAT score + 20 profile) but lists every category's overall and sectional CAT percentile minimums as TBA.",
   "commonProcess": null,
-  "formulaSummary": "Shortlisting weights not published: IIM Udaipur shortlists for PI on CAT score plus profile (Class 10, Class 12, graduation, work experience, gender diversity) without stating how they are combined.",
-  "parts": [],
+  "formulaSummary": "Pre-PI score (75 marks) = 55% of normalised CAT 2026 score + profile 20 (Class 10: 1, Class 12: 1, graduation: 4, work experience: 8, gender diversity: 6, from the CAT application form). Only candidates who clear the category-wise overall and sectional CAT percentile minimums (TBA for CAT 2026) are invited to register. After the PI, the final merit list is 55% normalised CAT score + 25% PI + 20% profile (academic 6, recent and relevant work experience 8, gender diversity 6).",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "Normalised CAT 2026 score",
+      "weight": 55,
+      "maxRaw": 55,
+      "poolNormalisation": "Normalised CAT score = candidate's CAT score divided by the maximum CAT score among candidates who applied to IIM Udaipur and attended PI (defined for the final merit list; the policy uses the same term for the pre-PI stage). CAT score, not percentile.",
+      "combine": "sum",
+      "components": [
+        {
+          "id": "cat_norm",
+          "label": "55% of normalised CAT score",
+          "input": "catScaledOverall",
+          "maxPoints": 55,
+          "rule": {
+            "type": "unknown",
+            "reason": "The normalising maximum (highest CAT score in the applicant pool) is not published."
+          },
+          "computable": false,
+          "note": "Uses the CAT score, not the percentile."
+        }
+      ]
+    },
+    {
+      "id": "profile",
+      "label": "Profile (from the CAT application form)",
+      "weight": 20,
+      "maxRaw": 20,
+      "poolNormalisation": null,
+      "combine": "sum",
+      "components": [
+        {
+          "id": "class10",
+          "label": "10th",
+          "input": "class10",
+          "maxPoints": 1,
+          "rule": {
+            "type": "unknown",
+            "reason": "The policy gives the maximum marks for this component (based on data filled in the CAT application form) but not how marks are awarded within it."
+          },
+          "computable": false,
+          "note": null
+        },
+        {
+          "id": "class12",
+          "label": "12th",
+          "input": "class12",
+          "maxPoints": 1,
+          "rule": {
+            "type": "unknown",
+            "reason": "The policy gives the maximum marks for this component (based on data filled in the CAT application form) but not how marks are awarded within it."
+          },
+          "computable": false,
+          "note": null
+        },
+        {
+          "id": "graduation",
+          "label": "Graduation",
+          "input": "graduation",
+          "maxPoints": 4,
+          "rule": {
+            "type": "unknown",
+            "reason": "The policy gives the maximum marks for this component (based on data filled in the CAT application form) but not how marks are awarded within it."
+          },
+          "computable": false,
+          "note": null
+        },
+        {
+          "id": "workex",
+          "label": "Work experience",
+          "input": "workexMonths",
+          "maxPoints": 8,
+          "rule": {
+            "type": "unknown",
+            "reason": "The policy gives the maximum marks for this component (based on data filled in the CAT application form) but not how marks are awarded within it."
+          },
+          "computable": false,
+          "note": "Work experience will be considered up to 31 January 2027."
+        },
+        {
+          "id": "gender",
+          "label": "Gender diversity",
+          "input": "gender",
+          "maxPoints": 6,
+          "rule": {
+            "type": "unknown",
+            "reason": "The policy gives the maximum marks for this component (based on data filled in the CAT application form) but not how marks are awarded within it."
+          },
+          "computable": false,
+          "note": null
+        }
+      ]
+    }
+  ],
   "poolNormalisation": null,
   "workedExample": null,
   "conflicts": [],
   "source": {
     "kind": "official",
-    "title": "IIM Udaipur - MBA Admission Policy (16th MBA Batch 2026-28)",
+    "title": "IIM Udaipur - MBA Admission Policy (17th MBA Batch 2027-29)",
     "url": "https://mba.iimu.ac.in/admissions/",
     "year": 2026,
-    "retrievedAt": "2026-12-01",
+    "retrievedAt": "2026-12-19",
     "quotes": [
-      "You can read below the approach of IIM Udaipur to prepare the admission list for its 16th MBA Batch (2026-28).",
-      "The shortlisting of the candidates will be based on the candidate’s CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details as provided in CAT application form).",
+      "You can read below the approach of IIM Udaipur to prepare the admission list for its 17th MBA Batch (2027-29). The planned batch size is 375.",
+      "Candidates who meet the minimum eligibility criteria which include both overall and sectional CAT percentile cut-offs as per their category will receive an email from the Admission Office to complete the mandatory online registration.",
+      "General TBA TBA TBA TBA",
+      "The shortlisting of the candidates will be based on the candidate’s CAT 2026 score and profile",
+      "Work experience will be considered up to 31st January 2027.",
+      "i) Pre-PI Weightage (Total Marks =75)",
+      "CAT 55% of Normalized CAT Score",
+      "Profile* 20",
+      "Profile Component Max Score A 10th 1 B 12th 1 C Graduation 4 D Work Experience 8 E Gender Diversity 6",
       "Normalised CAT Score*: 55% weightage",
       "Personal Interview (PI): 25% weightage",
       "Profile: 20% weightage",
       "*CAT Score of the candidate divided by maximum CAT Score among candidates who have applied to IIMU and attended PI. It is clarified that the CAT Score would be used and not the CAT Percentile.",
       "i. Academic Profile: 6",
-      "ii. Work Experience: 6",
-      "iii. Diversity: 8"
+      "ii. Recent and Relevant Work experience: 8",
+      "iii. Gender Diversity: 6"
     ]
   },
   "extraSources": []
