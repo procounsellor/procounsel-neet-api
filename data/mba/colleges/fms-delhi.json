@@ -48,16 +48,16 @@
   "officialCutoffs": [],
   "keyDates": {
     "applicationOpens": "2026-10-26",
-    "applicationDeadline": "2026-11-25",
+    "applicationDeadline": "2026-11-26",
     "examDate": null,
     "notes": "MBA Full-Time 2027-29 (CAT 2026 registration number required). Interviews: 2nd/3rd week of April 2027; result: 3rd/4th week of April 2027. Last date of admission / withdrawal: 31 Aug 2027 (bulletin). Application fee Rs 1000 (Rs 350 SC/ST/PwD).",
     "source": "https://fmsadmissions.co.in/"
   },
-  "nirf": {"year": 2025, "managementRank": null, "score": null, "note": "Not in NIRF 2025 Management ranks 1-100; 101-125 band not checked"},
+  "nirf": {"year": 2025, "managementRank": null, "score": null, "note": "Not in NIRF 2025 Management ranks 1-100 or the 101-125 band"},
   "sources": [
-    {"title": "FMS Information Bulletin MBA Full-Time (2027-2029) & Doctoral Programme", "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf", "retrievedAt": "2026-11-11", "supports": "fee 2027-29; intake (sanctioned + supernumerary seats); eligibility; selection process and weights; application fee"},
-    {"title": "FMS Delhi Final Placement Report, Batch of 2024-2026", "url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf", "retrievedAt": "2026-11-11", "supports": "median and average CTC 2024-26; placement statistics"},
-    {"title": "FMS / University of Delhi Online Admissions 2027 portal (linked from fms.edu)", "url": "https://fmsadmissions.co.in/", "retrievedAt": "2026-11-11", "supports": "key dates 2027-29 (application window, interview and result windows)"},
-    {"title": "NIRF India Rankings 2025: Management", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "retrievedAt": "2026-11-11", "supports": "not ranked in top 100"}
+    {"title": "FMS Information Bulletin MBA Full-Time (2027-2029) & Doctoral Programme", "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf", "retrievedAt": "2026-12-20", "supports": "fee 2027-29; intake (sanctioned + supernumerary seats); eligibility; selection process and weights; application fee"},
+    {"title": "FMS Delhi Final Placement Report, Batch of 2024-2026", "url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf", "retrievedAt": "2026-12-20", "supports": "median and average CTC 2024-26; placement statistics"},
+    {"title": "FMS / University of Delhi Online Admissions 2027 portal (linked from fms.edu)", "url": "https://fmsadmissions.co.in/", "retrievedAt": "2026-12-20", "supports": "key dates 2027-29 (application window, interview and result windows)"},
+    {"title": "NIRF India Rankings 2025: Management", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "retrievedAt": "2026-12-20", "supports": "not ranked in top 100"}
   ]
 }

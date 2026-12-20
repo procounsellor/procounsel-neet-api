@@ -80,9 +80,9 @@
   },
   "nirf": {"year": 2025, "managementRank": 9, "score": 71.96, "nirfInstituteId": "IR-M-I-1170", "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "note": "MDI's own NIRF 2026 data submission shows ID IR-M-S-113."},
   "sources": [
-    {"title": "MDI Gurgaon PGDM admissions page (PGP 2027-29)", "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm", "retrievedAt": "2026-11-11", "supports": "fee 2027-29; exams accepted; selection weights Stage I/II; key dates 2027-29"},
-    {"title": "MDI Gurgaon Final Placement Report, Batch of 2024-26", "url": "https://mdi.ac.in/resources/admin_uploads/announcement/17810688232026-Placement_compressed.pdf", "retrievedAt": "2026-11-11", "supports": "PGDM and PGDM-HRM median/average CTC 2024-26; batch sizes"},
-    {"title": "MDI Gurgaon NIRF 2026 submitted data (hosted on mdi.ac.in)", "url": "https://mdi.ac.in/resources/admin_uploads/about/nirf-2026.pdf", "retrievedAt": "2026-11-11", "supports": "sanctioned intake 570 (all 2-yr PG programmes)"},
-    {"title": "NIRF India Rankings 2025: Management", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "retrievedAt": "2026-11-11", "supports": "NIRF 2025 rank 9, score 71.96"}
+    {"title": "MDI Gurgaon PGDM admissions page (PGP 2027-29)", "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm", "retrievedAt": "2026-12-20", "supports": "fee 2027-29; exams accepted; selection weights Stage I/II; key dates 2027-29"},
+    {"title": "MDI Gurgaon Final Placement Report, Batch of 2024-26", "url": "https://mdi.ac.in/resources/admin_uploads/announcement/17810688232026-Placement_compressed.pdf", "retrievedAt": "2026-12-20", "supports": "PGDM and PGDM-HRM median/average CTC 2024-26; batch sizes"},
+    {"title": "MDI Gurgaon NIRF 2026 submitted data (hosted on mdi.ac.in)", "url": "https://mdi.ac.in/resources/admin_uploads/about/nirf-2026.pdf", "retrievedAt": "2026-12-20", "supports": "sanctioned intake 570 (all 2-yr PG programmes)"},
+    {"title": "NIRF India Rankings 2025: Management", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "retrievedAt": "2026-12-20", "supports": "NIRF 2025 rank 9, score 71.96"}
   ]
 }

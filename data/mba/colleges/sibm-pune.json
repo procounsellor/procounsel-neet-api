@@ -25,7 +25,7 @@
       "feeYear": "2026-28",
       "feeNote": "Academic fees for Indian students: Rs 6,55,000 per instalment x 4 instalments (2 per year) = Rs 26,20,000. Excludes refundable institute deposit (Rs 20,000) and hostel deposit (Rs 20,000), hostel (three-sharing, Rs 1,57,300 in year 1) and mess (Rs 59,800 per instalment in year 1); hostel/mess may rise up to 15% a year; government taxes extra.",
       "intake": null,
-      "intakeNote": "Official pages conflict: the SIBM mobile MBA page states intake '240 Students' while the desktop MBA page states '180 students' (both retrieved 2026-11-11). Reservations within intake: SC 15%, ST 7.5%, PwD 3%; international 15% and 2 Kashmiri-migrant seats above intake.",
+      "intakeNote": "Official pages conflict: the SIBM mobile MBA page states intake '240 Students' while the desktop MBA page states '180 students' (both re-checked 2026-12-20). Reservations within intake: SC 15%, ST 7.5%, PwD 3%; international 15% on the desktop MBA page (the mobile MBA page now states 25%; retrieved 2026-12-20) and 2 Kashmiri-migrant seats above intake.",
       "medianSalary": 2700000,
       "averageSalary": 2818000,
       "salaryYear": "2024-26 batch final placements (Campus Recruitment Programme 2025)",
@@ -70,7 +70,7 @@
     "applicationOpens": null,
     "applicationDeadline": "2026-12-12",
     "examDate": "2026-12-13",
-    "notes": "For MBA 2027-29: SNAP registration & payment closes 25 Nov 2026; SNAP CBT dates 13, 19 and 26 Dec 2026 (best of up to 3 attempts); SNAP result 12 Jan 2027; SIBM programme registration closes 12 Dec 2026; shortlist 19 Jan 2027; GE-PI slot booking 20-24 Jan 2027; GE-PI 3-7 & 10-14 Feb 2027 (online); first merit list 26 Feb 2027; fee deadline 13 Mar 2027; programme starts 2 Jun 2027.",
+    "notes": "For MBA 2027-29: SNAP registration & payment closed 30 Nov 2026; SNAP CBT dates 13, 19 and 26 Dec 2026 (best of up to 3 attempts); SNAP result 12 Jan 2027; SIBM programme registration closes 12 Dec 2026; shortlist 19 Jan 2027; GE-PI slot booking 20-24 Jan 2027; GE-PI 3-7 & 10-14 Feb 2027 (online); first merit list 26 Feb 2027; fee deadline 13 Mar 2027; programme starts 2 Jun 2027.",
     "source": "https://sibm.edu/mba_importantdates"
   },
   "nirf": {
@@ -84,43 +84,43 @@
     {
       "title": "SIBM Pune - Fees Structure Batch 2026-2028 (MBA)",
       "url": "https://sibm.edu/mobile/assets/mobile/pdf/mbafee2026-28.pdf",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-12-20",
       "supports": "fee 2026-28"
     },
     {
       "title": "SIBM Pune Placement Report - Campus Recruitment Programme 2025 (MBA batch 2024-26)",
       "url": "https://sibm.edu/mobile/assets/pdf/CRPReport2025.pdf",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-12-20",
       "supports": "median, average, highest CTC 2024-26"
     },
     {
       "title": "SIBM Pune MBA important dates (SNAP 2026)",
       "url": "https://sibm.edu/mba_importantdates",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-12-20",
       "supports": "key dates 2027-29 admission"
     },
     {
       "title": "SIBM Pune MBA page (mobile) - intake 240",
       "url": "https://sibm.edu/mobile/mba",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-12-20",
       "supports": "intake (conflicting value 240)"
     },
     {
       "title": "SIBM Pune MBA programme overview (desktop) - intake 180, specialisations, selection steps",
       "url": "https://www.sibm.edu/mba",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-12-20",
       "supports": "intake (conflicting value 180); specialisations; selection steps"
     },
     {
       "title": "SNAP 2026 official site - GE-PI structure and final merit weightage",
       "url": "https://www.snaptest.org/blogs/whats-next-after-clearing-snap-ge-pi-structure-and-timelines",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-12-20",
       "supports": "selection weightage SNAP 50 / GE 10 / PI 40"
     },
     {
       "title": "NIRF India Rankings 2025 - Management",
       "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html",
-      "retrievedAt": "2026-11-11",
+      "retrievedAt": "2026-12-20",
       "supports": "NIRF 2025 rank 11, score 67.90"
     }
   ]
