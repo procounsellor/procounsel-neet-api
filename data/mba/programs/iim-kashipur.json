@@ -23,16 +23,16 @@
       "intake": null,
       "intakeNote": null,
       "intakeSource": null,
-      "medianSalary": 1446950,
-      "medianSalaryYear": 2025,
-      "salaryNote": "Median CTC, audited final placement report 2023-25 (graduating 2025); MBA and MBA (Analytics) combined; figure read from page images.",
+      "medianSalary": 1650000,
+      "medianSalaryYear": 2026,
+      "salaryNote": "Median CTC, audited final placement report 2024-26 (graduating 2026); MBA and MBA (Analytics) combined, 394 students; figure read from page images.",
       "salarySource": {
         "kind": "official",
-        "title": "IIM Kashipur Final Placement Report 2023-25 (Audited, Infomerics Analytics & Research)",
-        "url": "https://www.iimkashipur.ac.in/uploads/report/176597088439.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "2. SALARY DATA — 'Median 1446950' (CTC; Data 433); highlights page: 'Median INR 14.46 LPA'. Transcribed from page images (tables are images, not extractable text). NOTE: report covers MBA and MBA (Analytics) together. NIRF 2025 cross-check: 1503084 for graduates of 2023-24."
+        "title": "IIM Kashipur Final Placement Report 2024-26 (Audited, Infomerics Analytics & Research)",
+        "url": "https://www.iimkashipur.ac.in/uploads/report/179467937352.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-20",
+        "quote": "Re: Audit of Placement Report for the batch 2024-2026 of Master in Business Administration and Master in Business Administration (Analytics) Programs. 2. SALARY DATA — 'Median 1650000' (CTC); sector table 'Total 3267279 970000 1661575 1650000 394'; highlights page: 'Median INR 16.5 LPA'. [Tables and highlights are page images, transcribed visually; the report covers MBA and MBA (Analytics) together.]"
       }
     }
   ],

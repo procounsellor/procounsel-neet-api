@@ -15,6 +15,15 @@ IIM's site was last searched for a newer policy, which this script does not do. 
 changed (a new batch's fees, a new placement report) and needs a person to
 update the figures, not a new date.
 
+Numbers are matched against the document with spaces and thousands separators
+removed, so "27,50,000" and "2750000" or a figure split across PDF text runs
+still match; words are also looked for with spaces removed, because some PDFs
+extract as letter-spaced text. A PDF with no text layer (a scan) is reported as "no_text", never
+as "changed": its figures can only be checked by reading the page image. The
+same goes for a quote whose [note] says it was transcribed from a page image.
+Google Drive share links are fetched through Drive's public download link,
+because the share link itself returns a viewer page, not the document.
+
     python -I scripts/mba/reverify_sources.py [--apply] [--only iim-rohtak,...]
 """
 from __future__ import annotations
@@ -36,8 +45,13 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 WORD_SHARE = 0.90
 
 
+def download_url(url: str) -> str:
+    m = re.match(r"https://drive\.google\.com/file/d/([\w-]+)", url)
+    return f"https://drive.google.com/uc?export=download&id={m.group(1)}" if m else url
+
+
 def fetch_text(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    req = urllib.request.Request(download_url(url), headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as r:  # noqa: S310 (official https sources only)
         body = r.read()
     if body[:5] == b"%PDF-":
@@ -77,20 +91,31 @@ def check(src: dict, cache: dict) -> tuple[str, str]:
     if url not in cache:
         try:
             text = fetch_text(url)
-            cache[url] = (set(words(text)), set(numbers(text)))
+            flat = re.sub(r"[\s,]", "", text)
+            cache[url] = (set(words(text)), flat, len(text.strip()))
         except Exception as e:  # noqa: BLE001
             cache[url] = e
     doc = cache[url]
     if isinstance(doc, Exception):
         return "fetch_error", str(doc)[:80]
+    if doc[2] < 50:
+        return "no_text", "no text layer (scanned PDF?): check the page image by eye"
     q = re.sub(r"\[[^\]]*\]", " ", " ".join(quotes))
     miss_n = [n for n in numbers(q) if n not in doc[1]]
     qw = words(q)
-    miss_w = [w for w in qw if w not in doc[0]]
+    flat_lower = doc[1].lower()
+    # Letter-spaced PDF text ("P L A C E M E N T") only matches once spaces are gone.
+    miss_w = [w for w in qw if w not in doc[0] and w not in flat_lower]
+    failed = ""
     if miss_n:
-        return "changed", f"numbers not found: {', '.join(miss_n[:6])}"
-    if qw and len(miss_w) > (1 - WORD_SHARE) * len(qw):
-        return "changed", f"{len(miss_w)}/{len(qw)} words not found"
+        failed = f"numbers not found: {', '.join(miss_n[:6])}"
+    elif qw and len(miss_w) > (1 - WORD_SHARE) * len(qw):
+        failed = f"{len(miss_w)}/{len(qw)} words not found"
+    if failed and re.search(r"\[[^\]]*transcrib", " ".join(quotes), re.I):
+        # The quote says its figures were read from a page image, so the text layer cannot confirm them.
+        return "no_text", f"{failed}; quote was transcribed from a page image: check it by eye"
+    if failed:
+        return "changed", failed
     return "ok", ""
 
 
