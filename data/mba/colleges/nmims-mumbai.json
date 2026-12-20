@@ -15,7 +15,7 @@
       "specialisations": [],
       "feeTotal": 2700000,
       "feeYear": "2026-28",
-      "feeNote": "Official handout (NMAT 2026, admission batch 2027) lists the MBA Mumbai fee as INR 13,50,000 per annum for academic year 2026-28 'for information only'; total shown is 2 x per-annum figure. Fee for the 2027 intake (A.Y. 2027-28) will be intimated in the offer letter. Hostel not included. (MBA HR Mumbai: INR 12,75,000 per annum.)",
+      "feeNote": "Official handout (NMAT 2026, admission batch 2027) lists the MBA Mumbai fee as INR 13,50,000 per annum for academic year 2026-28 'for information only'; total shown is 2 x per-annum figure. Fee for the 2027 intake (A.Y. 2027-28) will be intimated in the offer letter. The handout does not state hostel charges. (MBA HR Mumbai: INR 12,75,000 per annum.)",
       "intake": 600,
       "intakeNote": "MBA Mumbai seats for the 2025-2026 batch per NMIMS NMAT 2025 admission handout (subject to statutory approvals); 30% of seats offered to female candidates. Not restated in the NMAT 2026 handout.",
       "medianSalary": null,
@@ -47,9 +47,9 @@
   },
   "nirf": {"year": 2025, "managementRank": 24, "score": 60.99, "nirfInstituteId": "IR-M-N-10", "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "note": "Ranked entity is SVKM's Narsee Monjee Institute of Management Studies (the university), not SBM Mumbai alone."},
   "sources": [
-    {"title": "NMIMS Admission Handout for Management Programs (NMAT 2026), batch 2027", "url": "https://nmat.nmims.edu/docs/Handout-Admission-NMAT-2026-Final.pdf", "retrievedAt": "2026-11-11", "supports": "fee per annum 2026-28; exams; selection process; key dates"},
-    {"title": "NMIMS Admission Handout for Management Programs (NMAT MBA 2025)", "url": "https://nmat.nmims.edu/docs/NMAT-New-Handout-2025.pdf", "retrievedAt": "2026-11-11", "supports": "intake 600 (2025-26 batch)"},
-    {"title": "SBM NMIMS Mumbai Final Placement Report 2025-26 (MBA Core & MBA HR)", "url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf", "retrievedAt": "2026-11-11", "supports": "average CTC 2024-26"},
-    {"title": "NIRF India Rankings 2025: Management", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "retrievedAt": "2026-11-11", "supports": "NIRF rank/score"}
+    {"title": "NMIMS Admission Handout for Management Programs (NMAT 2026), batch 2027", "url": "https://nmat.nmims.edu/docs/Handout-Admission-NMAT-2026-Final.pdf", "retrievedAt": "2026-12-20", "supports": "fee per annum 2026-28; exams; selection process; key dates"},
+    {"title": "NMIMS Admission Handout for Management Programs (NMAT MBA 2025)", "url": "https://nmat.nmims.edu/docs/NMAT-New-Handout-2025.pdf", "retrievedAt": "2026-12-20", "supports": "intake 600 (2025-26 batch)"},
+    {"title": "SBM NMIMS Mumbai Final Placement Report 2025-26 (MBA Core & MBA HR)", "url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf", "retrievedAt": "2026-12-20", "supports": "average CTC 2024-26"},
+    {"title": "NIRF India Rankings 2025: Management", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "retrievedAt": "2026-12-20", "supports": "NIRF rank/score"}
   ]
 }
