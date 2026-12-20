@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Stage II: Shortlisting for Personal Interview (PI)",
   "status": "previous_policy",
-  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimmumbai.ac.in/admissions/ ('Admission for MBA (Batch 2026-2028) has been closed'); the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA admission policy found on 2026-12-01: the iimmumbai.ac.in/admissions page still links only admission-policy-2026-MBA.pdf (and older 2024/2025 files); guessed URLs admission-policy-2027-MBA.pdf under /admissions/assets/ and /admission-2027/assets/ return 404. Using the 2026-28 (CAT 2025) policy.",
+  "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy. The MBA tab of iimmumbai.ac.in/admissions/ now only says 'Admission for MBA (Batch 2026-2028) has been closed.' and links no MBA admission policy at all (the policy buttons are commented out of the page). The 2026-28 document cited below is no longer linked but still loads at its address, and its quoted text is unchanged. No 2027-29 (CAT 2026) MBA admission policy found on 2026-12-01: the iimmumbai.ac.in/admissions page then linked only admission-policy-2026-MBA.pdf (and older 2024/2025 files); guessed URLs admission-policy-2027-MBA.pdf under /admissions/assets/ and /admission-2027/assets/ return 404. Using the 2026-28 (CAT 2025) policy.",
   "commonProcess": null,
   "formulaSummary": "After the Stage I minimum sectional and overall CAT percentiles, PI calls are made on CAT score alone (100%), category-wise; academics and work experience (APWE) count only in final selection (CAT 60, PI 20, APWE 20).",
   "parts": [
@@ -41,7 +41,7 @@
     "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
     "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
     "year": 2025,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "Admission Policy for the MBA Programme (Batch 2026-2028)",
       "Candidates will be shortlisted based on CAT 2025 score and concerned reservation category.",
@@ -51,5 +51,16 @@
       "CAT 2025 Score 60 Personal Interview (PI) 20 Academic Performance & Work Experience Score 20"
     ]
   },
-  "extraSources": []
+  "extraSources": [
+    {
+      "kind": "official",
+      "title": "IIM Mumbai - Admissions page (MBA tab)",
+      "url": "https://iimmumbai.ac.in/admissions/",
+      "year": 2026,
+      "retrievedAt": "2026-12-20",
+      "quotes": [
+        "Admission for MBA (Batch 2026-2028) has been closed."
+      ]
+    }
+  ]
 }

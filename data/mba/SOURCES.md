@@ -76,7 +76,7 @@ Notes on 2017–2023:
 | IIM | Latest official document found | Batch | Publishes category-wise sectional + overall CAT percentile cutoffs? |
 |---|---|---|---|
 | Ahmedabad | https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf | PGP 2027-29 (CAT 2026) | **Yes.** Table 4 gives non-PwD and PwD cutoffs: General/EWS overall 95 and sectional 85; NC-OBC 90/80; SC 85/75; ST 75/65. PwD: 85/75, 80/70, 75/65, 65/55. Verified from the PDF. |
-| Bangalore | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf (process page: https://www.iimb.ac.in/admissions/pgp-admissions/admission-process) | PGP 2027-29 | **Yes**: Annexure I gives the cut-offs used for the 2026-28 batch (CAT 2025), e.g. General VARC 80 / DILR 75 / QA 75 / aggregate 85. Verified in Phase D: the PDF downloads with a browser User-Agent (see §5). |
+| Bangalore | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf (27 Oct 2026 copy, linked from https://www.iimb.ac.in/admissions/pgp-admissions since the 2026-12-20 re-check; process page: https://www.iimb.ac.in/admissions/pgp-admissions/admission-process) | PGP 2027-29 | **Yes**: Annexure I gives the cut-offs used for the 2026-28 batch (CAT 2025), e.g. General VARC 80 / DILR 75 / QA 75 / aggregate 85. Verified in Phase D: the PDF downloads with a browser User-Agent (see §5). |
 | Calcutta | https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates (HTML page; no PDF link found) | MBA 2027-29 (CAT 2026) | **Yes.** Table 1, for example OPEN: VARC ≥80, DILR ≥80, QA ≥75, overall ≥85; also EWS, NC-OBC, SC, ST and PwD rows. The policy says actual cutoffs may be much higher. |
 | Lucknow | https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf | MBA / MBA-ABM / MBA-SM 2027-29 (CAT 2026), checked 2026-12-13. | **Yes**, in the 2027-29 policy (Table 1), unchanged from 2026-28. Example: MBA General VARC/DILR/QA 85 each, total 90. |
 | Kozhikode | https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf | PGP 2027-29 (CAT 2026), uploaded 8 Dec 2026. The 2026-28 PDF now returns 404. | **Yes**, in the 2027-29 policy. Overall and sectional by category, for example GEN 85/75, OBC-NCL/EWS 75/65, SC 65/55, ST/PwD 55/45, plus Class X and XII minimums. |
@@ -103,7 +103,7 @@ Retrieved **2026-11-11** from each IIM's own admission policy, fee page, or fina
 |---|---|---|---|---|
 | IIM Ahmedabad | 2027-29 | https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf | no | overall + sectional; 10 records |
 | IIM Amritsar | 2026-28 | https://iimamritsar.ac.in/academics/mba/admission | no | overall + sectional; 10 records |
-| IIM Bangalore | 2026-28 | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf | no | overall + sectional; 10 records |
+| IIM Bangalore | 2026-28 | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf (27 Aug copy; the 27 Oct copy PGP-admissions-process-2027.pdf has the same table, PwD renamed PwBD) | no | overall + sectional; 10 records |
 | IIM Bodh Gaya | 2026-28 | https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf | no | overall + sectional; 10 records |
 | IIM Calcutta | 2027-29 | https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates | no | overall + sectional; 10 records |
 | IIM Indore | 2026-28 | https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf | no | overall + sectional; 10 records |
@@ -310,7 +310,7 @@ Each row also carries a short verbatim `quote`.
 | Institute | Programme | Batch | Stage | General overall (sectional) | Source |
 |---|---|---|---|---|---|
 | DoMS IISc Bangalore | M.Mgt | 2026-28 | shortlisting | 98.85 | https://www.iisc.ac.in/wp-content/uploads/2026/04/MMgt_cutoff_2026.pdf |
-| VGSoM IIT Kharagpur | MBA | 2026-28 | shortlisting | 90 | https://som.iitkgp.ac.in/MBA/selectionprocess.php |
+| VGSoM IIT Kharagpur | MBA | 2027-29 (2026-28 rows kept) | shortlisting | 90 | https://som.iitkgp.ac.in/MBA/selectionprocess.php |
 | Goa Institute of Management | PGDM (core) | 2025-27 | final | 90 | https://gim.ac.in/sites/default/files/inline-files/Mandatory%20Disclosure-2025-26.pdf |
 | SPJIMR | PGDM | 2027-29 | minimum_to_apply | 85 (75 each section; same for all categories) | https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf |
 | IIT Jodhpur SME | MBA | 2026-28 | shortlisting | 80 (55 sectional), with category rows | https://www.iitj.ac.in/PageImages/Gallery/03-2026/Cutoffs-for-shortlisting-candidates-for-the-Personal-Interview-2026-639088599885932754.pdf |
@@ -330,10 +330,13 @@ Caveats:
 - **Sectional values.** A single "sectional" value is written to each of VARC, DILR and QA.
 
 ### 6.2 Checked, no official CAT cutoff (`index.json` → `checkedNoOfficialCutoff`)
+- **Composite-score cut-offs, not CAT percentiles** (moved on 2026-12-20 to `index.json` → `officialNonPercentileCutoff`; values in `colleges/*.json` `officialCutoffs`):
+  - FMS Delhi (shortlisting notices for 2026-28 and 2025-27, composite out of 100 + 5 for women)
+  - SJMSOM IIT Bombay (composite score)
+  - DMS IIT Delhi (shortlisting index; dms.iitd.ac.in was reachable on 2026-12-20)
 - **No CAT cutoff published:**
-  - FMS Delhi
   - MDI Gurgaon
-  - SJMSOM IIT Bombay and DoMS IIT Madras. Both publish only composite-score shortlisting.
+  - DoMS IIT Madras. It publishes only composite-score shortlisting (no `colleges/` file yet).
   - DoMS IIT Roorkee
   - IIT (ISM) Dhanbad
   - IIT Mandi
@@ -350,7 +353,6 @@ Caveats:
 - **IMT Hyderabad:** the 90 figure appears only in a marketing blog FAQ on the institute's blog subdomain. That is not an admission policy or notice, so it is not recorded.
 - **Could not be verified** because the hosts fail TLS checks and no archive copy exists:
   - **IIFT.** It now admits through CAT. The cutoffs would be in the application-portal PDF on applyadmission.net.
-  - **DMS IIT Delhi.** The 2026 shortlisting-criteria PDF. Only its Admission Index weightages were readable.
 - **XIM Bhubaneswar:** says it posts its cutoffs in February. The notice was not reachable. Re-check after February 2027.
 - **XLRI:** does not accept CAT.
 
@@ -422,9 +424,9 @@ Retrieved **2026-11-11**. Sources are the institute's own website, brochures, fe
 | PUMBA | first-year fee by category, exams | MBA admission instructions A.Y. 2026-27 | https://www.pumba.in/pdf/Instructions%20for%20Candidate%20seeking%20admission%20to%20MBA%20A.Y.2026-27_31072026.pdf |
 | PUMBA | average 2022-24 | Placement Report 2022-24 (14 Oct 2024) | https://www.pumba.in/pdf/Placement%20Report%20(2022-24)_14102024.pdf |
 | PUMBA | CAP 2026 Round I/IV closing scores | State CET Cell MBA 2026 portal | https://mba2026.mahacet.org.in/mba_26/home |
-| IMI Delhi | fee 2025-27, intake | IMI Delhi Mandatory Disclosure | https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793358009954_file.pdf |
+| IMI Delhi | earlier fees (2025-27, 2024-26), intake | IMI Delhi Mandatory Disclosure | https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793358009954_file.pdf |
 | IMI Delhi | median/average 2024-26 (PGDM) | Final Placement Report 2024-26 | https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf |
-| IMI Delhi | exams, selection, 2027 dates | PGDM admissions | https://admission.imi.edu/delhi/ |
+| IMI Delhi | exams, selection, 2027 dates, fee ₹24.03 L (2027 intake) | PGDM admissions | https://admission.imi.edu/delhi/ |
 | Great Lakes Chennai | fee 2026-28 | PGDM fee structure | https://www.greatlakes.edu.in/chennai/pgdm/fees |
 | Great Lakes Chennai | exams, selection, 2027 dates | PGDM admissions | https://www.greatlakes.edu.in/chennai/pgdm/admissions |
 | Great Lakes Chennai | average, Class of 2026 | PGDM placement report | https://www.greatlakes.edu.in/chennai/pgdm/placement-report |
@@ -446,7 +448,6 @@ Retrieved **2026-11-11**. Sources are the institute's own website, brochures, fe
   - FMS: about ₹65,075 × 4 semesters.
 - **First-year fee only:** JBIMS and PUMBA (`feeTotal: null`; category-wise amounts are in `feeNote`).
 - **Fee not for the 2027-29 batch:**
-  - IMI: fee is for 2025-27.
   - IIFT: fee is for 2026-28.
   - KJSIM: fee is for 2026-28.
   - DMS: the fee is tuition only.
@@ -461,9 +462,9 @@ Retrieved **2026-11-11**. Sources are the institute's own website, brochures, fe
   - **SIBM intake is `null`:** SIBM's mobile page says 240 and its desktop page says 180.
   - **Not found:** DMS, SJMSOM, XLRI, PUMBA, BIMM.
 - **Cutoffs:**
-  - **Composite scores, not CAT percentiles:** SJMSOM (composite-score cutoffs) and DMS (shortlisting-index cutoffs). Their rows carry a `metric` note.
+  - **Composite scores, not CAT percentiles:** SJMSOM (composite-score cutoffs), DMS (shortlisting-index cutoffs) and FMS (composite-score cutoffs for 2026-28 and 2025-27, added 2026-12-20). Their rows carry a `metric` note.
   - **Published by the State CET Cell, not the institute:** the JBIMS and PUMBA CAP cutoffs. The JBIMS cutoff file name says "2025_26" but the document is titled A.Y. 2026-27.
-  - **Not published:** FMS, MDI, XLRI, IIFT, IMT, NMIMS, IMI and Great Lakes publish no cutoffs.
+  - **Not published:** MDI, XLRI, IIFT, IMT, NMIMS, IMI and Great Lakes publish no cutoffs.
 - **SNAP weights (SIBM, SCMHRD):** the 50/10/40 GE-PI weights come from the official SNAP site, not from the institutes' own pages.
 
 ## 8. Low CAT bands (70 / 60) additions and specialisation coverage (`cat-cutoffs/`, `specialisations.json`)
@@ -712,13 +713,19 @@ run `python -m scripts.mba.validate_composite`.
   note. IIM Nagpur's site could not be opened that day.
 - Same pass: `programs/iim-indore.json` and `programs/iim-amritsar.json` minimums now cite the 2027-29 policies
   (values unchanged from 2026-28).
+- Re-checked on 2026-12-20: no new 2027-29 policy among the `previous_policy` / `not_published` files; their
+  quotes were re-read from that day's copies and `retrievedAt` bumped where they matched. IIM Bangalore's page now
+  links the 27 Oct 2026 copy (PGP-admissions-process-2027.pdf); for CAT 2026 it states only a positive raw score in
+  every section, and its Annexure I percentiles are the 2026-28 (CAT 2025) cut-offs. IIM Nagpur's Admission
+  Updates page moved to https://www.iimnagpur.ac.in/admission-updates/. The JAP 2027 portal now has General
+  Instructions (PI shortlist "based on CAT 2026 scores (as mentioned in Table 1)") but not the policy itself.
 
 | File | Status | Batch | Source |
 |---|---|---|---|
 | `cap-2026` | previous_policy | 2026-28 | https://drive.google.com/file/d/18yXx3AiYHVPpiwwSLIM0FBgOuWGFWL8g/view?usp=sharing |
 | `iim-ahmedabad` | published | 2027-29 | https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf |
 | `iim-amritsar` | published | 2027-29 | https://iimamritsar.ac.in/academics/mba/admission |
-| `iim-bangalore` | published | 2027-29 | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf |
+| `iim-bangalore` | published | 2027-29 | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf |
 | `iim-bodh-gaya` | previous_policy | 2026-28 | https://iimbg.ac.in/wp-content/uploads/2026/04/IIMBG_MBA_Admission-Policy_2026-28.pdf |
 | `iim-calcutta` | published | 2027-29 | https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates |
 | `iim-indore` | published | 2027-29 | https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf |

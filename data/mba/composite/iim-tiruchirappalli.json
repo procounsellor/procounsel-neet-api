@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Criteria for Shortlisting for PI & WAT (JAP 2026)",
   "status": "previous_policy",
-  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimtrichy.ac.in/en/pgpm-admin-criteria (JAP 2027 portal has General Instructions only, policy 'to be published'); the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Tiruchirappalli coordinates JAP 2027, but its portal (https://jap2027.iimtrichy.ac.in/) carries only a welcome note and the PGPM admission-criteria page (https://www.iimtrichy.ac.in/en/pgpm-admin-criteria) still shows 'MBA Admission Policy: PGPM 2026-28 Batch'; no 2027-29 policy found on 2026-12-01.",
+  "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimtrichy.ac.in/en/pgpm-admin-criteria (JAP 2027 portal has General Instructions only, policy 'to be published'); the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Tiruchirappalli coordinates JAP 2027, but its portal (https://jap2027.iimtrichy.ac.in/) carries only a welcome note and the PGPM admission-criteria page (https://www.iimtrichy.ac.in/en/pgpm-admin-criteria) still shows 'MBA Admission Policy: PGPM 2026-28 Batch'; no 2027-29 policy found on 2026-12-01.",
   "commonProcess": "JAP 2026",
   "formulaSummary": "IIM Tiruchirappalli shortlists for the PI on CAT percentile alone (100% CAT), subject to minimum sectional and overall percentiles by category; the 52% CAT / 20% PI / 10% work experience / 2% Class 10 / 3% Class 12 / 5% UG / 6% gender / 2% academic diversity composite is for final admission only.",
   "parts": [
@@ -43,7 +43,7 @@
     "title": "IIM Tiruchirappalli - MBA Admission Policy: PGPM 2026-28 Batch",
     "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
     "year": 2026,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "MBA Admission Policy: PGPM 2026-28 Batch",
       "A. Criteria for Shortlisting for PI & WAT",
@@ -60,7 +60,7 @@
       "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
       "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
       "year": 2025,
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-20",
       "quotes": [
         "A shortlist of candidates in each category (GEN, EWS, NC-OBC, SC, ST, PwD) will be prepared based on the CAT 2025 scores for participation in the Personal Interview (PI) process."
       ]
@@ -70,7 +70,7 @@
       "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
       "url": "https://jap2027.iimtrichy.ac.in/",
       "year": 2026,
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-20",
       "quotes": [
         "Please keep visiting the official website for the admission policy and important updates."
       ]

@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Phase 1: Shortlisting for Personal Interview (PI)",
   "status": "previous_policy",
-  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimshillong.ac.in/admission-process/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No PGP 2027-29 (CAT 2026) admission process found on 2026-12-01: the official PGP admission-process page (iimshillong.ac.in/pgp/admission-process) links only PGP-2026-28-Admission-Process.pdf (2025/12 and 2026/01 uploads) and the 2026-28 overseas document; guessed 2027-29 upload URLs return 404. Using the 2026-28 (CAT 2025) document (2026/01 upload).",
+  "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimshillong.ac.in/admission-process/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No PGP 2027-29 (CAT 2026) admission process found on 2026-12-01: the official PGP admission-process page (iimshillong.ac.in/pgp/admission-process) links only PGP-2026-28-Admission-Process.pdf (2025/12 and 2026/01 uploads) and the 2026-28 overseas document; guessed 2027-29 upload URLs return 404. Using the 2026-28 (CAT 2025) document (2026/01 upload).",
   "commonProcess": null,
   "formulaSummary": "Composite Score = 65% x total CAT 2025 percentile + 35% x NARS, where NARS = ARS / average of the top 50 ARS among applicants and ARS = Class 10 (up to 10) + Class 12 (up to 10) + graduation (up to 10) + work experience (up to 14); candidates are then ranked within academic-discipline x category x gender quotas.",
   "parts": [
@@ -203,7 +203,7 @@
     "title": "IIM Shillong - PGP (2026-28) Admissions Process",
     "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
     "year": 2026,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "PGP (2026-28) Admissions Process",
       "Post Step 1, Composite Scores will be calculated for eligible candidates. This score is based on the total CAT percentile and normalized application rating score (NARS), having a weightage of 65% and 35%, respectively.",

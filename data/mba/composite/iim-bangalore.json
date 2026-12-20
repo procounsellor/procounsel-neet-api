@@ -8,7 +8,7 @@
   "status": "published",
   "statusReason": null,
   "commonProcess": null,
-  "formulaSummary": "Pre-PI score (out of 100) = CAT 55 (VARC 19 + DILR 21 + QA 15) + Class 10 score 10 + Class 12 score 10 + bachelor's score 10 + work experience / professional course 10 + gender diversity 5; academic (and professional-course) scores are standardised against the applicant pool as max[0, min{wt, wt/2 + ((val - mean)/sd) x wt/6}]; work experience = 10x/36 for 0 < x < 36 months and 10 for 36+ months (higher of work experience and professional-course score). Only candidates who clear the sectional/overall CAT percentile minimums and have a positive raw score in every CAT 2026 section are scored.",
+  "formulaSummary": "Pre-PI score (out of 100) = CAT 55 (VARC 19 + DILR 21 + QA 15) + Class 10 score 10 + Class 12 score 10 + bachelor's score 10 + work experience / professional course 10 + gender diversity 5; academic (and professional-course) scores are standardised against the applicant pool as max[0, min{wt, wt/2 + ((val - mean)/sd) x wt/6}]; work experience = 10x/36 for 0 < x < 36 months and 10 for 36+ months (higher of work experience and professional-course score). Only candidates in the first shortlist are scored; for CAT 2026 the only stated floor is a positive raw score in every section (the percentile table in Annexure I is the cut-off applied to CAT 2025 for the 2026-28 batch, given for reference).",
   "parts": [
     {
       "id": "cat",
@@ -161,16 +161,18 @@
   "poolNormalisation": "Standardization against the applicant pool (see parts). In addition, the top ten candidates (within the first shortlist) by CAT total score, by adjusted bachelor's score in each of commerce, arts and science, and by professional (CA/ICWA/CS) score automatically qualify for PI. Shortlisting is category-wise on the pre-PI score.",
   "workedExample": null,
   "conflicts": [
-    "IIMB also hosts an earlier copy at https://www.iimb.ac.in/sites/default/files/inline-files/pgp-admissions-process-2027.pdf (PDF dated 3 Aug 2026) that says 'normalized' where the 27 Aug 2026 version used here says 'standardized'; weights and formulas are otherwise identical."
+    "IIMB hosts three copies of the 2027-29 procedure. The PGP admissions page now links the 27 Oct 2026 copy used here (PGP-admissions-process-2027.pdf). An unlinked 27 Aug 2026 copy (PGP-admissions-process_2027.pdf) differs only in saying 'PwD' where the 27 Oct copy says 'PwBD'. An earlier 3 Aug 2026 copy (pgp-admissions-process-2027.pdf) also says 'normalized' where the later copies say 'standardized'. Weights and formulas are identical in all three."
   ],
   "source": {
     "kind": "official",
     "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
-    "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+    "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
     "year": 2026,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "Only candidates obtaining a minimum raw score that is positive in all sections of CAT",
+      "The percentile cut-off scores for admission, applied to CAT 2025, are shown in Table 1 in Annexure I.",
+      "Cut-offs for the batch of 2026-28, based on CAT 2025",
       "The weights for different components at the pre-PI stage are as follows : CAT = 55 , 10th board score = 10, 12th board score = 10, Bachelor's score = 10, Work experience / Professional course = 10, Gender diversity = 5.",
       "The 55 points for CAT are derived from performance in each of the three sections as follows: Verbal and Reading Comprehension (VARC) - 19 points, Data Interpretation and Logical Reasoning (DILR) - 21 points, and Quantitative Aptitude (QA) - 15 points.",
       "The gender diversity component is applicable only for computing the pre-PI score and is not used in the next stage.",

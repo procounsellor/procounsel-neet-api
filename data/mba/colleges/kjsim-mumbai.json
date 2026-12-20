@@ -45,14 +45,15 @@
   "officialCutoffs": [],
   "keyDates": {
     "applicationOpens": null,
-    "applicationDeadline": null,
+    "applicationDeadline": "2027-01-20",
     "examDate": null,
-    "notes": "2027-29 admissions open; early-bird scholarship deadline 7 Dec 2026 (11:59 PM). Shortlisting/WAT/PSA-PI dates for 2027-29 not yet published (page still lists the 2026 cycle: WAT 16-18 Feb 2026, PSA-PI 20 Feb - 8 Mar 2026).",
+    "notes": "2027-29 admissions open; application deadline for MBA, MBA-HCM, MBA-SM and MBA-MC 20 Jan 2027 (11:59 PM); early-bird scholarship deadline 7 Dec 2026 (11:59 PM). Shortlisting/WAT/PSA-PI dates for 2027-29 not yet published (page still lists the 2026 cycle: WAT 16-18 Feb 2026, PSA-PI 20 Feb - 8 Mar 2026).",
     "source": "https://kjsim.somaiya.edu/en/admission/mba/"
   },
   "nirf": {"year": 2025, "managementRank": 65, "score": 51.28, "nirfInstituteId": "IR-M-S-220", "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"},
   "sources": [
     {"title": "KJSIM MBA Admission 2027-29 page", "url": "https://kjsim.somaiya.edu/en/admission/mba/", "retrievedAt": "2026-11-11", "supports": "fee 2026-28; intake 600; exams; selection process and weightage; early-bird deadline"},
+    {"title": "KJSIM MBA Admission 2027-29 page - Important Dates (re-checked)", "url": "https://kjsim.somaiya.edu/en/admission/mba/", "retrievedAt": "2026-12-20", "kind": "official", "supports": "application deadline 20 Jan 2027", "quote": "Application Deadline for MBA, MBA-HCM, MBA-SM, MBA-MC Programmes 20 th January 2027 till 11:59 PM OPEN (All Categories: Resident Indian, NRI, OCI, FN, CIWGC)"},
     {"title": "KJSIM Current Placement Highlights", "url": "https://kjsim.somaiya.edu/en/current-placement-highlights/", "retrievedAt": "2026-11-11", "supports": "median CTC 2024-26; highest; recruiters"},
     {"title": "KJSIM Placement Brochure 2026-27", "url": "https://kjsim-files.somaiya.edu/Placements/2026/KJSIM_Placement_Brochure_2026-27.pdf", "retrievedAt": "2026-11-11", "supports": "2024-26 top-percentile averages; audit awaited"},
     {"title": "NIRF India Rankings 2025: Management", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "retrievedAt": "2026-11-11", "supports": "NIRF rank/score"}

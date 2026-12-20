@@ -19,9 +19,9 @@
         "GMAT"
       ],
       "specialisations": [],
-      "feeTotal": 2354000,
-      "feeYear": "2025-27",
-      "feeNote": "Self-sponsored fee for the 2025-27 batch per IMI Delhi Mandatory Disclosure (company-sponsored: INR 36,97,160; 2024-26 batch self-sponsored: INR 20,95,230). The 2027 admissions page FAQ also states the programme fee as INR 23.54 lakh. Inclusions (hostel etc.) not itemised in these sources.",
+      "feeTotal": 2403000,
+      "feeYear": "2027-29 (2027 intake)",
+      "feeNote": "INR 24.03 lakh as stated in the FAQ of IMI Delhi's 2027 admissions page (CAT 2026 / XAT 2027 intake, programme begins July 2027); the page does not print the batch years or itemise what the fee covers. Earlier figures from the Mandatory Disclosure: 2025-27 batch self-sponsored INR 23,54,000 (company-sponsored INR 36,97,160); 2024-26 batch self-sponsored INR 20,95,230. Hostel etc. not itemised.",
       "intake": 300,
       "intakeNote": "AICTE-approved batch strength for 2-year PGDM (includes the 18-month PGDM) per Mandatory Disclosure; admissions page FAQ also lists PGDM 300, PGDM (HRM) 60, PGDM (B&FS) 60. The 2024-26 graduating PGDM cohort was 283.",
       "medianSalary": 1738000,
@@ -29,7 +29,7 @@
       "salaryYear": "2024-26 batch final placements",
       "placementNote": "IMI Delhi Final Placement Report 2024-26, PGDM programme figures (median 17.38 LPA, average 18.65 LPA, highest 68.66 LPA). Overall across PGDM/HRM/B&FS (414 students): median 17.20 LPA, average 18.08 LPA. Report does not mention an audit.",
       "sources": {
-        "fee": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793358009954_file.pdf",
+        "fee": "https://admission.imi.edu/delhi/",
         "intake": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793358009954_file.pdf",
         "salary": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
         "admission": "https://admission.imi.edu/delhi/"
@@ -90,6 +90,14 @@
       "url": "https://admission.imi.edu/delhi/",
       "retrievedAt": "2026-11-11",
       "supports": "exams accepted; selection process; 2027 key dates; intake FAQ; fee FAQ"
+    },
+    {
+      "title": "IMI Delhi PGDM Admissions page (2027 intake) - fee FAQ (re-checked)",
+      "url": "https://admission.imi.edu/delhi/",
+      "retrievedAt": "2026-12-20",
+      "kind": "official",
+      "supports": "programme fee INR 24.03 lakh for the 2027 intake (programme begins Jul 2027)",
+      "quote": "What is the programme fee at IMI Delhi? The fee for the programme is INR 24.03 Lakhs ... Valid CAT 2026 / XAT 2027 / GMAT (Jan-2022 to Jan 2027) ... Programme Begins Jul-2027"
     },
     {
       "title": "IMI Delhi Placement Report page",

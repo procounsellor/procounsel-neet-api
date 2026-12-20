@@ -445,11 +445,11 @@
       "name": "Vinod Gupta School of Management (VGSoM), IIT Kharagpur",
       "type": "non-IIM",
       "program": "MBA",
-      "batch": "2026-28",
+      "batch": "2027-29",
       "stage": "shortlisting",
       "generalOverall": 90,
       "generalSectional": null,
-      "note": "Minimum overall CAT 2025 percentile to be eligible for consideration for WAT-PI shortlisting; candidates above it are then ranked on scaled CAT score + Application Rating.",
+      "note": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (same 90 as for 2026-28 / CAT 2025); candidates above it are then ranked on scaled CAT score + Application Rating.",
       "dataFile": "cat-cutoffs/vgsom-iit-kharagpur.json",
       "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php"
     },
@@ -735,11 +735,6 @@
   ],
   "checkedNoOfficialCutoff": [
     {
-      "slug": "dms-iit-delhi",
-      "name": "Department of Management Studies (DMS), IIT Delhi",
-      "note": "Official shortlisting criteria PDF https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf and page https://dms.iitd.ac.in/admission-mba/ could NOT be fetched (TLS certificate chain verification failure on dms.iitd.ac.in), so contents unverified. Search snippets of official pages mention only weightages/eligibility (60% marks), no percentile. Recorded null pending manual check."
-    },
-    {
       "slug": "doms-iit-madras",
       "name": "Department of Management Studies (DoMS), IIT Madras",
       "note": "Checked official MBA Admission Report 2026-2028 https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf: shortlisting by Composite Score (CAT 2025 ~75% weight); publishes CS cut-offs (General 39.3456, GEN-EWS/OBC-NCL 31.4765, SC/ST 23.6074) and GMAT min 640 for NRI, but no CAT percentile cutoff. Also checked https://doms.iitm.ac.in/index.php/admissions/mba-admissions/."
@@ -748,11 +743,6 @@
       "slug": "doms-iit-roorkee",
       "name": "Department of Management Studies (DoMS), IIT Roorkee",
       "note": "Checked official 2026-28 brochure https://ir.iitr.ac.in/pdf/MBA_IB_2026.pdf (eligibility 60% + CAT 2025 score; 95 seats; no percentile cutoff) and https://doms.iitr.ac.in/ links (Admissions 2025 page, notice board). No CAT percentile cutoff found."
-    },
-    {
-      "slug": "fms-delhi",
-      "name": "Faculty of Management Studies, University of Delhi",
-      "note": "Checked official MBA 2026-28 prospectus https://www.fms.edu/static/programmes/MBA_2026.pdf (shortlisting by weighted CAT 2025 score: VARC 40%, DILR 30%, QA 30%, +5 for women; no percentile cutoff stated), https://www.fms.edu/static/programmes/MBA_2027.pdf (no percentile cutoff), and https://www.fms.edu/admissions/results-and-notifications (no cutoff values visible). Aggregator claims of 99+/98 sectional are not on official pages."
     },
     {
       "slug": "great-lakes-chennai-gurgaon",
@@ -813,11 +803,6 @@
       "slug": "mdi-gurgaon",
       "name": "Management Development Institute (MDI) Gurgaon",
       "note": "Checked official selection criteria PDFs: 2026-28 https://mdi.ac.in/resources/admin_uploads/announcement/1757419094Selection-Criteria-for-2-year-Full-Time-PGP-2026-28.pdf and 2025-27 https://mdi.ac.in/resources/admin_uploads/announcement/1727778965Selection--criteria-website.pdf. Both give only weightages (Stage I: CAT score 70%, etc.; Stage II: CAT 35%, PI 20%, ...); no CAT percentile cutoff or sectional cutoff published."
-    },
-    {
-      "slug": "sjmsom-iit-bombay",
-      "name": "Shailesh J. Mehta School of Management (SJMSOM), IIT Bombay",
-      "note": "Checked https://www.som.iitb.ac.in/mba-admission-criteria/ (2026-28; valid CAT score only), https://www.som.iitb.ac.in/pi-shortlisting-criteria/ (CAT 2025 overall scaled score 75%, academics 20%, work-ex 5%), https://www.som.iitb.ac.in/composite-score-cut-off/ (publishes Composite Score cut-offs for PI shortlisting: GN/EWS 42.28, OBC-NC 38.05, SC/ST/PWD 28.19; women GN/EWS 41.28 - not CAT percentiles), https://www.som.iitb.ac.in/admissions/MBA_Brochure_2026.pdf. No CAT percentile cutoff published."
     },
     {
       "slug": "tapmi-manipal",
@@ -928,6 +913,26 @@
       "slug": "alliance-bangalore",
       "name": "Alliance School of Business",
       "note": "alliance.edu.in MBA admissions page: no CAT percentile stated. (checked 2026-11-12)"
+    }
+  ],
+  "officialNonPercentileCutoff": [
+    {
+      "slug": "dms-iit-delhi",
+      "name": "Department of Management Studies (DMS), IIT Delhi",
+      "note": "No CAT percentile cut-off, but DMS publishes PI-shortlisting cut-offs on its own Shortlisting Index (out of 100: CAT 65 + academics, work experience and diversity). 2026-28 MBA: 'Minimum shortlisting index Cut-off for MBA Programme for calling for PI: GEN:45.00, EWS:36.00, OBC:35.50, SC:32.50, ST:22.50 and PwD: 20.00' (https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf, read 2026-12-20; dms.iitd.ac.in is reachable). Held in colleges/dms-iit-delhi.json officialCutoffs. Not on the percentile scale, so not indexed in the bands.",
+      "dataFile": "colleges/dms-iit-delhi.json"
+    },
+    {
+      "slug": "fms-delhi",
+      "name": "Faculty of Management Studies, University of Delhi",
+      "note": "No CAT percentile cut-off, but FMS publishes interview-shortlist cut-offs on its own composite score (CAT sectional scores weighted VARC 40 / DILR 30 / QA 30, out of 100, +5 for women). 2026-28 (CAT 2025): General 46.739, EWS 37.031, OBC 35.189, SC 29.370, ST 23.140, PWD 24.247; 2025-27 (CAT 2024): General 51.103. Source: FMS shortlisting notices of 16 Mar 2026 and 17 Mar 2025, listed under https://www.fms.edu/admissions/results-and-notifications (read 2026-12-20). Held in colleges/fms-delhi.json officialCutoffs. Not on the percentile scale, so not indexed in the bands.",
+      "dataFile": "colleges/fms-delhi.json"
+    },
+    {
+      "slug": "sjmsom-iit-bombay",
+      "name": "Shailesh J. Mehta School of Management (SJMSOM), IIT Bombay",
+      "note": "No CAT percentile cut-off, but SJMSOM publishes PI-shortlisting Composite Score cut-offs (CAT 75% + academics 20% + work experience 5%). 2026-28: 'Composite Score (CS) cut off for PI Shortlisting 2026-28' GN/EWS 42.28, OBC-NC 38.05, SC/ST/PWD 28.19 (additional women list: GN/EWS 41.28) (https://www.som.iitb.ac.in/composite-score-cut-off/, read 2026-12-20). Held in colleges/sjmsom-iit-bombay.json officialCutoffs. Not on the percentile scale, so not indexed in the bands.",
+      "dataFile": "colleges/sjmsom-iit-bombay.json"
     }
   ],
   "noOverallThreshold": [
