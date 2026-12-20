@@ -10,15 +10,15 @@
       "code": "MBA",
       "name": "Master of Business Administration (MBA)",
       "durationYears": 2,
-      "feeTotal": 2100000,
-      "feeNote": "Gross fee for the two-year programme as stated in the 2026 brochure: inclusive of tuition fee INR 14.00 lakh and a refundable caution money deposit of INR 50,000. Mess charges extra. The brochure does not name the batch.",
+      "feeTotal": 2500000,
+      "feeNote": "Gross programme fee for the two-year MBA, Batch 2026-2028 (Admission 2026). A refundable caution money deposit of INR 50,000 is payable in addition; mess charges and mess deposit are paid separately.",
       "feeSource": {
         "kind": "official",
-        "title": "IIM Mumbai - Admissions page / MBA Programme Brochure 2026 (MBA Fee Structure)",
-        "url": "https://iimmumbai.ac.in/admissions/assets/brochure-2026.pdf",
+        "title": "IIM Mumbai - Admissions page, Admission 2026 tab, MBA Fee Structure (MBA Batch 2026-2028)",
+        "url": "https://iimmumbai.ac.in/admissions/",
         "year": 2026,
-        "retrievedAt": "2026-11-11",
-        "quote": "MBA Fee Structure The gross fee applicable per student for two years programmes will be ₹ 21.00 Lakhs (inclusive of Tuition fee ₹14.00 Lakhs and Caution Money Deposit ₹50,000/-) The Caution Money Deposit will be refunded to the student on graduating from the Institute"
+        "retrievedAt": "2026-12-20",
+        "quote": "Admission for MBA (Batch 2026-2028) has been closed. ... MBA Fee Structure The gross programme fee for the two-year programme is ₹25.00 lakh per student. In addition, a refundable Caution Money Deposit of ₹50,000/- is payable at the time of admission. ... Mess charges and the Mess deposit are payable separately by the students."
       },
       "intake": 534,
       "intakeNote": "NIRF sanctioned intake AY 2024-25 for ALL 2-yr PG programmes (MBA, MBA-OSCM, MBA-SM) combined; flagship-MBA-only seats not officially stated in the documents reviewed.",

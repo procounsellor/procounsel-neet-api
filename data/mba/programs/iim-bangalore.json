@@ -11,14 +11,14 @@
       "name": "Post Graduate Programme in Management (PGP) - MBA",
       "durationYears": 2,
       "feeTotal": 2600000,
-      "feeNote": "PGP 2024-26 (domestic) programme fee: tuition, library, hostel rent, insurance etc.; mess advance and caution deposits extra. A newer official fee could not be verified.",
+      "feeNote": "PGP 2026-28 (domestic) programme fee for two years: tuition, library, hostel rent, insurance etc. The one-time caution deposit of INR 30,000 and the mess advance of INR 30,000 each term are paid separately; taxes extra if applicable.",
       "feeSource": {
         "kind": "official",
-        "title": "IIMB PGP Programme Expenses (official page; text as captured by Internet Archive on 2026-04-16 at http://web.archive.org/web/20260416141558/https://www.iimb.ac.in/pgp-programme-expenses)",
-        "url": "https://www.iimb.ac.in/pgp-programme-expenses",
-        "year": 2024,
-        "retrievedAt": "2026-11-11",
-        "quote": "The fees (in INR) for the batch of PGP 2024-26 (Domestic) is: Fees* for 2 years Rs. 26,00,000 ... * Fees covers Tuition, Library, Internet, Case Permission Royalty, Course Material, Hostel Room Rent and Service Charge, Medical Insurance, Personal Accident Insurance and Alumni Activity. ... students will have to pay mess advance of Rs. 30,000 each term."
+        "title": "IIMB PGP - Financial Aid and Scholarships: Programme Expenses (PGP 2026-28, Domestic)",
+        "url": "https://www.iimb.ac.in/programmes/pgp/financial-aid-scholarships",
+        "year": 2026,
+        "retrievedAt": "2026-12-20",
+        "quote": "The fees (in INR) for the batch of PGP 2026-28 (Domestic) is: Fees* for 2 years Rs. 26,00,000 Caution Deposit (General) # Rs. 30,000 * Fees covers Tuition, Library, Internet, Case Permission Royalty, Course Material, Hostel Room Rent and Service Charge, Medical Insurance, Personal Accident Insurance and Alumni Activity. #Caution deposit (one time) to be paid separately at the time of registration. ... In addition to the amounts mentioned above, students will have to pay mess advance of Rs. 30,000 each term."
       },
       "intake": 598,
       "intakeNote": "NIRF 2025 sanctioned intake (academic year 2023-24) for all 2-year PG programmes of the institute combined, not only this programme.",

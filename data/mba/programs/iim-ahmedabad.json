@@ -15,9 +15,9 @@
       "feeSource": {
         "kind": "official",
         "title": "IIMA Admission Policy (Domestic) - MBA/PGP admissions page (fee statement for PGP 2025-27 batch; text as captured by Internet Archive on 2026-07-16 at http://web.archive.org/web/20260716134732/https://www.iima.ac.in/academics/mba/admissions/indians)",
-        "url": "https://www.iima.ac.in/academics/mba/admissions/indians",
+        "url": "http://web.archive.org/web/20260716134732/https://www.iima.ac.in/academics/mba/admissions/indians",
         "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-20",
         "quote": "The programme fee is INR 27,50,000/- for the PGP 2025-27 Batch (inclusive of tuition fees of INR 20,10,000/-). The programme fee does not cover personal expenses on boarding, laptop computer, travel, clothes, stationery, laundry, etc. ... The programme fee for future batches will be announced later."
       },
       "intake": 455,
@@ -38,7 +38,7 @@
         "title": "IIMA MBA Placement Report - Finals 2026 (IPRS audited by B2K Analytics)",
         "url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
         "year": 2026,
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-20",
         "quote": "5.4 Combined Salary Statistics in INR ... Maximum Earning Potential | 12,00,000 | 2,31,03,000 | 37,97,495 | 37,00,000 | 392 (Min | Max | Mean | Median | Data)"
       }
     }

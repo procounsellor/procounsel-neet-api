@@ -30,16 +30,16 @@
         "retrievedAt": "2026-12-19",
         "quote": "Seats: 3001, 2 [i.e. 300 with footnotes 1 and 2: reservation per GoI rules; 70% gender-neutral + supernumerary girls provision]"
       },
-      "medianSalary": 1212000,
-      "medianSalaryYear": 2025,
-      "salaryNote": "Median Maximum Earning Potential, MBA 2023-25 (graduating 2025), audited final report (scanned; figure read from the page image).",
+      "medianSalary": 1356000,
+      "medianSalaryYear": 2026,
+      "salaryNote": "Median Maximum Earning Potential, MBA 2024-26 (MBA'10, graduating 2026), audited final report (scanned; figure read from the page images).",
       "salarySource": {
         "kind": "official",
-        "title": "IIM Bodh Gaya Final Placement Report MBA/MBA-DBM/MBA-HHM 2023-25 (Audited by B2K Analytics, Nov 20, 2025)",
-        "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "MEDIAN AND AVERAGE MEP (IN LAKHS) - PLACED BY INSTITUTE: MBA'09 Overall Median 12.12, Average 13.10; Highest MEP INR 22.00 LPA (transcribed from scanned page 5; PDF has no text layer). NIRF 2025 cross-check (IR-M-U-1006): 1300001 for graduates of 2023-24."
+        "title": "IIM Bodh Gaya Final Placement Report (Audited), Batch of 2024-26 (Mahalwala & Co., 1 Nov 2026)",
+        "url": "https://iimbg.ac.in/wp-content/uploads/2026/12/Final-Placement-Report_Audited_PGP-2024-26.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-20",
+        "quote": "FINAL PLACEMENT REPORT (Audited) Batch of 2024-26 ... Median and Average MEP (in Lakhs) MBA'10: Overall ₹ 14,51,000 ₹ 13,56,000 (Average, Median); Highest MEP ₹ 45,63,000 ... 2.2.2 Domestic (INR): Maximum Earning Potential 800000 3450000 1356000 1418192 288 [scanned PDF with no text layer; transcribed visually from pages 1, 6 and 17]"
       }
     }
   ],
