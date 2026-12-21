@@ -1,0 +1,185 @@
+{
+  "slug": "fms-delhi",
+  "name": "Faculty of Management Studies (FMS), University of Delhi",
+  "segment": "government",
+  "programme": "MBA (Full-Time)",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "FMS Delhi - MBA Information Bulletin 2027 (MBA 2027-29)",
+    "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "GMAT or GRE (foreign nationals only, via the Foreign Students Registry)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": 45,
+    "otherRules": [
+      "SC/ST: pass marks; 45% applies to OBC-NC, EWS, PwD and CW."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "FMS Delhi - MBA Information Bulletin 2027 (MBA 2027-29)",
+      "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "with at least 50% marks at graduation level for the unreserved category (SC/ST: Passing Marks; OBC Non-Creamy/ EWS/PWD/CW: 45% as per University Rules) or equivalent CGPA."
+  },
+  "criteria": [
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "General",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+      "scale": 105,
+      "value": 46.739,
+      "source": {
+        "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+        "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Composite Score* General 101 707 46.739 SC 37 259 29.370 ST 19 133 23.140 OBC 69 483 35.189 EWS 25 175 37.031 PWD 12 84 24.247 ... *The Composite Score has been computed by giving weightage of 40%, 30%, and 30% to the scores of VRC, DI/LR, and QA Sections ... Composite Score = ∑ (Score in Section * Weightage)/Max Marks for the Section ... female candidates have been given an additional five (05) marks.",
+      "verified": true,
+      "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+    },
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "EWS",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+      "scale": 105,
+      "value": 37.031,
+      "source": {
+        "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+        "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Composite Score* General 101 707 46.739 SC 37 259 29.370 ST 19 133 23.140 OBC 69 483 35.189 EWS 25 175 37.031 PWD 12 84 24.247 ... *The Composite Score has been computed by giving weightage of 40%, 30%, and 30% to the scores of VRC, DI/LR, and QA Sections ... Composite Score = ∑ (Score in Section * Weightage)/Max Marks for the Section ... female candidates have been given an additional five (05) marks.",
+      "verified": true,
+      "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+    },
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "NC-OBC",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+      "scale": 105,
+      "value": 35.189,
+      "source": {
+        "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+        "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Composite Score* General 101 707 46.739 SC 37 259 29.370 ST 19 133 23.140 OBC 69 483 35.189 EWS 25 175 37.031 PWD 12 84 24.247 ... *The Composite Score has been computed by giving weightage of 40%, 30%, and 30% to the scores of VRC, DI/LR, and QA Sections ... Composite Score = ∑ (Score in Section * Weightage)/Max Marks for the Section ... female candidates have been given an additional five (05) marks.",
+      "verified": true,
+      "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+    },
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "SC",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+      "scale": 105,
+      "value": 29.37,
+      "source": {
+        "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+        "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Composite Score* General 101 707 46.739 SC 37 259 29.370 ST 19 133 23.140 OBC 69 483 35.189 EWS 25 175 37.031 PWD 12 84 24.247 ... *The Composite Score has been computed by giving weightage of 40%, 30%, and 30% to the scores of VRC, DI/LR, and QA Sections ... Composite Score = ∑ (Score in Section * Weightage)/Max Marks for the Section ... female candidates have been given an additional five (05) marks.",
+      "verified": true,
+      "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+    },
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "ST",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+      "scale": 105,
+      "value": 23.14,
+      "source": {
+        "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+        "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Composite Score* General 101 707 46.739 SC 37 259 29.370 ST 19 133 23.140 OBC 69 483 35.189 EWS 25 175 37.031 PWD 12 84 24.247 ... *The Composite Score has been computed by giving weightage of 40%, 30%, and 30% to the scores of VRC, DI/LR, and QA Sections ... Composite Score = ∑ (Score in Section * Weightage)/Max Marks for the Section ... female candidates have been given an additional five (05) marks.",
+      "verified": true,
+      "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+    },
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "All",
+      "pwd": true,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+      "scale": 105,
+      "value": 24.247,
+      "source": {
+        "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+        "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Composite Score* General 101 707 46.739 SC 37 259 29.370 ST 19 133 23.140 OBC 69 483 35.189 EWS 25 175 37.031 PWD 12 84 24.247 ... *The Composite Score has been computed by giving weightage of 40%, 30%, and 30% to the scores of VRC, DI/LR, and QA Sections ... Composite Score = ∑ (Score in Section * Weightage)/Max Marks for the Section ... female candidates have been given an additional five (05) marks.",
+      "verified": true,
+      "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+    }
+  ],
+  "noCutoffReason": null,
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Cut-offs are for the 2026-28 batch (CAT 2025); the 2027-29 (CAT 2026) shortlist cut-offs are expected around March 2027.",
+    "Supernumerary quotas also had 2026-28 cut-offs: CW5 23.419, WT1 22.481, WNT1 5.578, Orphan (male) 26.73, Orphan (female) 18.172; CW1-CW4 'All Candidates'.",
+    "2025-27 (CAT 2024) cut-offs for reference: General 51.103, EWS 40.796, OBC 39.154, SC 31.887, ST 23.424, PwD 27.304."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "sp-jain-dubai",
+  "name": "S P Jain School of Global Management, Dubai",
+  "segment": "international",
+  "programme": "Global MBA (Singapore and Dubai)",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "S P Jain School of Global Management, Dubai - Global MBA admissions (February 2027 intake)",
+    "url": "https://www.spjain.ae/programs/postgraduate/gmba/admissions",
+    "retrievedAt": "2026-12-21"
+  },
+  "otherExams": [
+    "GMAT (within 5 years)",
+    "GRE (within 5 years)",
+    "SPJAT (SP Jain's own aptitude test)"
+  ],
+  "academicMinimums": {
+    "graduationPct": null,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "An undergraduate degree from a recognised university.",
+      "At least 2 years of relevant full-time work after graduation."
+    ],
+    "finalYearAllowed": null,
+    "source": {
+      "title": "S P Jain School of Global Management, Dubai - Global MBA admissions (February 2027 intake)",
+      "url": "https://www.spjain.ae/programs/postgraduate/gmba/admissions",
+      "retrievedAt": "2026-12-21"
+    },
+    "quote": null
+  },
+  "criteria": [],
+  "noCutoffReason": "SP Jain publishes no CAT cut-off: one of GMAT, GRE, CAT (within 2 years) or SPJAT is required, with the minimum score set in its Postgraduate Admission and Selection Policy, which is not published on the admissions page. Shortlisting weighs academics, work experience, English and test results, then essays, a case analysis, a Business Creativity Test and a personal interview.",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Separate from SPJIMR Mumbai (roster entry spjimr-mumbai).",
+    "One-year programme starting 22 Feb 2027; admissionBatch is the predictor's CAT 2026 cycle label.",
+    "Scholarship bands (not admission cut-offs): up to USD 5,000 for CAT 90-94 percentile, up to USD 10,000 for CAT 95+ (https://www.spjain.ae/programs/postgraduate/scholarships)."
+  ]
+}

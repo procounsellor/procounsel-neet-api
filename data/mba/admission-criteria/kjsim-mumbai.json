@@ -1,0 +1,43 @@
+{
+  "slug": "kjsim-mumbai",
+  "name": "K J Somaiya Institute of Management (KJSIM), Mumbai",
+  "segment": "private",
+  "programme": "MBA",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "K J Somaiya Institute of Management - MBA Admission",
+    "url": "https://kjsim.somaiya.edu/en/admission/mba/",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "XAT 2027",
+    "GMAT (1 Jan 2024 - 20 Jan 2027)",
+    "NMAT (best of two attempts)",
+    "CMAT 2027"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "Minimum three-year graduate programme.",
+      "Profile-based track needs 12-42 months of full-time work experience."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "K J Somaiya Institute of Management - MBA Admission",
+      "url": "https://kjsim.somaiya.edu/en/admission/mba/",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "Students pursuing or having completed a minimum of three-year graduate programme in any discipline with minimum 50% aggregate marks"
+  },
+  "criteria": [],
+  "noCutoffReason": "KJSIM does not publish its cut-off: \"Candidates are shortlisted based on meeting or exceeding the national-level entrance exam (CAT / XAT / GMAT / NMAT / CMAT) cutoffs set by KJSIM.\"",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Candidates below the merit cut-off are automatically considered for the profile-based shortlist.",
+    "Application deadline 20 Jan 2027."
+  ]
+}

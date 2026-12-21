@@ -1,0 +1,40 @@
+{
+  "slug": "tapmi-manipal",
+  "name": "T. A. Pai Management Institute (TAPMI), Manipal",
+  "segment": "private",
+  "programme": "MBA",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "TAPMI Manipal - Admissions 2027-29",
+    "url": "https://www.tapmi.edu.in/admissions/",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "XAT 2027",
+    "GMAT (1 Jan 2022 - 31 Jan 2027)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "Class X and XII: at least 50% aggregate."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "TAPMI Manipal - Admissions 2027-29",
+      "url": "https://www.tapmi.edu.in/admissions/",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "Minimum 50% aggregate marks in Class 10 and Class 12. A graduate degree from a recognised university with not less than 50% marks. Candidates in the final year of their undergraduate degree are also eligible to apply."
+  },
+  "criteria": [],
+  "noCutoffReason": "TAPMI publishes no cut-off or selection weights: Stage I shortlists on the best valid score and profile, then GD and PI.",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "'The MBA program accepts CAT, XAT and GMAT scores. All other programs accept CAT, XAT, GMAT and NMAT by GMAC scores.' NMAT is not accepted for the flagship MBA.",
+    "Applications close 31 Dec 2026."
+  ]
+}

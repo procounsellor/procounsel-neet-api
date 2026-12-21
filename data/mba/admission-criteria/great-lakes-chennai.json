@@ -1,0 +1,40 @@
+{
+  "slug": "great-lakes-chennai",
+  "name": "Great Lakes Institute of Management, Chennai",
+  "segment": "private",
+  "programme": "PGDM (2-year)",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "Great Lakes Institute of Management, Chennai - PGDM Admissions",
+    "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "GMAT (taken on or after 1 Jan 2024)",
+    "XAT 2026 or XAT 2027"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "At least 50% across Class X, XII and UG.",
+      "Freshers or strictly less than 36 months of work experience as on 30 May 2027."
+    ],
+    "finalYearAllowed": null,
+    "source": {
+      "title": "Great Lakes Institute of Management, Chennai - PGDM Admissions",
+      "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "All applicants should possess a Bachelor's degree in any discipline from a recognized institution, with minimum 50% across 10 th , 12 th & UG."
+  },
+  "criteria": [],
+  "noCutoffReason": "Great Lakes publishes no CAT cut-off or selection weights for the PGDM.",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "CAT 2025 and CAT 2026 scores are both accepted. Cycle deadlines: 2 Dec 2026, 2 Jan 2027, later cycles TBD."
+  ]
+}

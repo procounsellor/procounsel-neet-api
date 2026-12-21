@@ -1,0 +1,40 @@
+{
+  "slug": "dse-commerce-delhi",
+  "name": "Department of Commerce, Delhi School of Economics, University of Delhi",
+  "segment": "government",
+  "programme": "MBA (International Business), MBA (HRD) and MBA (Business Analytics)",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "Department of Commerce, Delhi School of Economics - MBA Admission Brochure 2026-27 (linked from commerce.du.ac.in/admission)",
+    "url": "https://drive.google.com/file/d/14s5gosmCjlA1ZMes1HzSloks0ks-fJ20/view",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "GMAT (foreign nationals only, via the Foreign Students Registry)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "Relaxation for reserved categories as per University of Delhi rules."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "Department of Commerce, Delhi School of Economics - MBA Admission Brochure 2026-27 (linked from commerce.du.ac.in/admission)",
+      "url": "https://drive.google.com/file/d/14s5gosmCjlA1ZMes1HzSloks0ks-fJ20/view",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "Passed Bachelor's Degree examination ... with minimum 50% marks in aggregate ... Relaxation in eligibility for students of reserved category would be as per university rules."
+  },
+  "criteria": [],
+  "noCutoffReason": "The Department publishes no CAT cut-off: \"The Department will shortlist the candidates for GD and/or PI based on their CAT score. The cut-off shall be decided by the Admission Committee.\"",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "One CAT-based application covers MBA(IB), MBA(HRD) and MBA(BA) with programme preferences.",
+    "Latest brochure is for 2026-27 (CAT 2025); the 2027-29 entry on https://www.commerce.du.ac.in/admission reads 'To be announced soon' (20 Dec 2026).",
+    "The brochure adds: 'Overall negative CAT Scores will not be considered.'"
+  ]
+}

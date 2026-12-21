@@ -1,0 +1,186 @@
+{
+  "slug": "doms-iit-madras",
+  "name": "Department of Management Studies (DoMS), IIT Madras",
+  "segment": "government",
+  "programme": "MBA",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "DoMS IIT Madras - MBA Admissions",
+    "url": "https://doms.iitm.ac.in/index.php/admissions/mba-admissions/",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "GMAT (NRI track; minimum 640 in the 2026 cycle)",
+    "IIT graduates with CGPA 8.0 or above are exempt from CAT"
+  ],
+  "academicMinimums": {
+    "graduationPct": 60,
+    "reservedGraduationPct": 55,
+    "otherRules": [
+      "Or 6.5 CPI (6.0 for SC/ST/PwD).",
+      "Reserved figure applies to SC, ST and PwD candidates."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "DoMS IIT Madras - MBA Admissions",
+      "url": "https://doms.iitm.ac.in/index.php/admissions/mba-admissions/",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "Candidates must hold a Bachelor's degree in any discipline with a minimum of 60% marks (or 6.5 CPI) for General/OBC/EWS categories, and 55% (or 6.0 CPI) for SC/ST/PwD categories."
+  },
+  "criteria": [
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "General",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "DoMS IIT Madras composite score (CS)",
+      "scale": 100,
+      "value": 39.3456,
+      "source": {
+        "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+        "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "The cut-off composite scores represent the lowest composite score among candidates shortlisted for interview within each category. ... General 608 39.3456 ... GEN-EWS 110 31.4765 ... OBC-NCL 331 31.4765 ... SC 230 23.6074 ... ST 18 23.6074 ... PwD 4 23.6074 ... Total 100%",
+      "verified": true,
+      "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+    },
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "EWS",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "DoMS IIT Madras composite score (CS)",
+      "scale": 100,
+      "value": 31.4765,
+      "source": {
+        "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+        "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "The cut-off composite scores represent the lowest composite score among candidates shortlisted for interview within each category. ... General 608 39.3456 ... GEN-EWS 110 31.4765 ... OBC-NCL 331 31.4765 ... SC 230 23.6074 ... ST 18 23.6074 ... PwD 4 23.6074 ... Total 100%",
+      "verified": true,
+      "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+    },
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "NC-OBC",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "DoMS IIT Madras composite score (CS)",
+      "scale": 100,
+      "value": 31.4765,
+      "source": {
+        "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+        "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "The cut-off composite scores represent the lowest composite score among candidates shortlisted for interview within each category. ... General 608 39.3456 ... GEN-EWS 110 31.4765 ... OBC-NCL 331 31.4765 ... SC 230 23.6074 ... ST 18 23.6074 ... PwD 4 23.6074 ... Total 100%",
+      "verified": true,
+      "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+    },
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "SC",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "DoMS IIT Madras composite score (CS)",
+      "scale": 100,
+      "value": 23.6074,
+      "source": {
+        "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+        "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "The cut-off composite scores represent the lowest composite score among candidates shortlisted for interview within each category. ... General 608 39.3456 ... GEN-EWS 110 31.4765 ... OBC-NCL 331 31.4765 ... SC 230 23.6074 ... ST 18 23.6074 ... PwD 4 23.6074 ... Total 100%",
+      "verified": true,
+      "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+    },
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "ST",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "DoMS IIT Madras composite score (CS)",
+      "scale": 100,
+      "value": 23.6074,
+      "source": {
+        "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+        "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "The cut-off composite scores represent the lowest composite score among candidates shortlisted for interview within each category. ... General 608 39.3456 ... GEN-EWS 110 31.4765 ... OBC-NCL 331 31.4765 ... SC 230 23.6074 ... ST 18 23.6074 ... PwD 4 23.6074 ... Total 100%",
+      "verified": true,
+      "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+    },
+    {
+      "kind": "composite_cutoff",
+      "gate": "shortlist",
+      "batch": "2026-28",
+      "category": "All",
+      "pwd": true,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": "DoMS IIT Madras composite score (CS)",
+      "scale": 100,
+      "value": 23.6074,
+      "source": {
+        "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+        "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "The cut-off composite scores represent the lowest composite score among candidates shortlisted for interview within each category. ... General 608 39.3456 ... GEN-EWS 110 31.4765 ... OBC-NCL 331 31.4765 ... SC 230 23.6074 ... ST 18 23.6074 ... PwD 4 23.6074 ... Total 100%",
+      "verified": true,
+      "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+    }
+  ],
+  "noCutoffReason": null,
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Cut-offs are the lowest composite score shortlisted for PI in 2026-28 (CAT 2025); the 2027-29 weights are not yet displayed on the admissions page.",
+    "2026-28 final overall-score cut-offs (after PI and WAT) for reference: General 42.9412, EWS and OBC 34.353, SC/ST/PwD 25.7647."
+  ]
+}

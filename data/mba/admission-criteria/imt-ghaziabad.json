@@ -1,0 +1,37 @@
+{
+  "slug": "imt-ghaziabad",
+  "name": "Institute of Management Technology (IMT), Ghaziabad",
+  "segment": "private",
+  "programme": "PGDM (Full Time)",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "IMT Ghaziabad - Admissions: PGDM",
+    "url": "https://www.imt.edu/admissions/pgdm/",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "XAT 2027",
+    "GMAT (conducted from 1 July 2022)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [],
+    "finalYearAllowed": null,
+    "source": {
+      "title": "IMT Ghaziabad - Admissions: PGDM",
+      "url": "https://www.imt.edu/admissions/pgdm/",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "A minimum three-year Bachelor's degree in any discipline with at least 50% aggregate marks."
+  },
+  "criteria": [],
+  "noCutoffReason": "IMT publishes no cut-off or selection weights; it shortlists on \"academic performance, competitive exam scores, work experience (if any), professional qualifications and overall profile\".",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Accepted tests: CAT 2026 / XAT 2027 / GMAT conducted from July 1, 2022. Deadline 28 Nov 2026 (closed)."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "imi-delhi",
+  "name": "International Management Institute (IMI), New Delhi",
+  "segment": "private",
+  "programme": "PGDM",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "IMI New Delhi - PGDM Admissions 2027",
+    "url": "https://admission.imi.edu/delhi/",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "XAT 2027",
+    "GMAT (Jan 2022 - Jan 2027)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "Minimum 3-year Bachelor's degree."
+    ],
+    "finalYearAllowed": null,
+    "source": {
+      "title": "IMI New Delhi - PGDM Admissions 2027",
+      "url": "https://admission.imi.edu/delhi/",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": null
+  },
+  "criteria": [],
+  "noCutoffReason": "IMI publishes no cut-off: \"Our selection process is based on a holistic evaluation process that considers past academic background, quality of work experience (if any), test scores and other factors. There is no fixed cut-off.\"",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Application deadline 19 Dec 2026 (passed)."
+  ]
+}

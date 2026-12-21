@@ -1,0 +1,48 @@
+{
+  "slug": "iim-bangalore",
+  "name": "Indian Institute of Management Bangalore",
+  "segment": "iim",
+  "programme": "Post Graduate Programme in Management (PGP) - MBA",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+    "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [],
+  "academicMinimums": null,
+  "criteria": [
+    {
+      "kind": "none",
+      "gate": "minimum_eligibility",
+      "batch": "2027-29",
+      "category": "All",
+      "pwd": null,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": null,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Only candidates obtaining a minimum raw score that is positive in all sections of CAT-2026 will be considered.",
+      "verified": true,
+      "note": "IIMB publishes no CAT 2026 percentile minimum: the only CAT 2026 floor is a positive raw score in every section."
+    }
+  ],
+  "noCutoffReason": null,
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "The 2027-29 procedure prints last batch's cut-offs for reference only ('Cut-offs for the batch of 2026-28, based on CAT 2025'): General 85 overall (VARC 80, DILR 75, QA 75); EWS and NC-OBC 75 (70/65/65); SC 70 (65/60/60); ST 65 (55/55/55); PwD 60 (50/50/50). They are not CAT 2026 minimums."
+  ]
+}

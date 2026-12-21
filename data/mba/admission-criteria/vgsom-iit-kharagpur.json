@@ -1,0 +1,186 @@
+{
+  "slug": "vgsom-iit-kharagpur",
+  "name": "Vinod Gupta School of Management (VGSoM), IIT Kharagpur",
+  "segment": "government",
+  "programme": "MBA",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+    "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "GMAT (overseas applicants, via International Relations)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 60,
+    "reservedGraduationPct": 55,
+    "otherRules": [
+      "Degree must be a Bachelor's of at least 4 years in engineering/technology/pharmacy (a 5-year dual degree counts), or a Master's in Science/Economics/Commerce with Mathematics or Statistics at Bachelor's level; a 3-year BA/BCom/BSc alone is not eligible.",
+      "Or CGPA 6.5 on a 10-point scale (6.0 for SC/ST/PwD).",
+      "Reserved figure applies to SC, ST and PwD candidates."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "Eligibility Criteria - MBA, VGSoM IIT Kharagpur",
+      "url": "https://som.iitkgp.ac.in/MBA/eligibilitycriteria.php",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "A Bachelor's degree of minimum 4-year duration in engineering/technology/pharmacy OR A Master's degree in Science/Economics/Commerce (with Mathematics or Statistics at Bachelor's level) ... General/EWS/OBC: Minimum of 60% marks (or CGPA of 6.5 on a 10-point scale) SC/ST/PwD: Minimum of 55% marks (or CGPA of 6.0 on a 10-point scale)"
+  },
+  "criteria": [
+    {
+      "kind": "min_percentile",
+      "gate": "minimum_eligibility",
+      "batch": "2027-29",
+      "category": "General",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 90,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60",
+      "verified": true,
+      "note": null
+    },
+    {
+      "kind": "min_percentile",
+      "gate": "minimum_eligibility",
+      "batch": "2027-29",
+      "category": "EWS",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 90,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60",
+      "verified": true,
+      "note": null
+    },
+    {
+      "kind": "min_percentile",
+      "gate": "minimum_eligibility",
+      "batch": "2027-29",
+      "category": "NC-OBC",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 81,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60",
+      "verified": true,
+      "note": null
+    },
+    {
+      "kind": "min_percentile",
+      "gate": "minimum_eligibility",
+      "batch": "2027-29",
+      "category": "SC",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 60,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60",
+      "verified": true,
+      "note": null
+    },
+    {
+      "kind": "min_percentile",
+      "gate": "minimum_eligibility",
+      "batch": "2027-29",
+      "category": "ST",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 60,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60",
+      "verified": true,
+      "note": null
+    },
+    {
+      "kind": "min_percentile",
+      "gate": "minimum_eligibility",
+      "batch": "2027-29",
+      "category": "All",
+      "pwd": true,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 60,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60",
+      "verified": true,
+      "note": null
+    }
+  ],
+  "noCutoffReason": null,
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "The minimum is an eligibility floor, not the shortlist cut-off: eligible applicants are then ranked on CAT 2026 overall scaled score (out of 20) + Application Rating, with 2 marks added for women. The actual shortlist cut-off is not published.",
+    "No sectional minimum."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "liba-chennai",
+  "name": "Loyola Institute of Business Administration (LIBA), Chennai",
+  "segment": "private",
+  "programme": "PGDM (Full-Time)",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "LIBA - Full-Time PGDM 2027-29",
+    "url": "https://fulltime-pgdm.liba.edu/",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "XAT 2027"
+  ],
+  "academicMinimums": {
+    "graduationPct": 60,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "Class X and XII: at least 60%.",
+      "Regular-mode degree only."
+    ],
+    "finalYearAllowed": null,
+    "source": {
+      "title": "LIBA - Full-Time PGDM 2027-29",
+      "url": "https://fulltime-pgdm.liba.edu/",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "Any graduate, 60% in Std X, XII and graduation"
+  },
+  "criteria": [
+    {
+      "kind": "min_percentile",
+      "gate": "shortlist",
+      "batch": "2025-27",
+      "category": "General",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 80,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "LIBA - Mandatory Disclosure 2025-26 (signed)",
+        "url": "https://liba.edu/wp-content/uploads/2025/12/Mandatory-Disclosure-2025-26_signed.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Cut off marks: 2022 2023 2024 2025 2025 CAT LAT General 80 80 80 ... Christian 60 60 60 ... XAT General 75 75 75 Christian 50 50 50",
+      "verified": false,
+      "note": "Not verified: the disclosure's year columns do not line up with its three values, so the batch (taken as 2025-27) is uncertain, and the same disclosure reports the lowest admitted CAT percentile as 51.09 (General), so 80 is not a strict floor. Christian-community figure 60 not encoded."
+    }
+  ],
+  "noCutoffReason": null,
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "'A CAT 2026 or XAT 2027 score is a prerequisite. Candidates are shortlisted on these scores only, then called for a group discussion and personal interview.' A landing-page step also lists MAT/CMAT/GMAT/ATMA (inconsistent).",
+    "www.liba.edu/admissions/ returned HTTP 403 on 20 Dec 2026 and was not retried."
+  ]
+}

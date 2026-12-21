@@ -1,0 +1,39 @@
+{
+  "slug": "mdi-gurgaon",
+  "name": "Management Development Institute (MDI), Gurgaon",
+  "segment": "private",
+  "programme": "PGDM",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "MDI Gurgaon - Admissions: Post Graduate Diploma in Management (PGDM)",
+    "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "GMAT (PGDM-IB only)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "Class X and XII: at least 50%.",
+      "Minimum 3-year degree (4-year for PGDM-IB)."
+    ],
+    "finalYearAllowed": null,
+    "source": {
+      "title": "MDI Gurgaon - Admissions: Post Graduate Diploma in Management (PGDM)",
+      "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": null
+  },
+  "criteria": [],
+  "noCutoffReason": "MDI publishes no CAT percentile cut-off. Stage I shortlisting uses a weighted score: CAT 65%, Class X 5%, Class XII 5%, graduation 5%, academic diversity 5%, gender diversity 5%, work experience 10%.",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "'Applicants must have a COMMON ADMISSION TEST (CAT 2026) to be eligible for admission to the PGDM' (admissions page). Registration closed 28 Nov 2026."
+  ]
+}

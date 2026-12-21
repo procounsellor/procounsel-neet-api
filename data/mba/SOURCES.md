@@ -745,3 +745,29 @@ run `python -m scripts.mba.validate_composite`.
 | `iim-udaipur` | not_published | 2026-28 | https://mba.iimu.ac.in/admissions/ |
 | `iim-visakhapatnam` | previous_policy | 2026-28 | https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra |
 | `jap-2026` | previous_policy | 2026-28 | https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf |
+
+## 10. CAT College Predictor 2.0: admission criteria (`admission-criteria/*.json`, `predictor-roster.json`)
+
+Assembled **2026-12-21** for the CAT 2026 cycle (admission batch 2027-29). One file per college says what that college requires: whether it accepts CAT (`acceptsCat` + `acceptsCatSource`), other exams, academic minimums (only where an official source states them; otherwise `null`), and a list of `criteria`. Schema and rules: `api/mba/admission_criteria_models.py`; tests: `tests/test_mba_admission_criteria.py`. The website predictor reads these through its snapshot generator.
+
+`predictor-roster.json` lists the 43 colleges the predictor covers, with `segment` (iim / government / private / international), `profileSlug` (the `colleges/<slug>.json` profile if one exists, else `null`), `dubaiSlug` (the website's Dubai campus page) and `displayOrder`. Every roster entry has exactly one criteria file. SPJIMR Mumbai (`spjimr-mumbai`) and S P Jain School of Global Management, Dubai (`sp-jain-dubai`) are separate institutions and separate entries.
+
+Each criterion has a `kind` and a `gate`:
+- `min_percentile`: a published minimum CAT percentile. `gate: minimum_eligibility` for every IIM table (IIM policies call them minimum or eligibility cut-offs; meeting them does not guarantee a call), SPJIMR 85/75 (its 2027-29 PDF: "minimum eligibility cutoff") and VGSoM.
+- `past_closing_percentile`, `gate: admission`: a cut-off disclosed for a past admitted batch (GIM and FORE 2025-27, BIMTECH 2021-23, which is stale). It is a reference, not a rule.
+- `composite_cutoff`, `gate: shortlist`: FMS, SJMSOM IIT Bombay, DMS IIT Delhi and DoMS IIT Madras publish cut-offs on their own composite score, never a CAT percentile, so these carry `metric`, `scale` and `value` instead of percentiles.
+- `none`: IIM Bangalore's 2027-29 procedure sets no percentile minimum, only "a minimum raw score that is positive in all sections of CAT-2026". Its 2026-28 table is kept as a note.
+
+`batch` is the batch a figure was published for. Where an IIM has not published its 2027-29 policy, the file keeps `admissionBatch: "2027-29"`, uses the latest batch in `programs/<iim>.json` (2026-28) and notes "2027-29 policy not yet published" (IIM Udaipur: published, but every cut-off is "TBA"). IIM figures are copied from `programs/*.json` (flagship programme only) and the tests check that they match. Percentile figures that also exist in `cat-cutoffs/*.json` must match too.
+
+Colleges that publish no cut-off have `criteria: []` and a `noCutoffReason` that quotes the official wording where there is one (e.g. IMI: "There is no fixed cut-off."; DSE Commerce: "The cut-off shall be decided by the Admission Committee."). International campuses have no CAT criteria; SP Jain Dubai accepts CAT for its Global MBA, and SIU Dubai's MBA names no entrance exam (`acceptsCat: null`).
+
+`verified: true` means the figure was read in the official source quoted in `quote`. Unverified criteria (kept so the website can show or hide them) and why:
+- **SJMSOM IIT Bombay 2026-28 composite cut-offs**: the cut-off page (https://www.som.iitb.ac.in/composite-score-cut-off/) states no 2026-28 weights or maximum; scale 100 is assumed from the 2027 PI-shortlisting weights.
+- **LIBA "cut off marks" 80**: the 2025-26 mandatory disclosure's year columns do not line up with its values, and the same disclosure gives 51.09 as the lowest admitted CAT percentile, so 80 is not a strict floor.
+
+Scales: FMS 105 (its formula weights VARC 40 / DILR 30 / QA 30 for a maximum of 100, plus 5 marks for women; FMS prints the formula, not the maximum), DMS IIT Delhi 100 (its marks table adds up to 100), DoMS IIT Madras 100 ("Total 100%" in Table 6 of its 2026-28 admission report). FORE's disclosure URL (https://www.fsm.ac.in/pdf/mandatory.pdf) returned 404 on 2026-12-20; its figure was read there on 2026-11-11.
+
+Same day: `colleges/spjimr-mumbai.json` `officialCutoffs` stage changed from `shortlisting` to `minimum_to_apply`, matching the official PDF ("minimum eligibility cutoff") and `cat-cutoffs/spjimr.json`.
+
+`staleAfterDays: 400` tells the website when to treat a file as out of date (from `lastReviewedAt`).
