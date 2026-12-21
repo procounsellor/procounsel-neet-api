@@ -60,6 +60,24 @@ def lead_payload(*, phone: str | None, name: str | None, email: str | None, topi
     return body
 
 
+def popup_lead_payload(*, phone: str, name: str | None, email: str | None, popup_label: str,
+                       colleges: list[str], percentile: float | None, page: str | None) -> dict[str, Any] | None:
+    """The captureLead body for a website pop-up enquiry (``enquiries.py``), source ``mba_popup``."""
+    remark = [f"MBA website pop-up: {popup_label}"]
+    if colleges:
+        remark.append(f"Colleges: {', '.join(colleges)}")
+    if percentile is not None:
+        remark.append(f"CAT percentile: {percentile:g}")
+    if page:
+        remark.append(f"Page: {page}")
+    body = lead_payload(phone=phone, name=name, email=email, topic_label="", preferred_time=None, note=None, slug=None)
+    if body is None:
+        return None
+    text = ". ".join(remark)
+    body.update(source="mba_popup", remarks=text[:NOTE_LIMIT - 3] + "..." if len(text) > NOTE_LIMIT else text)
+    return body
+
+
 def send_to_leads(body: dict[str, Any] | None) -> bool:
     """POST the lead; True when the backend accepted it. Never raises."""
     url = capture_url()

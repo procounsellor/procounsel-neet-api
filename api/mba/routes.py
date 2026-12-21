@@ -55,3 +55,6 @@ from . import response_sheet  # noqa: E402 - CAT score from the official respons
 router.include_router(response_sheet.router)
 from . import answer_keys  # noqa: E402 - answers + solutions of the public answer-key pages (any logged-in account)
 router.include_router(answer_keys.router)
+from . import enquiries, site_popups  # noqa: E402 - website pop-ups (admin config, anonymous counters) + consented enquiries
+for module in (site_popups, enquiries):
+    router.include_router(module.router)

@@ -61,6 +61,10 @@ file first, then the code. Base path: `/api/v1/mba`. JSON, camelCase.
 | `mbaCoachChats` | `{userId}_{varc\|dilr\|quant}`, `{userId}_plan` | AI section coach chats (last 20 turns, 7-day TTL) and the cached "explain my plan" text (see "AI section coaches") |
 | `mbaSyllabusProgress` | `{userId}_{subtopicId}` | Syllabus lesson progress per student per subtopic: completed mark, bookmark, private note (see "Syllabus") |
 | `mbaAnswerKeys` | key id (`cat-2026`) | Answers + worked solutions of the website's public answer-key pages, by the website's question id; login only (see "Answer keys") |
+| `mbaSiteConfig` | `partnerFeatured` \| `lowCatGuidance` | Website pop-up config, versioned (see "Website pop-ups") |
+| `mbaSiteConfigHistory` | auto | One entry per published pop-up change: before/after, changed fields, admin, role |
+| `mbaPopupStats` | `{popupId}_{yyyy-mm-dd}` (IST) | Anonymous pop-up counters (impression/click/dismiss/submit/suppressed), per college and config version |
+| `mbaEnquiries` | uuid hex | Pop-up enquiries with the consent proof (admin-only; see "Website pop-ups") |
 
 ## Shared types
 ```ts
@@ -302,7 +306,7 @@ interface AdminQuestion { id; key: string|null; paperId: string|null; section: S
 - `POST /papers/{paperId}/unpublish` → `AdminPaper` (`status "draft"`, `unpublishedAt/By`). Idempotent.
 
 ### Admin roles 🛡
-The role is the `role` field of the Java `admins/{email}` doc (read-only). Four capabilities, each = the roles in
+The role is the `role` field of the Java `admins/{email}` doc (read-only). Five capabilities, each (except `growth`, below) = the roles in
 `MBA_CONTENT_ADMIN_ROLES` (default `superAdmin,COURSE`, the old single setting — so existing admins keep full access)
 + one MBA role (override with its env, comma-separated; `*` anywhere = every admin); `superAdmin` always has all:
 
@@ -312,9 +316,13 @@ The role is the `role` field of the Java `admins/{email}` doc (read-only). Four 
 | `tests` | create/import/edit/schedule/archive papers, publish/unpublish | `mbaTestManager` | `MBA_ADMIN_ROLES_TESTS` |
 | `support` | question reports, counsellor requests | `mbaSupport` | `MBA_ADMIN_ROLES_SUPPORT` |
 | `analytics` | MBA ops panel, success metrics | `mbaAnalyst` | `MBA_ADMIN_ROLES_ANALYTICS` |
+| `growth` | website pop-ups (config, history, stats) and their enquiries | `marketing` | `MBA_ADMIN_ROLES_GROWTH` |
+
+`growth` is the exception to the base roles: it is only `superAdmin` + `MBA_ADMIN_ROLES_GROWTH` (default `marketing`),
+not `MBA_CONTENT_ADMIN_ROLES`, because enquiries carry visitors' phone numbers.
 
 Reading papers/questions, validate, export and reorder need `content` or `tests`; reports need `support` or `content`.
-- `GET /me` (any admin) → `{ adminId; email: string|null; role: string|null; capabilities: ("content"|"tests"|"support"|"analytics")[] }`
+- `GET /me` (any admin) → `{ adminId; email: string|null; role: string|null; capabilities: ("content"|"tests"|"support"|"analytics"|"growth")[] }`
   — the Admin panel hides what the role cannot use.
 
 ### Admin authoring 🛡
@@ -1324,3 +1332,59 @@ interface AdminDoubtDetail extends AdminDoubt { replies: { id; by; authorName; u
 - `PATCH /admin/doubts/{id}` body `{ hidden?; status?; clearReports? }`, `PATCH /admin/doubts/{id}/replies/{replyId}` body
   `{ hidden?; verified?; clearReports? }` → `AdminDoubtDetail`. Every PATCH marks the post reviewed (clears it from `reported`
   until a new report). Faculty answers can't be un-verified (hide them instead).
+
+## Website pop-ups (CAT College Predictor 2.0) 🌐 / 🛡 (capability `growth`)
+Two pop-ups on the website: `partnerFeatured` (featured partner colleges) and `lowCatGuidance` (shown when the student's
+overall percentile is **strictly below** `thresholdPercentile`). Code: `api/mba/site_popups.py`, `api/mba/enquiries.py`.
+```ts
+type PopupId = "partnerFeatured" | "lowCatGuidance";
+interface PopupConfig { id: PopupId; enabled: boolean; thresholdPercentile: number | null /* 0-100, 2 dp; null for partnerFeatured */;
+  collegeSlugs: string[] /* ≤10 kebab-case, order = priority; partnerFeatured default ["sp-jain-dubai","siu-dubai"] */;
+  frequency: { cooldownHours: number /*0-720*/; maxPerSession: number /*0-5*/; maxPerDays: number /*0-30*/ };
+  startDelayMs: number /*0-60000*/; title: string /*≤80*/; body: string /*≤400*/; ctaLabel: string /*≤40*/;
+  consentText: string /*≤400*/; consentVersion: string /*≤20, [A-Za-z0-9._-]*/; version: number /* 0 = never saved */ }
+interface AdminPopupConfig extends PopupConfig { updatedAt: string | null; updatedBy: string | null }
+```
+Public 🌐 (no login):
+- `GET /public/site-config/popups` → `{ version /* sum of both pop-up versions */; popups: { partnerFeatured: PopupConfig; lowCatGuidance: PopupConfig } }`.
+  `Cache-Control: public, max-age=300, s-maxage=300` (so an admin change reaches visitors within ~5 min). No config doc
+  (or a read error) = the built-in default with `enabled: false`, so nothing shows until an admin turns it on.
+- `POST /public/popup-events` body `{ events: { popupId; configVersion: number; type: "impression"|"click"|"dismiss"|"submit"|"suppressed";
+  page: string /* site path ≤200; query/fragment dropped */; collegeSlug?: string }[] }` → `{ accepted: number }`. 1-20 events
+  (413 above 20 or a body over 16 KB), 422 for any bad event (then nothing is counted), 429 per IP (in-process token
+  bucket: 30 posts, then 1 every 2 s). No personal data: only counters are stored —
+  `mbaPopupStats/{popupId}_{IST day}` `counts.<type>`, `byCollege.<slug>.<type>`, `byVersion.<configVersion>.<type>`.
+  A successful enquiry already adds `submit` server-side: don't also post a `submit` event for it.
+- `POST /public/enquiries` body `{ name /*≤80*/; phone /* Indian mobile, 10 digits 6-9, "+91" and spaces allowed */;
+  email?; popupId; collegeSlugs?: string[] /*≤10*/; percentile?: number /*0-100*/; page /* path ≤200 */;
+  utm?: Record<string, string> /* ≤5 keys [a-z][a-z0-9_]*, values ≤100 */; consentGiven: true; consentText; consentVersion }`
+  → `{ id; status: "received" }`. 422: consent not given, `consentText`/`consentVersion` not the pop-up's current ones
+  (reload the config), bad phone/field. 429: per IP (5, then 1 per 2 min) or per phone (3, then 1 per 10 min).
+  Saves `mbaEnquiries/{id}` = `{ name, phone, email, popupId, collegeSlugs, percentile, page, utm, configVersion,
+  consent: { given, text, version, at, ipHash, userAgent /*≤200*/ }, status: "new", day /* IST */, createdAt, leadSent, leadSentAt }`.
+  `ipHash` = SHA-256 of `MBA_IP_HASH_SALT` + IP (null when the env is unset); the raw IP is never stored or logged.
+  Then the lead goes to the callers' CRM (`lead_capture.send_to_leads`, source `mba_popup`, remarks = pop-up, colleges,
+  percentile, page) — best effort: the enquiry succeeds even if the CRM is down — and `counts.submit` is incremented.
+
+Admin 🛡 (Admin-panel JWT; `growth`, stats also `analytics`; all `Cache-Control: private, no-store`):
+- `GET /admin/site-config/popups` → `{ version; popups: Record<PopupId, AdminPopupConfig> }` (uncached; use its `version` for If-Match).
+- `PUT /admin/site-config/popups/{popupId}` header `If-Match: <version>` (0 before the first save; `"3"` / `W/"3"` accepted),
+  body = every `PopupConfig` field except `id`/`version` (`thresholdPercentile` required for `lowCatGuidance`;
+  `collegeSlugs` omitted = default; unknown fields 422) → `AdminPopupConfig` + `ETag`. 428 without If-Match, 409
+  `{ detail: { message, currentVersion } }` when the version is stale. Same content = no write, no new version.
+  Copy rule (422): `title`, `body`, `ctaLabel`, `consentText` must not contain (case-insensitive, whole words, plural
+  too) guarantee(d), assured, confirm(ed) seat, management quota, bypass, backdoor, 100%, without merit, without CAT,
+  donation. "Get Direct Admission Guidance" is allowed. The config and its `mbaSiteConfigHistory` entry
+  `{ popupId, version, before, after, changedFields, changedBy, role, changedAt }` are written in one batch, with an
+  update-time precondition, so a concurrent save fails with 409 instead of being lost.
+- `GET /admin/site-config/popups/history?popupId=&limit=20` (≤100) → `{ entries: { id; popupId; version; before; after;
+  changedFields; changedBy; role; changedAt }[] }` newest first.
+- `GET /admin/popup-stats?from=YYYY-MM-DD&to=YYYY-MM-DD` (IST days, inclusive, ≤92 days; default last 30) → `{ from; to;
+  popups: Record<PopupId, { totals: Record<type, number>; byCollege: Record<slug, Record<type, number>>;
+  byVersion: Record<version, Record<type, number>>; days: { day; counts }[] }> }`. Capability `growth` or `analytics`.
+- `GET /admin/enquiries?from=&to=&popupId=&limit=100` (≤500; range ≤92 days, default last 7) → `{ from; to;
+  enquiries: { id; name; phone; email; popupId; collegeSlugs; percentile; page; utm; configVersion; consent; status;
+  leadSent; createdAt }[]; truncated: boolean }` newest first. `growth` only (phone numbers). One equality query per day.
+
+Env: `MBA_IP_HASH_SALT` (secret, set in Vercel), `MBA_ADMIN_ROLES_GROWTH` (default `marketing`).
+Rate limits are per serverless instance (in memory), so they slow a single abuser, not a distributed flood.

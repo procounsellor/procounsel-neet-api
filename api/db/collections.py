@@ -33,6 +33,9 @@ WRITABLE_COLLECTIONS: frozenset[str] = frozenset({
     "mbaCoachChats",  # MBA AI section coaches: last turns per student per coach (+ cached plan explanation)
     "mbaSyllabusProgress",  # MBA syllabus: per student per subtopic completed mark, bookmark, private note
     "mbaAnswerKeys",  # answers + solutions of the website's answer-key pages (login only; seeded by scripts/mba/seed_answer_key.py)
+    "mbaSiteConfig", "mbaSiteConfigHistory",  # website pop-up config (admin, versioned) + its change log
+    "mbaPopupStats",  # website pop-up counters per pop-up per India-time day (no personal data)
+    "mbaEnquiries",  # website pop-up enquiries with the consent proof (admin-only reads)
     # Study abroad (docs/api-reference.md -> "Abroad universities")
     "abroadUniversities",  # abroad universities: seed list + Wikidata facts + campus images, admin-editable
 })

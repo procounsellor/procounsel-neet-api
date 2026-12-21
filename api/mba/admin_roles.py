@@ -12,11 +12,15 @@ tests          create/import papers, order, schedule,    mbaTestManager  MBA_ADM
                publish
 support        question reports, counsellor requests     mbaSupport      MBA_ADMIN_ROLES_SUPPORT
 analytics      MBA ops panel (AI usage, counts)          mbaAnalyst      MBA_ADMIN_ROLES_ANALYTICS
+growth         website pop-ups (config, stats) and the   marketing       MBA_ADMIN_ROLES_GROWTH
+               enquiries they collect (phone numbers)
 =============  ========================================  ===============================
 
-Every capability also includes the roles in ``MBA_CONTENT_ADMIN_ROLES`` (default
+Every capability except ``growth`` also includes the roles in ``MBA_CONTENT_ADMIN_ROLES`` (default
 ``superAdmin,COURSE`` — the single setting used before, so existing admins keep full
 access), and ``superAdmin`` can always do everything. ``*`` in any of these = every admin.
+``growth`` is only ``superAdmin`` + its own roles: it reads website visitors' phone numbers, so the
+content/test admins do not get it by default (add them to ``MBA_ADMIN_ROLES_GROWTH`` if wanted).
 """
 
 from __future__ import annotations
@@ -26,9 +30,11 @@ from typing import Callable
 
 from api.auth import CurrentAdmin, require_admin_roles
 
-CAPABILITIES = ("content", "tests", "support", "analytics")
+CAPABILITIES = ("content", "tests", "support", "analytics", "growth")
 DEFAULT_BASE_ROLES = "superAdmin,COURSE"
-DEFAULT_ROLES = {"content": "mbaFaculty", "tests": "mbaTestManager", "support": "mbaSupport", "analytics": "mbaAnalyst"}
+DEFAULT_ROLES = {"content": "mbaFaculty", "tests": "mbaTestManager", "support": "mbaSupport", "analytics": "mbaAnalyst",
+                 "growth": "marketing"}
+WITHOUT_BASE_ROLES = frozenset({"growth"})  # least privilege: superAdmin + the capability's own roles only
 
 
 def _parse(raw: str) -> frozenset[str] | None:
@@ -38,7 +44,8 @@ def _parse(raw: str) -> frozenset[str] | None:
 
 def capability_roles(capability: str) -> frozenset[str] | None:
     """Roles allowed for one capability (``None`` = every admin)."""
-    base = _parse(os.getenv("MBA_CONTENT_ADMIN_ROLES", DEFAULT_BASE_ROLES))
+    base = (frozenset() if capability in WITHOUT_BASE_ROLES
+            else _parse(os.getenv("MBA_CONTENT_ADMIN_ROLES", DEFAULT_BASE_ROLES)))
     extra = _parse(os.getenv(f"MBA_ADMIN_ROLES_{capability.upper()}", DEFAULT_ROLES[capability]))
     if base is None or extra is None:
         return None
@@ -80,3 +87,5 @@ content_reader = require_mba("content", "tests")    # read papers/questions, val
 support_admin = require_mba("support")              # counsellor requests
 reports_admin = require_mba("support", "content")   # question reports (support triages, faculty fixes)
 analytics_admin = require_mba("analytics")          # MBA ops panel
+growth_admin = require_mba("growth")                # website pop-ups + enquiries (site_popups.py, enquiries.py)
+growth_reader = require_mba("growth", "analytics")  # pop-up stats (counts only, no personal data)
