@@ -193,16 +193,23 @@ def _by_work_ex(rows: list[Any], body: EligibilityInput, label: str) -> tuple[An
     """Among one group's records, the one for the student's work experience. A record with
     ``minWorkExMonths`` (e.g. IIM Sambalpur: 85 for men with 1+ year of relevant work experience)
     applies when the student has that much; otherwise the unconditional one does. Without the
-    student's work experience the answer is unknown only when the two would decide differently."""
-    base = next((r for r in rows if r.minWorkExMonths is None), rows[0])
+    student's work experience the answer is unknown only when the two would decide differently.
+    With no unconditional record, a student below every work-experience condition gets no minimum
+    (unknown), never a conditional one they do not qualify for."""
+    base = next((r for r in rows if r.minWorkExMonths is None), None)
     conditional = sorted((r for r in rows if r.minWorkExMonths is not None), key=lambda r: r.minWorkExMonths, reverse=True)
     if not conditional:
         return base, ""
+    months = min(r.minWorkExMonths for r in conditional)
+    only_with = (f"The {{batch}} policy sets the minimum for {label} only for candidates with at least {months} months "
+                 "of relevant work experience")
     if body.workExMonths is not None:
-        return next((r for r in conditional if body.workExMonths >= r.minWorkExMonths), base), ""
+        match = next((r for r in conditional if body.workExMonths >= r.minWorkExMonths), base)
+        return (match, "") if match is not None else (None, f"{only_with}.")
+    if base is None:
+        return None, f"{only_with}; give your work experience to check."
     if all(_status(r, body) == _status(base, body) for r in conditional):
         return base, ""
-    months = min(r.minWorkExMonths for r in conditional)
     return None, (f"The {{batch}} policy lowers the minimum for {label} with at least {months} months of relevant "
                   "work experience; give your work experience to check.")
 

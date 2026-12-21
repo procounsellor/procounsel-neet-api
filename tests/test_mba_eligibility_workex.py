@@ -74,3 +74,30 @@ def test_a_conditional_record_needs_an_unconditional_sibling():
     data["cutoffs"] = [c for c in data["cutoffs"] if not (c["gender"] == "Male" and "minWorkExMonths" not in c)]
     with pytest.raises(ValueError, match="no record for candidates without that experience"):
         InstituteRecord.model_validate(data)
+
+
+def _only_conditional_for_men() -> InstituteRecord:
+    """Sambalpur with the men's unconditional record removed (the model refuses that on load, so built in memory)."""
+    cutoffs = [c for c in SAMBALPUR.cutoffs if not (c.gender == "Male" and c.minWorkExMonths is None)]
+    assert any(c.gender == "Male" and c.minWorkExMonths for c in cutoffs)
+    return SAMBALPUR.model_copy(update={"cutoffs": cutoffs})
+
+
+@pytest.mark.parametrize("months", [0, 11])
+def test_only_a_conditional_record_and_too_little_experience_is_unknown(months):
+    body = EligibilityInput(category="General", gender="Male", overall=99, workExMonths=months)
+    [r] = evaluate_institute(_only_conditional_for_men(), body)
+    assert r["status"] == "unknown" and r["thresholds"] is None
+    assert "only for candidates with at least 12 months of relevant work experience" in r["notes"]
+
+
+@pytest.mark.parametrize("months,overall,status", [(12, 86, "meets_minimum"), (40, 84, "below_minimum")])
+def test_only_a_conditional_record_applies_when_the_student_qualifies(months, overall, status):
+    body = EligibilityInput(category="General", gender="Male", overall=overall, workExMonths=months)
+    [r] = evaluate_institute(_only_conditional_for_men(), body)
+    assert r["status"] == status and r["thresholds"]["overall"] == 85
+
+
+def test_only_a_conditional_record_without_experience_given_is_unknown():
+    [r] = evaluate_institute(_only_conditional_for_men(), EligibilityInput(category="General", gender="Male", overall=99))
+    assert r["status"] == "unknown" and "give your work experience" in r["notes"]
