@@ -89,3 +89,4 @@ reports_admin = require_mba("support", "content")   # question reports (support 
 analytics_admin = require_mba("analytics")          # MBA ops panel
 growth_admin = require_mba("growth")                # website pop-ups + enquiries (site_popups.py, enquiries.py)
 growth_reader = require_mba("growth", "analytics")  # pop-up stats (counts only, no personal data)
+verification_reader = require_mba("content", "analytics")  # CAT predictor verification dashboard (verification.py)

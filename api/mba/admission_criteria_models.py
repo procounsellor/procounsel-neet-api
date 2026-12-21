@@ -2,7 +2,8 @@
 
 One file per college, data/mba/admission-criteria/<slug>.json, listed in data/mba/predictor-roster.json.
 These files are the single normalised source of truth the website predictor reads (via its snapshot
-generator); nothing here is served by the API yet. See data/mba/SOURCES.md, "Admission criteria".
+generator); the API serves only their verification summary (api/mba/verification.py, built by
+scripts/mba/build_verification.py). See data/mba/SOURCES.md, "Admission criteria".
 
 A criterion says what kind of figure it is and which gate it guards:
 - ``min_percentile``: a published minimum CAT percentile (overall and/or sectional);

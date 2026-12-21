@@ -58,3 +58,5 @@ router.include_router(answer_keys.router)
 from . import enquiries, site_popups  # noqa: E402 - website pop-ups (admin config, anonymous counters) + consented enquiries
 for module in (site_popups, enquiries):
     router.include_router(module.router)
+from . import verification  # noqa: E402 - CAT predictor verification dashboard (bundled data/mba/verification.json)
+router.include_router(verification.router)

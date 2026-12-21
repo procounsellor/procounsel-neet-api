@@ -315,7 +315,7 @@ The role is the `role` field of the Java `admins/{email}` doc (read-only). Five 
 | `content` | create/edit/archive questions and sets, review (approve/flag/reject) | `mbaFaculty` | `MBA_ADMIN_ROLES_CONTENT` |
 | `tests` | create/import/edit/schedule/archive papers, publish/unpublish | `mbaTestManager` | `MBA_ADMIN_ROLES_TESTS` |
 | `support` | question reports, counsellor requests | `mbaSupport` | `MBA_ADMIN_ROLES_SUPPORT` |
-| `analytics` | MBA ops panel, success metrics | `mbaAnalyst` | `MBA_ADMIN_ROLES_ANALYTICS` |
+| `analytics` | MBA ops panel, success metrics, predictor verification (also `content`) | `mbaAnalyst` | `MBA_ADMIN_ROLES_ANALYTICS` |
 | `growth` | website pop-ups (config, history, stats) and their enquiries | `marketing` | `MBA_ADMIN_ROLES_GROWTH` |
 
 `growth` is the exception to the base roles: it is only `superAdmin` + `MBA_ADMIN_ROLES_GROWTH` (default `marketing`),
@@ -1388,3 +1388,28 @@ Admin 🛡 (Admin-panel JWT; `growth`, stats also `analytics`; all `Cache-Contro
 
 Env: `MBA_IP_HASH_SALT` (secret, set in Vercel), `MBA_ADMIN_ROLES_GROWTH` (default `marketing`).
 Rate limits are per serverless instance (in memory), so they slow a single abuser, not a distributed flood.
+
+## Predictor verification 🛡 (capability `content` or `analytics`)
+Verification Dashboard for the CAT College Predictor 2.0. Code: `api/mba/verification.py`; data built offline by
+`python -m scripts.mba.build_verification --date YYYY-MM-DD` from `data/mba/predictor-roster.json`,
+`data/mba/admission-criteria/`, the linked `data/mba/colleges/` or `data/mba/programs/` file and (cross-check only)
+`data/mba/cat-cutoffs/`. The same run writes `reports/mba-accuracy-<date>.md`. Status and field rules: the script's docstring.
+- `GET /admin/verification` → the bundled `data/mba/verification.json`, read at request time; `Cache-Control: private, no-store`.
+```ts
+type VerificationStatus = "verified" | "partial" | "not_verified" | "stale";
+interface VerificationField { field: string /* "acceptsCat" | "criteria:<Category>" | "academicMinimums" | "fee" | "medianSalary" | "deadline" */;
+  value: string | number | boolean | null; verified: boolean; sourceUrl: string | null; retrievedAt: string | null /* yyyy-mm-dd */;
+  stale: boolean; note: string | null /* why it is not verified */ }
+interface VerificationCollege { slug: string; name: string; segment: "iim" | "government" | "private" | "international";
+  admissionBatch: string /* "2027-29" */; criteriaBatch: string | null /* latest batch among the criteria */;
+  acceptsCat: boolean | null; status: VerificationStatus; fields: VerificationField[];
+  history: { commit: string; date: string; subject: string }[] /* last 5 git commits on its criteria/profile files */ }
+interface Verification { generatedAt: string | null; currentAdmissionBatch: string; colleges: VerificationCollege[] /* roster order */;
+  summary: { total: number; byStatus: Record<VerificationStatus, number>; bySegment: Record<string, number>;
+             staleCount: number /* stale fields */; notVerifiedCount: number /* unverified fields */;
+             conflictCount: number; boundaryFailures: number } | null;
+  conflicts: { slug: string; kind: string; file: string; detail: string }[];
+  boundaryChecks: { criteria: number; checks: number; skipped: number; failures: object[] } | null;
+  message?: string /* only when the file is missing or unreadable: then colleges = [] and summary = null */ }
+```
+401 without an Admin-panel JWT, 403 for a role without `content` or `analytics`.
