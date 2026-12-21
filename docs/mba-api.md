@@ -1340,7 +1340,7 @@ overall percentile is **strictly below** `thresholdPercentile`). Code: `api/mba/
 type PopupId = "partnerFeatured" | "lowCatGuidance";
 interface PopupConfig { id: PopupId; enabled: boolean; thresholdPercentile: number | null /* 0-100, 2 dp; null for partnerFeatured */;
   collegeSlugs: string[] /* ≤10 kebab-case, order = priority; partnerFeatured default ["sp-jain-dubai","siu-dubai"] */;
-  frequency: { cooldownHours: number /*0-720*/; maxPerSession: number /*0-5*/; maxPerDays: number /*0-30*/ };
+  frequency: { cooldownHours: number /*0-720*/; maxPerSession: number /*0-5*/; maxPerDays: number /*0-30: most shows to one visitor in any 7 days; 0 = no weekly cap*/ };
   startDelayMs: number /*0-60000*/; title: string /*≤80*/; body: string /*≤400*/; ctaLabel: string /*≤40*/;
   consentText: string /*≤400*/; consentVersion: string /*≤20, [A-Za-z0-9._-]*/; version: number /* 0 = never saved */ }
 interface AdminPopupConfig extends PopupConfig { updatedAt: string | null; updatedBy: string | null }
