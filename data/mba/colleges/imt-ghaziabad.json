@@ -39,15 +39,16 @@
   "officialCutoffs": [],
   "keyDates": {
     "applicationOpens": null,
-    "applicationDeadline": "2026-11-27",
+    "applicationDeadline": "2026-11-28",
     "examDate": null,
-    "notes": "IMT Common Admissions 2027: Profile Detail Form opens end of October 2026; application deadline 27 Nov 2026; CTPI slot booking first week of Jan 2027; CTPI from 8 Jan 2027. Application fee Rs 3,500 + charges. Accepts CAT 2026, XAT 2027, GMAT (from 1 Jul 2022).",
+    "notes": "IMT Common Admissions 2027: Profile Detail Form opens end of October 2026; application deadline extended by one day to 28 Nov 2026, 11:59 PM IST (originally 27 Nov); CTPI slot booking first week of Jan 2027; CTPI from 8 Jan 2027. Application fee Rs 3,500 + charges. Accepts CAT 2026, XAT 2027, GMAT (from 1 Jul 2022).",
     "source": "https://www.imt.edu/admissions/pgdm/"
   },
   "nirf": {"year": 2025, "managementRank": 30, "score": 59.85, "nirfInstituteId": "IR-M-S-394", "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"},
   "sources": [
     {"title": "IMT Ghaziabad PGDM fee structure 2027-29", "url": "https://web.imt.edu/downloadfiles/admissions/2026/fees/fees-pgdm-imtg.pdf", "retrievedAt": "2026-11-11", "supports": "fee 2027-29"},
     {"title": "IMT Common Admissions 2027 - PGDM admissions page", "url": "https://www.imt.edu/admissions/pgdm/", "retrievedAt": "2026-11-11", "supports": "exams accepted; selection process; key dates; application fee; accreditations"},
+    {"title": "IMT Common Admissions 2027 - PGDM admissions page (deadline extension)", "url": "https://www.imt.edu/admissions/pgdm/", "retrievedAt": "2026-12-20", "kind": "official", "supports": "application deadline extended to 28 Nov 2026", "quote": "Deadline Extended by 1 Day ... Last Date to Apply: 28 November 2026 | 11:59 PM IST"},
     {"title": "IMT Ghaziabad placements page (Final Placement 2024-26)", "url": "https://www.imt.edu/placements/", "retrievedAt": "2026-11-11", "supports": "median and average CTC 2024-26"},
     {"title": "IMT Ghaziabad PGDM Full Time programme page", "url": "https://www.imt.edu/pgdm/pgdm-ft/", "retrievedAt": "2026-11-11", "supports": "specialisation areas; fee inclusions"},
     {"title": "IMT Ghaziabad NIRF 2026 submitted data (hosted on web.imt.edu)", "url": "http://web.imt.edu/DownloadFiles/NIRF2026.pdf", "retrievedAt": "2026-11-11", "supports": "sanctioned intake 510 (2024-25)"},

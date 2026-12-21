@@ -1,0 +1,40 @@
+{
+  "slug": "du-dfbe",
+  "name": "Department of Finance and Business Economics (DFBE), University of Delhi (formerly Department of Financial Studies)",
+  "segment": "government",
+  "programme": "MBA (Finance)",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "Department of Finance and Business Economics (DFBE), University of Delhi - Information Bulletin: MBA (Finance) & MBA (Business Economics) Programmes (2027-28)",
+    "url": "https://www.dbe-du.org/admission-brochure.pdf",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "GMAT (foreign nationals only, via the Foreign Students Registry)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": 45,
+    "otherRules": [
+      "Reserved figure applies to SC, ST and PC candidates.",
+      "Mathematics or Business Mathematics at Class XII level is required."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "Department of Finance and Business Economics (DFBE), University of Delhi - Information Bulletin: MBA (Finance) & MBA (Business Economics) Programmes (2027-28)",
+      "url": "https://www.dbe-du.org/admission-brochure.pdf",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "Graduate in any discipline with at least 50% marks (45% for SC/ST/PC), from the University of Delhi or any other University recognised as equivalent thereto, with Mathematics/Business Mathematics at Class XII level."
+  },
+  "criteria": [],
+  "noCutoffReason": "DFBE publishes no CAT minimum or cut-off; the bulletin says only: \"The final merit list combines CAT, academic record, etc.\" (CAT percentile/score 70%, Class X 10%, Class XII 10%, Mathematics in XII 2.5%, preferred degree 5%, female candidates 2.5%).",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "DFBE was created in 2019 by merging the Departments of Business Economics and Financial Studies (https://www.du.ac.in/index.php?page=department-of-finance-and-business-economics).",
+    "The bulletin describes no interview stage. Applications for 2027-28: 27 Nov 2026 to 31 Jan 2027."
+  ]
+}

@@ -36,8 +36,8 @@
     {
       "stage": 1,
       "name": "PI shortlisting",
-      "weightage": "CAT 2025 overall scaled score 75%, academic profile 20%, work experience 5%",
-      "detail": "Composite-score shortlisting; women may be shortlisted for gender diversity without extra weightage. PIs held 5-8 March 2026 (2026-28 cycle)."
+      "weightage": "CAT 2026 overall scaled score 75%, academic profile 20% (Class 12 5%, UG 10%, PG/professional 5% for CA, CFA, CS, ICWA, CMA, FRM, MD, MDS or Master of Surgery, 3% for other PG degrees), work experience 5%",
+      "detail": "Composite-score shortlisting for the 2027-29 intake; women may be shortlisted for gender diversity without extra weightage. PIs 10-14 March 2027 (2026-28 cycle: 5-8 March 2026)."
     },
     {
       "stage": 2,
@@ -172,7 +172,7 @@
     "applicationOpens": null,
     "applicationDeadline": null,
     "examDate": null,
-    "notes": "2027-29 dates not yet published (admissions page returns 403 to our tools). For 2026-28 the application window was 1-31 Jan 2026 (Brochure 2026) and PIs were 5-8 Mar 2026.",
+    "notes": "2027-29 application window not yet confirmed (admissions page returns 403 to our tools). The PI shortlisting criteria page says interviews for 2027-29 are on 10-14 March 2027. For 2026-28 the application window was 1-31 Jan 2026 (Brochure 2026) and PIs were 5-8 Mar 2026.",
     "source": "https://www.som.iitb.ac.in/admissions/MBA_Brochure_2026.pdf"
   },
   "nirf": {
@@ -207,6 +207,14 @@
       "url": "https://www.som.iitb.ac.in/pi-shortlisting-criteria/",
       "retrievedAt": "2026-11-11",
       "supports": "shortlisting weights"
+    },
+    {
+      "title": "SJMSOM PI Shortlisting Criteria (2027-29 intake, re-checked)",
+      "url": "https://www.som.iitb.ac.in/pi-shortlisting-criteria/",
+      "retrievedAt": "2026-12-20",
+      "kind": "official",
+      "supports": "2027-29 PI-shortlisting weights; PI dates 10-14 March 2027",
+      "quote": "Criteria for Shortlisting Candidates for MBA Admissions Interviews during March 10-14, 2027 ... I. Performance in CAT 2026 (Overall Scaled Score) | 75% ... II. Academic Profile | 20% ... Class 12th Marks (%) | 5% ... UG Marks (%) | 10% ... III. Post Graduate/Professionals | 5% for CA, CFA, CS, CFA, ICWA, CMA, & FRM, MD, MDS, and Master of Surgery 3% for other PG degrees ... III. Work Experience | 5%"
     },
     {
       "title": "SJMSOM Final Evaluation Criteria",

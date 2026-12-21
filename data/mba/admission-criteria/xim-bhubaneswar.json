@@ -1,0 +1,41 @@
+{
+  "slug": "xim-bhubaneswar",
+  "name": "Xavier Institute of Management, XIM University, Bhubaneswar (XIMB)",
+  "segment": "private",
+  "programme": "MBA-Business Management (MBA-BM)",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "XIM University - PG FAQ, Master's Program 2027",
+    "url": "https://xim.edu.in/admission/pg-faq/",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "XAT 2027",
+    "GMAT 2025/26",
+    "XGMT 2027 (XIM University's own test)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 55,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "Degree requirements must be completed by 15 June 2027."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "XIM University - PG FAQ, Master's Program 2027",
+      "url": "https://xim.edu.in/admission/pg-faq/",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "Bachelor's degree in any discipline with ≥55% marks in aggregate, from a UGC listed/recognized University"
+  },
+  "criteria": [],
+  "noCutoffReason": "XIM publishes no CAT cut-off before its interview shortlist (\"The shortlist will be published on the XIM website (first week of February, tentative)\"); \"Separate cut-off marks may apply for candidates who are permanent residents of Odisha.\"",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Not XLRI Jamshedpur, which does not accept CAT.",
+    "Application deadline 31 Dec 2026."
+  ]
+}

@@ -52,7 +52,7 @@
       "SP Jain Institute of Management & Research (SPJIMR), Mumbai - Global Management Program (GMP)",
       "Indian School of Business",
       "K J Somaiya Institute of Management, Mumbai - MBA",
-      "T A Pai Management Institute (TAPMI), Manipal - MBA",
+      "T A Pai Management Institute (TAPMI), Manipal - specialised MBAs only (MBA-BKFS, Marketing, HRM, IB, Tech, AI&DS); the flagship MBA takes CAT, XAT and GMAT, not NMAT",
       "SDA Bocconi Asia Center, Mumbai - International Master's in Business",
       "Great Lakes Institute of Management (Gurgaon, Chennai) - PGPM",
       "SOIL Institute of Management, Gurgaon - PGPM, PGDM",
@@ -68,7 +68,7 @@
       "Krea University IFMR Graduate School of Business, Sri City - MBA",
       "ICFAI Business School (IBS), Hyderabad - Two-year MBA",
       "Woxsen School of Business, Hyderabad - MBA",
-      "XIM University (XIMB), Bhubaneswar - MBA programmes"
+      "XIM University, Bhubaneswar - MBA-HRM, MBA-RM, MBA-SM, MBA-UMG, MBA-PPM and MMS-BF only; the flagship MBA-Business Management (Xavier Institute of Management, XIMB) does not take NMAT"
     ]
   },
   "resultAndCounselling": "Unofficial scores appear on screen right after the test. The official score card, with scaled section and total scores, is ready within 48 hours; exams flagged for security review are audited, and those results come out within 10 working days. Registration covers score sending to up to 5 programmes/schools, and each additional school costs extra. There is no central counselling. Each school runs its own admission process and NMAT cutoff, and GMAC says cutoffs vary by college and year.",
@@ -77,6 +77,8 @@
     { "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF", "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf", "retrievedAt": "2026-12-20", "supports": "Conducting body (GMGC, a GMAC subsidiary); India test-centre-only / international online-only; section questions, minutes and score ranges (36/28, 36/52, 36/40; 12-120 each; 36-360 total); pre-test timings; maximum 3 attempts per testing year; retake rule (after score received, more than 15 days after previous attempt); eligibility wording; 5 schools included in fee; official score card within 48 hours" },
     { "title": "NMAT 2026-27: Key info, dates, fees, registration process (GMAC)", "url": "https://www.gmac.com/resources/learners/how-to-apply/exams-preparation/nmat-exam", "retrievedAt": "2026-12-20", "supports": "Fees excluding taxes (INR 3,000 registration and retake, INR 1,200 rescheduling, INR 400 additional school; international USD 65/65/30/5); score range 36-360; no negative marking; 3 attempts per testing year with a 15-day gap; score valid for one application cycle; results audit within 10 working days; ISB and SPJIMR accept NMAT. This article (Aug 2026) gives earlier dates (registration closing 10 Oct, scheduling closing 22 Oct 2026); this file uses the later dates on mba.com" },
     { "title": "What is on the NMAT syllabus? (GMAC)", "url": "https://www.gmac.com/resources/learners/how-to-apply/exams-preparation/what-is-on-nmat-syllabus", "retrievedAt": "2026-12-20", "supports": "syllabusAreas topic lists; 108 questions; section score range 12-120" },
-    { "title": "NMAT-accepting MBA colleges in India with cutoff scores (GMAC)", "url": "https://www.gmac.com/resources/learners/how-to-apply/exams-preparation/nmat-accepting-mba-colleges-india-cutoff-scores", "retrievedAt": "2026-12-20", "supports": "acceptingInstitutes.notable (schools and programmes named as NMAT-accepting); cutoffs vary by college and year" }
+    { "title": "NMAT-accepting MBA colleges in India with cutoff scores (GMAC)", "url": "https://www.gmac.com/resources/learners/how-to-apply/exams-preparation/nmat-accepting-mba-colleges-india-cutoff-scores", "retrievedAt": "2026-12-20", "supports": "acceptingInstitutes.notable (schools and programmes named as NMAT-accepting); cutoffs vary by college and year" },
+    { "title": "TAPMI Manipal - Admissions 2027-29 (accepted entrance exams)", "url": "https://www.tapmi.edu.in/admissions/", "retrievedAt": "2026-12-20", "supports": "TAPMI NMAT scope: 'The MBA program accepts CAT, XAT and GMAT scores. All other programs accept CAT, XAT, GMAT and NMAT by GMAC.' Exam table: NMAT 2026 'Not accepted' for MBA; accepted for 'MBA-BKFS, Marketing, HRM, IB, Tech, AI&DS'" },
+    { "title": "XIM University - PG FAQ, Master's Program 2027 (Table-1: programmes and admission tests)", "url": "https://xim.edu.in/admission/pg-faq/", "retrievedAt": "2026-12-20", "supports": "XIM NMAT scope: MBA-Business Management [MBA-BM] (Offered by Xavier Institute of Management) lists 'XAT-2027 CAT-2026 GMAT-2025/26 XGMT-2027' (no NMAT); MBA-HRM, MBA-RM, MBA-SM, MBA-UMG, MBA-PPM and MMS-BF also list 'NMAT-2026'" }
   ]
 }

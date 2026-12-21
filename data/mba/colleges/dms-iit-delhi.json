@@ -135,7 +135,7 @@
     "applicationOpens": "2026-11-30",
     "applicationDeadline": "2027-01-25",
     "examDate": null,
-    "notes": "MBA Admission Process 2027 (tentative): online application starts 30 Nov 2026; last date 25 Jan 2027; PI dates TBA; results first week of May 2027.",
+    "notes": "MBA Admission Process 2027 (tentative): online application starts 30 Nov 2026; last date 25 Jan 2027; personal interviews 22-26 Feb 2027 (Monday to Friday) at IIT Delhi; results first week of May 2027.",
     "source": "https://dms.iitd.ac.in/admission-mba/"
   },
   "nirf": {
@@ -152,6 +152,14 @@
       "url": "https://dms.iitd.ac.in/admission-mba/",
       "retrievedAt": "2026-11-11",
       "supports": "fee; eligibility; 2027 key dates"
+    },
+    {
+      "title": "DMS IIT Delhi MBA Admission page - Tentative Dates for MBA (re-checked)",
+      "url": "https://dms.iitd.ac.in/admission-mba/",
+      "retrievedAt": "2026-12-20",
+      "kind": "official",
+      "supports": "personal interview dates 22-26 Feb 2027",
+      "quote": "Last date for submission of online application form | 25 January 2027 | Personal Interview | 22-26 February 2027 (Monday to Friday) | Declaration of Admission Results | First Week of May 2027 (Tentative)"
     },
     {
       "title": "DMS IIT Delhi Final Placement Report 2023-2025",

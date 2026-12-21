@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "STEP 2: Shortlisting of registered candidates for the common Personal Interview (PI)",
   "status": "previous_policy",
-  "statusReason": "JAP 2027 (2027-29 batch, CAT 2026) is coordinated by IIM Tiruchirappalli. Its portal https://jap2027.iimtrichy.ac.in/ (also served at https://www.iimtrichy.ac.in/jap2027) carries only a welcome note asking aspirants to keep visiting for the admission policy; no JAP 2027 policy was found there, on iimtrichy.ac.in/admissions, iimraipur.ac.in, iimranchi.ac.in or iimkashipur.ac.in on 2026-12-01. Using the JAP 2026 (2026-28, CAT 2025) common policy.",
+  "statusReason": "Re-checked 2026-12-20: the JAP 2027 portal now carries 'JAP 2027 General Instructions.pdf', which says 'Step 2: Shortlisting for the PI based on CAT 2026 scores (as mentioned in Table 1)' and asks candidates to read 'the JAP 2027 Admission Policy', but that policy (with its Table 1) is still not posted on the portal, so the JAP 2026 policy below remains the latest. JAP 2027 (2027-29 batch, CAT 2026) is coordinated by IIM Tiruchirappalli. Its portal https://jap2027.iimtrichy.ac.in/ (also served at https://www.iimtrichy.ac.in/jap2027) carries only a welcome note asking aspirants to keep visiting for the admission policy; no JAP 2027 policy was found there, on iimtrichy.ac.in/admissions, iimraipur.ac.in, iimranchi.ac.in or iimkashipur.ac.in on 2026-12-01. Using the JAP 2026 (2026-28, CAT 2025) common policy.",
   "commonProcess": "JAP 2026",
   "formulaSummary": "Candidates who meet the Table 1 registration minimums (Class 10, Class 12, graduation %, sectional and total CAT percentiles, positive scaled score in every section) and register on the JAP portal are shortlisted for the PI category-wise on CAT 2025 scores alone (100% CAT); no academic, work-experience or diversity weights are used at this stage.",
   "parts": [
@@ -44,7 +44,7 @@
     "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
     "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
     "year": 2025,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "Based on the CAT 2025 scores, registered candidates will be selected from this pool to appear in the PI.",
       "STEP 2: Shortlisting of candidates for the PI for JAP 2026",
@@ -70,10 +70,21 @@
       "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
       "url": "https://jap2027.iimtrichy.ac.in/",
       "year": 2026,
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-20",
       "quotes": [
         "Joint Admission Process (JAP) 2027",
         "Please keep visiting the official website for the admission policy and important updates."
+      ]
+    },
+    {
+      "kind": "official",
+      "title": "JAP 2027 - General Instructions for Candidates (IIM Tiruchirappalli portal); the JAP 2027 Admission Policy itself is not yet posted",
+      "url": "https://jap2027.iimtrichy.ac.in/JAP%202027%20General%20Instructions.pdf",
+      "year": 2026,
+      "retrievedAt": "2026-12-20",
+      "quotes": [
+        "Please read these instructions and the JAP 2027 Admission Policy in full before completing the online registration.",
+        "Step 2: Shortlisting for the PI based on CAT 2026 scores (as mentioned in Table 1)."
       ]
     }
   ]

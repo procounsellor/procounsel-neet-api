@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Stage 1: Shortlisting of candidates for Personal Interview (PI), via the common JAP 2026 process",
   "status": "previous_policy",
-  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimkashipur.ac.in/academics/mba/mba-admission; the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Kashipur's MBA admission page (https://www.iimkashipur.ac.in/academics/mba/mba-admission, 'Page Last Updated on: 1 December 2026') still links only the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Kashipur's own 2026-28 policy gives only CAT cut-offs for Stage 1; PI shortlisting follows the common JAP 2026 policy (CAT score only).",
+  "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimkashipur.ac.in/academics/mba/mba-admission; the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Kashipur's MBA admission page (https://www.iimkashipur.ac.in/academics/mba/mba-admission, 'Page Last Updated on: 20 December 2026', content unchanged) still links only the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Kashipur's own 2026-28 policy gives only CAT cut-offs for Stage 1; PI shortlisting follows the common JAP 2026 policy (CAT score only).",
   "commonProcess": "JAP 2026",
   "formulaSummary": "PI shortlisting is on CAT 2025 score alone (100% CAT), category-wise, among candidates who meet the JAP 2026 registration minimums and IIM Kashipur's sectional/total CAT cut-offs; IIM Kashipur's own weighted table (CAT, Class 10/12, graduation, CA/CS/ICWA, work experience, diversity = 75, plus PI 25) is used only for the post-PI merit list.",
   "parts": [
@@ -44,7 +44,7 @@
     "title": "IIM Kashipur - Admission Policy for Master of Business Administration (MBA) Batch 2026-28",
     "url": "https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf",
     "year": 2025,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "Stage 1: Shortlisting of candidates for Personal Interview (PI)*",
       "* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.",
@@ -60,7 +60,7 @@
       "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (copy hosted by IIM Kashipur; identical to IIM Raipur's v25.12.2025)",
       "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
       "year": 2025,
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-20",
       "quotes": [
         "Based on the CAT 2025 scores, registered candidates will be selected from this pool to appear in the PI.",
         "A shortlist of candidates in each category (GEN, EWS, NC-OBC, SC, ST, PwD) will be prepared based on the CAT 2025 scores for participation in the Personal Interview (PI) process.",
@@ -72,7 +72,7 @@
       "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
       "url": "https://jap2027.iimtrichy.ac.in/",
       "year": 2026,
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-20",
       "quotes": [
         "Please keep visiting the official website for the admission policy and important updates."
       ]
@@ -82,10 +82,10 @@
       "title": "IIM Kashipur - MBA Admission page",
       "url": "https://www.iimkashipur.ac.in/academics/mba/mba-admission",
       "year": 2026,
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-20",
       "quotes": [
         "MBA 2026-28 Admission Policy (Domestic candidates)",
-        "Page Last Updated on: 1 December 2026"
+        "Page Last Updated on: 20 December 2026"
       ]
     }
   ]

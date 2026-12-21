@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Shortlist for the common CAP Personal Interview (PI)",
   "status": "previous_policy",
-  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimbg.ac.in/admissions/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Bodh Gaya MBA Admission Policy 2027-29 found on 2026-12-01: the newest MBA policy among iimbg.ac.in uploads (WordPress media search for '2027', 'Admission-Policy' and 'CAP'; latest PDF uploads to 28 Oct 2026) is IIMBG_MBA_Admission-Policy_2026-28.pdf, and no CAP 2027 notice exists (cap2027.iimj.ac.in does not resolve). Under CAP 2026 the PI shortlist uses no multi-factor composite: sectional + total CAT percentile cut-offs, then CAT percentile against intake slots (see cap-2026). Academics (15%) and work experience (10%) enter only the final merit list (CAT 50%, PI 25%, profile 25%).",
+  "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimbg.ac.in/admissions/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Bodh Gaya MBA Admission Policy 2027-29 found on 2026-12-01: the newest MBA policy among iimbg.ac.in uploads (WordPress media search for '2027', 'Admission-Policy' and 'CAP'; latest PDF uploads to 28 Oct 2026) is IIMBG_MBA_Admission-Policy_2026-28.pdf, and no CAP 2027 notice exists (cap2027.iimj.ac.in does not resolve). Under CAP 2026 the PI shortlist uses no multi-factor composite: sectional + total CAT percentile cut-offs, then CAT percentile against intake slots (see cap-2026). Academics (15%) and work experience (10%) enter only the final merit list (CAT 50%, PI 25%, profile 25%).",
   "commonProcess": "CAP 2026",
   "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (General 65/65/65/90 gender-neutral, 85 total for the supernumerary-girls list) and are then ranked on CAT percentile against intake slots; the final merit list (not this stage) is CAT scaled score 50%, PI 25%, profile 25% (academics 15%, work experience 10%).",
   "parts": [
@@ -44,7 +44,7 @@
     "title": "IIM Bodh Gaya - MBA Admission Policy 2026-28 Batch",
     "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/IIMBG_MBA_Admission-Policy_2026-28.pdf",
     "year": 2026,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "MBA Admission Policy 2026-28 Batch",
       "The 3 IIMs (IIM Bodhgaya, IIM Jammu and IIM Sirmaur) have decided to adopt a common admission process (CAP 2026 process) of PI through Offline Mode",
@@ -65,7 +65,7 @@
       "title": "IIM Bodh Gaya - EOI Percentile Cut-offs for CAP 2026 (MBA, MBA (DBM), MBA (HHM) 2026-28), 21/01/2026",
       "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
       "year": 2026,
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-20",
       "quotes": [
         "The following percentile cut-offs have been used to invite candidates to submit an Expression of Interest (EOI) for admission through the Common Admission Process (CAP 2026)",
         "under the Gender Neutral (GN) and Super-Numerary Girls (SNG) categories.",

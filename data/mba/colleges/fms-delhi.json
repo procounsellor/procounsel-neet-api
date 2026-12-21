@@ -45,7 +45,140 @@
     "note": "Batch 2027-29; CAT weighted VARC 40/DILR 30/QA 30; +5 marks for women at shortlisting and final stage.",
     "source": "https://www.fms.edu/static/programmes/MBA_2027.pdf"
   },
-  "officialCutoffs": [],
+  "officialCutoffs": [
+    {
+      "exam": "CAT",
+      "year": 2025,
+      "batch": "2026-28",
+      "category": "General",
+      "overall": 46.739,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b"
+    },
+    {
+      "exam": "CAT",
+      "year": 2025,
+      "batch": "2026-28",
+      "category": "EWS",
+      "overall": 37.031,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b"
+    },
+    {
+      "exam": "CAT",
+      "year": 2025,
+      "batch": "2026-28",
+      "category": "OBC",
+      "overall": 35.189,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b"
+    },
+    {
+      "exam": "CAT",
+      "year": 2025,
+      "batch": "2026-28",
+      "category": "SC",
+      "overall": 29.370,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b"
+    },
+    {
+      "exam": "CAT",
+      "year": 2025,
+      "batch": "2026-28",
+      "category": "ST",
+      "overall": 23.140,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b"
+    },
+    {
+      "exam": "CAT",
+      "year": 2025,
+      "batch": "2026-28",
+      "category": "PWD",
+      "overall": 24.247,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b"
+    },
+    {
+      "exam": "CAT",
+      "year": 2024,
+      "batch": "2025-27",
+      "category": "General",
+      "overall": 51.103,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30"
+    },
+    {
+      "exam": "CAT",
+      "year": 2024,
+      "batch": "2025-27",
+      "category": "EWS",
+      "overall": 40.796,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30"
+    },
+    {
+      "exam": "CAT",
+      "year": 2024,
+      "batch": "2025-27",
+      "category": "OBC",
+      "overall": 39.154,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30"
+    },
+    {
+      "exam": "CAT",
+      "year": 2024,
+      "batch": "2025-27",
+      "category": "SC",
+      "overall": 31.887,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30"
+    },
+    {
+      "exam": "CAT",
+      "year": 2024,
+      "batch": "2025-27",
+      "category": "ST",
+      "overall": 23.424,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30"
+    },
+    {
+      "exam": "CAT",
+      "year": 2024,
+      "batch": "2025-27",
+      "category": "PWD",
+      "overall": 27.304,
+      "sectional": null,
+      "stage": "shortlisting",
+      "metric": "FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+      "source": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30"
+    }
+  ],
   "keyDates": {
     "applicationOpens": "2026-10-26",
     "applicationDeadline": "2026-11-26",
@@ -58,6 +191,8 @@
     {"title": "FMS Information Bulletin MBA Full-Time (2027-2029) & Doctoral Programme", "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf", "retrievedAt": "2026-12-20", "supports": "fee 2027-29; intake (sanctioned + supernumerary seats); eligibility; selection process and weights; application fee"},
     {"title": "FMS Delhi Final Placement Report, Batch of 2024-2026", "url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf", "retrievedAt": "2026-12-20", "supports": "median and average CTC 2024-26; placement statistics"},
     {"title": "FMS / University of Delhi Online Admissions 2027 portal (linked from fms.edu)", "url": "https://fmsadmissions.co.in/", "retrievedAt": "2026-12-20", "supports": "key dates 2027-29 (application window, interview and result windows)"},
+    {"title": "FMS Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28 (listed under fms.edu Results and Notifications)", "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b", "retrievedAt": "2026-12-20", "kind": "official", "supports": "2026-28 (CAT 2025) interview-shortlist composite-score cut-offs", "quote": "the following Composite Scores are the cut-off for the various categories ... General 101 707 46.739 SC 37 259 29.370 ST 19 133 23.140 OBC 69 483 35.189 EWS 25 175 37.031 PWD 12 84 24.247 ... *The Composite Score has been computed by giving weightage of 40%, 30%, and 30% to the scores of VRC, DI/LR, and QA Sections respectively ... Composite Score = ∑ (Score in Section * Weightage)/Max Marks for the Section (Rounded off up to 3 decimals) While computing the composite score, female candidates have been given an additional five (05) marks."},
+    {"title": "FMS Notice (17 Mar 2025): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2025-27 (listed under fms.edu Results and Notifications)", "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30", "retrievedAt": "2026-12-20", "kind": "official", "supports": "2025-27 (CAT 2024) interview-shortlist composite-score cut-offs", "quote": "the following Composite Scores are the cut-off for the various categories ... General 101 707 51.103 SC 37 259 31.887 ST 19 133 23.424 OBC 69 483 39.154 EWS 25 175 40.796 PWD 12 84 27.304 ... While computing the composite score, female candidates have been given an additional 05 marks."},
     {"title": "NIRF India Rankings 2025: Management", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html", "retrievedAt": "2026-12-20", "supports": "not ranked in top 100"}
   ]
 }

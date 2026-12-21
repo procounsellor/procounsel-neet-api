@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Shortlisting of candidates for the Personal Interview (PI), common JAP 2026 process",
   "status": "previous_policy",
-  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimraipur.ac.in/admission-policy-4/ (still 'Batch 2026-28', JAP 2026); the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Raipur's admission policy page (https://iimraipur.ac.in/admission-policy-4/) still shows the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Raipur states PI shortlisting is the common JAP process, which uses CAT score only.",
+  "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimraipur.ac.in/admission-policy-4/ (still 'Batch 2026-28', JAP 2026); the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Raipur's admission policy page (https://iimraipur.ac.in/admission-policy-4/) still shows the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Raipur states PI shortlisting is the common JAP process, which uses CAT score only.",
   "commonProcess": "JAP 2026",
   "formulaSummary": "PI shortlisting is common to all four JAP IIMs and is on CAT 2025 score alone (100% CAT), category-wise, among candidates who meet the JAP 2026 registration minimums; IIM Raipur's 150-mark Final Score (CAT index 50, PI 40, Class 10 15, Class 12 15, work experience 15, gender diversity 8, profile 5, academic diversity 2) is used only for the post-PI merit list.",
   "parts": [
@@ -41,7 +41,7 @@
     "title": "IIM Raipur - MBA Admission Policy and Procedure (Batch 2026-28)",
     "url": "https://iimraipur.ac.in/admission-policy-4/",
     "year": 2025,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "MBA Admission Policy and Procedure (Batch 2026-28)",
       "Shortlisting of candidates for the Personal Interview (PI) for JAP 2026",
@@ -57,7 +57,7 @@
       "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
       "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
       "year": 2025,
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-20",
       "quotes": [
         "Based on the CAT 2025 scores, registered candidates will be selected from this pool to appear in the PI.",
         "A shortlist of candidates in each category (GEN, EWS, NC-OBC, SC, ST, PwD) will be prepared based on the CAT 2025 scores for participation in the Personal Interview (PI) process."
@@ -68,7 +68,7 @@
       "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
       "url": "https://jap2027.iimtrichy.ac.in/",
       "year": 2026,
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-20",
       "quotes": [
         "Please keep visiting the official website for the admission policy and important updates."
       ]

@@ -10,9 +10,23 @@ import itertools
 from datetime import datetime, timezone
 from typing import Any
 
+from google.cloud.firestore_v1.transforms import Increment
+
 from api.db import SafeFirestore
 
 _ids = itertools.count(1)
+
+
+def _merge(old: Any, new: Any) -> Any:
+    """``set(merge=True)`` semantics: nested maps merge, ``Increment`` adds to the stored number."""
+    if isinstance(new, Increment):
+        return (old if isinstance(old, (int, float)) else 0) + new.value
+    if isinstance(new, dict):
+        base = dict(old) if isinstance(old, dict) else {}
+        for key, value in new.items():
+            base[key] = _merge(base.get(key), value)
+        return base
+    return new
 
 
 class _Snap:
@@ -38,7 +52,7 @@ class _Doc:
         self._store[self.id] = dict(data)
 
     def set(self, data: dict[str, Any], merge: bool = False, timeout: Any = None, **_: Any) -> None:
-        self._store[self.id] = {**self._store.get(self.id, {}), **data} if merge else dict(data)
+        self._store[self.id] = _merge(self._store.get(self.id, {}), data) if merge else _merge(None, data)
 
     def update(self, data: dict[str, Any], option: Any = None, timeout: Any = None, **_: Any) -> None:
         self._store[self.id] = {**self._store[self.id], **data}
@@ -79,6 +93,9 @@ class _Batch:
 
     def set(self, ref: _Doc, data: dict[str, Any], merge: bool = False, **_: Any) -> None:
         self._ops.append(lambda: ref.set(data, merge=merge))
+
+    def create(self, ref: _Doc, data: dict[str, Any], **_: Any) -> None:
+        self._ops.append(lambda: ref.create(data))
 
     def update(self, ref: _Doc, data: dict[str, Any], **_: Any) -> None:
         self._ops.append(lambda: ref.update(data))

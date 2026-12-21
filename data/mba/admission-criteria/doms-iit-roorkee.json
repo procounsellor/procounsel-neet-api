@@ -1,0 +1,40 @@
+{
+  "slug": "doms-iit-roorkee",
+  "name": "Department of Management Studies (DoMS), IIT Roorkee",
+  "segment": "government",
+  "programme": "MBA",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "DoMS IIT Roorkee - MBA Admissions (2026-28 cycle, CAT 2025)",
+    "url": "https://iitr.ac.in/Departments/Management%20Studies%20Department/Academics/Admissions%202025.html",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "IIT graduates (JEE) with CGPA 7.0 or above are exempt from CAT",
+    "International candidates via ir.iitr.ac.in"
+  ],
+  "academicMinimums": {
+    "graduationPct": 60,
+    "reservedGraduationPct": 55,
+    "otherRules": [
+      "Reserved figure applies to SC, ST and PD candidates."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "DoMS IIT Roorkee - MBA Admissions (2026-28 cycle, CAT 2025)",
+      "url": "https://iitr.ac.in/Departments/Management%20Studies%20Department/Academics/Admissions%202025.html",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "Graduates or a professional qualification equivalent to that of a University degree recognized by UGC, in any discipline with a minimum of 60% marks (55% for SC/ST/PD)."
+  },
+  "criteria": [],
+  "noCutoffReason": "DoMS IIT Roorkee publishes no percentile, composite or sectional cut-off: \"Initial shortlisting of candidates, for sending the invitation letters for Interviews shall be done based on their performance in CAT 2025.\"",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Latest published cycle is 2026-28 (CAT 2025); no 2027-29 brochure was posted on 20 Dec 2026.",
+    "95 seats through CAT for 2026-28 (https://ir.iitr.ac.in/pdf/MBA_IB_2026.pdf)."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "gim-goa",
+  "name": "Goa Institute of Management (GIM)",
+  "segment": "private",
+  "programme": "PGDM",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "Goa Institute of Management - PGDM admission process",
+    "url": "https://gim.ac.in/admission/admission-process/pgdm",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "XAT 2027",
+    "GMAT (1 Jan 2025 - 15 Jan 2027, in-person only)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": 45,
+    "otherRules": [
+      "Reserved figure applies to SC and ST candidates."
+    ],
+    "finalYearAllowed": null,
+    "source": {
+      "title": "Goa Institute of Management - PGDM admission process",
+      "url": "https://gim.ac.in/admission/admission-process/pgdm",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": null
+  },
+  "criteria": [
+    {
+      "kind": "past_closing_percentile",
+      "gate": "admission",
+      "batch": "2025-27",
+      "category": "General",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 90,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "Goa Institute of Management - Mandatory Disclosure 2025-26",
+        "url": "https://gim.ac.in/sites/default/files/inline-files/Mandatory%20Disclosure-2025-26.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "For 2025-27 batch Programme CAT Cutoff XAT Cutoff GMAT score PGDM 90 87 GMAT (Focus)-575, GMAT (classic)- 620",
+      "verified": true,
+      "note": "Final cut-off level of the last admitted batch (AICTE mandatory disclosure), not a 2027-29 minimum. Goan domicile/origin candidates may get a cut-off up to 15 points lower for the interview."
+    }
+  ],
+  "noCutoffReason": null,
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Earlier batches (same disclosure): 2024-26 CAT 90; 2023-25 CAT 87.",
+    "Selection weights: exam score 40%, past academics 15%, work experience 10%, face-to-face evaluation 30%, profile/diversity 5%."
+  ]
+}

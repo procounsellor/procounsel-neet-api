@@ -1,0 +1,4393 @@
+{
+  "generatedAt": "2026-12-21",
+  "currentAdmissionBatch": "2027-29",
+  "colleges": [
+    {
+      "slug": "iim-ahmedabad",
+      "name": "Indian Institute of Management Ahmedabad",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2027-29",
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2027-29: General overall 95 VARC 85 DILR 85 QA 85; General PwD overall 85 VARC 75 DILR 75 QA 75",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2027-29: EWS overall 95 VARC 85 DILR 85 QA 85; EWS PwD overall 85 VARC 75 DILR 75 QA 75",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2027-29: NC-OBC overall 90 VARC 80 DILR 80 QA 80; NC-OBC PwD overall 80 VARC 70 DILR 70 QA 70",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2027-29: SC overall 85 VARC 75 DILR 75 QA 75; SC PwD overall 75 VARC 65 DILR 65 QA 65",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2027-29: ST overall 75 VARC 65 DILR 65 QA 65; ST PwD overall 65 VARC 55 DILR 55 QA 55",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": false,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": "No verbatim quote of the academic rule held."
+        },
+        {
+          "field": "fee",
+          "value": "2750000 (2025)",
+          "verified": true,
+          "sourceUrl": "http://web.archive.org/web/20260716134732/https://www.iima.ac.in/academics/mba/admissions/indians",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "3700000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-bangalore",
+      "name": "Indian Institute of Management Bangalore",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2027-29",
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:All",
+          "value": "none 2027-29: All no percentile figure",
+          "verified": true,
+          "sourceUrl": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "2600000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimb.ac.in/programmes/pgp/financial-aid-scholarships",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "3475000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "bbe6cce",
+          "date": "2026-12-20",
+          "subject": "MBA data: CAT predictor 2.0 stage 1 corrections from 20 Dec official re-check"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-calcutta",
+      "name": "Indian Institute of Management Calcutta",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2027-29",
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2027-29: General overall 85 VARC 80 DILR 80 QA 75; General PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2027-29: EWS overall 75 VARC 70 DILR 65 QA 65; EWS PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2027-29: NC-OBC overall 75 VARC 70 DILR 65 QA 65; NC-OBC PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2027-29: SC overall 70 VARC 65 DILR 60 QA 60; SC PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2027-29: ST overall 65 VARC 55 DILR 55 QA 55; ST PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "2700000 (2024)",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/sites/default/files/2024-09/Fee-Structure-for-the-Batch-2024-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "3500000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/sites/default/files/2026-08/f-61.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-lucknow",
+      "name": "Indian Institute of Management Lucknow",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2027-29",
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2027-29: General overall 90 VARC 85 DILR 85 QA 85; General PwD overall 60 VARC 50 DILR 50 QA 50",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2027-29: EWS overall 82 VARC 77 DILR 77 QA 77; EWS PwD overall 60 VARC 50 DILR 50 QA 50",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2027-29: NC-OBC overall 82 VARC 77 DILR 77 QA 77; NC-OBC PwD overall 60 VARC 50 DILR 50 QA 50",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2027-29: SC overall 65 VARC 55 DILR 55 QA 55; SC PwD overall 60 VARC 50 DILR 50 QA 50",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2027-29: ST overall 60 VARC 50 DILR 50 QA 50; ST PwD overall 60 VARC 50 DILR 50 QA 50",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "2050000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-05/Fee%20Structure_2026-28.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "3290000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "2ac7509",
+          "date": "2026-12-13",
+          "subject": "IIM Lucknow: 2027-29 admission policy (CAT 2026)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-kozhikode",
+      "name": "Indian Institute of Management Kozhikode",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2027-29",
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2027-29: General overall 85 VARC 75 DILR 75 QA 75; General PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2027-29: EWS overall 75 VARC 65 DILR 65 QA 65; EWS PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2027-29: NC-OBC overall 75 VARC 65 DILR 65 QA 65; NC-OBC PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2027-29: SC overall 65 VARC 55 DILR 55 QA 55; SC PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2027-29: ST overall 55 VARC 45 DILR 45 QA 45; ST PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 60.0,
+          "verified": false,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": "No verbatim quote of the academic rule held."
+        },
+        {
+          "field": "fee",
+          "value": "2350000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Fee%20Structure%202026-28_20260507095700.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "2750000 (2025)",
+          "verified": true,
+          "sourceUrl": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "c925cb6",
+          "date": "2026-12-17",
+          "subject": "MBA data: IIM Kozhikode 2027-29 policy; working JBIMS source link (#32)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-indore",
+      "name": "Indian Institute of Management Indore",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2027-29",
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2027-29: General overall 90 VARC 80 DILR 80 QA 80; General PwD overall 45 VARC 40 DILR 40 QA 40",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2027-29: EWS overall 90 VARC 80 DILR 80 QA 80; EWS PwD overall 45 VARC 40 DILR 40 QA 40",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2027-29: NC-OBC overall 80 VARC 70 DILR 70 QA 70; NC-OBC PwD overall 45 VARC 40 DILR 40 QA 40",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2027-29: SC overall 60 VARC 55 DILR 55 QA 55; SC PwD overall 45 VARC 40 DILR 40 QA 40",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2027-29: ST overall 45 VARC 40 DILR 40 QA 40; ST PwD overall 45 VARC 40 DILR 40 QA 40",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "2400000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/feestructure/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "2500000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "995320a",
+          "date": "2026-12-01",
+          "subject": "Add IIM shortlisting composite formulas with a validator"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-mumbai",
+      "name": "Indian Institute of Management Mumbai",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General overall 85 VARC 80 DILR 80 QA 75; General PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 75 VARC 70 DILR 65 QA 65; NC-OBC PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 75 VARC 70 DILR 65 QA 65; EWS PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 70 VARC 65 DILR 60 QA 60; SC PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 65 VARC 55 DILR 55 QA 55; ST PwD overall 55 VARC 45 DILR 45 QA 45",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "2500000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "3400000 (2025)",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/storage/uploads/pages/pages_docs/nirf_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-shillong",
+      "name": "Indian Institute of Management Shillong",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General VARC 75 DILR 75 QA 75; General PwD VARC 50 DILR 50 QA 50",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS VARC 75 DILR 75 QA 75; EWS PwD VARC 50 DILR 50 QA 50",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC VARC 60 DILR 60 QA 60; SC PwD VARC 50 DILR 50 QA 50",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST VARC 50 DILR 50 QA 50; ST PwD VARC 50 DILR 50 QA 50",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC PwD VARC 50 DILR 50 QA 50",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No fee held in the IIM's data/mba/programs/ file."
+        },
+        {
+          "field": "medianSalary",
+          "value": "2600000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-rohtak",
+      "name": "Indian Institute of Management Rohtak",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General overall 97; General PwD overall 87",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 93; EWS PwD overall 83",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 83; NC-OBC PwD overall 73",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 60; SC PwD overall 50",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 50; ST PwD overall 40",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "1790000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/programme-fee/17670761259967.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1800000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/placement/Final%20Placement%20Report%202024-26.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-ranchi",
+      "name": "Indian Institute of Management Ranchi",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General overall 95.25 VARC 75 DILR 75 QA 75; General PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 89 VARC 60 DILR 60 QA 60; EWS PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 88.5 VARC 60 DILR 60 QA 60; NC-OBC PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 75 VARC 45 DILR 45 QA 45; SC PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 44 VARC 25 DILR 25 QA 25; ST PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "1920000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Fee-Structure-and-Withdrawal-Policy.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1800000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-raipur",
+      "name": "Indian Institute of Management Raipur",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General overall 90 VARC 75 DILR 75 QA 75; General PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 75 VARC 60 DILR 60 QA 60; EWS PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 75 VARC 60 DILR 60 QA 60; NC-OBC PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 50 VARC 45 DILR 45 QA 45; SC PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 30 VARC 25 DILR 25 QA 25; ST PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "2008000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2026/05/Updated_Fee-Structure-2026-28_04.05.2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1840000 (2025)",
+          "verified": true,
+          "sourceUrl": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-tiruchirappalli",
+      "name": "Indian Institute of Management Tiruchirappalli",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General overall 95.25 VARC 75 DILR 75 QA 75; General PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 89 VARC 60 DILR 60 QA 60; EWS PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 88.5 VARC 60 DILR 60 QA 60; NC-OBC PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 75 VARC 45 DILR 45 QA 45; SC PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 44 VARC 25 DILR 25 QA 25; ST PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "1950000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/fees_pgpm-hr",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1810000 (2024)",
+          "verified": true,
+          "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8948.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-udaipur",
+      "name": "Indian Institute of Management Udaipur",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General overall 94 VARC 75 DILR 75 QA 75; General PwD overall 42 VARC 25 DILR 25 QA 30",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 81 VARC 55 DILR 55 QA 55; EWS PwD overall 42 VARC 25 DILR 25 QA 30",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 81 VARC 52 DILR 52 QA 52; NC-OBC PwD overall 42 VARC 25 DILR 25 QA 30",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 66 VARC 45 DILR 45 QA 45; SC PwD overall 42 VARC 25 DILR 25 QA 30",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 42 VARC 25 DILR 25 QA 30; ST PwD overall 42 VARC 25 DILR 25 QA 30",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No fee held in the IIM's data/mba/programs/ file."
+        },
+        {
+          "field": "medianSalary",
+          "value": "1801861 (2026)",
+          "verified": true,
+          "sourceUrl": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-kashipur",
+      "name": "Indian Institute of Management Kashipur",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General overall 90 VARC 75 DILR 75 QA 75; General PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 75 VARC 60 DILR 60 QA 60; EWS PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 75 VARC 60 DILR 60 QA 60; NC-OBC PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 50 VARC 45 DILR 45 QA 45; SC PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 30 VARC 25 DILR 25 QA 25; ST PwD overall 30 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": false,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": "No verbatim quote of the academic rule held."
+        },
+        {
+          "field": "fee",
+          "value": "2080000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/academics/mba/mba-admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1650000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/uploads/report/179467937352.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-nagpur",
+      "name": "Indian Institute of Management Nagpur",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General overall 95 VARC 70 DILR 70 QA 70; General PwD overall 40 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 85 VARC 55 DILR 55 QA 55; EWS PwD overall 40 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 85 VARC 55 DILR 55 QA 55; NC-OBC PwD overall 40 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 65 VARC 40 DILR 40 QA 40; SC PwD overall 40 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 40 VARC 30 DILR 30 QA 30; ST PwD overall 40 VARC 25 DILR 25 QA 25",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "2100000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/fees-financial-aid-scholarship/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1631600 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Final-Placement-Report_.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-visakhapatnam",
+      "name": "Indian Institute of Management Visakhapatnam",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General overall 82 VARC 70 DILR 70 QA 70; General PwD overall 40 VARC 30 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 72 VARC 63 DILR 63 QA 63; EWS PwD overall 40 VARC 30 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 72 VARC 63 DILR 63 QA 63; NC-OBC PwD overall 40 VARC 30 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 50 VARC 40 DILR 40 QA 40; SC PwD overall 40 VARC 30 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 40 VARC 30 DILR 30 QA 30; ST PwD overall 40 VARC 30 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "2358590 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/pgp-prgm-fee",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1400000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/placement/placement-reports",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-bodh-gaya",
+      "name": "Indian Institute of Management Bodh Gaya",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General overall 90 VARC 65 DILR 65 QA 65; General PwD overall 38 VARC 25 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 75 VARC 50 DILR 50 QA 50; EWS PwD overall 38 VARC 25 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 75 VARC 45 DILR 45 QA 45; NC-OBC PwD overall 38 VARC 25 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 60 VARC 40 DILR 40 QA 40; SC PwD overall 38 VARC 25 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 38 VARC 25 DILR 30 QA 30; ST PwD overall 38 VARC 25 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": "1796000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/05/Fee_MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1356000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/12/Final-Placement-Report_Audited_PGP-2024-26.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-amritsar",
+      "name": "Indian Institute of Management Amritsar",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2027-29",
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2027-29: General overall 90 VARC 80 DILR 75 QA 80; General PwD overall 40 VARC 37 DILR 35 QA 40",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2027-29: EWS overall 90 VARC 77 DILR 75 QA 80; EWS PwD overall 40 VARC 37 DILR 35 QA 40",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2027-29: NC-OBC overall 80 VARC 65 DILR 60 QA 65; NC-OBC PwD overall 40 VARC 37 DILR 35 QA 40",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2027-29: SC overall 55 VARC 52 DILR 50 QA 55; SC PwD overall 40 VARC 37 DILR 35 QA 40",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2027-29: ST overall 40 VARC 37 DILR 35 QA 40; ST PwD overall 40 VARC 37 DILR 35 QA 40",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "1950000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/img/Fee-Structure-MBA-2026-28.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1229000 (2025)",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/img/IIM-Amritsar20260216.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "995320a",
+          "date": "2026-12-01",
+          "subject": "Add IIM shortlisting composite formulas with a validator"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-sambalpur",
+      "name": "Indian Institute of Management Sambalpur",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS overall 80; EWS PwD overall 40",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC overall 75; NC-OBC PwD overall 40",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC overall 55; SC PwD overall 40",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST overall 40; ST PwD overall 40",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General PwD overall 40; General Male overall 90; General Male 12+ months work-ex overall 85; General Female overall 85",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "1955000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/05/Fee-Structure-2026-28.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1502692 (2025)",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/uploads/documents/20261022145500_b916f33394b8821e.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "db03a11",
+          "date": "2026-12-20",
+          "subject": "MBA data: newer IIM fees and placement figures, source re-check fixes (#34)"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "8fc5c73",
+          "date": "2026-12-01",
+          "subject": "Resolve IIM Sambalpur's General-male minimum from work experience"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-sirmaur",
+      "name": "Indian Institute of Management Sirmaur",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General Male overall 90 VARC 65 DILR 65 QA 65; General Female overall 85 VARC 65 DILR 65 QA 65; General PwD Male overall 38 VARC 25 DILR 30 QA 30; General PwD Female overall 35 VARC 25 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS Male overall 75 VARC 50 DILR 50 QA 50; EWS Female overall 70 VARC 50 DILR 50 QA 50; EWS PwD Male overall 38 VARC 25 DILR 30 QA 30; EWS PwD Female overall 35 VARC 25 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC Male overall 75 VARC 45 DILR 45 QA 45; NC-OBC Female overall 70 VARC 45 DILR 45 QA 45; NC-OBC PwD Male overall 38 VARC 25 DILR 30 QA 30; NC-OBC PwD Female overall 35 VARC 25 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC Male overall 60 VARC 40 DILR 40 QA 40; SC Female overall 55 VARC 40 DILR 40 QA 40; SC PwD Male overall 38 VARC 25 DILR 30 QA 30; SC PwD Female overall 35 VARC 25 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST Male overall 38 VARC 25 DILR 30 QA 30; ST Female overall 35 VARC 25 DILR 30 QA 30; ST PwD Male overall 38 VARC 25 DILR 30 QA 30; ST PwD Female overall 35 VARC 25 DILR 30 QA 30",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "2100000 (2026)",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-brief-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1420000 (2025)",
+          "verified": true,
+          "sourceUrl": "https://iimsirmaur.ac.in/sites/default/files/2026-04/INDIAN%20INSTITUTE%20OF%20MANAGEMENT%20SIRMAUR20260402-.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "iim-jammu",
+      "name": "Indian Institute of Management Jammu",
+      "segment": "iim",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2026-28: General Male overall 91 VARC 72 DILR 72 QA 72; General Female overall 89 VARC 71 DILR 71 QA 71; General Transgender overall 89 VARC 71 DILR 71 QA 71; General PwD Male overall 32 VARC 24 DILR 24 QA 29; General PwD Female overall 30 VARC 23 DILR 23 QA 28; General PwD Transgender overall 30 VARC 23 DILR 23 QA 28",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2026-28: EWS Male overall 74 VARC 48 DILR 48 QA 48; EWS Female overall 72 VARC 47 DILR 47 QA 47; EWS Transgender overall 72 VARC 47 DILR 47 QA 47; EWS PwD Male overall 32 VARC 24 DILR 24 QA 29; EWS PwD Female overall 30 VARC 23 DILR 23 QA 28; EWS PwD Transgender overall 30 VARC 23 DILR 23 QA 28",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2026-28: NC-OBC Male overall 74 VARC 48 DILR 48 QA 48; NC-OBC Female overall 72 VARC 47 DILR 47 QA 47; NC-OBC Transgender overall 72 VARC 47 DILR 47 QA 47; NC-OBC PwD Male overall 32 VARC 24 DILR 24 QA 29; NC-OBC PwD Female overall 30 VARC 23 DILR 23 QA 28; NC-OBC PwD Transgender overall 30 VARC 23 DILR 23 QA 28",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2026-28: SC Male overall 54 VARC 42 DILR 42 QA 42; SC Female overall 52 VARC 41 DILR 41 QA 41; SC Transgender overall 52 VARC 41 DILR 41 QA 41; SC PwD Male overall 32 VARC 24 DILR 24 QA 29; SC PwD Female overall 30 VARC 23 DILR 23 QA 28; SC PwD Transgender overall 30 VARC 23 DILR 23 QA 28",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2026-28: ST Male overall 32 VARC 24 DILR 24 QA 29; ST Female overall 30 VARC 23 DILR 23 QA 28; ST Transgender overall 30 VARC 23 DILR 23 QA 28; ST PwD Male overall 32 VARC 24 DILR 24 QA 29; ST PwD Female overall 30 VARC 23 DILR 23 QA 28; ST PwD Transgender overall 30 VARC 23 DILR 23 QA 28",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No academic minimums held."
+        },
+        {
+          "field": "fee",
+          "value": "2280756 (2026)",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/fee-structure-and-financing.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1580000 (2025)",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/sites/default/files/2025-02/NIRF%202026_Final%20Submitted%20Data.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No application deadline held (data/mba/programs/ files carry no key dates)."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "05bb080",
+          "date": "2026-12-19",
+          "subject": "MBA data: IIM Udaipur 2027-29 policy; official sources re-checked 19 Dec 2026 (#33)"
+        },
+        {
+          "commit": "97f4535",
+          "date": "2026-11-11",
+          "subject": "Add MBA content import scripts and documentation"
+        }
+      ]
+    },
+    {
+      "slug": "fms-delhi",
+      "name": "Faculty of Management Studies (FMS), University of Delhi",
+      "segment": "government",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "composite_cutoff 2026-28: General FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) 46.739/105",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "composite_cutoff 2026-28: EWS FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) 37.031/105",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "composite_cutoff 2026-28: NC-OBC FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) 35.189/105",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "composite_cutoff 2026-28: SC FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) 29.37/105",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "composite_cutoff 2026-28: ST FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) 23.14/105",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:All",
+          "value": "composite_cutoff 2026-28: All PwD FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) 24.247/105",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": true,
+          "sourceUrl": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": "260300 (2027-29)",
+          "verified": true,
+          "sourceUrl": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "2959000 (2024-26 batch final placements)",
+          "verified": true,
+          "sourceUrl": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": "2026-11-26",
+          "verified": true,
+          "sourceUrl": "https://fmsadmissions.co.in/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "bbe6cce",
+          "date": "2026-12-20",
+          "subject": "MBA data: CAT predictor 2.0 stage 1 corrections from 20 Dec official re-check"
+        },
+        {
+          "commit": "5e982a0",
+          "date": "2026-12-20",
+          "subject": "MBA data: re-check FMS, MDI, SIBM Pune, NMIMS and NMAT against official sources (#35)"
+        },
+        {
+          "commit": "673ff65",
+          "date": "2026-11-11",
+          "subject": "Add JSON data for MBA entrance exams: MAT, NMAT, SNAP, and XAT"
+        }
+      ]
+    },
+    {
+      "slug": "dse-commerce-delhi",
+      "name": "Department of Commerce, Delhi School of Economics, University of Delhi",
+      "segment": "government",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://drive.google.com/file/d/14s5gosmCjlA1ZMes1HzSloks0ks-fJ20/view",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": true,
+          "sourceUrl": "https://drive.google.com/file/d/14s5gosmCjlA1ZMes1HzSloks0ks-fJ20/view",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/dse-commerce-delhi.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/dse-commerce-delhi.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/dse-commerce-delhi.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "du-dfbe",
+      "name": "Department of Finance and Business Economics (DFBE), University of Delhi (formerly Department of Financial Studies)",
+      "segment": "government",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.dbe-du.org/admission-brochure.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": true,
+          "sourceUrl": "https://www.dbe-du.org/admission-brochure.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/du-dfbe.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/du-dfbe.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/du-dfbe.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "sjmsom-iit-bombay",
+      "name": "Shailesh J. Mehta School of Management (SJMSOM), IIT Bombay",
+      "segment": "government",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.som.iitb.ac.in/mba-admission-criteria/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "composite_cutoff 2026-28: General SJMSOM composite score (CS) for PI shortlisting 42.28/100; General Female SJMSOM composite score (CS) for PI shortlisting 41.28/100",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "composite_cutoff 2026-28: EWS SJMSOM composite score (CS) for PI shortlisting 42.28/100; EWS Female SJMSOM composite score (CS) for PI shortlisting 41.28/100",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "composite_cutoff 2026-28: NC-OBC SJMSOM composite score (CS) for PI shortlisting 38.05/100; NC-OBC Female SJMSOM composite score (CS) for PI shortlisting 37.15/100",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "field": "criteria:SC",
+          "value": "composite_cutoff 2026-28: SC SJMSOM composite score (CS) for PI shortlisting 28.19/100; SC Female SJMSOM composite score (CS) for PI shortlisting 27.52/100",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "field": "criteria:ST",
+          "value": "composite_cutoff 2026-28: ST SJMSOM composite score (CS) for PI shortlisting 28.19/100; ST Female SJMSOM composite score (CS) for PI shortlisting 27.52/100",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "field": "criteria:All",
+          "value": "composite_cutoff 2026-28: All PwD SJMSOM composite score (CS) for PI shortlisting 28.19/100; All PwD Female SJMSOM composite score (CS) for PI shortlisting 27.52/100",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "field": "academicMinimums",
+          "value": 60.0,
+          "verified": true,
+          "sourceUrl": "https://www.som.iitb.ac.in/mba-admission-criteria/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": "1555800 (2026-28)",
+          "verified": true,
+          "sourceUrl": "https://www.som.iitb.ac.in/tuition-and-fees/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "2600000 (2024-26 batch final placements)",
+          "verified": true,
+          "sourceUrl": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/admissions/MBA_Brochure_2026.pdf",
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No deadline in the college profile."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "bbe6cce",
+          "date": "2026-12-20",
+          "subject": "MBA data: CAT predictor 2.0 stage 1 corrections from 20 Dec official re-check"
+        },
+        {
+          "commit": "673ff65",
+          "date": "2026-11-11",
+          "subject": "Add JSON data for MBA entrance exams: MAT, NMAT, SNAP, and XAT"
+        }
+      ]
+    },
+    {
+      "slug": "dms-iit-delhi",
+      "name": "Department of Management Studies (DMS), IIT Delhi",
+      "segment": "government",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/admission-mba/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "composite_cutoff 2026-28: General DMS IIT Delhi shortlisting index 45/100",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "composite_cutoff 2026-28: EWS DMS IIT Delhi shortlisting index 36/100",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "composite_cutoff 2026-28: NC-OBC DMS IIT Delhi shortlisting index 35.5/100",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "composite_cutoff 2026-28: SC DMS IIT Delhi shortlisting index 32.5/100",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "composite_cutoff 2026-28: ST DMS IIT Delhi shortlisting index 22.5/100",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:All",
+          "value": "composite_cutoff 2026-28: All PwD DMS IIT Delhi shortlisting index 20/100",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 60.0,
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/admission-mba/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": "1200000 (2027-29 (as stated on MBA Admission Process 2027 page))",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/admission-mba/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "2250782 (2023-25 batch final placements)",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Final-Placement-Report-2023-2025.pdf",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": "2027-01-25",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/admission-mba/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "bbe6cce",
+          "date": "2026-12-20",
+          "subject": "MBA data: CAT predictor 2.0 stage 1 corrections from 20 Dec official re-check"
+        },
+        {
+          "commit": "673ff65",
+          "date": "2026-11-11",
+          "subject": "Add JSON data for MBA entrance exams: MAT, NMAT, SNAP, and XAT"
+        }
+      ]
+    },
+    {
+      "slug": "doms-iit-madras",
+      "name": "Department of Management Studies (DoMS), IIT Madras",
+      "segment": "government",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2026-28",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/index.php/admissions/mba-admissions/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "composite_cutoff 2026-28: General DoMS IIT Madras composite score (CS) 39.3456/100",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "composite_cutoff 2026-28: EWS DoMS IIT Madras composite score (CS) 31.4765/100",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "composite_cutoff 2026-28: NC-OBC DoMS IIT Madras composite score (CS) 31.4765/100",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "composite_cutoff 2026-28: SC DoMS IIT Madras composite score (CS) 23.6074/100",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "composite_cutoff 2026-28: ST DoMS IIT Madras composite score (CS) 23.6074/100",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:All",
+          "value": "composite_cutoff 2026-28: All PwD DoMS IIT Madras composite score (CS) 23.6074/100",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 60.0,
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/index.php/admissions/mba-admissions/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/doms-iit-madras.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/doms-iit-madras.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/doms-iit-madras.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "vgsom-iit-kharagpur",
+      "name": "Vinod Gupta School of Management (VGSoM), IIT Kharagpur",
+      "segment": "government",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2027-29",
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2027-29: General overall 90",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:EWS",
+          "value": "min_percentile 2027-29: EWS overall 90",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:NC-OBC",
+          "value": "min_percentile 2027-29: NC-OBC overall 81",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:SC",
+          "value": "min_percentile 2027-29: SC overall 60",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:ST",
+          "value": "min_percentile 2027-29: ST overall 60",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:All",
+          "value": "min_percentile 2027-29: All PwD overall 60",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 60.0,
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/eligibilitycriteria.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/vgsom-iit-kharagpur.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/vgsom-iit-kharagpur.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/vgsom-iit-kharagpur.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "doms-iit-roorkee",
+      "name": "Department of Management Studies (DoMS), IIT Roorkee",
+      "segment": "government",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://iitr.ac.in/Departments/Management%20Studies%20Department/Academics/Admissions%202025.html",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 60.0,
+          "verified": true,
+          "sourceUrl": "https://iitr.ac.in/Departments/Management%20Studies%20Department/Academics/Admissions%202025.html",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/doms-iit-roorkee.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/doms-iit-roorkee.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/doms-iit-roorkee.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "spjimr-mumbai",
+      "name": "Bharatiya Vidya Bhavan's S. P. Jain Institute of Management & Research (SPJIMR), Mumbai",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2027-29",
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:All",
+          "value": "min_percentile 2027-29: All overall 85 VARC 75 DILR 75 QA 75",
+          "verified": true,
+          "sourceUrl": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": true,
+          "sourceUrl": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": "2486000 (2027-29)",
+          "verified": true,
+          "sourceUrl": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/fees-scholarships/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "3285000 (2024-26 batch final placements (Class of 2026))",
+          "verified": true,
+          "sourceUrl": "https://www.spjimr.org/newsroom/press-release/spjimr-announces-100-final-placements-for-the-pgdm-and-pgdm-bm-class-of-2026/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": "2026-11-27",
+          "verified": true,
+          "sourceUrl": "https://www.spjimr.org/newsroom/press-release/spjimr-opens-applications-for-pgdm-and-pgdm-bm-programmes-for-2027-29/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "673ff65",
+          "date": "2026-11-11",
+          "subject": "Add JSON data for MBA entrance exams: MAT, NMAT, SNAP, and XAT"
+        }
+      ]
+    },
+    {
+      "slug": "mdi-gurgaon",
+      "name": "Management Development Institute (MDI), Gurgaon",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": false,
+          "sourceUrl": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "No verbatim quote of the academic rule held."
+        },
+        {
+          "field": "fee",
+          "value": "2655310 (2027-29)",
+          "verified": true,
+          "sourceUrl": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "2900000 (2024-26 batch final placements)",
+          "verified": true,
+          "sourceUrl": "https://mdi.ac.in/resources/admin_uploads/announcement/17810688232026-Placement_compressed.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": "2026-11-28",
+          "verified": true,
+          "sourceUrl": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "5e982a0",
+          "date": "2026-12-20",
+          "subject": "MBA data: re-check FMS, MDI, SIBM Pune, NMIMS and NMAT against official sources (#35)"
+        },
+        {
+          "commit": "673ff65",
+          "date": "2026-11-11",
+          "subject": "Add JSON data for MBA entrance exams: MAT, NMAT, SNAP, and XAT"
+        }
+      ]
+    },
+    {
+      "slug": "imt-ghaziabad",
+      "name": "Institute of Management Technology (IMT), Ghaziabad",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.imt.edu/admissions/pgdm/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": true,
+          "sourceUrl": "https://www.imt.edu/admissions/pgdm/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": "2300000 (2027-29)",
+          "verified": true,
+          "sourceUrl": "https://web.imt.edu/downloadfiles/admissions/2026/fees/fees-pgdm-imtg.pdf",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1650000 (2024-26 batch final placements)",
+          "verified": true,
+          "sourceUrl": "https://www.imt.edu/placements/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": "2026-11-28",
+          "verified": true,
+          "sourceUrl": "https://www.imt.edu/admissions/pgdm/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "bbe6cce",
+          "date": "2026-12-20",
+          "subject": "MBA data: CAT predictor 2.0 stage 1 corrections from 20 Dec official re-check"
+        },
+        {
+          "commit": "673ff65",
+          "date": "2026-11-11",
+          "subject": "Add JSON data for MBA entrance exams: MAT, NMAT, SNAP, and XAT"
+        }
+      ]
+    },
+    {
+      "slug": "imi-delhi",
+      "name": "International Management Institute (IMI), New Delhi",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://admission.imi.edu/delhi/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": false,
+          "sourceUrl": "https://admission.imi.edu/delhi/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "No verbatim quote of the academic rule held."
+        },
+        {
+          "field": "fee",
+          "value": "2403000 (2027-29 (2027 intake))",
+          "verified": true,
+          "sourceUrl": "https://admission.imi.edu/delhi/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1738000 (2024-26 batch final placements)",
+          "verified": true,
+          "sourceUrl": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": "2026-12-19",
+          "verified": true,
+          "sourceUrl": "https://admission.imi.edu/delhi/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "bbe6cce",
+          "date": "2026-12-20",
+          "subject": "MBA data: CAT predictor 2.0 stage 1 corrections from 20 Dec official re-check"
+        },
+        {
+          "commit": "673ff65",
+          "date": "2026-11-11",
+          "subject": "Add JSON data for MBA entrance exams: MAT, NMAT, SNAP, and XAT"
+        }
+      ]
+    },
+    {
+      "slug": "xim-bhubaneswar",
+      "name": "Xavier Institute of Management, XIM University, Bhubaneswar (XIMB)",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://xim.edu.in/admission/pg-faq/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 55.0,
+          "verified": true,
+          "sourceUrl": "https://xim.edu.in/admission/pg-faq/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/xim-bhubaneswar.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/xim-bhubaneswar.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/xim-bhubaneswar.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "great-lakes-chennai",
+      "name": "Great Lakes Institute of Management, Chennai",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": true,
+          "sourceUrl": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": "2250000 (2026-28)",
+          "verified": true,
+          "sourceUrl": "https://www.greatlakes.edu.in/chennai/pgdm/fees",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No medianSalary in the college profile."
+        },
+        {
+          "field": "deadline",
+          "value": "2027-01-02",
+          "verified": true,
+          "sourceUrl": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "bbe6cce",
+          "date": "2026-12-20",
+          "subject": "MBA data: CAT predictor 2.0 stage 1 corrections from 20 Dec official re-check"
+        },
+        {
+          "commit": "673ff65",
+          "date": "2026-11-11",
+          "subject": "Add JSON data for MBA entrance exams: MAT, NMAT, SNAP, and XAT"
+        }
+      ]
+    },
+    {
+      "slug": "tapmi-manipal",
+      "name": "T. A. Pai Management Institute (TAPMI), Manipal",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.tapmi.edu.in/admissions/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": true,
+          "sourceUrl": "https://www.tapmi.edu.in/admissions/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/tapmi-manipal.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/tapmi-manipal.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/tapmi-manipal.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "gim-goa",
+      "name": "Goa Institute of Management (GIM)",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2025-27",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://gim.ac.in/admission/admission-process/pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "past_closing_percentile 2025-27: General overall 90",
+          "verified": true,
+          "sourceUrl": "https://gim.ac.in/sites/default/files/inline-files/Mandatory%20Disclosure-2025-26.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": false,
+          "sourceUrl": "https://gim.ac.in/admission/admission-process/pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "No verbatim quote of the academic rule held."
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/gim-goa.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/gim-goa.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/gim-goa.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "fore-delhi",
+      "name": "FORE School of Management, New Delhi",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2025-27",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.fsm.ac.in/admissions-in-pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "past_closing_percentile 2025-27: General overall 80",
+          "verified": true,
+          "sourceUrl": "https://www.fsm.ac.in/pdf/mandatory.pdf",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": false,
+          "sourceUrl": "https://www.fsm.ac.in/admissions-in-pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "No verbatim quote of the academic rule held."
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/fore-delhi.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/fore-delhi.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/fore-delhi.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "kjsim-mumbai",
+      "name": "K J Somaiya Institute of Management (KJSIM), Mumbai",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://kjsim.somaiya.edu/en/admission/mba/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": true,
+          "sourceUrl": "https://kjsim.somaiya.edu/en/admission/mba/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": "2387500 (2026-28)",
+          "verified": true,
+          "sourceUrl": "https://kjsim.somaiya.edu/en/admission/mba/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "medianSalary",
+          "value": "1200000 (2024-26 batch final placements)",
+          "verified": true,
+          "sourceUrl": "https://kjsim.somaiya.edu/en/current-placement-highlights/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "deadline",
+          "value": "2027-01-20",
+          "verified": true,
+          "sourceUrl": "https://kjsim.somaiya.edu/en/admission/mba/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "note": null
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        },
+        {
+          "commit": "bbe6cce",
+          "date": "2026-12-20",
+          "subject": "MBA data: CAT predictor 2.0 stage 1 corrections from 20 Dec official re-check"
+        },
+        {
+          "commit": "af6307c",
+          "date": "2026-12-17",
+          "subject": "MBA data: official 2027 dates for CMAT, MAH-CET and XAT; plain-word notes (#31)"
+        },
+        {
+          "commit": "673ff65",
+          "date": "2026-11-11",
+          "subject": "Add JSON data for MBA entrance exams: MAT, NMAT, SNAP, and XAT"
+        }
+      ]
+    },
+    {
+      "slug": "bimtech-greater-noida",
+      "name": "Birla Institute of Management Technology (BIMTECH), Greater Noida",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2021-23",
+      "acceptsCat": true,
+      "status": "stale",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.bimtech.ac.in/admissions",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "past_closing_percentile 2021-23: General overall 72.5",
+          "verified": true,
+          "sourceUrl": "https://www.bimtech.ac.in/public/uploads/page_section_attributes/wifRSwELH50oIyz4YEsFgZiejABOXZMEkuqcYXzC.pdf",
+          "retrievedAt": "2026-11-11",
+          "stale": true,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": false,
+          "sourceUrl": "https://www.bimtech.ac.in/admissions",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "No verbatim quote of the academic rule held."
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/bimtech-greater-noida.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/bimtech-greater-noida.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/bimtech-greater-noida.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "liba-chennai",
+      "name": "Loyola Institute of Business Administration (LIBA), Chennai",
+      "segment": "private",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": "2025-27",
+      "acceptsCat": true,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://fulltime-pgdm.liba.edu/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "criteria:General",
+          "value": "min_percentile 2025-27: General overall 80",
+          "verified": false,
+          "sourceUrl": "https://liba.edu/wp-content/uploads/2025/12/Mandatory-Disclosure-2025-26_signed.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": "Not verified: the disclosure's year columns do not line up with its three values, so the batch (taken as 2025-27) is uncertain, and the same disclosure reports the lowest admitted CAT percentile as 51.09 (General), so 80 is not a strict floor. Christian-community figure 60 not encoded."
+        },
+        {
+          "field": "academicMinimums",
+          "value": 60.0,
+          "verified": true,
+          "sourceUrl": "https://fulltime-pgdm.liba.edu/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/liba-chennai.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/liba-chennai.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/liba-chennai.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "sp-jain-dubai",
+      "name": "S P Jain School of Global Management, Dubai",
+      "segment": "international",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": true,
+      "status": "verified",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": true,
+          "verified": true,
+          "sourceUrl": "https://www.spjain.ae/programs/postgraduate/gmba/admissions",
+          "retrievedAt": "2026-12-21",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "academicMinimums",
+          "value": null,
+          "verified": false,
+          "sourceUrl": "https://www.spjain.ae/programs/postgraduate/gmba/admissions",
+          "retrievedAt": "2026-12-21",
+          "stale": false,
+          "note": "No verbatim quote of the academic rule held."
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/sp-jain-dubai.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/sp-jain-dubai.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/sp-jain-dubai.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    },
+    {
+      "slug": "siu-dubai",
+      "name": "Symbiosis International University, Dubai",
+      "segment": "international",
+      "admissionBatch": "2027-29",
+      "criteriaBatch": null,
+      "acceptsCat": null,
+      "status": "partial",
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "SIU Dubai's MBA names no entrance exam: admission is on a bachelor's degree with at least 50%, English proficiency and a personal interview, so there is no CAT cut-off."
+        },
+        {
+          "field": "academicMinimums",
+          "value": 50.0,
+          "verified": true,
+          "sourceUrl": "https://siu-dubai.ac.ae/mba-program",
+          "retrievedAt": "2026-12-21",
+          "stale": false,
+          "note": null
+        },
+        {
+          "field": "fee",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/siu-dubai.json) held."
+        },
+        {
+          "field": "medianSalary",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/siu-dubai.json) held."
+        },
+        {
+          "field": "deadline",
+          "value": null,
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "note": "No college profile (data/mba/colleges/siu-dubai.json) held."
+        }
+      ],
+      "history": [
+        {
+          "commit": "7d877c0",
+          "date": "2026-12-21",
+          "subject": "MBA data: admission criteria for CAT College Predictor 2.0"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total": 43,
+    "byStatus": {
+      "verified": 20,
+      "partial": 22,
+      "not_verified": 0,
+      "stale": 1
+    },
+    "bySegment": {
+      "iim": 21,
+      "government": 8,
+      "private": 12,
+      "international": 2
+    },
+    "staleCount": 1,
+    "notVerifiedCount": 98,
+    "conflictCount": 2,
+    "boundaryFailures": 0
+  },
+  "conflicts": [
+    {
+      "slug": "iim-bangalore",
+      "kind": "batch_difference",
+      "file": "data/mba/programs/iim-bangalore.json",
+      "detail": "programs/ holds 2026-28 minimums (used by POST /eligibility); criteria say no percentile figure for 2027-29."
+    },
+    {
+      "slug": "spjimr-mumbai",
+      "kind": "category_mismatch",
+      "file": "data/mba/colleges/spjimr-mumbai.json",
+      "detail": "2027-29 All: criteria say category 'All', profile says 'General'."
+    }
+  ],
+  "boundaryChecks": {
+    "criteria": 239,
+    "checks": 1099,
+    "skipped": 0,
+    "failures": []
+  }
+}

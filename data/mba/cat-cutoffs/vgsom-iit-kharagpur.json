@@ -6,6 +6,102 @@
   "program": "MBA",
   "cutoffs": [
     {
+      "batch": "2027-29",
+      "stage": "shortlisting",
+      "category": "General",
+      "overall": 90,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "note": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60"
+    },
+    {
+      "batch": "2027-29",
+      "stage": "shortlisting",
+      "category": "EWS",
+      "overall": 90,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "note": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60"
+    },
+    {
+      "batch": "2027-29",
+      "stage": "shortlisting",
+      "category": "NC-OBC",
+      "overall": 81,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "note": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60"
+    },
+    {
+      "batch": "2027-29",
+      "stage": "shortlisting",
+      "category": "SC",
+      "overall": 60,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "note": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60"
+    },
+    {
+      "batch": "2027-29",
+      "stage": "shortlisting",
+      "category": "ST",
+      "overall": 60,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "note": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60"
+    },
+    {
+      "batch": "2027-29",
+      "stage": "shortlisting",
+      "category": "PwD",
+      "overall": 60,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "note": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+      "source": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Table 1: Minimum CAT-2026 Percentile for Shortlisting Category Minimum Overall Percentile for Eligibility General/EWS 90 OBC 81 SC 60 ST 60 PwD 60"
+    },
+    {
       "batch": "2026-28",
       "stage": "shortlisting",
       "category": "General",
@@ -103,8 +199,8 @@
     }
   ],
   "otherExamsAccepted": [
-    "CAT 2025"
+    "CAT 2026"
   ],
   "status": "official_cutoff_found",
-  "statusNote": "Official selection process page (references CAT 2025, i.e. 2026-28 batch); no 2027-29/CAT 2026 version found yet."
+  "statusNote": "The official selection process page now describes the 2027-29 batch with CAT 2026 and the same minimum overall percentiles as 2026-28 (CAT 2025); the 2026-28 rows are kept as history. Eligibility (https://som.iitkgp.ac.in/MBA/eligibilitycriteria.php, retrieved 2026-12-20): 'A Bachelor's degree of minimum 4-year duration in engineering/technology/pharmacy' or 'A Master's degree in Science/Economics/Commerce (with Mathematics or Statistics at Bachelor's level)', with 'General/EWS/OBC: Minimum of 60% marks (or CGPA of 6.5 on a 10-point scale)' and 'SC/ST/PwD: Minimum of 55% marks (or CGPA of 6.0 on a 10-point scale)'. A 5-year dual degree counts as a 4-year bachelor's. A 3-year BA/BCom/BSc alone does not qualify."
 }

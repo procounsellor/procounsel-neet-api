@@ -1,0 +1,66 @@
+{
+  "slug": "bimtech-greater-noida",
+  "name": "Birla Institute of Management Technology (BIMTECH), Greater Noida",
+  "segment": "private",
+  "programme": "PGDM",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "BIMTECH - Admissions (PGDM 2027-29)",
+    "url": "https://www.bimtech.ac.in/admissions",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "XAT 2027",
+    "GMAT 2025/2026-27",
+    "CMAT 2027"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "10+2+3 pattern."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "BIMTECH - Admissions (PGDM 2027-29)",
+      "url": "https://www.bimtech.ac.in/admissions",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": null
+  },
+  "criteria": [
+    {
+      "kind": "past_closing_percentile",
+      "gate": "admission",
+      "batch": "2021-23",
+      "category": "General",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 72.5,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "BIMTECH Mandatory Disclosure (linked from bimtech.ac.in/mandatory-disclosure)",
+        "url": "https://www.bimtech.ac.in/public/uploads/page_section_attributes/wifRSwELH50oIyz4YEsFgZiejABOXZMEkuqcYXzC.pdf",
+        "retrievedAt": "2026-11-11"
+      },
+      "quote": "(Academic year 2021 -22)Batch - 2021-23 – CAT/ XAT/GMAT -72.5%ile",
+      "verified": true,
+      "note": "Stale: from the only mandatory disclosure linked on the official site (AY 2021-22). The 2027-29 admissions page publishes no admission cut-off (its 85 percentile is for scholarships)."
+    }
+  ],
+  "noCutoffReason": null,
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Selection weights: extempore + PI 25%, entrance percentile 35%, past academics 10%, engineering degree 10%, work experience 10%, regional (non-UP/NCR) 5%, female 5%.",
+    "Application deadline 31 Dec 2026."
+  ]
+}

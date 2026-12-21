@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Pre-PI score (Stage 2) for the Personal Interview shortlist",
   "status": "previous_policy",
-  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimsambalpur.ac.in/admissions/mba-mba-ba; the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA admission policy was found on 2026-12-01: iimsambalpur.ac.in/programmes/mba/admission, /admissions/mba-mba-ba and the home-page notices link only the MBA 2026-28 policy (revised upload 2026/01/MBA-2026-28-Admission-Policy-1.pdf). This file encodes the 2026-28 (CAT 2025) policy.",
+  "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimsambalpur.ac.in/admissions/mba-mba-ba; the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA admission policy was found on 2026-12-01: iimsambalpur.ac.in/programmes/mba/admission, /admissions/mba-mba-ba and the home-page notices link only the MBA 2026-28 policy (revised upload 2026/01/MBA-2026-28-Admission-Policy-1.pdf). This file encodes the 2026-28 (CAT 2025) policy.",
   "commonProcess": null,
   "formulaSummary": "Pre-PI score out of 75 = CAT score (0.31 x overall percentile + 0.03 x each of VARC, DILR and QA percentiles; max 40) + Class X (up to 3) + Class XII (up to 3) + graduation (up to 4) + work experience (up to 20, peaking at 30 months) + gender diversity (5 for female and transgender candidates); only candidates above the Stage-1 CAT overall-percentile minimum (General 90, or 85 for women and men with 1+ year relevant work experience) with a positive scaled score in every section are scored.",
   "parts": [
@@ -242,7 +242,7 @@
     "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28)",
     "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
     "year": 2026,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "IIM Sambalpur will first shortlist candidates who have secured a pre-determined minimum percentile overall, in CAT 2025. While there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered.",
       "General 90# EWS 80 NC-OBC 75 SC 55 ST 40 DAP 40",

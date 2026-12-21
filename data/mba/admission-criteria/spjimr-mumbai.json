@@ -1,0 +1,64 @@
+{
+  "slug": "spjimr-mumbai",
+  "name": "Bharatiya Vidya Bhavan's S. P. Jain Institute of Management & Research (SPJIMR), Mumbai",
+  "segment": "private",
+  "programme": "PGDM",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "SPJIMR - PGDM Batch 2027-29 Eligibility (Domestic)",
+    "url": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "GMAT (1 Jan 2024 - 10 Dec 2026, test-centre only; 85 overall, 75 sectional percentile)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "Work experience not mandatory; under 5 years."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "SPJIMR - PGDM Batch 2027-29 Eligibility (Domestic)",
+      "url": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": "Applicants must hold a Bachelor's Degree with at least 50% marks or equivalent CGPA"
+  },
+  "criteria": [
+    {
+      "kind": "min_percentile",
+      "gate": "minimum_eligibility",
+      "batch": "2027-29",
+      "category": "All",
+      "pwd": null,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 85,
+      "varc": 75,
+      "dilr": 75,
+      "qa": 75,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "SPJIMR - PGDM Batch 2027-29 Eligibility (Domestic)",
+        "url": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "quote": "Entrance score - Qualifying Score (Cut-offs) ... CAT 2026 ... CAT Percentile 75 75 75 85 ... Meeting the minimum eligibility cutoff in the entrance exam is mandatory in case of a profile-based shortlist to appear for the interview.",
+      "verified": true,
+      "note": "Same for every category. Columns: VARC, DILR, QA, overall."
+    }
+  ],
+  "noCutoffReason": null,
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Not the same institution as S P Jain School of Global Management (Dubai/Singapore/Sydney), which is the separate roster entry sp-jain-dubai.",
+    "Meeting the minimum does not guarantee an interview: shortlists are profile-based (Phase 1) and profile-cum-score based (Phase 2)."
+  ]
+}

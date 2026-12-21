@@ -1,0 +1,34 @@
+{
+  "slug": "siu-dubai",
+  "name": "Symbiosis International University, Dubai",
+  "segment": "international",
+  "programme": "MBA (powered by SIBM Pune)",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": null,
+  "acceptsCatSource": null,
+  "otherExams": [],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "Or 2.0 CGPA on a 4.0 scale (5.0 on a 10.0 scale).",
+      "TOEFL/IELTS 6.0 or equivalent for a non-English-medium degree.",
+      "Personal interview."
+    ],
+    "finalYearAllowed": null,
+    "source": {
+      "title": "Symbiosis International University, Dubai - MBA (powered by SIBM Pune)",
+      "url": "https://siu-dubai.ac.ae/mba-program",
+      "retrievedAt": "2026-12-21"
+    },
+    "quote": "with a minimum of 50% aggregate marks / 2.0 CGPA or above on a 4.0 grading scale"
+  },
+  "criteria": [],
+  "noCutoffReason": "SIU Dubai's MBA names no entrance exam: admission is on a bachelor's degree with at least 50%, English proficiency and a personal interview, so there is no CAT cut-off.",
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "acceptsCat is null: the MBA page (read 21 Dec 2026) does not mention CAT or any other entrance test, and the ProCounsel Dubai profile records that SET and SNAP scores are not needed for the Dubai campus."
+  ]
+}

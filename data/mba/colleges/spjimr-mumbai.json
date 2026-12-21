@@ -38,8 +38,8 @@
   ],
   "selectionWeightage": null,
   "officialCutoffs": [
-    {"exam": "CAT", "year": 2026, "batch": "2027-29", "category": "General", "overall": 85, "sectional": {"VARC": 75, "DILR": 75, "QA": 75}, "stage": "shortlisting", "source": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf"},
-    {"exam": "GMAT", "year": 2026, "batch": "2027-29", "category": "General", "overall": 85, "sectional": {"Verbal": 75, "Quantitative": 75, "Data Insights": 75}, "stage": "shortlisting", "source": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf"}
+    {"exam": "CAT", "year": 2026, "batch": "2027-29", "category": "General", "overall": 85, "sectional": {"VARC": 75, "DILR": 75, "QA": 75}, "stage": "minimum_to_apply", "source": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf"},
+    {"exam": "GMAT", "year": 2026, "batch": "2027-29", "category": "General", "overall": 85, "sectional": {"Verbal": 75, "Quantitative": 75, "Data Insights": 75}, "stage": "minimum_to_apply", "source": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf"}
   ],
   "keyDates": {
     "applicationOpens": "2026-09-16",

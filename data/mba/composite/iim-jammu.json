@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Shortlist for the common CAP Personal Interview (PI)",
   "status": "previous_policy",
-  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimj.ac.in (PGP admission policy page); the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Jammu MBA admission policy for 2027-29 found on 2026-12-01: https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php still describes the MBA Batch 2026-28 (CAT 2025), its sidebar links only 'CAP 2026 - PI shortlisting criteria', and cap2027.iimj.ac.in does not resolve. PI shortlisting uses no multi-factor composite: sectional + total CAT percentile cut-offs, then candidates are called 'strictly based on order of merit' (the CAP 2026 notice says on CAT 2025 percentile against intake slots). Academics, work experience and gender enter only the final merit list (CAT 42, PI 30, profile 28).",
+  "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimj.ac.in (PGP admission policy page); the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Jammu MBA admission policy for 2027-29 found on 2026-12-01: https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php still describes the MBA Batch 2026-28 (CAT 2025), its sidebar links only 'CAP 2026 - PI shortlisting criteria', and cap2027.iimj.ac.in does not resolve. PI shortlisting uses no multi-factor composite: sectional + total CAT percentile cut-offs, then candidates are called 'strictly based on order of merit' (the CAP 2026 notice says on CAT 2025 percentile against intake slots). Academics, work experience and gender enter only the final merit list (CAT 42, PI 30, profile 28).",
   "commonProcess": "CAP 2026",
   "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (final CAP 2026 values: General 65/65/65/90, 85 total for female and transgender) and are then called in order of CAT percentile against intake slots; the final merit list (not this stage) is 0.42 x CAT percentile (42) + PI (30) + profile (28: academics 10, work experience 10, gender 8).",
   "parts": [
@@ -43,7 +43,7 @@
     "title": "IIM Jammu - MBA Admission Policy (MBA Batch 2026-28)",
     "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
     "year": 2026,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "This document summarizes the approach of IIM Jammu to prepare the admission list for its MBA Batch 2026-28.",
       "The cut-off percentile marks for shortlisting for Personal Interview (PI) process in the three sections and the total CAT percentile for different categories of students are given below:",

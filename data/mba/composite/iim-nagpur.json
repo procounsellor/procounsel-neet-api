@@ -6,7 +6,7 @@
   "stage": "shortlisting",
   "stageLabel": "Stage 2: Shortlisting Score (SS) for the Personal Interview (PI) process",
   "status": "not_published",
-  "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimnagpur.ac.in/admissions/mba/admissions-policy/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA policy found on 2026-12-01 (iimnagpur.ac.in/admissions/mba/admissions-policy/ still describes MBA 2026-28, last updated 8 Jun 2026; admission-updates and FAQ pages have nothing newer). The 2026-28 policy says Stage 2 computes a 'Shortlisting Score (SS)' based on 'CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details)' but publishes no weights or scoring for SS. Weights are published only for the post-PI Final Score: 45% CAT score (total CAT score / max total CAT score among eligible candidates x 10) + 25% PI + 6% PAP + 9% work experience + 5% academic diversity + 10% gender diversity.",
+  "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimnagpur.ac.in/admissions/mba/admissions-policy/ (still MBA 2026-28, 'Last Updated on Jun 8, 2026'); the 2026-28 document cited below still loads and its quoted text is unchanged. Admission Updates has moved to https://www.iimnagpur.ac.in/admission-updates/ (last updated 17 Dec 2025; only a notice that offers come from one email address); the old /admissions/mba/admission-updates/ address returns 404. No 2027-29 (CAT 2026) MBA policy found on 2026-12-01 (iimnagpur.ac.in/admissions/mba/admissions-policy/ still describes MBA 2026-28, last updated 8 Jun 2026; admission-updates and FAQ pages have nothing newer). The 2026-28 policy says Stage 2 computes a 'Shortlisting Score (SS)' based on 'CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details)' but publishes no weights or scoring for SS. Weights are published only for the post-PI Final Score: 45% CAT score (total CAT score / max total CAT score among eligible candidates x 10) + 25% PI + 6% PAP + 9% work experience + 5% academic diversity + 10% gender diversity.",
   "commonProcess": null,
   "formulaSummary": "Shortlisting weights not published: IIM Nagpur shortlists for PI on CAT score plus profile (Class 10, Class 12, graduation, work experience, gender diversity) without stating how they are combined.",
   "parts": [],
@@ -18,7 +18,7 @@
     "title": "IIM Nagpur - MBA Admissions Policy (MBA 2026-28)",
     "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
     "year": 2026,
-    "retrievedAt": "2026-12-19",
+    "retrievedAt": "2026-12-20",
     "quotes": [
       "This document describes the admission process, including the shortlisting and selection criteria for the MBA 2026-28¹ batch at the Indian Institute of Management Nagpur (IIM Nagpur).",
       "Stage 2: Candidates who meet the CAT cut-offs and have filled the application form for IIM Nagpur within the deadline will move to Stage 2, where Shortlisting Score (SS) will be calculated for all such candidates. An SS-based shortlist will be generated to call candidates for Stage 3- Personal Interview (PI) Process.",
@@ -27,5 +27,17 @@
       "Last Updated on Jun 8, 2026"
     ]
   },
-  "extraSources": []
+  "extraSources": [
+    {
+      "kind": "official",
+      "title": "IIM Nagpur - Admission Updates",
+      "url": "https://www.iimnagpur.ac.in/admission-updates/",
+      "year": 2025,
+      "retrievedAt": "2026-12-20",
+      "quotes": [
+        "Please note that admission offers will be sent only through admissions-do-not-reply@iimnagpur.ac.in",
+        "Last Updated on Dec 17, 2025"
+      ]
+    }
+  ]
 }

@@ -66,9 +66,9 @@
   "officialCutoffs": [],
   "keyDates": {
     "applicationOpens": null,
-    "applicationDeadline": "2026-11-26",
+    "applicationDeadline": "2027-01-02",
     "examDate": null,
-    "notes": "PGDM 2027-29: Cycle 1 application deadline 26 Nov 2026; Cycles 2-4 deadlines TBD; PIs online.",
+    "notes": "PGDM 2027-29: Cycle 1 application deadline 2 Dec 2026 (closed); Cycle 2 deadline 2 Jan 2027 (the date shown above); Cycles 3-4 deadlines TBD; PIs online.",
     "source": "https://www.greatlakes.edu.in/chennai/pgdm/admissions"
   },
   "nirf": {
@@ -90,6 +90,14 @@
       "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
       "retrievedAt": "2026-11-11",
       "supports": "exams accepted; eligibility; selection process; 2027 key dates"
+    },
+    {
+      "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process - Key Dates (re-checked)",
+      "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+      "retrievedAt": "2026-12-20",
+      "kind": "official",
+      "supports": "Cycle 1 deadline 2 Dec 2026; Cycle 2 deadline 2 Jan 2027; Cycles 3-4 TBD",
+      "quote": "Cycle 1 ... Application Deadline 2nd Dec, 2026 ... Application Deadline 2nd Jan, 2027 ... Application Deadline TBD"
     },
     {
       "title": "Great Lakes Chennai PGDM Placement Report 2026",

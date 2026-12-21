@@ -1,0 +1,303 @@
+[
+  {
+    "slug": "iim-ahmedabad",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 1
+  },
+  {
+    "slug": "iim-bangalore",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 2
+  },
+  {
+    "slug": "iim-calcutta",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 3
+  },
+  {
+    "slug": "iim-lucknow",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 4
+  },
+  {
+    "slug": "iim-kozhikode",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 5
+  },
+  {
+    "slug": "iim-indore",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 6
+  },
+  {
+    "slug": "iim-mumbai",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 7
+  },
+  {
+    "slug": "iim-shillong",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 8
+  },
+  {
+    "slug": "iim-rohtak",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 9
+  },
+  {
+    "slug": "iim-ranchi",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 10
+  },
+  {
+    "slug": "iim-raipur",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 11
+  },
+  {
+    "slug": "iim-tiruchirappalli",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 12
+  },
+  {
+    "slug": "iim-udaipur",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 13
+  },
+  {
+    "slug": "iim-kashipur",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 14
+  },
+  {
+    "slug": "iim-nagpur",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 15
+  },
+  {
+    "slug": "iim-visakhapatnam",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 16
+  },
+  {
+    "slug": "iim-bodh-gaya",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 17
+  },
+  {
+    "slug": "iim-amritsar",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 18
+  },
+  {
+    "slug": "iim-sambalpur",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 19
+  },
+  {
+    "slug": "iim-sirmaur",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 20
+  },
+  {
+    "slug": "iim-jammu",
+    "segment": "iim",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 21
+  },
+  {
+    "slug": "fms-delhi",
+    "segment": "government",
+    "profileSlug": "fms-delhi",
+    "dubaiSlug": null,
+    "displayOrder": 22
+  },
+  {
+    "slug": "dse-commerce-delhi",
+    "segment": "government",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 23
+  },
+  {
+    "slug": "du-dfbe",
+    "segment": "government",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 24
+  },
+  {
+    "slug": "sjmsom-iit-bombay",
+    "segment": "government",
+    "profileSlug": "sjmsom-iit-bombay",
+    "dubaiSlug": null,
+    "displayOrder": 25
+  },
+  {
+    "slug": "dms-iit-delhi",
+    "segment": "government",
+    "profileSlug": "dms-iit-delhi",
+    "dubaiSlug": null,
+    "displayOrder": 26
+  },
+  {
+    "slug": "doms-iit-madras",
+    "segment": "government",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 27
+  },
+  {
+    "slug": "vgsom-iit-kharagpur",
+    "segment": "government",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 28
+  },
+  {
+    "slug": "doms-iit-roorkee",
+    "segment": "government",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 29
+  },
+  {
+    "slug": "spjimr-mumbai",
+    "segment": "private",
+    "profileSlug": "spjimr-mumbai",
+    "dubaiSlug": null,
+    "displayOrder": 30
+  },
+  {
+    "slug": "mdi-gurgaon",
+    "segment": "private",
+    "profileSlug": "mdi-gurgaon",
+    "dubaiSlug": null,
+    "displayOrder": 31
+  },
+  {
+    "slug": "imt-ghaziabad",
+    "segment": "private",
+    "profileSlug": "imt-ghaziabad",
+    "dubaiSlug": null,
+    "displayOrder": 32
+  },
+  {
+    "slug": "imi-delhi",
+    "segment": "private",
+    "profileSlug": "imi-delhi",
+    "dubaiSlug": null,
+    "displayOrder": 33
+  },
+  {
+    "slug": "xim-bhubaneswar",
+    "segment": "private",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 34
+  },
+  {
+    "slug": "great-lakes-chennai",
+    "segment": "private",
+    "profileSlug": "great-lakes-chennai",
+    "dubaiSlug": null,
+    "displayOrder": 35
+  },
+  {
+    "slug": "tapmi-manipal",
+    "segment": "private",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 36
+  },
+  {
+    "slug": "gim-goa",
+    "segment": "private",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 37
+  },
+  {
+    "slug": "fore-delhi",
+    "segment": "private",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 38
+  },
+  {
+    "slug": "kjsim-mumbai",
+    "segment": "private",
+    "profileSlug": "kjsim-mumbai",
+    "dubaiSlug": null,
+    "displayOrder": 39
+  },
+  {
+    "slug": "bimtech-greater-noida",
+    "segment": "private",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 40
+  },
+  {
+    "slug": "liba-chennai",
+    "segment": "private",
+    "profileSlug": null,
+    "dubaiSlug": null,
+    "displayOrder": 41
+  },
+  {
+    "slug": "sp-jain-dubai",
+    "segment": "international",
+    "profileSlug": null,
+    "dubaiSlug": "sp-jain-dubai",
+    "displayOrder": 42
+  },
+  {
+    "slug": "siu-dubai",
+    "segment": "international",
+    "profileSlug": null,
+    "dubaiSlug": "siu-dubai",
+    "displayOrder": 43
+  }
+]

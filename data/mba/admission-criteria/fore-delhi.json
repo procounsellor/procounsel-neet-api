@@ -1,0 +1,64 @@
+{
+  "slug": "fore-delhi",
+  "name": "FORE School of Management, New Delhi",
+  "segment": "private",
+  "programme": "PGDM",
+  "admissionBatch": "2027-29",
+  "catYear": 2026,
+  "acceptsCat": true,
+  "acceptsCatSource": {
+    "title": "FORE School of Management - Admissions in PGDM",
+    "url": "https://www.fsm.ac.in/admissions-in-pgdm",
+    "retrievedAt": "2026-12-20"
+  },
+  "otherExams": [
+    "XAT 2027",
+    "GMAT (1 Jan 2025 - 31 Jan 2027)"
+  ],
+  "academicMinimums": {
+    "graduationPct": 50,
+    "reservedGraduationPct": null,
+    "otherRules": [
+      "3-year degree after 10+2."
+    ],
+    "finalYearAllowed": true,
+    "source": {
+      "title": "FORE School of Management - Admissions in PGDM",
+      "url": "https://www.fsm.ac.in/admissions-in-pgdm",
+      "retrievedAt": "2026-12-20"
+    },
+    "quote": null
+  },
+  "criteria": [
+    {
+      "kind": "past_closing_percentile",
+      "gate": "admission",
+      "batch": "2025-27",
+      "category": "General",
+      "pwd": false,
+      "gender": null,
+      "minWorkExMonths": null,
+      "overall": 80,
+      "varc": null,
+      "dilr": null,
+      "qa": null,
+      "metric": null,
+      "scale": null,
+      "value": null,
+      "source": {
+        "title": "FORE School of Management - Mandatory Disclosure (updated December 04, 2025)",
+        "url": "https://www.fsm.ac.in/pdf/mandatory.pdf",
+        "retrievedAt": "2026-11-11"
+      },
+      "quote": "PGDM 80.00 80.00 600",
+      "verified": true,
+      "note": "'Cut-Off Marks/rank of admission during the last year (AY 2025-26)' for the flagship PGDM (CAT 80, XAT 80, GMAT 600); same 80 for 2023 and 2024. PGDM(IB)/PGDM(FM) 70 and PGDM(BDA) 60. Read on 2026-11-11; the disclosure URL returned 404 on 2026-12-20."
+    }
+  ],
+  "noCutoffReason": null,
+  "lastReviewedAt": "2026-12-21",
+  "staleAfterDays": 400,
+  "notes": [
+    "Application deadline 20 Dec 2026 (admissions.fsm.ac.in)."
+  ]
+}
