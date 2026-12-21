@@ -89,8 +89,12 @@ def test_iim_criteria_equal_programs_figures():
         rows = [c for c in prog["cutoffs"] if c.get("programCode") is None]
         latest = max(c["policyBatch"] for c in rows)
         if e.slug == "iim-bangalore":
+            # No CAT 2026 percentile minimum: criteria say "none", programs/ says noPercentileMinimum for 2027-29.
             assert [c.kind for c in doc.criteria] == ["none"]
+            assert latest == doc.criteria[0].batch == "2027-29"
+            assert all(c.get("noPercentileMinimum") for c in rows if c["policyBatch"] == latest)
             continue
+        assert not any(c.get("noPercentileMinimum") for c in rows), e.slug
         expected = {
             (c["policyBatch"], c["category"], c["pwd"], c.get("gender"), c.get("minWorkExMonths")):
                 (c.get("overall"), c.get("varc"), c.get("dilr"), c.get("qa"))

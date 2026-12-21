@@ -214,6 +214,8 @@ Optional `gender` ("Male" | "Female" | "Transgender", default null = all) for ge
 Optional `minWorkExMonths` (integer): the record applies only to candidates with at least that many months of relevant
 work experience, and needs a sibling record without it for everyone else (IIM Sambalpur's General men: 85 / 90).
 `programCode: null` = the first (flagship) programme. One record per (batch, programme, category, pwd, gender, minWorkExMonths).
+Optional `noPercentileMinimum: true` for a batch whose policy publishes no CAT percentile minimum (IIM Bangalore 2027-29):
+all four thresholds must be `null` and `notes` must say what applies instead; every other record needs at least one threshold.
 Optional notes: `feeNote`, `intakeNote`, `salaryNote` (what a figure covers, e.g. NIRF intake = all 2-year PG programmes).
 `quote` is stored for audit but never returned by the API.
 

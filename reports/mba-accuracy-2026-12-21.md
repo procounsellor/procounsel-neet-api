@@ -144,7 +144,6 @@ No college profile held (13): `dse-commerce-delhi`, `du-dfbe`, `doms-iit-madras`
 
 | College | Kind | File | Detail |
 |---|---|---|---|
-| `iim-bangalore` | batch_difference | data/mba/programs/iim-bangalore.json | programs/ holds 2026-28 minimums (used by POST /eligibility); criteria say no percentile figure for 2027-29. |
 | `spjimr-mumbai` | category_mismatch | data/mba/colleges/spjimr-mumbai.json | 2027-29 All: criteria say category 'All', profile says 'General'. |
 
 ## Boundary checks

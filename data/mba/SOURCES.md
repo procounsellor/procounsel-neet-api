@@ -90,20 +90,21 @@ Retrieved **2026-11-11** from each IIM's own admission policy, fee page, or fina
 
 **What the cutoffs are.** They are the **minimum eligibility thresholds** an IIM publishes for its first, CAT-based shortlisting stage, called "minimum percentile requirements", "Stage 1 eligibility", "JAP/CAP registration minimums" and so on. They are **not closing percentiles or final cut-offs.** The IIMs say outright that the percentiles actually needed for an interview call are higher, for example IIMB: "The scores of those called for interviews were higher". Final selection also uses academics, work experience, diversity points and WAT/PI under each IIM's own policy.
 
-**Batches.** Only IIM Ahmedabad and IIM Calcutta had published their **2027-29 (CAT 2026)** policy by the retrieval date. Every other institute uses its official **2026-28 (CAT 2025)** policy, and its `policyBatch` says so. IIM Bangalore's 2027-29 procedure prints the cut-offs it applied to 2026-28, so those are recorded as 2026-28.
+**Batches.** Only IIM Ahmedabad and IIM Calcutta had published their **2027-29 (CAT 2026)** policy by the retrieval date. Every other institute uses its official **2026-28 (CAT 2025)** policy, and its `policyBatch` says so. IIM Bangalore's 2027-29 procedure prints the cut-offs it applied to 2026-28, so those are recorded as 2026-28. Since 2026-12-21 `programs/iim-bangalore.json` also holds 2027-29 records with `noPercentileMinimum: true` and no thresholds: that procedure sets no CAT 2026 percentile minimum, only "a minimum raw score that is positive in all sections of CAT-2026" (not checked). POST /eligibility then reports `meets_minimum` with that note for IIMB, and the 2026-28 rows are kept as last year's cut-offs.
 
 **How the files encode it.**
 - A policy that gives a single PwD/DAP row is expanded to all five categories with `pwd: true`.
 - A single "sectional" minimum is written to each of VARC, DILR and QA.
 - Jammu, Sirmaur and Sambalpur publish gender-specific minimums, so those records carry `gender`.
 - Non-CAT requirements go in `notes` and are **not checked** by the API: Class X/XII/graduation minimums, a positive raw score in every section, and work experience for IIML MBA-SM.
+- A batch whose policy publishes no CAT percentile minimum is written as one record per category/PwD with `noPercentileMinimum: true`, all four thresholds `null` and `notes` saying what applies instead (IIM Bangalore 2027-29).
 
 ### 5.1 Cutoff coverage (21 institutes)
 | Institute | Policy batch | Cutoff source (official) | Gender-specific? | Notes |
 |---|---|---|---|---|
 | IIM Ahmedabad | 2027-29 | https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf | no | overall + sectional; 10 records |
 | IIM Amritsar | 2026-28 | https://iimamritsar.ac.in/academics/mba/admission | no | overall + sectional; 10 records |
-| IIM Bangalore | 2026-28 | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf (27 Aug copy; the 27 Oct copy PGP-admissions-process-2027.pdf has the same table, PwD renamed PwBD) | no | overall + sectional; 10 records |
+| IIM Bangalore | 2027-29 (no percentile minimum) + 2026-28 | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf (27 Oct copy; the 27 Aug copy PGP-admissions-process_2027.pdf had the same table, PwD renamed PwBD) | no | 2027-29: `noPercentileMinimum`, 10 records; 2026-28 (Annexure I, CAT 2025): overall + sectional, 10 records |
 | IIM Bodh Gaya | 2026-28 | https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf | no | overall + sectional; 10 records |
 | IIM Calcutta | 2027-29 | https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates | no | overall + sectional; 10 records |
 | IIM Indore | 2026-28 | https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf | no | overall + sectional; 10 records |

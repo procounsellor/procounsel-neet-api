@@ -13,7 +13,6 @@
         "ime-iit-kanpur",
         "welingkar-mumbai",
         "iim-visakhapatnam",
-        "iim-bangalore",
         "iim-calcutta",
         "iim-kozhikode",
         "iim-mumbai",
@@ -41,7 +40,7 @@
         "tezpur-university",
         "nit-jalandhar"
       ],
-      "count": 34
+      "count": 33
     },
     "95": {
       "meets": [
@@ -52,7 +51,6 @@
         "ime-iit-kanpur",
         "welingkar-mumbai",
         "iim-visakhapatnam",
-        "iim-bangalore",
         "iim-calcutta",
         "iim-kozhikode",
         "iim-mumbai",
@@ -76,7 +74,7 @@
         "tezpur-university",
         "nit-jalandhar"
       ],
-      "count": 30
+      "count": 29
     },
     "90": {
       "meets": [
@@ -87,7 +85,6 @@
         "ime-iit-kanpur",
         "welingkar-mumbai",
         "iim-visakhapatnam",
-        "iim-bangalore",
         "iim-calcutta",
         "iim-kozhikode",
         "iim-mumbai",
@@ -107,7 +104,7 @@
         "tezpur-university",
         "nit-jalandhar"
       ],
-      "count": 26
+      "count": 25
     },
     "85": {
       "meets": [
@@ -118,7 +115,6 @@
         "ime-iit-kanpur",
         "welingkar-mumbai",
         "iim-visakhapatnam",
-        "iim-bangalore",
         "iim-calcutta",
         "iim-kozhikode",
         "iim-mumbai",
@@ -128,7 +124,7 @@
         "tezpur-university",
         "nit-jalandhar"
       ],
-      "count": 16
+      "count": 15
     },
     "80": {
       "meets": [
@@ -458,17 +454,13 @@
       "name": "IIM Bangalore",
       "type": "IIM",
       "program": "PGP",
-      "batch": "2026-28",
+      "batch": "2027-29",
       "stage": "shortlisting",
-      "generalOverall": 85,
-      "generalSectional": {
-        "varc": 80,
-        "dilr": 75,
-        "qa": 75
-      },
-      "note": null,
+      "generalOverall": null,
+      "generalSectional": null,
+      "note": "Publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section. The percentile table in its policy (General 85 overall; VARC 80, DILR 75, QA 75) is the 2026-28 batch's (CAT 2025), so it is not indexed in the bands.",
       "dataFile": "programs/iim-bangalore.json",
-      "sourceUrl": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf"
+      "sourceUrl": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf"
     },
     {
       "slug": "iim-calcutta",
@@ -937,6 +929,7 @@
   ],
   "noOverallThreshold": [
     "iim-shillong",
+    "iim-bangalore",
     "bimtech-greater-noida",
     "jbims"
   ]

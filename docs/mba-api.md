@@ -408,6 +408,7 @@ interface ProgramDetail extends ProgramKeyFacts { feeNote: string | null; feeSou
   intakeNote: string | null /* e.g. NIRF figure covers all 2-year PG programmes */; intakeSource: OfficialSource | null; salaryNote: string | null; salarySource: OfficialSource | null }
 interface Cutoff { policyBatch: string /* "2027-29" */; stage: "shortlisting"; programCode: string /* resolved, never null when the institute has programmes */;
   category: Category; pwd: boolean; gender: "Male" | "Female" | "Transgender" | null /* null = all genders */; minWorkExMonths?: number | null /* record applies only with this much relevant work-ex */; overall: number | null; varc: number | null; dilr: number | null; qa: number | null;
+  noPercentileMinimum: boolean /* true: this batch's policy sets no CAT percentile minimum (all four null; notes say what applies) */;
   notes: string | null /* e.g. Class X/XII minimums, positive raw score rule */; source: OfficialSource }
 interface InstituteSummary { slug: string; name: string; shortName: string; city: string | null; state: string | null;
   website: string | null; programs: ProgramKeyFacts[]; hasCutoffs: boolean; dataFreshness: DataFreshness }
@@ -454,6 +455,9 @@ interface InstituteDetail extends InstituteSummary { programs: ProgramDetail[]; 
   (IIM Sambalpur: General men with 12+ months of relevant work experience need 85, otherwise 90), it is used when
   `workExMonths` reaches it; without `workExMonths` the result is `unknown` only when the two records would decide
   differently. A value **equal to** the minimum passes.
+  Where the latest batch's record says `noPercentileMinimum` (IIM Bangalore 2027-29: no CAT 2026 percentile minimum,
+  only a positive raw score in every section) the result is `meets_minimum` with all thresholds `null` and that
+  record's `notes`; older batches' figures are not used.
   `below_minimum` if any given percentile is below its minimum; otherwise `unknown` if a minimum exists for a
   section the student left out, or no record exists for the category; otherwise `meets_minimum`.
   Sorted meets_minimum → unknown → below_minimum, then by `shortName`. **No admission-probability claims**:
