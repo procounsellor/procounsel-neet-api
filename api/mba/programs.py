@@ -141,7 +141,7 @@ def _detail(inst: InstituteRecord) -> dict[str, Any]:
     cutoffs = [{
         "policyBatch": c.policyBatch, "stage": c.stage, "programCode": c.programCode or _flagship(inst),
         "category": c.category, "pwd": c.pwd, "gender": c.gender, "minWorkExMonths": c.minWorkExMonths, "overall": c.overall, "varc": c.varc, "dilr": c.dilr, "qa": c.qa,
-        "notes": c.notes, "source": _source(c.source),
+        "noPercentileMinimum": c.noPercentileMinimum, "notes": c.notes, "source": _source(c.source),
     } for c in inst.cutoffs]
     seen: dict[tuple[str, str], dict[str, Any]] = {}
     for src in _all_sources(inst):
@@ -246,6 +246,13 @@ def evaluate_institute(inst: InstituteRecord, body: EligibilityInput) -> list[di
             results.append({**out, "status": "unknown", "failedOn": [], "notChecked": [], "thresholds": None,
                             "notes": " ".join(x for x in (why.format(batch=batch), inst.cutoffNotes) if x),
                             "source": _source(latest[0].source)})
+            continue
+        if match.noPercentileMinimum:
+            # The policy for this batch sets no CAT percentile minimum (its notes say what else applies, e.g. a
+            # positive raw score in every section, which is not checked here); older batches' figures do not apply.
+            results.append({**out, "status": "meets_minimum", "failedOn": [], "notChecked": [],
+                            "thresholds": {"overall": None, "varc": None, "dilr": None, "qa": None},
+                            "notes": match.notes, "source": _source(match.source)})
             continue
         failed, not_checked = [], []
         for attr, label in _SECTIONS:

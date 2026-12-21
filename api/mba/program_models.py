@@ -87,12 +87,22 @@ class CutoffRecord(BaseModel):
     varc: float | None = Percentile
     dilr: float | None = Percentile
     qa: float | None = Percentile
+    # True when the institute's policy for this batch publishes NO CAT percentile minimum (IIM Bangalore 2027-29:
+    # only a positive raw score in every section). Such a record has no thresholds and notes saying what applies;
+    # the eligibility check then reports meets_minimum with those notes instead of reusing an older batch.
+    noPercentileMinimum: bool = False
     notes: str | None = None
     source: OfficialSource
 
     @model_validator(mode="after")
     def _some_threshold(self) -> "CutoffRecord":
-        if all(v is None for v in (self.overall, self.varc, self.dilr, self.qa)):
+        thresholds = (self.overall, self.varc, self.dilr, self.qa)
+        if self.noPercentileMinimum:
+            if any(v is not None for v in thresholds):
+                raise ValueError("noPercentileMinimum cutoff record must not hold thresholds")
+            if not (self.notes or "").strip():
+                raise ValueError("noPercentileMinimum cutoff record needs notes")
+        elif all(v is None for v in thresholds):
             raise ValueError("cutoff record without any threshold")
         return self
 
@@ -176,6 +186,7 @@ class CutoffOut(BaseModel):
     varc: float | None
     dilr: float | None
     qa: float | None
+    noPercentileMinimum: bool = False
     notes: str | None
     source: SourceOut
 

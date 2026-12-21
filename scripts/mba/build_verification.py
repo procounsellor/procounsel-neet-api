@@ -44,7 +44,8 @@ College status (the first rule that applies)
 
 Cross-file conflicts (report and ``conflicts`` in the JSON)
 -----------------------------------------------------------
-- IIMs: criteria vs the latest-batch minimums in programs/<slug>.json (what POST /eligibility uses);
+- IIMs: criteria vs the latest-batch minimums in programs/<slug>.json (what POST /eligibility uses; a latest batch
+  of ``noPercentileMinimum`` records agrees with criteria that hold no percentile minimum for that batch);
 - criteria vs cat-cutoffs/<file>.json rows of the same batch (first matching row = flagship programme);
 - criteria vs the profile's ``officialCutoffs`` (CAT rows of the criteria's batches), with category names
   normalised ("GN/EWS", "OBC", "PWD", "(additional women category)"); "All" against "General" is a category
@@ -346,6 +347,17 @@ def _programs_conflicts(entry: RosterEntry, doc: AdmissionCriteria, data_dir: Pa
         return out
     latest = max(r["policyBatch"] for r in rows)
     pct = [c for c in doc.criteria if c.kind in PERCENTILE_KINDS]
+    latest_rows = [r for r in rows if r["policyBatch"] == latest]
+    if all(r.get("noPercentileMinimum") for r in latest_rows):
+        # programs/ says the latest policy sets no percentile minimum (POST /eligibility shows meets_minimum).
+        if pct:
+            out.append(_conflict(entry.slug, "missing_in_other", rel,
+                                 f"Criteria hold percentile minimums; programs/ says the {latest} policy sets none."))
+        elif criteria_batch(doc) != latest:
+            out.append(_conflict(entry.slug, "batch_difference", rel,
+                                 f"programs/ says the {latest} policy sets no percentile minimum; criteria are for "
+                                 f"{criteria_batch(doc)}."))
+        return out
     if not pct:
         out.append(_conflict(entry.slug, "batch_difference", rel,
                              f"programs/ holds {latest} minimums (used by POST /eligibility); criteria say "
