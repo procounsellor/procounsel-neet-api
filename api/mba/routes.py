@@ -60,3 +60,6 @@ for module in (site_popups, enquiries):
     router.include_router(module.router)
 from . import verification  # noqa: E402 - CAT predictor verification dashboard (bundled data/mba/verification.json)
 router.include_router(verification.router)
+from . import college_qna, college_reviews  # noqa: E402 - pre-moderated college reviews + college/exam Q&A (public reads)
+for module in (college_reviews, college_qna):
+    router.include_router(module.router)

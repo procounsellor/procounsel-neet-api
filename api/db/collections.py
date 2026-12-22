@@ -36,6 +36,8 @@ WRITABLE_COLLECTIONS: frozenset[str] = frozenset({
     "mbaSiteConfig", "mbaSiteConfigHistory",  # website pop-up config (admin, versioned) + its change log
     "mbaPopupStats",  # website pop-up counters per pop-up per India-time day (no personal data)
     "mbaEnquiries",  # website pop-up enquiries with the consent proof (admin-only reads)
+    "mbaCollegeReviews",  # student college reviews, pre-moderated (one per student per college; public when approved)
+    "mbaCollegeQuestions", "mbaCollegeAnswers",  # college/exam public Q&A, pre-moderated (staff answers too)
     # Study abroad (docs/api-reference.md -> "Abroad universities")
     "abroadUniversities",  # abroad universities: seed list + Wikidata facts + campus images, admin-editable
 })
