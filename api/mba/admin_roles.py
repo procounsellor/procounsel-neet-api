@@ -14,6 +14,11 @@ support        question reports, counsellor requests     mbaSupport      MBA_ADM
 analytics      MBA ops panel (AI usage, counts)          mbaAnalyst      MBA_ADMIN_ROLES_ANALYTICS
 growth         website pop-ups (config, stats) and the   marketing       MBA_ADMIN_ROLES_GROWTH
                enquiries they collect (phone numbers)
+community      moderate college reviews + public Q&A     mbaModerator    MBA_ADMIN_ROLES_COMMUNITY
+               (approve/reject, edit out PII, staff
+               answers)
+communityRead  read the review / Q&A moderation queues   mbaCommunityReader  MBA_ADMIN_ROLES_COMMUNITYREAD
+               (no actions)
 =============  ========================================  ===============================
 
 Every capability except ``growth`` also includes the roles in ``MBA_CONTENT_ADMIN_ROLES`` (default
@@ -21,6 +26,8 @@ Every capability except ``growth`` also includes the roles in ``MBA_CONTENT_ADMI
 access), and ``superAdmin`` can always do everything. ``*`` in any of these = every admin.
 ``growth`` is only ``superAdmin`` + its own roles: it reads website visitors' phone numbers, so the
 content/test admins do not get it by default (add them to ``MBA_ADMIN_ROLES_GROWTH`` if wanted).
+``community`` and ``communityRead`` follow the same least-privilege rule: unmoderated reviews and questions can contain
+phone numbers or e-mail addresses that students typed, so only ``superAdmin`` + their own roles see them.
 """
 
 from __future__ import annotations
@@ -30,11 +37,12 @@ from typing import Callable
 
 from api.auth import CurrentAdmin, require_admin_roles
 
-CAPABILITIES = ("content", "tests", "support", "analytics", "growth")
+CAPABILITIES = ("content", "tests", "support", "analytics", "growth", "community", "communityRead")
 DEFAULT_BASE_ROLES = "superAdmin,COURSE"
 DEFAULT_ROLES = {"content": "mbaFaculty", "tests": "mbaTestManager", "support": "mbaSupport", "analytics": "mbaAnalyst",
-                 "growth": "marketing"}
-WITHOUT_BASE_ROLES = frozenset({"growth"})  # least privilege: superAdmin + the capability's own roles only
+                 "growth": "marketing", "community": "mbaModerator", "communityRead": "mbaCommunityReader"}
+# least privilege: superAdmin + the capability's own roles only
+WITHOUT_BASE_ROLES = frozenset({"growth", "community", "communityRead"})
 
 
 def _parse(raw: str) -> frozenset[str] | None:
@@ -90,3 +98,5 @@ analytics_admin = require_mba("analytics")          # MBA ops panel
 growth_admin = require_mba("growth")                # website pop-ups + enquiries (site_popups.py, enquiries.py)
 growth_reader = require_mba("growth", "analytics")  # pop-up stats (counts only, no personal data)
 verification_reader = require_mba("content", "analytics")  # CAT predictor verification dashboard (verification.py)
+community_moderator = require_mba("community")                  # college reviews + Q&A: approve/reject/edit/staff answer
+community_reader = require_mba("community", "communityRead")    # college reviews + Q&A: read the queues

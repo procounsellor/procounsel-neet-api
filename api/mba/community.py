@@ -58,7 +58,8 @@ MAX_REPLIES = 100
 AUTO_HIDE_REPORTS = 3          # distinct student reports that hide a post until a moderator reviews it
 ESCALATE_AFTER_HOURS = 24
 NOTIFY_WINDOW_DAYS = 14
-LIMITS = {"threads": 10, "replies": 50, "reports": 20, "tickets": 5, "ticketMessages": 30}  # per student per IST day
+LIMITS = {"threads": 10, "replies": 50, "reports": 20, "tickets": 5, "ticketMessages": 30,  # per student per IST day
+          "reviews": 3, "collegeQuestions": 5, "collegeAnswers": 20}  # college reviews + Q&A (college_reviews.py, college_qna.py)
 COOLDOWN_SECONDS = 15          # between two posts (thread, reply, ticket message)
 GROUP_YEARS_AHEAD = 2
 EXAM_LABEL = {"cat": "CAT", "xat": "XAT", "snap": "SNAP", "nmat": "NMAT", "cmat": "CMAT", "mat": "MAT", "gmat": "GMAT",

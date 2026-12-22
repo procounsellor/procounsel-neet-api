@@ -39,6 +39,7 @@ USER_COLLECTIONS = (
     "mbaGdpiSessions", "mbaLiveInterviews", "mbaInterviewAnswers", "mbaCounsellorRequests", "mbaDailyResults", "mbaLeaderboardPrefs",
     "mbaNotificationState", "mbaShortlists", "mbaProfiles", "mbaApplicationDocs",
     "mbaGroupMembers", "mbaCommunityUsage", "mbaSupportTickets", "mbaCoachChats", "mbaSyllabusProgress",
+    "mbaCollegeReviews", "mbaCollegeQuestions", "mbaCollegeAnswers",  # their reviews, questions and answers (staff answers have no userId)
 )
 # Also keyed by userId (doc id), deleted even if an old doc lacks the userId field.
 USER_ID_DOCS = ("mbaProfiles", "mbaShortlists", "mbaNotificationState", "mbaLeaderboardPrefs", "mbaGroupMembers")

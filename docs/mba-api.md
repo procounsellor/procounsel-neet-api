@@ -52,7 +52,7 @@ file first, then the code. Base path: `/api/v1/mba`. JSON, camelCase.
 | `mbaTestScoreStats` | testId | Histogram of every student's FIRST submitted score on a test: `{testId, paperId, count, scores: {"<int score>": n}, updatedAt}` (ProCounsel percentile) |
 | `mbaDoubts` | auto (uuid hex) | Doubt threads on a question (`scope: "question"`) and study-group posts (`scope: "group"`), replies embedded (see "Community") |
 | `mbaGroupMembers` | userId | The student's study group (`{exam}-{year}`, e.g. `cat-2026`) |
-| `mbaCommunityUsage` | `{userId}_{yyyy-mm-dd}` | Per-day post / report / ticket counters + last post time (rate limits) |
+| `mbaCommunityUsage` | `{userId}_{yyyy-mm-dd}` | Per-day post / report / ticket / review / college-Q&A counters + last post time (rate limits) |
 | `mbaSupportTickets` | auto (uuid hex) | Help-centre tickets with the message thread |
 | `mbaEvents` | auto (uuid hex) | Admin-managed doubt hours and webinars |
 | `mbaCounsellorRequests` | auto (uuid hex) | "Talk to my counsellor" requests / MBA leads: pipeline, counsellor assignment, follow-up notes, sharing consent (see "Application tracker & counsellor requests") |
@@ -65,6 +65,9 @@ file first, then the code. Base path: `/api/v1/mba`. JSON, camelCase.
 | `mbaSiteConfigHistory` | auto | One entry per published pop-up change: before/after, changed fields, admin, role |
 | `mbaPopupStats` | `{popupId}_{yyyy-mm-dd}` (IST) | Anonymous pop-up counters (impression/click/dismiss/submit/suppressed), per college and config version |
 | `mbaEnquiries` | uuid hex | Pop-up enquiries with the consent proof (admin-only; see "Website pop-ups") |
+| `mbaCollegeReviews` | sha256(userId\|slug)[:40] | Student college reviews, pre-moderated; one per student per college (see "College reviews and Q&A") |
+| `mbaCollegeQuestions` | uuid hex | College / exam questions, pre-moderated |
+| `mbaCollegeAnswers` | uuid hex | Answers to them (students and "ProCounsel team"), pre-moderated |
 
 ## Shared types
 ```ts
@@ -306,7 +309,7 @@ interface AdminQuestion { id; key: string|null; paperId: string|null; section: S
 - `POST /papers/{paperId}/unpublish` → `AdminPaper` (`status "draft"`, `unpublishedAt/By`). Idempotent.
 
 ### Admin roles 🛡
-The role is the `role` field of the Java `admins/{email}` doc (read-only). Five capabilities, each (except `growth`, below) = the roles in
+The role is the `role` field of the Java `admins/{email}` doc (read-only). Seven capabilities, each (except `growth`, `community`, `communityRead`, below) = the roles in
 `MBA_CONTENT_ADMIN_ROLES` (default `superAdmin,COURSE`, the old single setting — so existing admins keep full access)
 + one MBA role (override with its env, comma-separated; `*` anywhere = every admin); `superAdmin` always has all:
 
@@ -317,12 +320,15 @@ The role is the `role` field of the Java `admins/{email}` doc (read-only). Five 
 | `support` | question reports, counsellor requests | `mbaSupport` | `MBA_ADMIN_ROLES_SUPPORT` |
 | `analytics` | MBA ops panel, success metrics, predictor verification (also `content`) | `mbaAnalyst` | `MBA_ADMIN_ROLES_ANALYTICS` |
 | `growth` | website pop-ups (config, history, stats) and their enquiries | `marketing` | `MBA_ADMIN_ROLES_GROWTH` |
+| `community` | moderate college reviews and Q&A: approve/reject, edit out PII, staff answers (+ read) | `mbaModerator` | `MBA_ADMIN_ROLES_COMMUNITY` |
+| `communityRead` | read the review / Q&A moderation queues (no actions) | `mbaCommunityReader` | `MBA_ADMIN_ROLES_COMMUNITYREAD` |
 
 `growth` is the exception to the base roles: it is only `superAdmin` + `MBA_ADMIN_ROLES_GROWTH` (default `marketing`),
-not `MBA_CONTENT_ADMIN_ROLES`, because enquiries carry visitors' phone numbers.
+not `MBA_CONTENT_ADMIN_ROLES`, because enquiries carry visitors' phone numbers. `community` and `communityRead` follow the
+same rule (superAdmin + their own role only): unmoderated submissions can contain phone numbers or e-mails students typed.
 
 Reading papers/questions, validate, export and reorder need `content` or `tests`; reports need `support` or `content`.
-- `GET /me` (any admin) → `{ adminId; email: string|null; role: string|null; capabilities: ("content"|"tests"|"support"|"analytics"|"growth")[] }`
+- `GET /me` (any admin) → `{ adminId; email: string|null; role: string|null; capabilities: ("content"|"tests"|"support"|"analytics"|"growth"|"community"|"communityRead")[] }`
   — the Admin panel hides what the role cannot use.
 
 ### Admin authoring 🛡
@@ -1392,6 +1398,98 @@ Admin 🛡 (Admin-panel JWT; `growth`, stats also `analytics`; all `Cache-Contro
 
 Env: `MBA_IP_HASH_SALT` (secret, set in Vercel), `MBA_ADMIN_ROLES_GROWTH` (default `marketing`).
 Rate limits are per serverless instance (in memory), so they slow a single abuser, not a distributed flood.
+
+## College reviews and Q&A 🔒 / 🌐 / 🛡 (capability `community` or `communityRead`)
+Student-written public content, **pre-moderated**: every submission is saved `pending` and only `approved` items are
+ever returned publicly. Nothing is seeded or invented: with no approved review the aggregate is `count: 0`,
+`averages: null`. Code: `api/mba/ugc.py` (shared rules), `api/mba/college_reviews.py`, `api/mba/college_qna.py`.
+
+**Who may post (🔒 here = any logged-in student account):** `Authorization: Bearer <jwtToken>` — the same Java login JWT
+the website already sends to `/answer-keys` (`procounselApi` adds it). The API verifies it with `PROCOUNSEL_JWT_SECRET`
+and resolves the caller from Java `users` (role `mbaStudent` or `user`). Counsellor and school accounts get 403.
+401 without a valid token.
+
+**Privacy:** the public never sees a userId, phone, e-mail, IP or moderation data. The author shows as
+`"Verified student"`, or as initials from the account name (`"A. K."`) only when the student sent `showInitials: true`;
+staff answers show `"ProCounsel team"`. The IP is kept only as `ipHash` (salted SHA-256, `MBA_IP_HASH_SALT`; null if
+unset). Reviews store the consent given (`consent: { given, text, at }`). "Delete my MBA data" deletes the student's
+reviews, questions and answers; students can also withdraw any item themselves.
+
+**Flags (for moderators, never shown publicly):** `{ kind: "phone"|"email"|"url"|"contact"|"profanity"; field; match }`
+— Indian mobile numbers, e-mail addresses, links, "message me on WhatsApp"-style requests, abusive words (same patterns
+as the doubts filter). Flags never block a submission. An item with a `phone` or `email` flag **cannot be approved**
+(409) until a moderator edits it out (`redactPii` or a rewritten field).
+
+**Limits:** per student per India-time day (`mbaCommunityUsage`, shared 15 s cooldown with doubts): 3 reviews,
+5 questions, 20 answers → 429. Per IP (in memory, per instance): 10 posts, then 1 a minute → 429.
+
+```ts
+type Status = "pending" | "approved" | "rejected";
+interface Ratings { overall: 1|2|3|4|5; placements: 1-5; faculty: 1-5; infrastructure: 1-5; hostel: 1-5 | null /* no hostel */; roi: 1-5 }
+interface PublicReview { id; authorName /* "Verified student" | "A. K." */; relationship: "current_student"|"alumnus";
+  programme; batch: string|null; graduationYear: number; ratings: Ratings; title; text; pros: string|null; cons: string|null; publishedAt }
+interface Aggregate { count: number; averages: { overall; placements; faculty; infrastructure; hostel: number|null; roi } | null /* null when count 0 */;
+  hostelCount: number; distribution: Record<"1"|"2"|"3"|"4"|"5", number> /* overall */ }
+interface PublicAnswer { id; by: "student"|"staff"; authorName /* staff: "ProCounsel team" */; text; publishedAt }
+interface PublicQuestion { id; topic: "college"|"exam"; collegeSlug: string|null; examId: string|null; text; authorName; publishedAt;
+  answers: PublicAnswer[] /* approved only; staff first, then oldest */ }
+```
+
+Public 🌐 (no login; `Cache-Control: public, max-age=300, s-maxage=300` — an approval shows within ~5 min):
+- `GET /public/colleges/{slug}/reviews?limit=20&offset=0` (limit ≤100) → `{ collegeSlug; collegeName; aggregate: Aggregate;
+  reviews: PublicReview[] /* newest first */; total }`. 404 for a slug ProCounsel does not list (bundled colleges,
+  `mbaPrograms`, `data/mba/programs/`, predictor roster incl. profile/Dubai slugs).
+- `GET /public/colleges/{slug}/questions?limit&offset` and `GET /public/exams/{examId}/questions` (examId in
+  cat, xat, snap, nmat, cmat, mat, gmat, mah-mba-cet) → `{ target: { topic; id; name }; questions: PublicQuestion[] /* newest first */; total }`.
+- `GET /public/qna/questions/{id}` → `PublicQuestion` (404 unless approved).
+
+Student 🔒 (`Cache-Control: private, no-store`):
+- `POST /reviews` body `{ collegeSlug; programme /*2-120*/; batch?: "2024-26" /*≤20*/; graduationYear;
+  relationship: "current_student"|"alumnus"; ratings: Ratings; title /*10-120*/; text /*150-5000*/; pros? /*≤1000*/;
+  cons? /*≤1000*/; consentToPublish: true; showInitials?: boolean }` → 201 `MyReview` (`status: "pending"`).
+  422: missing consent, out-of-range rating, alumnus with a future year, current student with a past year, bad
+  length/batch, unknown field. 404 unknown college. 409 one review per student per college (doc id = hash of
+  userId + slug); after a rejection the student may submit again (replaces it, back to pending). 429 limits.
+- `GET /me/reviews` → `{ reviews: MyReview[]; consentText }` — `MyReview = { id; collegeSlug; collegeName; status;
+  rejectionReason /* shown to the student */; programme; batch; graduationYear; relationship; ratings; title; text;
+  pros; cons; showInitials; publicName; createdAt; updatedAt }`.
+- `DELETE /me/reviews/{slug}` → 204 (withdraw, any status; 404 if none).
+- `POST /qna/questions` body `{ collegeSlug?; examId? /* exactly one */; text /*15-600*/; showInitials? }` → 201
+  `MyQuestion { id; topic; collegeSlug; examId; targetName; text; status; rejectionReason; showInitials; publicName; createdAt; updatedAt }`.
+- `POST /qna/questions/{id}/answers` body `{ text /*10-3000*/; showInitials? }` → 201 `MyAnswer { id; questionId;
+  questionText; text; status; rejectionReason; showInitials; publicName; createdAt; updatedAt }`. 404 unless the
+  question is approved; 409 if the student already has a non-rejected answer there.
+- `GET /me/qna` → `{ questions: MyQuestion[]; answers: MyAnswer[] }`. `DELETE /me/qna/questions/{id}`,
+  `DELETE /me/qna/answers/{id}` → 204 (own items only, else 404).
+
+Admin 🛡 (Admin-panel JWT; reads need `community` or `communityRead`, actions need `community`; `private, no-store`).
+Every admin item carries the moderation fields `AdminCommon = { id; status; userId; publicName; authorInitials;
+showInitials; ipHash; flags: Flag[]; rejectionReason; moderatedBy; moderatedAt; approvedAt; createdAt; updatedAt;
+moderationLog: { action: "submitted"|"resubmitted"|"approved"|"rejected"|"edited"|"staff_answer"; by: adminId|null;
+role; at; reason; fields: string[]|null }[] /* last 50 */ }`; `counts = { pending; approved; rejected; flagged /* pending with flags */ }`.
+- `GET /admin/community/reviews?status=pending|approved|rejected|all&collegeSlug=&flagged=true|false&limit=100` (≤500)
+  → `{ reviews: (MyReview & AdminCommon)[]; counts }` (pending oldest first, other statuses newest first).
+  `GET /admin/community/reviews/{id}` → one.
+- `POST /admin/community/reviews/{id}/moderate` body `{ action: "approve"|"reject"; reason? /*≤300*/ }` → the item.
+  `reason` required (≥3 chars) to reject and shown to the student; 409 approving with a phone/e-mail flag. An approved
+  item can be rejected later (take-down) and vice versa; each action is logged.
+- `PATCH /admin/community/reviews/{id}` body `{ programme?; title?; text?; pros?; cons?; redactPii?: boolean; note? }` →
+  the item, re-scanned. `redactPii` replaces flagged phone/e-mail/link with `[removed]` and abusive words with `****`.
+  The log records the changed field names, never the removed text. 422 if title/programme/text would be emptied.
+- `GET /admin/community/questions?status&collegeSlug&examId&flagged&limit` → `{ questions: (MyQuestion & AdminCommon &
+  { answerCounts })[]; counts }`. `GET /admin/community/questions/{id}` → the question + `answers: AdminAnswer[]` (all statuses).
+- `POST /admin/community/questions/{id}/moderate`, `PATCH /admin/community/questions/{id}` body `{ text?; redactPii?; note? }`.
+- `POST /admin/community/questions/{id}/answers` body `{ text }` (`community`) → 201 question detail. A staff answer
+  (`by: "staff"`, `adminId`, shown as "ProCounsel team") is saved `pending` and moderated like any other answer.
+- `GET /admin/community/answers?status&questionId&collegeSlug&examId&by=student|staff&flagged&limit` → `{ answers:
+  AdminAnswer[]; counts }`, `AdminAnswer = AdminCommon & { questionId; questionText; questionStatus; topic; collegeSlug;
+  examId; by; adminId; text }`. `GET /admin/community/answers/{id}`, `POST .../{id}/moderate` (409 approving an answer
+  whose question was withdrawn), `PATCH .../{id}` body `{ text?; redactPii?; note? }`.
+
+Why not the doubts collections? `mbaDoubts` boards are private (question-reveal / study-group gated) and
+post-moderated with embedded replies; the website's Java community (`communityQuestions`, ...) is Java-owned and
+read-only here. Public pre-moderated Q&A therefore has its own collections and reuses the doubts text patterns and
+`mbaCommunityUsage` counters.
 
 ## Predictor verification 🛡 (capability `content` or `analytics`)
 Verification Dashboard for the CAT College Predictor 2.0. Code: `api/mba/verification.py`; data built offline by

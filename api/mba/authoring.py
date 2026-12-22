@@ -75,7 +75,7 @@ class AdminMe(BaseModel):
     adminId: str
     email: str | None
     role: str | None
-    capabilities: list[Literal["content", "tests", "support", "analytics", "growth"]]
+    capabilities: list[Literal["content", "tests", "support", "analytics", "growth", "community", "communityRead"]]
 
 
 class PaperCreate(BaseModel):
