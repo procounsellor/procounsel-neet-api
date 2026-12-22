@@ -1,0 +1,631 @@
+{
+  "slug": "iim-calcutta",
+  "name": "Indian Institute of Management Calcutta",
+  "note": "Stage I minimum CAT percentiles (each section and overall) from IIMC's MBA admission policy page, read from Internet Archive captures of the page taken while each batch's policy was live. They are minimums for being considered, not closing percentiles; the PI shortlist then uses a composite score.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "notes": "Row printed as 'OPEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Calcutta - Admission Policy for the MBA Programme (Batch 2021-23), Table 1: Minimum requirements of CAT percentiles for Stage I",
+        "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum requirements of CAT percentiles for Stage I Category | Section – I Quantitative Ability(QA) | Section – II Data Interpretation & Logical Reasoning(DILR) | Section – III Verbal Ability(VA) | Total Percentile | OPEN ≥75 ≥80 ≥80 ≥85 / NC-OBC ≥65 ≥65 ≥70 ≥75 / EWS ≥65 ≥65 ≥70 ≥75 / SC ≥60 ≥60 ≥65 ≥70 / ST ≥55 ≥55 ≥55 ≥65 / PWD ≥45 ≥45 ≥45 ≥55",
+        "archiveUrl": "https://web.archive.org/web/20210327171520/https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates"
+      },
+      "notes": "Stage I minimums from IIMC's MBA admission policy page; candidates also needed non-negative raw scores in all sections. IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above mentioned minimum percentiles'. In this year's table the section columns are printed in the order QA, DILR, VA (later years: VARC, DILR, QA); values are mapped by column heading."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "notes": "Row printed as 'OPEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Calcutta - Admission Policy for the MBA Programme (Batch 2022-24), Table 1: Minimum requirements of CAT percentiles for Stage I",
+        "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum requirements of CAT percentiles for Stage I Category | Section – I Verbal Ability & Reading Comprehension (VARC) | Section – II Data Interpretation & Logical Reasoning(DILR) | Section – III Quantitative Ability (QA) | Total Percentile | OPEN ≥80 ≥80 ≥75 ≥85 / NC-OBC ≥70 ≥65 ≥65 ≥75 / EWS ≥70 ≥65 ≥65 ≥75 / SC ≥65 ≥60 ≥60 ≥70 / ST ≥55 ≥55 ≥55 ≥65 / PwD ≥45 ≥45 ≥45 ≥55",
+        "archiveUrl": "https://web.archive.org/web/20211128155606/https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates"
+      },
+      "notes": "Stage I minimums from IIMC's MBA admission policy page; candidates also needed non-negative raw scores in all sections. IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above mentioned minimum percentiles'."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "notes": "Row printed as 'OPEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Calcutta - Admission Policy for the MBA Programme (Batch 2023-25), Table 1: Minimum requirements of CAT percentiles for Stage I",
+        "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum requirements of CAT percentiles for Stage I Category | Section – I Verbal Ability & Reading Comprehension (VARC) | Section – II Data Interpretation & Logical Reasoning (DILR) | Section – III Quantitative Ability (QA) | Overall Percentile | OPEN ≥80 ≥80 ≥75 ≥85 / NC-OBC ≥70 ≥65 ≥65 ≥75 / EWS ≥70 ≥65 ≥65 ≥75 / SC ≥65 ≥60 ≥60 ≥70 / ST ≥55 ≥55 ≥55 ≥65 / PwD ≥45 ≥45 ≥45 ≥55",
+        "archiveUrl": "https://web.archive.org/web/20230130120213/https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates"
+      },
+      "notes": "Stage I minimums from IIMC's MBA admission policy page; candidates also needed non-negative raw scores in all sections. IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above mentioned minimum percentiles'."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "notes": "Row printed as 'OPEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Calcutta - Admission Policy for the MBA Programme (Batch 2024-26), Table 1: Minimum requirements of CAT percentiles for Stage I",
+        "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum requirements of CAT percentiles for Stage I Category | Section – I Verbal Ability & Reading Comprehension (VARC) | Section – II Data Interpretation & Logical Reasoning (DILR) | Section – III Quantitative Ability (QA) | Overall Percentile | OPEN ≥80 ≥80 ≥75 ≥85 / EWS ≥70 ≥65 ≥65 ≥75 / NC-OBC ≥70 ≥65 ≥65 ≥75 / SC ≥65 ≥60 ≥60 ≥70 / ST ≥55 ≥55 ≥55 ≥65 / PwD ≥45 ≥45 ≥45 ≥55",
+        "archiveUrl": "https://web.archive.org/web/20240129041235/https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates"
+      },
+      "notes": "Stage I minimums from IIMC's MBA admission policy page; candidates also needed non-negative raw scores in all sections. IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above mentioned minimum percentiles'."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "notes": "Row printed as 'OPEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Calcutta - Admission Policy for the MBA Programme (Batch 2025-27), Table 1: Minimum requirements of CAT percentiles for Stage I",
+        "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum requirements of CAT percentiles for Stage I Category | Section – I Verbal Ability & Reading Comprehension (VARC) | Section – II Data Interpretation & Logical Reasoning (DILR) | Section – III Quantitative Ability (QA) | Overall Percentile | OPEN ≥80 ≥80 ≥75 ≥85 / EWS ≥70 ≥65 ≥65 ≥75 / NC-OBC ≥70 ≥65 ≥65 ≥75 / SC ≥65 ≥60 ≥60 ≥70 / ST ≥55 ≥55 ≥55 ≥65 / PwD ≥45 ≥45 ≥45 ≥55",
+        "archiveUrl": "https://web.archive.org/web/20250131031041/https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates"
+      },
+      "notes": "Stage I minimums from IIMC's MBA admission policy page; candidates also needed non-negative raw scores in all sections. IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above mentioned minimum percentiles'."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "notes": "Row printed as 'OPEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Calcutta - Admission Policy for the MBA Programme (Batch 2026-28), Table 1: Minimum requirements of CAT percentiles for Stage I",
+        "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum requirements of CAT percentiles for Stage I Category | Section – I Verbal Ability & Reading Comprehension (VARC) | Section – II Data Interpretation & Logical Reasoning (DILR) | Section – III Quantitative Ability (QA) | Overall Percentile | OPEN ≥80 ≥80 ≥75 ≥85 / EWS ≥70 ≥65 ≥65 ≥75 / NC-OBC ≥70 ≥65 ≥65 ≥75 / SC ≥65 ≥60 ≥60 ≥70 / ST ≥55 ≥55 ≥55 ≥65 / PwD ≥45 ≥45 ≥45 ≥55",
+        "archiveUrl": "https://web.archive.org/web/20251115121419/https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates?utm_source=chatgpt.com"
+      },
+      "notes": "Stage I minimums from IIMC's MBA admission policy page; candidates also needed non-negative raw scores in all sections. IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above mentioned minimum percentiles'. The archived capture is of the page URL with a '?utm_source=chatgpt.com' tracking suffix (same page)."
+    }
+  ]
+}

@@ -1,0 +1,1776 @@
+{
+  "slug": "iim-lucknow",
+  "name": "Indian Institute of Management Lucknow",
+  "note": "Minimum sectional and total CAT percentiles for shortlisting to WAT-PI, published separately for MBA (flagship, programCode null), MBA-ABM and MBA-SM in IIML's admission policy for each batch. They are minimums; the WAT-PI shortlist is then drawn by composite score.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Lucknow - Admission Policy for the PGP, PGP-ABM, & PGP-SM, Academic Year 2021-23 (CAT-2020), revised 27 January 2021, Table 1",
+        "url": "https://www.iiml.ac.in/sites/default/files/2021-01/200668469229012021IIMlAdmissionPolicy.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum sectional and total cut-off Percentile for shortlisting the candidates for WAT- PI stage (PGP | PGP-ABM | PGP-SM; VARC DILR QA Total each) General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 70 55 55 55 65 55 55 55 65 / ST 50 50 50 65 50 50 50 60 50 50 50 60 / PWD 50 50 50 65 50 50 50 60 50 50 50 60",
+        "archiveUrl": "https://web.archive.org/web/20210616150137/https://www.iiml.ac.in/sites/default/files/2021-01/200668469229012021IIMlAdmissionPolicy.pdf"
+      },
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "IIM Lucknow - Admission Policy for the PGP, PGP-ABM, & PGP-SM, Academic Year 2021-23 (CAT-2020), original version, Table 1",
+          "url": "http://www.iiml.ac.in/sites/default/files/upload/news/103397071423112020IIMLAdmissionPolicy202123_CAT2020.pdf",
+          "year": 2020,
+          "retrievedAt": "2026-12-22",
+          "quote": "Table 1: Minimum sectional and total cut-off Percentile for shortlisting the candidates for WAT- PI stage ... General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 70 55 55 55 65 55 55 55 65 / ST 50 50 50 65 50 50 50 60 50 50 50 60 / PWD 50 50 50 65 50 50 50 60 50 50 50 60",
+          "archiveUrl": "https://web.archive.org/web/20210102223741/http://www.iiml.ac.in/sites/default/files/upload/news/103397071423112020IIMLAdmissionPolicy202123_CAT2020.pdf"
+        }
+      ],
+      "notes": "Minimums for shortlisting for WAT-PI (Stage 1a); the shortlist itself is then drawn by composite score (Stage 1b), so actual cut-offs were higher. The policy names the programmes PGP, PGP-ABM and PGP-SM (now MBA, MBA-ABM, MBA-SM). PGP-SM also required at least 24 months of work experience. Cited from the policy revised on 27 Jan 2021; the original November 2020 policy has the same Table 1."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 65,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Lucknow - Admission Policy for the PGP, PGP-ABM, & PGP-SM, Batch 2022-24 (CAT-2021), Table 1",
+        "url": "https://iiml.ac.in/sites/default/files/2021-08/1537464617IIMLAdmissionPolicy202224_CAT2021.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Criteria for shortlisting and final selection of PGP, PGP-ABM, & PGP-SM candidates for Batch 2022-24 ... Table 1: Minimum sectional and total cut-off Percentile for shortlisting the candidates for WAT- PI stage (PGP | PGP-ABM | PGP-SM; VARC DILR QA Total each) General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 70 55 55 55 65 55 55 55 65 / ST 50 50 50 65 50 50 50 60 50 50 50 60 / PWD 50 50 50 65 50 50 50 60 50 50 50 60",
+        "archiveUrl": "https://web.archive.org/web/20211017065124/https://iiml.ac.in/sites/default/files/2021-08/1537464617IIMLAdmissionPolicy202224_CAT2021.pdf"
+      },
+      "notes": "Minimums for shortlisting for WAT-PI (Stage 1a); the shortlist itself is then drawn by composite score (Stage 1b), so actual cut-offs were higher. The policy names the programmes PGP, PGP-ABM and PGP-SM (now MBA, MBA-ABM, MBA-SM). PGP-SM also required at least 24 months of work experience. The document's subtitle reads 'Academic Year 2022-23 (CAT-2021)' but its body and file name say Batch 2022-24."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Lucknow - Admission Policy for the PGP, PGP-ABM and PGP-SM, Batch 2023-25 (CAT-2022), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://iiml.ac.in/sites/default/files/2022-08/IIML_Admission%20Policy_2023-25_CAT-2022.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT- PI Stage (PGP | PGP-ABM | PGP-SM; VARC DILR QA Total each) General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55",
+        "archiveUrl": "https://web.archive.org/web/20230203100529/https://iiml.ac.in/sites/default/files/2022-08/IIML_Admission%20Policy_2023-25_CAT-2022.pdf"
+      },
+      "notes": "Minimums for shortlisting for WAT-PI (Stage 1a); the shortlist itself is then drawn by composite score (Stage 1b), so actual cut-offs were higher. The policy names the programmes PGP, PGP-ABM and PGP-SM (now MBA, MBA-ABM, MBA-SM). PGP-SM also required at least 24 months of work experience."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Lucknow - Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2024-26 (CAT-2023), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://iiml.ac.in/sites/default/files/2023-07/IIML%20Admission%20Policy%202024-26_CAT-2023.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT- PI Stage (MBA | MBA-ABM | MBA-SM; VARC DILR QA Total each) General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PWD 50 50 50 60 50 50 50 55 50 50 50 55",
+        "archiveUrl": "https://web.archive.org/web/20230929005358/https://iiml.ac.in/sites/default/files/2023-07/IIML%20Admission%20Policy%202024-26_CAT-2023.pdf"
+      },
+      "notes": "Minimums for shortlisting for WAT-PI (Stage 1a); the shortlist itself is then drawn by composite score (Stage 1b), so actual cut-offs were higher. MBA-SM also required at least 24 months of work experience."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Lucknow - Admission Policy for the MBA, MBA-ABM, and MBA-SM, Academic Year 2025-27 (CAT-2024), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2024-07/IIML%20Admission%20Policy%202025-27.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT- PI Stage (MBA | MBA-ABM | MBA-SM; VARC DILR QA Total each) General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PWD 50 50 50 60 50 50 50 55 50 50 50 55",
+        "archiveUrl": "https://web.archive.org/web/20240904205003/https://www.iiml.ac.in/sites/default/files/2024-07/IIML%20Admission%20Policy%202025-27.pdf"
+      },
+      "notes": "Minimums for shortlisting for WAT-PI (Stage 1a); the shortlist itself is then drawn by composite score (Stage 1b), so actual cut-offs were higher. MBA-SM also required at least 24 months of work experience."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-ABM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 77,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "programCode": "MBA-SM",
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single PwD row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Lucknow - Admission Policy for the MBA, MBA-ABM, and MBA-SM, Academic Year 2026-28 (CAT-2025), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT- PI Stage (MBA | MBA-ABM | MBA-SM; VARC DILR QA Total each) General 85 85 85 90 80 80 80 85 80 80 80 85 / EWS 77 77 77 82 72 72 72 77 72 72 72 77 / NC-OBC 77 77 77 82 72 72 72 77 72 72 72 77 / SC 55 55 55 65 55 55 55 65 55 55 55 60 / ST 50 50 50 60 50 50 50 55 50 50 50 55 / PwD 50 50 50 60 50 50 50 55 50 50 50 55",
+        "archiveUrl": "https://web.archive.org/web/20250803074828/https://iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf"
+      },
+      "notes": "Minimums for shortlisting for WAT-PI (Stage 1a); the shortlist itself is then drawn by composite score (Stage 1b), so actual cut-offs were higher. MBA-SM also required at least 24 months of work experience."
+    }
+  ]
+}

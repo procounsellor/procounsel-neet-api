@@ -1,0 +1,641 @@
+{
+  "slug": "iim-kashipur",
+  "name": "Indian Institute of Management Kashipur",
+  "note": "Minimum CAT percentiles (overall and sectional) for being considered for the PI shortlist, from IIM Kashipur's MBA admission policies; 2021-22 to 2025-27 were set jointly by the IIMs in the Common Admission Process (CAP), 2026-28 by the Joint Admission Process (JAP 2026). They are eligibility minimums, not closing percentiles: the policies say the IIMs may use higher cut-offs and may relax them to fill PI slots.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 93,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Kashipur - Admission Policy for MBA Batch 2021-23, Table 1: Minimum Cut-offs of CAT-2020 Percentile",
+        "url": "http://iimkashipur.ac.in/sites/default/files/MBA_Admission-Policy_Batch-2021-23.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Cut-offs of CAT-2020 Percentile for each category to be used for selecting eligible candidates for PI [Quantitative Aptitude / DILR / VRC / Total Percentile >=] GENERAL 70 (70.60) 70 (70.21) 70 (70.33) 93 (93) / EWS 50 (51.51) 50 (50.62) 50 (50.65) 74 (74) / NC-OBC 50 (51.51) 50 (50.62) 50 (50.65) 74 (74) / SC 35 (35.58) 35 (35.69) 35 (35.90) 54 (54.02) / ST 27 (27.59) 27 (28.01) 27 (27.84) 40 (40.12) / DAP 27 (31.11) 27 (29.74) 27 (30.08) 40 (40.69)",
+        "archiveUrl": "https://web.archive.org/web/20210123104756/http://iimkashipur.ac.in/sites/default/files/MBA_Admission-Policy_Batch-2021-23.pdf"
+      },
+      "notes": "Minimums 'decided by the Directors' of participating IIMs in Common Admission Process (CAP) 2021'. The same document adds that 'the percentile in bracket denotes the actual cut-off across sections and categories used for selecting eligible candidates for PI process of CAP 2021' (e.g. General QA 70.60, DILR 70.21, VRC 70.33, total 93); those bracketed actual cut-offs are kept here in the quote only, the records hold the published minimums."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 93,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Kashipur - Admission Policy for MBA Batch 2022-24, Table 1: Tentative Minimum Cut-offs of CAT-2021 Percentile",
+        "url": "http://iimkashipur.ac.in/sites/default/files/MBA_Admission-Policy_Batch-2022-24.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Tentative Minimum Cut-offs of CAT-2021 Percentile for each category to be used for selecting eligible candidates for PI [QA / DILR / VRC / Total Percentile] General 70 70 70 93 / EWS 50 50 50 74 / NC-OBC 50 50 50 74 / SC 35 35 35 54 / ST 27 27 27 40 / DAP 27 27 27 40. Above tentative minimum cut-offs are decided by the Directors of Common Admission Process (CAP) 2022 participating IIMs and are subject to change after the declaration of CAT 2021 results.",
+        "archiveUrl": "https://web.archive.org/web/20220103142323/http://iimkashipur.ac.in/sites/default/files/MBA_Admission-Policy_Batch-2022-24.pdf"
+      },
+      "notes": "The document calls these TENTATIVE minimums, 'subject to change after the declaration of CAT 2021 results'; it is the only 2022-24 policy of IIM Kashipur in the Internet Archive (one capture, 3 Jan 2022) and no revised Kashipur table was found. Other CAP 2022 IIMs' own 2022-24 policies (IIM Ranchi, Tiruchirappalli, Udaipur) later printed General 92 / sectional 70, EWS 70/40, NC-OBC 74/45, SC 54/35, ST and DAP 40 with QA 32.5, DILR 25, VRC 25 - not copied here."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Kashipur - Admission Policy for MBA Batch 2023-25 (Domestic candidates), Table 1: Minimum Cut-offs of CAT-2022 Percentile",
+        "url": "http://iimkashipur.ac.in/sites/default/files/MBA_2023-25-Admission-Policy-Domestic-Candidates.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Cut-offs of CAT-2022 Percentile for each category to be used for selecting eligible candidates for PI [Quantitative Aptitude (QA) / DILR / VRC / Total Percentile] General 70 70 70 92 / EWS 40 40 40 70 / NC-OBC 45 45 45 74 / SC 35 35 35 54 / ST 32.5 32 25 40 / DAP 32.5 32 25 40",
+        "archiveUrl": "https://web.archive.org/web/20230131095609/http://iimkashipur.ac.in/sites/default/files/MBA_2023-25-Admission-Policy-Domestic-Candidates.pdf"
+      },
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "IIM Kashipur - Admission Policy for MBA Batch 2024-26 (Domestic candidates), Table 1 (prints the 2023-25 cut-offs)",
+          "url": "https://www.iimkashipur.ac.in/admin/pdf/MBA_2024-26-Admission-Policy-Domestic-Candidates.pdf",
+          "year": 2022,
+          "retrievedAt": "2026-12-22",
+          "quote": "General 70 70 70 92 / EWS 40 40 40 70 / NC-OBC 45 45 45 74 / SC 35 35 35 54 / ST 32.5 32 25 40 / DAP 32.5 32 25 40 ... *Subject to change- Above cut-offs are for the batch 2023-25 and may change after the declaration of CAT 2023 result.",
+          "archiveUrl": "https://web.archive.org/web/20231110134725/https://www.iimkashipur.ac.in/admin/pdf/MBA_2024-26-Admission-Policy-Domestic-Candidates.pdf"
+        }
+      ],
+      "notes": "ST and DAP sectional minimums differ by section: QA 32.5, DILR 32, VRC 25. The 2024-26 policy repeats this table with the note 'Above cut-offs are for the batch 2023-25' (extra source)."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 94,
+          "varc": 73,
+          "dilr": 73,
+          "qa": 73
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 44,
+          "dilr": 44,
+          "qa": 44
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Kashipur - MBA Admission page: Revised Minimum Cut-offs of CAT-2023 Percentile for CAP 2024 PI",
+        "url": "https://www.iimkashipur.ac.in/academics/mba/mba-admission",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Revised Minimum Cut-offs of CAT-2023 Percentile for each category to be used for selecting eligible candidates for CAP 2024 PI / CAP-2024 Total Cut-off Percentiles & Sectional Cut-off Percentiles for PI Shortlisting [Category / VARC / DILR / QA / Total] General 73 73 73 94 / EWS 50 50 50 77 / NC-OBC 50 50 50 77 / SC 44 44 44 60 / ST 25 25 30 40 / DAP 25 25 30 40",
+        "archiveUrl": "https://web.archive.org/web/20240415081559/https://www.iimkashipur.ac.in/academics/mba/mba-admission"
+      },
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "IIM Kashipur - Admission Policy for MBA Batch 2025-27, Table 1 (prints the 2024-26 cut-offs)",
+          "url": "https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf",
+          "year": 2023,
+          "retrievedAt": "2026-12-22",
+          "quote": "[QA / DILR / VRC / Total Percentile*] General 73 73 73 94 / EWS 50 50 50 77 / NC-OBC 50 50 50 77 / SC 44 44 44 60 / ST 30 25 25 40 / DAP 30 25 25 40 *Subject to change- Above cut-offs are for the batch 2024-26 and may change after the declaration of CAT 2024 result.",
+          "archiveUrl": "https://web.archive.org/web/20250313151410/https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf"
+        }
+      ],
+      "notes": "The 2024-26 policy PDF itself (Nov 2023) still printed the 2023-25 table as 'subject to change'; the revised CAT-2023 table was published on the MBA admission page, and the 2025-27 policy reprints it with 'Above cut-offs are for the batch 2024-26' (extra source)."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 81,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 81,
+          "varc": 52,
+          "dilr": 52,
+          "qa": 52
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 66,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Kashipur - MBA Admission page (MBA 2025-27 Admission Policy): Minimum Cut-offs of CAT-2024 Percentile",
+        "url": "https://www.iimkashipur.ac.in/academics/mba/mba-admission",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "MBA 2025-27 Admission Policy (Domestic candidates) ... Minimum Cut-offs of CAT-2024 Percentile for each category to be used for selecting eligible candidates for PI [Category / Cut-off Percentile (>=) Quantitative Aptitude (QA) / DILR / VRC / Total Percentile] General 75 75 75 95 / EWS 55 55 55 81 / NC-OBC 52 52 52 81 / SC 45 45 45 66 / ST 30 25 25 42 / DAP 30 25 25 42",
+        "archiveUrl": "https://web.archive.org/web/20250218214608/https://www.iimkashipur.ac.in/academics/mba/mba-admission"
+      },
+      "notes": "This CAT-2024 table is for the 2025-27 batch (CAP 2025). The linked 2025-27 policy PDF (admin/pdf/173372323875.pdf) still printed the older 2024-26 table as 'subject to change'. The same CAT-2024 table stayed on the page into late 2025, after the JAP 2026 table for 2026-28 had been published elsewhere on iimkashipur.ac.in."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+        "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-19",
+        "quote": "Table 1. Minimum eligibility criteria for JAP 2026 Registration Process — Category | SSC/Class X (%) | HSC/Class XII (%) | Graduation (%) | VARC | DILR | QA | Total Percentile: GEN 60 60 50 75 75 75 90; EWS 60 60 50 60 60 60 75; NC-OBC 60 60 50 60 60 60 75; SC 55 55 45 45 45 45 50; ST 55 55 45 25 25 25 30; PwD 45 45 45 25 25 25 30"
+      },
+      "notes": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum. Copied from data/mba/programs/iim-kashipur.json (same values, source and quote). 2026-28 holds the JAP 2026 registration minimums (no separate higher Kashipur PI-shortlisting table was found)."
+    }
+  ]
+}

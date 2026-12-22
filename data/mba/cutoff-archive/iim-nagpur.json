@@ -1,0 +1,619 @@
+{
+  "slug": "iim-nagpur",
+  "name": "Indian Institute of Management Nagpur",
+  "note": "Stage 1 eligibility: minimum CAT percentiles (sectional and overall) from IIM Nagpur's MBA (PGP) admissions policy for each batch. 2021-22 to 2023-25 were set by IIM Nagpur itself; 2024-26 and 2025-27 were the CAP consortium cut-offs. The policy notes: 'These cut-offs are only for shortlisting during Stage 1 and not for the final admission offers for which scores could be much higher.'",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 85,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 76.5,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Nagpur - Admissions Policy PGP 2021-23 (Domestic), Table 2. Minimum CAT-2020 Percentile",
+        "url": "https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Eligibility criteria for admission to PGP 2021-23 ... Table 2. Minimum CAT-2020 Percentile [Category / Seats Available / Section 1 (VARC) / Section 2 (DILR) / Section 3 (QA) / Overall] General 97 72 72 72 85 / EWS 24 72 72 72 85 / NC-OBC 65 65 65 65 76.5 / SC 36 50 50 50 60 / ST 18 35 35 35 40 / DAP (Horizontal Reservation) 12 35 35 35 40",
+        "archiveUrl": "https://web.archive.org/web/20210512134803/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/"
+      },
+      "notes": "The second column is seats available, not a percentile. Only candidates with positive scores (>0) in all sections were considered."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 85,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 76.5,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Nagpur - Admissions Policy PGP 2022-24 (Domestic), Table 2. Minimum CAT-2021 Percentile",
+        "url": "https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "3.2.1. Stage 1: Eligibility criteria for admission to PGP 2022-24 ... Table 2. Minimum CAT-2021 Percentile [Category / Seats Available / Section 1 (VARC) / Section 2 (DILR) / Section 3 (QA) / Overall] General 97 72 72 72 85 / EWS 24 72 72 72 85 / NC-OBC 65 65 65 65 76.5 / SC 36 50 50 50 60 / ST 18 35 35 35 40 / DAP (Horizontal Reservation) 12 35 35 35 40",
+        "archiveUrl": "https://web.archive.org/web/20220204150212/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/"
+      },
+      "notes": "Same figures as the 2021-23 table, as printed in the 2022-24 policy (unchanged in captures through Feb 2023). The second column is seats available."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 80,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 76.5,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32,
+          "dilr": 32,
+          "qa": 32,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32,
+          "dilr": 32,
+          "qa": 32,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32,
+          "dilr": 32,
+          "qa": 32,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32,
+          "dilr": 32,
+          "qa": 32,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32,
+          "dilr": 32,
+          "qa": 32,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Nagpur - Admissions Policy MBA 2023-25 (Domestic), Table 2. Minimum CAT-2022 Percentile",
+        "url": "https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "3.2.1. Stage 1: Eligibility criteria for admission to MBA 2023-25 ... Table 2. Minimum CAT-2022 Percentile [Category / Section 1 (VARC) / Section 2 (DILR) / Section 3 (QA) / Overall] General 65 65 65 90 / EWS 60 60 60 80 / NC-OBC 65 65 65 76.5 / SC 50 50 50 60 / ST 35 35 35 40 / DAP (Horizontal Reservation) 32 32 32 40",
+        "archiveUrl": "https://web.archive.org/web/20230530210026/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/"
+      },
+      "notes": "As printed, NC-OBC's sectional minimum (65) equals General's and is above EWS's (60). The only archived capture showing the 2023-25 policy is from 30 May 2023 (a 5 Feb 2023 capture still showed the 2022-24 policy)."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 94,
+          "varc": 73,
+          "dilr": 73,
+          "qa": 73
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 44,
+          "dilr": 44,
+          "qa": 44
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single 'DAP (Horizontal Reservation)' row in the policy, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Nagpur - Admissions Policy MBA 2024-26 (Domestic), Table 2. CAT 2023 sectional cut offs",
+        "url": "https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "3.2.1. Stage 1: Eligibility criteria for admission to MBA 2024-26 ... Table 2. CAT 2023 sectional cut offs for different categories [Category / Section 1 (VARC) / Section 2 (DILR) / Section 3 (QA) / Overall] General 73 73 73 94 / EWS 50 50 50 77 / NC-OBC 50 50 50 77 / SC 44 44 44 60 / ST 25 25 30 40 / DAP (Horizontal Reservation) 25 25 30 40",
+        "archiveUrl": "https://web.archive.org/web/20240703215327/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/"
+      },
+      "notes": "IIM Nagpur joined CAP 2024 ('CAT cut-offs decided by the CAP consortium'). A Feb 2024 capture shows the same CAT 2023 table under a heading still reading 'MBA 2023-25'."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 81,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 81,
+          "varc": 52,
+          "dilr": 52,
+          "qa": 52
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 66,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP row in the policy, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP row in the policy, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP row in the policy, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP row in the policy, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP row in the policy, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Nagpur - Admissions Policy MBA 2025-27 (Domestic), Table 2. CAT 2024 sectional cut offs",
+        "url": "https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "3.2.1. Stage 1: Eligibility criteria for admission to MBA 2025-27 ... Table 2. CAT 2024 sectional cut offs for different categories [Category / Section 1 (VARC) / Section 2 (DILR) / Section 3 (QA) / Overall] General 75 75 75 95 / EWS 55 55 55 81 / NC-OBC 52 52 52 81 / SC 45 45 45 66 / ST 25 25 30 42 / DAP 25 25 30 42",
+        "archiveUrl": "https://web.archive.org/web/20250715005345/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/"
+      },
+      "notes": "CAP 2025 consortium cut-offs."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 85,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 85,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+        "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+        "year": 2025,
+        "retrievedAt": "2026-12-19",
+        "quote": "Table 2. CAT 2025 Sectional & Overall cut offs for different categories — Category | VARC | DILR | QA | Overall: General 70 70 70 95; EWS 55 55 55 85; NC-OBC 55 55 55 85; SC 40 40 40 65; ST 30 30 30 40; DAP 25 25 25 40"
+      },
+      "notes": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring. Copied from data/mba/programs/iim-nagpur.json (same values, source and quote)."
+    }
+  ]
+}

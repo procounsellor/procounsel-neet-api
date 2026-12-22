@@ -1,0 +1,631 @@
+{
+  "slug": "iim-bodh-gaya",
+  "name": "Indian Institute of Management Bodh Gaya",
+  "note": "Minimum CAT percentiles for an MBA personal-interview (PI) call at IIM Bodh Gaya, from its own PI shortlisting-criteria documents. IIM Bodh Gaya interviews through the Common Admission Process (CAP) and, for candidates below the CAP cut-off, its own Supplementary Admission Process (SAP); where both are published the lower gender-neutral (SAP) table is recorded and the CAP and supernumerary-girls tables are given in notes. These are eligibility minimums, not closing percentiles.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 72,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 72,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 51,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 37,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 37,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 37,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 37,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 37,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 37,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bodh Gaya MBA 2021-23 batch - minimum CAT percentile cut-offs for PI shortlisting (Table 1, for all candidates)",
+        "url": "http://iimbg.ac.in/wp-content/uploads/2021/01/IIMBG_MBA_2021_23_PI_shortlisting_criteria_JAN.pdf",
+        "archiveUrl": "https://web.archive.org/web/20210130135800/http://iimbg.ac.in/wp-content/uploads/2021/01/IIMBG_MBA_2021_23_PI_shortlisting_criteria_JAN.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1 (For all candidates) | Total Percentile | DILR Percentile | VARC Percentile | QA Percentile | General 90 70 70 70 | EWS 72 50 50 50 | NC-OBC 72 50 50 50 | SC 51 35 35 35 | ST 37 27 27 27 | PWD 37 27 27 27 ... The cut-off for the CAP 2021 process is higher than Table 1."
+      },
+      "notes": "Table 1 is IIM Bodh Gaya's minimum for a PI call; the CAP 2021 cut-off was higher (CAP 2021 shortlisting criteria, cap2021.iimraipur.edu.in: General 93 / sectional 70, EWS and NC-OBC 74/50, SC 54/35, ST and DAP 40/27); candidates shortlisted by IIM Bodh Gaya but not in CAP were interviewed via SAP 2021. Table 2 (female candidates only, supernumerary seats): General 87/70, EWS 70/50, NC-OBC 70/50, SC 48/35, ST 34/27, PwD 34/27."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 68,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 72,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 52,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 37,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 37,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 37,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 37,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 37,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 37,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bodh Gaya MBA 2022-24 batch - minimum CAT percentile cut-offs for PI shortlisting (Table 2, gender-neutral, SAP 2022)",
+        "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/IIMBG_MBA_2022_24_PI_shortlisting_criteria.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: For all candidates (Gender-Neutral) Total Percentile (%ile) DILR %ile VARC %ile QA %ile General 92 70 70 70 ... Table 2: For all candidates (Gender-Neutral) Total Percentile (%ile) DILR %ile VARC %ile QA %ile General 90 65 65 65 | EWS 68 40 40 40 | NC-OBC 72 45 45 45 | SC 52 35 35 35 | ST 37 25 25 32.5 | PWD 37 25 25 32.5 | The PI process for the candidates, who are clearing the cut-off mentioned in Table 2 and not clearing the cut-off mentioned in Table 1, will be conducted through SAP 2022."
+      },
+      "notes": "Recorded: the lowest gender-neutral table, i.e. the minimum for any PI call (candidates between this table and the CAP table were interviewed through IIM Bodh Gaya's Supplementary Admission Process, SAP). Table 1 (CAP 2022, gender-neutral): General 92 / sectional 70, EWS 70/40, NC-OBC 74/45, SC 54/35, ST and PwD 40 (DILR 25, VARC 25, QA 32.5). Table 3 (supernumerary girls only): General 87/65, EWS 65/40, NC-OBC 70/45, SC 50/35, ST and PwD 34 (25/25/32.5). Same PDF first posted under /wp-content/uploads/2022/01/."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90.5,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 37,
+          "dilr": 37,
+          "qa": 37
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 41,
+          "dilr": 41,
+          "qa": 41
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 33,
+          "dilr": 33,
+          "qa": 33
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 31.5,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 31.5,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 31.5,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 31.5,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 31.5,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 31.5,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bodh Gaya MBA 2023-25 (9th batch) - minimum CAT percentile cut-offs for PI shortlisting (Table 2, gender-neutral, SAP 2023), dated 13/01/2023",
+        "url": "https://iimbg.ac.in/wp-content/uploads/2023/01/IIMBG_MBA_2023_25_PI_shortlisting_criteria.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 2: For all candidates (Gender-Neutral) VARC %ile DILR %ile QA %ile Total Percentile (%ile) General 65 65 65 90.5 | EWS 37 37 37 70 | NC-OBC 41 41 41 74 | SC 33 33 33 54 | ST 25 31.5 30 38 | PWD 25 31.5 30 38 | The PI process for the candidates, who are clearing the cut-off mentioned in Table 2 and not clearing the cut-off mentioned in Table 1, will be conducted through SAP 2023."
+      },
+      "notes": "Recorded: the lowest gender-neutral table, i.e. the minimum for any PI call (candidates between this table and the CAP table were interviewed through IIM Bodh Gaya's Supplementary Admission Process, SAP). Table 1 (CAP 2023, gender-neutral; same as the CAP 2023 common shortlisting criteria on cap2023.iimu.ac.in): General 92 / sectional 70, EWS 70/40, NC-OBC 74/45, SC 54/35, ST and PwD 40 (VARC 25, DILR 32, QA 32.5). Table 3 (supernumerary girls only): General 87.5/65, EWS 68/37, NC-OBC 72/41, SC 52/33, ST and PwD 36 (25/31.5/30)."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 91,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 76,
+          "varc": 49,
+          "dilr": 49,
+          "qa": 49
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 76,
+          "varc": 49,
+          "dilr": 49,
+          "qa": 49
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 58,
+          "varc": 43,
+          "dilr": 43,
+          "qa": 43
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bodh Gaya MBA 2024-26 (10th batch) - minimum CAT percentile cut-offs for PI shortlisting (Table 2, gender-neutral, SAP 2024), dated 23/01/2024",
+        "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/IIMBG_MBA_2024_PI_shortlisting_criteria.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: For all candidates (Gender-Neutral) VARC %ile DILR %ile QA %ile Total Percentile (%ile) General 73 73 73 94 ... Table 2: For all candidates (Gender-Neutral) VARC %ile DILR %ile QA %ile Total Percentile (%ile) General 72 72 72 91 | EWS 49 49 49 76 | NC-OBC 49 49 49 76 | SC 43 43 43 58 | ST 25 25 30 35 | PWD 25 25 30 35"
+      },
+      "notes": "Recorded: the lowest gender-neutral table, i.e. the minimum for any PI call (candidates between this table and the CAP table were interviewed through IIM Bodh Gaya's Supplementary Admission Process, SAP). Table 1 (CAP 2024, gender-neutral): General 94 / sectional 73, EWS 77/50, NC-OBC 77/50, SC 60/44, ST and PwD 40 (VARC 25, DILR 25, QA 30). Table 3 (supernumerary girls only): General 90/71, EWS 73/48, NC-OBC 73/48, SC 56/42, ST and PwD 34 (24/24/30). Same PDF first posted under /wp-content/uploads/2024/01/."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 80,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 80,
+          "varc": 46,
+          "dilr": 46,
+          "qa": 46
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 63,
+          "varc": 44,
+          "dilr": 44,
+          "qa": 44
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bodh Gaya MBA and MBA-DBM 2025-27 - minimum CAT percentile cut-offs for PI shortlisting (Table 2, gender-neutral, SAP 2025), dated 07/02/2025",
+        "url": "https://iimbg.ac.in/wp-content/uploads/2025/02/PI-shortlist-for-MBA_DBM_HHM_2025-27-Batch.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: For all candidates (Gender-Neutral) through CAP 2025 ... General 75 75 75 95 ... Table 2: For all candidates (Gender-Neutral) through SAP 2025 Category VARC %ile DILR %ile QA %ile Total Percentile (%ile) General 72 72 72 92 | EWS 50 50 50 80 | NC-OBC 46 46 46 80 | SC 44 44 44 63 | ST 25 25 30 38 | PwD 25 25 30 38"
+      },
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "Cutoff percentile for PI and WAT of Common Admission Process 2025 (CAP 2025 Coordinator, IIM Bodh Gaya, 14 Jan 2025)",
+          "url": "https://cap2025.iimbg.ac.in/public/CAP_2025_cut_off.pdf",
+          "archiveUrl": "https://web.archive.org/web/20250115143511/https://cap2025.iimbg.ac.in/public/CAP_2025_cut_off.pdf",
+          "year": 2024,
+          "retrievedAt": "2026-12-22",
+          "quote": "Following is the sectional and overall percentile cut-off for appearing in PI and WAT of Common Admission Process 2025 of 8 participating IIMs (IIM Bodh Gaya, IIM Jammu, IIM Kashipur, IIM Nagpur, IIM Ranchi, IIM Sirmaur, IIM Tiruchirappalli and IIM Udaipur). Category VARC Percentile DI LR Percentile QA Percentile Total Percentile General 75 75 75 95 EWS 55 55 55 81 NC-OBC 52 52 52 81 SC 45 45 45 66 ST 25 25 30 42 PwD 25 25 30 42 ... CAP 2025 Coordinator, Admission Office, IIM Bodh Gaya Date: 14 Jan 2025"
+        }
+      ],
+      "notes": "Recorded: the lowest gender-neutral table, i.e. the minimum for any PI call (candidates between this table and the CAP table were interviewed through IIM Bodh Gaya's Supplementary Admission Process, SAP). Table 1 (CAP 2025, gender-neutral; same as the CAP 2025 common cut-off, cap2025.iimbg.ac.in): General 95 / sectional 75, EWS 81/55, NC-OBC 81/52, SC 66/45, ST and PwD 42 (VARC 25, DILR 25, QA 30). Table 3 (supernumerary girls only, SAP): General 90/70, EWS 78/50, NC-OBC 78/46, SC 60/42, ST and PwD 38 (25/25/30). The MBA Admission Policy 2025-27 PDF had printed a provisional table (General 94/73 ...) 'to be decided after CAT 2024 result'."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+        "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Cut-off for MBA-Gender-Neutral and MBA-SNG 2026-28 | CAP-MBA-GN-Cutoff | CAP-MBA-SNG-Cutoff | Category | (VARC) (DILR) (QA) %tile | (VARC) (DILR) (QA) %tile | General 65 65 65 90 65 65 65 85 | EWS 50 50 50 75 50 50 50 70 | NC-OBC 45 45 45 75 45 45 45 70 | SC 40 40 40 60 40 40 40 55 | ST 25 30 30 38 25 30 30 35 | PwD 25 30 30 38 25 30 30 35"
+      },
+      "notes": "Same records as data/mba/programs/iim-bodh-gaya.json (CAP 2026 EOI cut-offs, gender-neutral seats). No separate SAP 2026 table was found, so unlike 2022-24 to 2025-27 this is the CAP table. Supernumerary Girls (SNG) cut-offs: General 85/65, EWS 70/50, NC-OBC 70/45, SC 55/40, ST and PwD 35 (25/30/30). The MBA Admission Policy 2026-28 PDF had an earlier 'for reference only' table (General 95/75 ...) to be finalised after the CAT 2025 result."
+    }
+  ]
+}

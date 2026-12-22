@@ -1,0 +1,548 @@
+{
+  "slug": "iim-kozhikode",
+  "name": "Indian Institute of Management Kozhikode",
+  "note": "Stage 1 minimum eligibility percentiles (overall CAT percentile and one sectional percentile for every section) from IIMK's PGP admissions policy for each batch. They are minimums to register for IIMK's process, not closing percentiles.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "missing",
+      "missingReason": "IIMK's PGP 2021-23 policy (www.iimk.ac.in/academics/pgp/IIMKPGPAdmissionsPolicy2021.pdf, linked from the PGP pages captured 2 Jan 2021) has only 404 captures in the Internet Archive (2022-2025) and returns 404 on the live site; the archived IIMKPGPAdmissionsPolicy2020.pdf is the 2020-22 (CAT 2019) policy. CDX of iimk.ac.in PDFs and of iimk.ac.in pages captured 2020-2021 checked 2026-12-22."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'GEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'NC-OBC/EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'NC-OBC/EWS'."
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD'."
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Kozhikode - PGP Admissions Policy and Procedure for 2022-2024 Batch, Table 1: Minimum Eligibility Criteria",
+        "url": "https://iimk.ac.in/uploads/programsmenu/IIMKPGPAdmissionsPolicy2022_20210915061832.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Eligibility Criteria Category | CAT Score Percentile | Sectional Percentile | SSC/X Class Percentage* | HSC/XII Class Percentage* GEN 85 75 60 60 / NC-OBC/EWS 75 65 60 60 / SC 65 55 55 55 / ST/PwD 55 45 55 55",
+        "archiveUrl": "https://web.archive.org/web/20211104231258/https://iimk.ac.in/uploads/programsmenu/IIMKPGPAdmissionsPolicy2022_20210915061832.pdf"
+      },
+      "notes": "Stage 1 minimum eligibility: an overall CAT percentile and a single sectional percentile applied to each of VARC, DILR and QA. Also required: Class X and XII marks (60% for GEN and NC-OBC/EWS, 55% for SC and ST/PwD), a minimum graduation percentage, and a positive raw score in every CAT section (not recorded here)."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'GEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'NC-OBC/EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'NC-OBC/EWS'."
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD'."
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Kozhikode - PGP Admissions Policy and Procedure for 2023-2025 Batch, Table 1: Minimum Eligibility Criteria",
+        "url": "https://iimk.ac.in/uploads/programsmenu/IIMK_PGP_AdmissionsPolicy_2023_20221102121034.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Eligibility Criteria Category | CAT Score Percentile | Sectional Percentile | SSC/X Class Percentage* | HSC/XII Class Percentage* GEN 85 75 60 60 / NC-OBC/EWS 75 65 60 60 / SC 65 55 55 55 / ST/PwD 55 45 55 55",
+        "archiveUrl": "https://web.archive.org/web/20230129120730/https://iimk.ac.in/uploads/programsmenu/IIMK_PGP_AdmissionsPolicy_2023_20221102121034.pdf"
+      },
+      "notes": "Stage 1 minimum eligibility: an overall CAT percentile and a single sectional percentile applied to each of VARC, DILR and QA. Also required: Class X and XII marks (60% for GEN and NC-OBC/EWS, 55% for SC and ST/PwD), a minimum graduation percentage, and a positive raw score in every CAT section (not recorded here)."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'GEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'OBC-NCL/EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'OBC-NCL/EWS'."
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD'."
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Kozhikode - PGP Admissions Policy and Procedure for 2024-2026 Batch, Table 1: Minimum Eligibility Criteria",
+        "url": "https://iimk.ac.in/uploads/programsmenu/IIMK%20_%20PGP%20Admissions%20Policy%20and%20Procedure%20for%202024-2026%20Batch_20231103110242.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Eligibility Criteria Category | CAT Score Percentile | Sectional Percentile | SSC/X Class Percentage* | HSC/XII Class Percentage* GEN 85 75 60 60 / OBC-NCL/EWS 75 65 60 60 / SC 65 55 55 55 / ST/PwD 55 45 55 55",
+        "archiveUrl": "https://web.archive.org/web/20231113043502/https://iimk.ac.in/uploads/programsmenu/IIMK%20_%20PGP%20Admissions%20Policy%20and%20Procedure%20for%202024-2026%20Batch_20231103110242.pdf"
+      },
+      "notes": "Stage 1 minimum eligibility: an overall CAT percentile and a single sectional percentile applied to each of VARC, DILR and QA. Also required: Class X and XII marks (60% for GEN and OBC-NCL/EWS, 55% for SC and ST/PwD), a minimum graduation percentage, and a positive scaled score in every CAT section (not recorded here)."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'GEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'OBC-NCL/EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'OBC-NCL/EWS'."
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD'."
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Kozhikode - PGP Admissions Policy and Procedure for 2025-2027 Batch, Table 1: Minimum Eligibility Criteria",
+        "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%20and%20Procedure%20for%202025-2027%20Batch_20241106114212.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Eligibility Criteria Category | CAT Score Percentile | Sectional Percentile | SSC/X Class Percentage* | HSC/XII Class Percentage* GEN 85 75 60 60 / OBC-NCL/EWS 75 65 60 60 / SC 65 55 55 55 / ST/PwD 55 45 55 55",
+        "archiveUrl": "https://web.archive.org/web/20241108192516/https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%20and%20Procedure%20for%202025-2027%20Batch_20241106114212.pdf"
+      },
+      "notes": "Stage 1 minimum eligibility: an overall CAT percentile and a single sectional percentile applied to each of VARC, DILR and QA. Also required: Class X and XII marks (60% for GEN and OBC-NCL/EWS, 55% for SC and ST/PwD), a minimum graduation percentage, and a positive scaled score in every CAT section (not recorded here)."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'GEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'OBC-NCL/EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'OBC-NCL/EWS'."
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD'."
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Row printed as 'ST/PwD': applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Kozhikode - PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
+        "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Eligibility Criteria Category | CAT Score Percentile | Sectional Percentile | SSC/X Class Percentage* | HSC/XII Class Percentage* GEN 85 75 60 60 / OBC-NCL/EWS 75 65 60 60 / SC 65 55 55 55 / ST/PwD 55 45 55 55",
+        "archiveUrl": "https://web.archive.org/web/20260101224004/https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf"
+      },
+      "notes": "Stage 1 minimum eligibility: an overall CAT percentile and a single sectional percentile applied to each of VARC, DILR and QA. Also required: Class X and XII marks (60% for GEN and OBC-NCL/EWS, 55% for SC and ST/PwD), a minimum graduation percentage, and a positive scaled score in every CAT section (not recorded here)."
+    }
+  ]
+}

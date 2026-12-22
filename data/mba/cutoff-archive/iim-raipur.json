@@ -1,0 +1,625 @@
+{
+  "slug": "iim-raipur",
+  "name": "Indian Institute of Management Raipur",
+  "note": "Minimum sectional and overall CAT percentiles from IIM Raipur's own PGP/MBA admission policies (2021-23 to 2025-27) and the common JAP 2026 policy (2026-28). They are minimums for the PI shortlist or registration, not closing percentiles; 2023-25 and 2024-26 tables are labelled 'tentative'.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 93,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Raipur - PGP admission policy 2021-23 batch (Post Graduate Program admission page), Table 1",
+        "url": "https://iimraipur.ac.in/index.php/programmes/admission/post-graduate-pgp",
+        "archiveUrl": "https://web.archive.org/web/20210127004830/https://iimraipur.ac.in/index.php/programmes/admission/post-graduate-pgp",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "This admission policy applies only to the PGP selection process for 2021-23 batch ... Table 1: Category-wise Minimum Cut-offs of CAT-2020 Percentile for Personal Interview process 2021 / Category | QA | DILR | VRC | Overall / General 70 70 70 93 / EWS 50 50 50 74 / NC-OBC 50 50 50 74 / SC 35 35 35 54 / ST 27 27 27 40 / DAP 27 27 27 40"
+      },
+      "notes": "The page says IIM Raipur is part of Common Admission Process 2021; these are IIM Raipur's own minimums."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Raipur - PGP admission policy 2022-24 batch (Post Graduate Program admission page), Table 1",
+        "url": "https://www.iimraipur.ac.in/index.php/programmes/admission/post-graduate-pgp",
+        "archiveUrl": "https://web.archive.org/web/20220526135853/https://www.iimraipur.ac.in/index.php/programmes/admission/post-graduate-pgp",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Cut-offs of CAT-2021 Percentile for Personal Interview process 2022 / Category | Total Percentile | VARC | DILR | QA / General >=92 >=70 >=70 >=70 / EWS >=70 >=40 >=40 >=40 / NC-OBC >=74 >=45 >=45 >=45 / SC >=54 >=35 >=35 >=35 / ST >=40 >=25 >=25 >=32.5 / DAP >=40 >=25 >=25 >=32.5"
+      }
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Raipur - Admission Policy for PGP 2023-25 batch, Table 1",
+        "url": "https://iimraipur.ac.in/admission-policy/",
+        "archiveUrl": "https://web.archive.org/web/20240226013326/https://iimraipur.ac.in/admission-policy/",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Tentative Minimum Cut-offs of CAT-2022 Percentile for Personal Interview process 2023 / Category | QA | DILR | VRC | Overall / General 70 70 70 92 / EWS 40 40 40 70 / NC-OBC 45 45 45 74 / SC 35 35 35 54 / ST 25 32 32.5 40 / DAP 25 32 32.5 40"
+      },
+      "notes": "Table titled 'Tentative'. The ST/DAP sectional values are printed in this order (QA 25, DILR 32, VRC 32.5); the 2022-24 table had VARC 25, DILR 25, QA 32.5."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 32.5,
+          "dilr": 32,
+          "qa": 25,
+          "notes": "Single 'DAP' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Raipur - Admission Policy For PGP 2024-26 Batch, Table 1",
+        "url": "https://iimraipur.ac.in/admission-policy-2/",
+        "archiveUrl": "https://web.archive.org/web/20240114175603/https://iimraipur.ac.in/admission-policy-2/",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Tentative Minimum Cut-offs of CAT-2023 Percentile for Personal Interview process 2024 / Category | QA | DILR | VRC | Overall / General 70 70 70 92 / EWS 40 40 40 70 / NC-OBC 45 45 45 74 / SC 35 35 35 54 / ST 25 32 32.5 40 / DAP 25 32 32.5 40 / Note: The above cut-off is as per CAP 2024 mandate, and is subject to changes after the declaration of CAT 2023 results"
+      },
+      "notes": "Table titled 'Tentative' and noted as per the CAP 2024 mandate. The ST/DAP sectional values are printed in this order (QA 25, DILR 32, VRC 32.5); the 2022-24 table had VARC 25, DILR 25, QA 32.5."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'GEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 80,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 80,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 65,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 55,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 45,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "Row printed as 'GEN-PWD'."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 45,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "Row printed as 'EWS-PWD'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 45,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "Row printed as 'NC-OBC-PWD'."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 45,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "Row printed as 'SC-PWD'."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 45,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "Row printed as 'ST-PWD'."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Raipur - MBA Admission Policy and Procedure (Batch 2025-27), Table 1",
+        "url": "https://iimraipur.ac.in/admission-policy-4/",
+        "archiveUrl": "https://web.archive.org/web/20250109190303/https://iimraipur.ac.in/admission-policy-4/",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1. Minimum eligibility criteria / Category | ... | VRC Scaled Percentile | DILR Scaled Percentile | QA Scaled Percentile | Total Percentile / EWS ... 65 65 65 80 / EWS-PWD ... 30 30 30 45 / GEN ... 75 75 75 90 / GEN-PWD ... 30 30 30 45 / NC-OBC ... 65 65 65 80 / NC-OBC- PWD ... 30 30 30 45 / SC ... 60 60 60 65 / SC- PWD ... 30 30 30 45 / ST ... 55 55 55 55 / ST- PWD ... 30 30 30 45"
+      },
+      "notes": "Minimums to receive the registration invitation (IIM Raipur ran its own process for 2025; it was not in CAP 2025). A separate IIM Raipur notice, 'CAT 2024 Total Percentile cutoff for GD and PI in MBA 2025 Admission Process' (iimraipur.ac.in/wp-content/uploads/2025/01/Notification-for-MBA-2025-Admission-Process.pdf, archived 20250209150003), gives the overall percentiles actually used to call candidates for GD/PI: EWS 90.02, EWS-PwD 54.96, General 96.00, General-PwD 48.68, NC-OBC 86.84, NC-OBC-PwD 47.19, SC 65.05, SC-PwD 57.01, ST 56.69, ST-PwD 72.68."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'GEN'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025, Table 1",
+        "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1. Minimum eligibility criteria for JAP 2026 Registration Process / Category | Class X | Class XII | Graduation | VARC | DILR | QA Scaled Percentile | Total Percentile / GEN 60 60 50 75 75 75 90 / EWS 60 60 50 60 60 60 75 / NC-OBC 60 60 50 60 60 60 75 / SC 55 55 45 45 45 45 50 / ST 55 55 45 25 25 25 30 / PwD 45 45 45 25 25 25 30"
+      },
+      "notes": "Common JAP 2026 registration minimums, hosted on iimraipur.ac.in as coordinator; read from the live PDF."
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "slug": "iim-shillong",
+  "name": "Indian Institute of Management Shillong",
+  "note": "Phase 1 minimum sectional CAT percentiles (VARC, DILR, QA) from IIM Shillong's PGP admissions process for each batch. No overall minimum is set and the table has no NC-OBC row (its 'OTHERS' row is recorded as General). They are minimums for shortlisting, not closing percentiles.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'OTHERS (OT)'; the table has no separate NC-OBC row."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": null,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Shillong - PGP (2021-23) Admissions Process, Table 1",
+        "url": "https://www.iimshillong.ac.in/admissions-iims/docs/IIM%20Shillong%20PGP%202021-23%20Admission%20Process_281020.pdf",
+        "archiveUrl": "https://web.archive.org/web/20210118070813/https://www.iimshillong.ac.in/admissions-iims/docs/IIM%20Shillong%20PGP%202021-23%20Admission%20Process_281020.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Requirements* of Marks required for shortlisting in various categories / Category | CAT 2020 Percentile (VARC) | CAT 2020 Percentile (DILR) | CAT 2020 Percentile (QA) / DA (D) 50 50 50 / ST (T) 50 50 50 / SC (C) 60 60 60 / EWS (E) 75 75 75 / OTHERS (OT) 75 75 75"
+      }
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'OTHERS (OT)'; the table has no separate NC-OBC row."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": null,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Shillong - PGP (2022-24) Admissions Process, Table 1",
+        "url": "https://www.iimshillong.ac.in/wp-content/uploads/2022/02/PGP-2022-24-Admission-Process.pdf",
+        "archiveUrl": "https://web.archive.org/web/20220625045800/https://www.iimshillong.ac.in/wp-content/uploads/2022/02/PGP-2022-24-Admission-Process.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Requirements* of Marks required for shortlisting in various categories / Category | CAT 2021 Percentile (VARC) | CAT 2021 Percentile (DILR) | CAT 2021 Percentile (QA) / DA (D) 50 50 50 / ST (T) 50 50 50 / SC (C) 60 60 60 / EWS (E) 75 75 75 / OTHERS (OT) 75 75 75"
+      },
+      "notes": "Same file as wp-content/uploads/2021/11/PGP-2022-24-Admission-Process.pdf (archived 20220103142117). The April 2022 corrigendum changes only the PI/merit stage, not Table 1."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'OTHERS (OT)'; the table has no separate NC-OBC row."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": null,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Shillong - PGP (2023-25) Admissions Process, Table 1",
+        "url": "https://www.iimshillong.ac.in/wp-content/uploads/2022/12/Admission-Process-PGP23-25.pdf",
+        "archiveUrl": "https://web.archive.org/web/20230327030713/https://www.iimshillong.ac.in/wp-content/uploads/2022/12/Admission-Process-PGP23-25.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum percentile requirements for shortlisting in various categories / Category | CAT 2022 Percentile (VARC) | CAT 2022 Percentile (DILR) | CAT 2022 Percentile (QA) / DA (D) 50 50 50 / ST (T) 50 50 50 / SC (C) 60 60 60 / EWS (E) 75 75 75 / OTHERS (OT) 75 75 75"
+      },
+      "notes": "The first upload (wp-content/uploads/2022/11/PGP-2023-25-Admission-Process.pdf) has the same values but its table headings say 'CAT 2021'; this December 2022 version reads 'CAT 2022'."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'OTHERS (OT)'; the table has no separate NC-OBC row."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": null,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Shillong - PGP (2024-26) Admissions Process, Table 1",
+        "url": "https://www.iimshillong.ac.in/wp-content/uploads/2023/11/PGP-2024-26-Admission-Process.pdf",
+        "archiveUrl": "https://web.archive.org/web/20240417050516/https://www.iimshillong.ac.in/wp-content/uploads/2023/11/PGP-2024-26-Admission-Process.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum percentile requirements for shortlisting in various categories / Category | CAT 2023 Percentile (VARC) | CAT 2023 Percentile (DILR) | CAT 2023 Percentile (QA) / DA (D) 50 50 50 / ST (T) 50 50 50 / SC (C) 60 60 60 / EWS (E) 75 75 75 / OTHERS (OT) 75 75 75"
+      }
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'OTHERS (OT)'; the table has no separate NC-OBC row."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": null,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Shillong - PGP (2025-27) Admissions Process, Table 1",
+        "url": "https://www.iimshillong.ac.in/wp-content/uploads/2024/10/PGP-2025-27-Admission-Process.pdf",
+        "archiveUrl": "https://web.archive.org/web/20250320035231/https://www.iimshillong.ac.in/wp-content/uploads/2024/10/PGP-2025-27-Admission-Process.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum percentile requirements for shortlisting in various categories / Category | CAT 2024 Percentile VARC | CAT 2024 Percentile DILR | CAT 2024 Percentile QA / DA (D) 50 50 50 / ST (T) 50 50 50 / SC (C) 60 60 60 / EWS (E) 75 75 75 / OTHERS (OT) 75 75 75"
+      }
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'OTHERS (OT)'; the table has no separate NC-OBC row."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": null,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'DA (D)' (differently abled), applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Shillong - PGP (2026-28) Admissions Process, Table 1",
+        "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+        "archiveUrl": "https://web.archive.org/web/20260105174331/https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum percentile requirements for shortlisting in various categories / Category | CAT 2025 Percentile (VARC) | CAT 2025 Percentile (DILR) | CAT 2025 Percentile (QA) / DA (D) 50 50 50 / ST (T) 50 50 50 / SC (C) 60 60 60 / EWS (E) 75 75 75 / OTHERS (OT) 75 75 75"
+      },
+      "notes": "The live iimshillong.ac.in URL returned 403 on 2026-12-22; the archived copy was read."
+    }
+  ]
+}
