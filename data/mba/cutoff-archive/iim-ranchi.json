@@ -1,0 +1,630 @@
+{
+  "slug": "iim-ranchi",
+  "name": "Indian Institute of Management Ranchi",
+  "note": "'CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI) from IIM Ranchi's admission criteria for each MBA batch; 2021-23 to 2025-27 via the Common Admission Process (CAP), 2026-28 via the Joint Admission Process (JAP 2026). The documents call them indicative minimums: 'every eligible candidate as per Table 1 may not find a place in the shortlist'. Recorded for the flagship MBA (the same criteria were published for MBA-BA and MBA-HR).",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 93,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ranchi - Admission Criteria for Two-Year PGP in Management (MBA) Batch of 2021-23, Table 1 (revised version)",
+        "url": "https://iimranchi.ac.in/uploads/1aa53b29ee12bf11b1864f3520ba91c1.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "ADMISSION CRITERIA FOR TWO-YEAR POST GRADUATE PROGRAMME IN MANAGEMENT (MBA) BATCH OF 2021-23 ... The CAT cut-off percentile scores for consideration for admission to IIM Ranchi is mentioned in Table 1. [Quantitative Aptitude (Section 1) / DILR (Section 2) / VRC (Section 3) / Total (Overall)] General 70 70 70 93 / EWS 50 50 50 74 / NC-OBC 50 50 50 74 / SC 35 35 35 54 / ST 27 27 27 40 / DAP 27 27 27 40",
+        "archiveUrl": "https://web.archive.org/web/20210813193535/https://iimranchi.ac.in/uploads/1aa53b29ee12bf11b1864f3520ba91c1.pdf"
+      },
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "IIM Ranchi - Admission Criteria MBA Batch of 2021-23, first version (superseded)",
+          "url": "https://iimranchi.ac.in/uploads/8b09a2594e9c1f7a1c880d5d1cad1a6a.pdf",
+          "year": 2020,
+          "retrievedAt": "2026-12-22",
+          "quote": "Table 1 [QA (Section 1) / DILR (Section 2) / VRC (Section 3) / Total (Overall)] General 80 80 80 94 / EWS 60 60 60 75 / NC-OBC 60 60 60 75 / SC 45 45 45 55 / ST 30 30 30 40 / DAP 30 30 30 40",
+          "archiveUrl": "https://web.archive.org/web/20210117204155/https://iimranchi.ac.in/uploads/8b09a2594e9c1f7a1c880d5d1cad1a6a.pdf"
+        }
+      ],
+      "notes": "IIM Ranchi published two versions of this 2021-23 document: the first (uploads/8b09a2594e9c1f7a1c880d5d1cad1a6a.pdf, archived 17 Jan 2021) printed General 80/80/80/94, EWS & NC-OBC 60s/75, SC 45s/55, ST & DAP 30s/40; the later version recorded here (linked as 'MBA 2021-23 (Criteria)' on the admissions pages from Aug 2021) has the lower CAP 2021 figures, which match IIM Kashipur's and IIM Tiruchirappalli's 2021-23 tables."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ranchi - Admission Criteria for Two-Year PGP in Management (MBA) Batch of 2022-24, Table 1",
+        "url": "https://iimranchi.ac.in/uploads/dc47a5eab65efbd64cb5d77daa43a38d.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "ADMISSION CRITERIA FOR TWO-YEAR POST GRADUATE PROGRAMME IN MANAGEMENT (MBA) BATCH OF 2022-24 ... Table 1 [Quantitative Aptitude (QA) / DILR / VRC / Total Percentile (Overall)] General 70 70 70 92 / EWS 40 40 40 70 / NC-OBC 45 45 45 74 / SC 35 35 35 54 / ST 32.5 25 25 40 / DAP 32.5 25 25 40",
+        "archiveUrl": "https://web.archive.org/web/20220525213633/https://iimranchi.ac.in/uploads/dc47a5eab65efbd64cb5d77daa43a38d.pdf"
+      },
+      "notes": "ST and DAP sectional minimums: QA 32.5, DILR 25, VRC 25. CAP 2022 coordinated by IIM Tiruchirappalli."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ranchi - Admission Criteria for Two-Year PGP in Management (MBA) Batch of 2023-25, Table 1",
+        "url": "https://iimranchi.ac.in/uploads/28545a7c0abe17899071e2ec7331dd7d.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "ADMISSION CRITERIA FOR TWO-YEAR POST GRADUATE PROGRAMME IN MANAGEMENT (MBA) BATCH OF 2023-25 ... Table 1 [Quantitative Aptitude (QA) / DILR / Verbal & Reading Comprehension (VA RC) / Total Percentile (Overall)] General 70 70 70 92 / EWS 40 40 40 70 / NC-OBC 45 45 45 74 / SC 35 35 35 54 / ST 32.5 32 25 40 / DAP 32.5 32 25 40",
+        "archiveUrl": "https://web.archive.org/web/20230316110803/https://iimranchi.ac.in/uploads/28545a7c0abe17899071e2ec7331dd7d.pdf"
+      },
+      "notes": "ST and DAP sectional minimums: QA 32.5, DILR 32, VARC 25. CAP 2023 coordinated by IIM Udaipur."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 94,
+          "varc": 73,
+          "dilr": 73,
+          "qa": 73
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 44,
+          "dilr": 44,
+          "qa": 44
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ranchi - Admission Criteria for Two-Year PGP in Management (MBA) Batch of 2024-26, Table 1",
+        "url": "https://iimranchi.ac.in/media/2024/04/MBA_2024-26.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "ADMISSION CRITERIA FOR TWO-YEAR POST GRADUATE PROGRAMME IN MANAGEMENT (MBA) BATCH OF 2024-26 ... Table 1 [Quantitative Aptitude (QA) / DILR / Verbal & Reading Comprehension (VA RC) / Total Percentile (Overall)] General 73 73 73 94 / EWS 50 50 50 77 / NC-OBC 50 50 50 77 / SC 44 44 44 60 / ST 30 25 25 40 / DAP 30 25 25 40",
+        "archiveUrl": "https://web.archive.org/web/20250504141751/https://iimranchi.ac.in/media/2024/04/MBA_2024-26.pdf"
+      },
+      "notes": "ST and DAP sectional minimums: QA 30, DILR 25, VARC 25. CAP 2024 coordinated by IIM Kashipur. An earlier link on the admissions page (data/uploads/2023/09/Admission-Criteria-MBA.pdf) has no usable archive copy; this April 2024 document was linked as 'MBA' admission criteria from May 2024."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 81,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 81,
+          "varc": 52,
+          "dilr": 52,
+          "qa": 52
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 66,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HR) Batch of 2025-27, Table 1",
+        "url": "https://iimranchi.ac.in/media/2025/04/Admission-Criteria-MBA-MBA-BA-MBA-HR-2025-27.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "COMMON ADMISSION CRITERIA FOR TWO-YEAR POST GRADUATE PROGRAMME IN MANAGEMENT (MBA, MBA-BA, MBA-HR) BATCH OF 2025-27 ... Table 1 [Verbal & Reading Comprehension (VRC) / DILR / Quantitative Aptitude (QA) / Total Percentile (Overall)] General 75 75 75 95 / EWS 55 55 55 81 / NC-OBC 52 52 52 81 / SC 45 45 45 66 / ST 25 25 30 42 / DAP 25 25 30 42",
+        "archiveUrl": "https://web.archive.org/web/20250726105252/https://iimranchi.ac.in/media/2025/04/Admission-Criteria-MBA-MBA-BA-MBA-HR-2025-27.pdf"
+      },
+      "notes": "ST and DAP sectional minimums: VRC 25, DILR 25, QA 30. CAP 2025 coordinated by IIM Bodh Gaya. A revised copy dated 8 May 2025 (media/2025/05/AdmissionCriteriaMBAMBABAMBAHR_8thMay2025.pdf) prints the same Table 1."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95.25,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 89,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 88.5,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 44,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+        "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-19",
+        "quote": "Table 1 [Category / VARC / DILR / QA / Total - Scaled Score, Percentile] General >0 75 >0 75 >0 75 >0 95.25 / EWS >0 60 >0 60 >0 60 >0 89 / NC-OBC >0 60 >0 60 >0 60 >0 88.5 / SC >0 45 >0 45 >0 45 >0 75 / ST >0 25 >0 25 >0 25 >0 44 / PwD >0 25 >0 25 >0 25 >0 30"
+      },
+      "notes": "'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45). Copied from data/mba/programs/iim-ranchi.json (same values, source and quote). Recorded: IIM Ranchi's own (higher) PI-shortlisting minimums from Table 1; the lower JAP 2026 registration minimums are only listed in these notes."
+    }
+  ]
+}

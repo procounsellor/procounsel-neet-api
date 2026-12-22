@@ -1,0 +1,621 @@
+{
+  "slug": "iim-rohtak",
+  "name": "Indian Institute of Management Rohtak",
+  "note": "Minimum aggregate (overall) CAT percentiles for registering in / being shortlisted for IIM Rohtak's PGP process. No sectional minimums are published. The policies note that meeting them does not ensure a PI shortlist.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 78,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Rohtak - Admission Process for PGP Batch 2021-23, Table-1",
+        "url": "https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2021-23.pdf",
+        "archiveUrl": "https://web.archive.org/web/20210102223748/https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2021-23.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table-1 Common shortlisting criteria based on CAT Score-2020 / CATEGORY | TOTAL (OVERALL) / General 95 / EWS 90 / NC-OBC 78 / SC 55 / ST 30 / DAP 30"
+      },
+      "notes": "Minimum aggregate (overall) CAT percentile for the first shortlisting; no sectional minimums."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 78,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Rohtak - Admission Process for PGP Batch 2022-24, Table-1",
+        "url": "https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2022-24.pdf",
+        "archiveUrl": "https://web.archive.org/web/20220103142151/https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2022-24.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table-1 Minimum eligibility criteria based on CAT Score-2021 / CATEGORY | TOTAL (OVERALL) / General 95 / EWS 90 / NC-OBC 78 / SC 55 / ST 30 / DAP 30"
+      }
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 78,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 30,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Single 'DAP' row in Table-1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Rohtak - Admission Process for PGP Batch 2023-25, Table-1",
+        "url": "https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2023-25.pdf",
+        "archiveUrl": "https://web.archive.org/web/20230131235411/https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2023-25.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table-1 Minimum eligibility criteria based on CAT Score-2022 / CATEGORY | TOTAL (OVERALL) / General 95 / EWS 90 / NC-OBC 78 / SC 55 / ST 30 / DAP 30"
+      }
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 96,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 92,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 82,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 50,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 86,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-General'."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 82,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 72,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-NC-OBC'."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 50,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-SC'."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-ST'."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Rohtak - Admission Process for PGP 2024-26 (Batch-XV), Table-1",
+        "url": "http://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2024-26.pdf",
+        "archiveUrl": "https://web.archive.org/web/20231224041639/http://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2024-26.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table-1 Minimum eligibility criteria based on CAT Score-2023 / CATEGORY | TOTAL (Overall) / General 96 / EWS 92 / NC-OBC 82 / SC 60 / ST 50 / DAP-General 86 / DAP-EWS 82 / DAP-NC-OBC 72 / DAP-SC 50 / DAP-ST 40"
+      }
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 97,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 93,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 83,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 50,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 87,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-General'."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 83,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 73,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-NC-OBC'."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 50,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-SC'."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-ST'."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Rohtak - Admission Process for PGP 2025-27 (Batch-XVI), Table-1",
+        "url": "http://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2025-27.pdf",
+        "archiveUrl": "https://web.archive.org/web/20241225005859/http://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2025-27.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table-1 Minimum eligibility criteria based on CAT Score-2024 / CATEGORY | CAT PERCENTILE / General 97 / EWS 93 / NC-OBC 83 / SC 60 / ST 50 / DAP-General 87 / DAP-EWS 83 / DAP-NC-OBC 73 / DAP-SC 50 / DAP-ST 40"
+      }
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 97,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 93,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 83,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 50,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 87,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-General'."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 83,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 73,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-NC-OBC'."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 50,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-SC'."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Row printed as 'DAP-ST'."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Rohtak - Admission Process for PGP Batch 17 (Session 2026-28), Table-1",
+        "url": "https://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2026-28.pdf",
+        "archiveUrl": "https://web.archive.org/web/20260207065106/https://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2026-28.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table-1: Minimum eligibility criteria based on CAT Score-2025 / CATEGORY | CAT PERCENTILE / General 97 / EWS 93 / NC-OBC 83 / SC 60 / ST 50 / DAP-General 87 / DAP-EWS 83 / DAP-NC-OBC 73 / DAP-SC 50 / DAP-ST 40"
+      },
+      "notes": "The PGP 2026-28 prospectus (iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf, read live 2026-12-22) prints the same Table-1."
+    }
+  ]
+}

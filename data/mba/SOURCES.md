@@ -772,3 +772,37 @@ Scales: FMS 105 (its formula weights VARC 40 / DILR 30 / QA 30 for a maximum of 
 Same day: `colleges/spjimr-mumbai.json` `officialCutoffs` stage changed from `shortlisting` to `minimum_to_apply`, matching the official PDF ("minimum eligibility cutoff") and `cat-cutoffs/spjimr.json`.
 
 `staleAfterDays: 400` tells the website when to treat a file as out of date (from `lastReviewedAt`).
+
+## 11. NIRF Management rankings by year (`rankings/nirf-management-<year>.json`)
+
+Retrieved **2026-12-22**. Schema and checks: `api/mba/ranking_models.py`, tests in `tests/test_mba_rankings_archive.py`.
+
+- **Editions captured:** India Rankings **2025** (latest) and **2024**, ranks 1-100 each, with score, the five parameter scores and the institute's NIRF data PDF link. The 101-125 rank band has no individual ranks and is not included. Ties share a rank (2025: two at 46 and two at 57; 2024: two at 29).
+- **Access:** https://www.nirfindia.org returned **HTTP 403** to a plain request on 2026-12-22 (no workaround tried). Both pages were read from Internet Archive copies of the official URLs, cited in `source.archiveUrl`:
+  - 2025: https://web.archive.org/web/20260710130717/https://www.nirfindia.org/Rankings/2025/ManagementRanking.html
+  - 2024: https://web.archive.org/web/20260816081714/https://www.nirfindia.org/Rankings/2024/ManagementRanking.html
+  - `source.quote` is the page heading, e.g. "India Rankings 2025: Management".
+- **2026 edition:** not published. No archive capture of `Rankings/2026/ManagementRanking.html` exists, the archived nirfindia.org home page of 19 Oct 2026 lists rankings only up to 2025, and later home-page captures are 403.
+- **Check against the older file:** every 2025 row (rank, score, city, state) equals `nirf-management.json` (fetched from the live page on 2026-11-11); that file is left unchanged.
+- **Slug mapping:** `slugs` lists the data/mba slugs (`programs`, `colleges`, `cat-cutoffs`, `admission-criteria`) of the same institution, filled only where the match is certain. 2025: 53 of 100 mapped (all 21 IIMs); 2024: 52 of 100. `match: "parent"` (12 rows in 2025, 13 in 2024) means NIRF ranks the parent IIT or university of the slugged school, e.g. IIT Delhi for `dms-iit-delhi`, NMIMS (whole university) for `nmims-mumbai`, XIM University for `xim-bhubaneswar`; `matchNote` says so. Left unmapped on purpose: Great Lakes Gurgaon, the Jaipuria campuses other than Indore (no slug), and 2024's "K J Somaiya Institute of Management Studies and Research" (IR-M-C-56616: a different NIRF ID and name from 2025's KJSIM, IR-M-S-220).
+
+## 12. IIM cut-off archive, batches 2021-23 to 2026-28 (`cutoff-archive/<slug>.json`)
+
+Retrieved **2026-12-22** (IIMB 2026-28 reuses the 2026-12-19 record from `programs/`). Schema and checks: `api/mba/cutoff_archive_models.py`; tests in `tests/test_mba_rankings_archive.py`. Kept apart from `programs/*.json` so the tools' latest-batch logic is unaffected; not served by the API.
+
+- **Sources:** only official IIM pages and PDFs (iim*.ac.in / iim*.edu.in, including CAP/JAP sub-sites on IIM domains). Most older documents are no longer online and were read from Internet Archive copies; each record cites the original `url` and the `archiveUrl`, plus a verbatim `quote`. No coaching, news or aggregator site was used. A year without an official document is `status: "missing"` with the reason; nothing is estimated.
+- **What the numbers are:** `published_minimum` = the minimum percentiles the batch's policy sets for shortlisting (not closing percentiles). IIM Bangalore is `applied_cutoff`: its next-year procedure prints the cut-offs it actually applied to that batch.
+- **Coverage (126 batches):** 121 found, 5 missing:
+  - IIM Kozhikode 2021-23: the policy PDF is linked from archived pages, but every archive capture of it and the live URL are 404.
+  - IIM Mumbai 2021-23, 2022-24, 2023-25 (NITIE years): NITIE's brochures and admission pages say only "60% plus valid CAT score", with no percentile table, and no official document links NITIE's PGDIM to today's MBA.
+  - IIM Sambalpur 2022-24: no archive capture of its admission-policy page from that time.
+- **Blocked sites:** www.iimb.ac.in and www.iimshillong.ac.in returned 403 to plain requests, and nirfindia.org did too (§11). Archive copies were used; no workaround was tried. Some archive captures of iimtrichy.ac.in and iimranchi.ac.in hold the sites' "please wait" bot-check page, so other captures were used.
+- **Caveats in the files' notes:**
+  - IIM Kashipur 2022-24 is a table marked "Tentative" (the only archived one).
+  - Ranchi and Udaipur 2021-23 and Udaipur 2023-25 had revised tables; the later version is recorded.
+  - Raipur 2023-25 and 2024-26 tables are marked "tentative".
+  - Jammu 2022-24 says "as decided in CAP 2022" but prints the CAP 2021 table.
+  - Sambalpur and Sirmaur 2023-25 are the "initial" CAP cut-offs.
+  - Udaipur 2026-28 reuses `programs/` (read live earlier); the archive holds only "TBA" captures of that page.
+  - IIM Lucknow's PGP, PGP-ABM and PGP-SM (up to 2023-25) map to today's MBA, MBA-ABM and MBA-SM.
+  - IIMA's documents say candidates meeting the minimums "have been called", so they could also be read as applied cut-offs.

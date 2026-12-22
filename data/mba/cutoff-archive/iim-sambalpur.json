@@ -1,0 +1,625 @@
+{
+  "slug": "iim-sambalpur",
+  "name": "Indian Institute of Management Sambalpur",
+  "note": "Minimum CAT percentiles for IIM Sambalpur's MBA PI shortlist, from its admission policy for each batch (CAP participant 2021-23 to 2024-26). The General category has lower minimums for female candidates and, from 2023-25, for candidates with at least 12 months of work experience (stored with minWorkExMonths next to the unconditional General row). These are eligibility minimums, not closing percentiles; the policies say they may be changed.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 93,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "GENERAL** row; female General candidates have their own minimum (Female row)"
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Female",
+          "overall": 87,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "footnote: overall >= 87 with sectional cut-off of 65 for female candidates under general category"
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sambalpur - Admission Policy for PGP, Academic Year 2021 (7th batch, 2021-23), Table 1",
+        "url": "https://www.iimsambalpur.ac.in/sites/default/files/inline-files/Admission%20Policy%202021.pdf",
+        "archiveUrl": "https://web.archive.org/web/20220518033735/https://www.iimsambalpur.ac.in/sites/default/files/inline-files/Admission%20Policy%202021.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Criteria for Short listing for PA process | Category | Quantitative Aptitude Percentile => | Data Interpretation & Logical Reasoning => | Verbal & Reading Comprehension => | Total Percentile | GENERAL** 70 70 70 93 | EWS 50 50 50 74 | NC-OBC 50 50 50 74 | SC 35 35 35 54 | ST 27 27 27 40 | DAP 27 27 27 40 ... ** In case of female candidates under general category, the overall cut-off percentile for eligibility for PA process is>= 87 with sectional cutoff of 65 percentiles."
+      },
+      "notes": "Shortlisting for the PA/PI process under CAP 2021 (9 IIMs, coordinated by IIM Raipur); the table equals the CAP 2021 common criteria."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "missing",
+      "missingReason": "Not found. In 2022 IIM Sambalpur's admissions page linked 'Admission Policy MBA Batch 2022' to https://iimsambalpur.ac.in/en/Admission-Policy, which has no Internet Archive capture before 2024 (404/301 by then); the only archived policy PDF of that period ('Admission Policy 2021.pdf', captured 18 May 2022) is the 2021-23 policy. The CAP 2022 common cut-off was posted on cap2022iimtrichy.in (not an IIM domain). Checked: CDX of iimsambalpur.ac.in incl. /en/ pages and inline-files, 2026-12-22."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "GENERAL** row (unconditional)"
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "minWorkExMonths": 12,
+          "overall": 80,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "***: candidates with a minimum work experience of 12 months: overall >= 80 and sectional 65 (marked with the General-row asterisk)"
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Female",
+          "overall": 80,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "female candidates belonging to the general category: overall >= 80 with sectional cut-offs of 65"
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sambalpur - Admission Policy for PGP, Academic Year 2023 (9th batch, 2023-25), Table 1",
+        "url": "https://iimsambalpur.ac.in/wp-content/uploads/2023/05/MBA_Admission-Policy_2023.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Criteria for Short listing for PA process | Category | Verbal & Reading Comprehension => | Data Interpretation & Logical Reasoning => | Quantitative Aptitude Percentile => | Total Percentile | GENERAL** 70 70 70 92 | EWS 40 40 40 70 | NC-OBC 45 45 45 74 | SC 35 35 35 54 | ST 25 25 32.5 40 | DAP 25 25 32.5 40 ... ** In case of female candidates under general category, the overall cut-off percentile for eligibility for PA process is>= 80 with sectional cutoff of 65 percentiles. ... *** Candidates with a minimum work experience of 12 months shall be considered for the PI process with the overall cut-off percentile of>= 80 and sectional percentile of 65."
+      },
+      "notes": "The policy calls these 'Initial' cut-offs, 'subject to change based on the recommendation of the Director's of 9 IIMs after the declaration of CAT 2022 results' (CAP 2023, shortlisting by IIM Udaipur). The final CAP 2023 common criteria (cap2023.iimu.ac.in) had the same values except ST/DAP DILR 32 (here 25). The work-experience relaxation is read as applying to the General category."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 94,
+          "varc": 73,
+          "dilr": 73,
+          "qa": 73,
+          "notes": "GENERAL** row (unconditional)"
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "minWorkExMonths": 12,
+          "overall": 80,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "(b): candidates with a minimum work experience of 12 months: overall >= 80 and sectional 65 (marked with the General-row asterisk)"
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Female",
+          "overall": 80,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "female candidates belonging to the general category: overall >= 80 with sectional cut-offs of 65"
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 44,
+          "dilr": 44,
+          "qa": 44
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sambalpur - Admission Policy for the Post Graduate Programme: MBA 2024-26 (Jan 2024 revision), Table 1",
+        "url": "https://iimsambalpur.ac.in/wp-content/uploads/2024/01/admission-policy-mba-batch2024.pdf",
+        "archiveUrl": "https://web.archive.org/web/20240423052018/https://iimsambalpur.ac.in/wp-content/uploads/2024/01/admission-policy-mba-batch2024.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Short listing criteria for the PI process | Category | Verbal & Reading Comprehension => | Data Interpretation & Logical Reasoning => | Quantitative Aptitude Percentile => | Total Percentile | GENERAL** 73 73 73 94 | NC-OBC 50 50 50 77 | SC 44 44 44 60 | ST 25 25 30 40 | DAP 25 25 30 40 | EWS 50 50 50 77 ... ** In the case of female candidates belonging to the general category, the overall cut-off percentile for eligibility for the PI process is >= 80 with sectional cutoffs of 65 percentile. ... ** Candidates with a minimum work experience of 12 months and above shall be considered for the PI process with the overall cut-off percentile of >= 80 and sectional percentiles of 65."
+      },
+      "notes": "January 2024 revision (CAP 2024 values; shortlisting by IIM Kashipur for 10 IIMs). The November 2023 version (wp-content/uploads/2023/11/Admission-Policy-MBA-Batch-2024.pdf) had provisional values 'subject to change ... after the declaration of the CAT 2023 results' (General 92/70, EWS 70/40, NC-OBC 74/45, SC 54/35, ST/DAP 40). The work-experience relaxation is read as applying to the General category."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Male",
+          "overall": 90,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "General 90# (unconditional)"
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": 12,
+          "overall": 85,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "# male candidates having at least one year of relevant work experience: minimum overall 85"
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Female",
+          "overall": 85,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "# all female candidates: minimum overall in the General category reduced to 85"
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 80,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sambalpur - MBA 2025-27 Admission Policy (Feb 2025 upload), Table 1",
+        "url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/02/MBA-2025-27-Admission-Policy.pdf",
+        "archiveUrl": "https://web.archive.org/web/20250321182038/https://iimsambalpur.ac.in/wp-content/uploads/2025/02/MBA-2025-27-Admission-Policy.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum percentiles applicable to CAT 2024 for IIM Sambalpur MBA 2025-27 batch1 Category QA DILR VARC Overall General 65 65 65 90# EWS 60 60 60 80 NC-OBC 55 55 55 75 SC 40 40 40 55 ST 35 35 35 40 DAP 35 35 35 40 # For male candidates having at least one year of relevant work experience, and for all the female candidates, the minimum overall percentile in the General Category will be reduced to 85"
+      },
+      "notes": "Stage-1 shortlist minimums; 'may be changed at a later stage'. Same table in the December 2024 upload (wp-content/uploads/2024/12/MBA-2025-27-Admission-Policy.pdf)."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Male",
+          "overall": 90,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "General 90# (unconditional)"
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": 12,
+          "overall": 85,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "# male candidates having at least one year of relevant work experience: minimum overall 85"
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Female",
+          "overall": 85,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "# all female candidates: minimum overall in the General category reduced to 85"
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 80,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload), Table 1",
+        "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum percentiles applicable to CAT 2025 for IIM Sambalpur MBA 2026-28 batch1 Category Overall General 90# EWS 80 NC-OBC 75 SC 55 ST 40 DAP 40 # For male candidates having at least one year of relevant work experience, and for all the female candidates, the minimum overall percentile in the General Category will be reduced to 85"
+      },
+      "notes": "Same records as data/mba/programs/iim-sambalpur.json. Overall percentile only: 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'."
+    }
+  ]
+}

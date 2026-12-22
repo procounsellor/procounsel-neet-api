@@ -1,0 +1,2024 @@
+{
+  "year": 2024,
+  "edition": "India Rankings 2024: Management",
+  "releasedOn": null,
+  "source": {
+    "kind": "official",
+    "title": "India Rankings 2024: Management (NIRF, Ministry of Education)",
+    "url": "https://www.nirfindia.org/Rankings/2024/ManagementRanking.html",
+    "archiveUrl": "https://web.archive.org/web/20260816081714/https://www.nirfindia.org/Rankings/2024/ManagementRanking.html",
+    "year": 2024,
+    "retrievedAt": "2026-12-22",
+    "quote": "India Rankings 2024: Management"
+  },
+  "releaseSource": null,
+  "note": "Read from the Internet Archive copy of the official nirfindia.org page (archiveUrl): nirfindia.org returned HTTP 403 to a plain request on 2026-12-22. Ranks 1-100 with score and parameter scores (out of 100); NIRF's 101-125 rank band has no individual ranks and is not included. Ties share a rank. Names, cities and states exactly as printed by NIRF. slugs: the data/mba slugs (programs, colleges, cat-cutoffs, admission-criteria) for the same institution, filled only where the match is certain; match 'parent' means the ranked entity is the parent IIT/university of the slugged school or department.",
+  "count": 100,
+  "rankings": [
+    {
+      "rank": 1,
+      "nirfInstituteId": "IR-M-S-8890",
+      "name": "Indian Institute of Management Ahmedabad",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "score": 83.32,
+      "parameters": {
+        "TLR": 91.88,
+        "RPC": 63.89,
+        "GO": 98.71,
+        "OI": 71.72,
+        "PERCEPTION": 96.81
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8890.pdf",
+      "slugs": [
+        "iim-ahmedabad"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 2,
+      "nirfInstituteId": "IR-M-S-8903",
+      "name": "Indian Institute of Management Bangalore",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "score": 81.16,
+      "parameters": {
+        "TLR": 90.08,
+        "RPC": 56.71,
+        "GO": 98.41,
+        "OI": 74.54,
+        "PERCEPTION": 100.0
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8903.pdf",
+      "slugs": [
+        "iim-bangalore"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 3,
+      "nirfInstituteId": "IR-M-S-8909",
+      "name": "Indian Institute of Management Kozhikode",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "score": 77.9,
+      "parameters": {
+        "TLR": 86.99,
+        "RPC": 58.96,
+        "GO": 94.37,
+        "OI": 77.1,
+        "PERCEPTION": 75.3
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8909.pdf",
+      "slugs": [
+        "iim-kozhikode"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 4,
+      "nirfInstituteId": "IR-M-I-1074",
+      "name": "Indian Institute of Technology Delhi",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "score": 76.25,
+      "parameters": {
+        "TLR": 72.21,
+        "RPC": 78.39,
+        "GO": 89.51,
+        "OI": 67.37,
+        "PERCEPTION": 64.25
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1074.pdf",
+      "slugs": [
+        "dms-iit-delhi"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is IIT Delhi; its MBA is run by the Department of Management Studies."
+    },
+    {
+      "rank": 5,
+      "nirfInstituteId": "IR-M-S-8972",
+      "name": "Indian Institute of Management Calcutta",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "score": 75.07,
+      "parameters": {
+        "TLR": 84.12,
+        "RPC": 48.09,
+        "GO": 99.09,
+        "OI": 70.46,
+        "PERCEPTION": 85.29
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8972.pdf",
+      "slugs": [
+        "iim-calcutta"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 6,
+      "nirfInstituteId": "IR-M-S-8931",
+      "name": "Indian Institute of Management Mumbai",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "score": 74.73,
+      "parameters": {
+        "TLR": 80.81,
+        "RPC": 59.14,
+        "GO": 99.41,
+        "OI": 75.86,
+        "PERCEPTION": 52.82
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8931.pdf",
+      "slugs": [
+        "iim-mumbai"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 7,
+      "nirfInstituteId": "IR-M-S-8959",
+      "name": "Indian Institute of Management Lucknow",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "score": 74.43,
+      "parameters": {
+        "TLR": 84.25,
+        "RPC": 49.09,
+        "GO": 96.59,
+        "OI": 71.17,
+        "PERCEPTION": 79.81
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8959.pdf",
+      "slugs": [
+        "iim-lucknow"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 8,
+      "nirfInstituteId": "IR-M-S-8918",
+      "name": "Indian Institute of Management Indore",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "score": 73.53,
+      "parameters": {
+        "TLR": 84.08,
+        "RPC": 55.28,
+        "GO": 93.49,
+        "OI": 72.38,
+        "PERCEPTION": 57.93
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8918.pdf",
+      "slugs": [
+        "iim-indore"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 9,
+      "nirfInstituteId": "IR-M-S-132",
+      "name": "XLRI - Xavier School of Management",
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "score": 68.13,
+      "parameters": {
+        "TLR": 85.49,
+        "RPC": 39.79,
+        "GO": 97.92,
+        "OI": 64.57,
+        "PERCEPTION": 45.02
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-132.pdf",
+      "slugs": [
+        "xlri-jamshedpur"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 10,
+      "nirfInstituteId": "IR-M-U-0306",
+      "name": "Indian Institute of Technology Bombay",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "score": 67.16,
+      "parameters": {
+        "TLR": 78.3,
+        "RPC": 61.64,
+        "GO": 79.25,
+        "OI": 58.83,
+        "PERCEPTION": 34.5
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0306.pdf",
+      "slugs": [
+        "sjmsom-iit-bombay"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is IIT Bombay; its MBA is run by the Shailesh J. Mehta School of Management."
+    },
+    {
+      "rank": 11,
+      "nirfInstituteId": "IR-M-I-1170",
+      "name": "Management Development Institute",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "score": 66.85,
+      "parameters": {
+        "TLR": 75.87,
+        "RPC": 50.74,
+        "GO": 95.24,
+        "OI": 71.05,
+        "PERCEPTION": 27.07
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1170.pdf",
+      "slugs": [
+        "mdi-gurgaon"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 12,
+      "nirfInstituteId": "IR-M-S-8895",
+      "name": "Indian Institute of Management Rohtak",
+      "city": "Rohtak",
+      "state": "Haryana",
+      "score": 66.49,
+      "parameters": {
+        "TLR": 79.69,
+        "RPC": 45.01,
+        "GO": 88.9,
+        "OI": 75.98,
+        "PERCEPTION": 37.0
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8895.pdf",
+      "slugs": [
+        "iim-rohtak"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 13,
+      "nirfInstituteId": "IR-M-C-19343",
+      "name": "Symbiosis Institute of Business Management",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "score": 65.13,
+      "parameters": {
+        "TLR": 75.51,
+        "RPC": 42.85,
+        "GO": 94.27,
+        "OI": 66.5,
+        "PERCEPTION": 41.21
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-C-19343.pdf",
+      "slugs": [
+        "sibm-pune"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 14,
+      "nirfInstituteId": "IR-M-S-8868",
+      "name": "Indian Institute of Management Raipur",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "score": 64.4,
+      "parameters": {
+        "TLR": 78.31,
+        "RPC": 41.28,
+        "GO": 90.68,
+        "OI": 80.55,
+        "PERCEPTION": 23.25
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8868.pdf",
+      "slugs": [
+        "iim-raipur"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 15,
+      "nirfInstituteId": "IR-M-U-0102",
+      "name": "Indian Institute of Foreign Trade",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "score": 62.36,
+      "parameters": {
+        "TLR": 80.36,
+        "RPC": 32.8,
+        "GO": 87.48,
+        "OI": 66.49,
+        "PERCEPTION": 42.58
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0102.pdf",
+      "slugs": [
+        "iift-delhi"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 16,
+      "nirfInstituteId": "IR-M-U-0456",
+      "name": "Indian Institute of Technology Madras",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "score": 61.73,
+      "parameters": {
+        "TLR": 70.39,
+        "RPC": 47.93,
+        "GO": 75.1,
+        "OI": 60.43,
+        "PERCEPTION": 51.74
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0456.pdf",
+      "slugs": [
+        "doms-iit-madras"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is IIT Madras; its MBA is run by the Department of Management Studies."
+    },
+    {
+      "rank": 17,
+      "nirfInstituteId": "IR-M-S-8904",
+      "name": "Indian Institute of Management Ranchi",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "score": 61.27,
+      "parameters": {
+        "TLR": 70.89,
+        "RPC": 39.65,
+        "GO": 89.45,
+        "OI": 71.42,
+        "PERCEPTION": 30.82
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8904.pdf",
+      "slugs": [
+        "iim-ranchi"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 18,
+      "nirfInstituteId": "IR-M-U-0560",
+      "name": "Indian Institute of Technology Roorkee",
+      "city": "Roorkee",
+      "state": "Uttarakhand",
+      "score": 61.21,
+      "parameters": {
+        "TLR": 68.08,
+        "RPC": 59.0,
+        "GO": 71.09,
+        "OI": 62.16,
+        "PERCEPTION": 26.5
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0560.pdf",
+      "slugs": [
+        "doms-iit-roorkee"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is IIT Roorkee; its MBA is run by the Department of Management Studies."
+    },
+    {
+      "rank": 19,
+      "nirfInstituteId": "IR-M-U-0573",
+      "name": "Indian Institute of Technology Kharagpur",
+      "city": "Kharagpur",
+      "state": "West Bengal",
+      "score": 61.03,
+      "parameters": {
+        "TLR": 50.1,
+        "RPC": 63.68,
+        "GO": 87.88,
+        "OI": 55.17,
+        "PERCEPTION": 37.88
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0573.pdf",
+      "slugs": [
+        "vgsom-iit-kharagpur"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is IIT Kharagpur; its MBA is run by the Vinod Gupta School of Management."
+    },
+    {
+      "rank": 20,
+      "nirfInstituteId": "IR-M-I-1044",
+      "name": "S. P. Jain Institute of Management and Research",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "score": 60.97,
+      "parameters": {
+        "TLR": 78.86,
+        "RPC": 26.6,
+        "GO": 98.65,
+        "OI": 68.9,
+        "PERCEPTION": 27.07
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1044.pdf",
+      "slugs": [
+        "spjimr-mumbai",
+        "spjimr"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 21,
+      "nirfInstituteId": "IR-M-N-10",
+      "name": "SVKM`s Narsee Monjee Institute of Management Studies",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "score": 60.96,
+      "parameters": {
+        "TLR": 78.42,
+        "RPC": 29.96,
+        "GO": 92.39,
+        "OI": 76.71,
+        "PERCEPTION": 22.95
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-N-10.pdf",
+      "slugs": [
+        "nmims-mumbai"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is the whole NMIMS university, not the School of Business Management alone."
+    },
+    {
+      "rank": 22,
+      "nirfInstituteId": "IR-M-S-8942",
+      "name": "Indian Institute of Management Udaipur",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "score": 60.93,
+      "parameters": {
+        "TLR": 79.21,
+        "RPC": 33.95,
+        "GO": 88.69,
+        "OI": 72.05,
+        "PERCEPTION": 20.39
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8942.pdf",
+      "slugs": [
+        "iim-udaipur"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 23,
+      "nirfInstituteId": "IR-M-S-8967",
+      "name": "Indian Institute of Management Kashipur",
+      "city": "Kashipur",
+      "state": "Uttarakhand",
+      "score": 60.82,
+      "parameters": {
+        "TLR": 67.95,
+        "RPC": 40.39,
+        "GO": 89.06,
+        "OI": 74.47,
+        "PERCEPTION": 30.56
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8967.pdf",
+      "slugs": [
+        "iim-kashipur"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 24,
+      "nirfInstituteId": "IR-M-S-8937",
+      "name": "Indian Institute of Management Shillong",
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "score": 60.49,
+      "parameters": {
+        "TLR": 74.68,
+        "RPC": 28.33,
+        "GO": 94.96,
+        "OI": 74.09,
+        "PERCEPTION": 31.83
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8937.pdf",
+      "slugs": [
+        "iim-shillong"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 25,
+      "nirfInstituteId": "IR-M-U-0108",
+      "name": "Jamia Millia Islamia",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "score": 60.32,
+      "parameters": {
+        "TLR": 65.45,
+        "RPC": 48.39,
+        "GO": 81.46,
+        "OI": 83.65,
+        "PERCEPTION": 15.14
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0108.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 26,
+      "nirfInstituteId": "IR-M-U-1007",
+      "name": "Indian Institute of Management Visakhapatnam",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "score": 59.2,
+      "parameters": {
+        "TLR": 80.81,
+        "RPC": 22.51,
+        "GO": 86.1,
+        "OI": 70.53,
+        "PERCEPTION": 39.37
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-1007.pdf",
+      "slugs": [
+        "iim-visakhapatnam"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 27,
+      "nirfInstituteId": "IR-M-S-8948",
+      "name": "Indian Institute of Management Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "score": 57.67,
+      "parameters": {
+        "TLR": 60.97,
+        "RPC": 29.09,
+        "GO": 87.47,
+        "OI": 69.74,
+        "PERCEPTION": 61.89
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-8948.pdf",
+      "slugs": [
+        "iim-tiruchirappalli"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 28,
+      "nirfInstituteId": "IR-M-U-0436",
+      "name": "Amrita Vishwa Vidyapeetham",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "score": 57.4,
+      "parameters": {
+        "TLR": 64.11,
+        "RPC": 41.4,
+        "GO": 73.51,
+        "OI": 75.5,
+        "PERCEPTION": 34.97
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0436.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 29,
+      "nirfInstituteId": "IR-M-U-0497",
+      "name": "Amity University",
+      "city": "Gautam Budh Nagar",
+      "state": "Uttar Pradesh",
+      "score": 57.23,
+      "parameters": {
+        "TLR": 70.39,
+        "RPC": 54.11,
+        "GO": 58.85,
+        "OI": 67.49,
+        "PERCEPTION": 13.62
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0497.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 29,
+      "nirfInstituteId": "IR-M-I-1075",
+      "name": "Indian Institute of Technology Kanpur",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "score": 57.23,
+      "parameters": {
+        "TLR": 66.9,
+        "RPC": 44.97,
+        "GO": 77.9,
+        "OI": 48.81,
+        "PERCEPTION": 32.08
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1075.pdf",
+      "slugs": [
+        "ime-iit-kanpur"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is IIT Kanpur; its MBA is run by the Department of Management Sciences."
+    },
+    {
+      "rank": 31,
+      "nirfInstituteId": "IR-M-S-15962",
+      "name": "Indian Institute of Management Nagpur",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "score": 56.94,
+      "parameters": {
+        "TLR": 71.57,
+        "RPC": 27.17,
+        "GO": 86.55,
+        "OI": 70.33,
+        "PERCEPTION": 29.78
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-15962.pdf",
+      "slugs": [
+        "iim-nagpur"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 32,
+      "nirfInstituteId": "IR-M-S-14875",
+      "name": "MICA",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "score": 56.62,
+      "parameters": {
+        "TLR": 70.52,
+        "RPC": 38.08,
+        "GO": 84.36,
+        "OI": 68.13,
+        "PERCEPTION": 3.6
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-14875.pdf",
+      "slugs": [
+        "mica-ahmedabad"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 33,
+      "nirfInstituteId": "IR-M-U-1006",
+      "name": "Indian Institute of Management Bodh Gaya",
+      "city": "Gaya",
+      "state": "Bihar",
+      "score": 56.27,
+      "parameters": {
+        "TLR": 75.08,
+        "RPC": 25.8,
+        "GO": 84.73,
+        "OI": 69.59,
+        "PERCEPTION": 21.05
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-1006.pdf",
+      "slugs": [
+        "iim-bodh-gaya"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 34,
+      "nirfInstituteId": "IR-M-N-16",
+      "name": "Great Lakes Institute of Management",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "score": 56.15,
+      "parameters": {
+        "TLR": 78.3,
+        "RPC": 22.05,
+        "GO": 81.85,
+        "OI": 73.36,
+        "PERCEPTION": 23.25
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-N-16.pdf",
+      "slugs": [
+        "great-lakes-chennai"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 35,
+      "nirfInstituteId": "IR-M-S-394",
+      "name": "Institute of Management Technology",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "score": 56.03,
+      "parameters": {
+        "TLR": 76.46,
+        "RPC": 32.51,
+        "GO": 80.64,
+        "OI": 63.76,
+        "PERCEPTION": 8.25
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-394.pdf",
+      "slugs": [
+        "imt-ghaziabad"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 36,
+      "nirfInstituteId": "IR-M-U-0747",
+      "name": "Chandigarh University",
+      "city": "Mohali",
+      "state": "Punjab",
+      "score": 55.71,
+      "parameters": {
+        "TLR": 75.3,
+        "RPC": 30.03,
+        "GO": 70.22,
+        "OI": 80.58,
+        "PERCEPTION": 20.06
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0747.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 37,
+      "nirfInstituteId": "IR-M-S-87",
+      "name": "Goa Institute of Management",
+      "city": "Sanquelim",
+      "state": "Goa",
+      "score": 55.67,
+      "parameters": {
+        "TLR": 75.11,
+        "RPC": 25.94,
+        "GO": 84.41,
+        "OI": 71.65,
+        "PERCEPTION": 13.23
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-87.pdf",
+      "slugs": [
+        "gim-goa"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 38,
+      "nirfInstituteId": "IR-M-U-0379",
+      "name": "Lovely Professional University",
+      "city": "Phagwara",
+      "state": "Punjab",
+      "score": 55.49,
+      "parameters": {
+        "TLR": 73.49,
+        "RPC": 38.97,
+        "GO": 62.87,
+        "OI": 75.19,
+        "PERCEPTION": 16.61
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0379.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 39,
+      "nirfInstituteId": "IR-M-U-0012",
+      "name": "ICFAI Foundation for Higher Education, Hyderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "score": 55.31,
+      "parameters": {
+        "TLR": 75.59,
+        "RPC": 26.77,
+        "GO": 75.96,
+        "OI": 76.06,
+        "PERCEPTION": 18.02
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0012.pdf",
+      "slugs": [
+        "ibs-hyderabad"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is ICFAI Foundation for Higher Education; IBS Hyderabad is its business school."
+    },
+    {
+      "rank": 40,
+      "nirfInstituteId": "IR-M-I-1064",
+      "name": "International Management Institute",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "score": 54.89,
+      "parameters": {
+        "TLR": 72.25,
+        "RPC": 26.29,
+        "GO": 87.23,
+        "OI": 69.58,
+        "PERCEPTION": 9.12
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1064.pdf",
+      "slugs": [
+        "imi-delhi"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 41,
+      "nirfInstituteId": "IR-M-U-0564",
+      "name": "UPES",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "score": 54.82,
+      "parameters": {
+        "TLR": 73.29,
+        "RPC": 32.94,
+        "GO": 67.39,
+        "OI": 65.68,
+        "PERCEPTION": 28.99
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0564.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 42,
+      "nirfInstituteId": "IR-M-U-1004",
+      "name": "Indian Institute of Management Jammu (IIMJ)",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "score": 54.64,
+      "parameters": {
+        "TLR": 73.73,
+        "RPC": 16.68,
+        "GO": 86.87,
+        "OI": 73.31,
+        "PERCEPTION": 28.18
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-1004.pdf",
+      "slugs": [
+        "iim-jammu"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 43,
+      "nirfInstituteId": "IR-M-U-0715",
+      "name": "XIM University",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "score": 54.49,
+      "parameters": {
+        "TLR": 73.86,
+        "RPC": 21.36,
+        "GO": 91.24,
+        "OI": 55.04,
+        "PERCEPTION": 21.69
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0715.pdf",
+      "slugs": [
+        "xim-bhubaneswar"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is XIM University; XIMB is its business school."
+    },
+    {
+      "rank": 44,
+      "nirfInstituteId": "IR-M-I-1480",
+      "name": "Thapar Institute of Engineering and Technology (Deemed-to-be-university)",
+      "city": "Patiala",
+      "state": "Punjab",
+      "score": 53.26,
+      "parameters": {
+        "TLR": 66.13,
+        "RPC": 42.28,
+        "GO": 63.22,
+        "OI": 72.33,
+        "PERCEPTION": 8.69
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1480.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 45,
+      "nirfInstituteId": "IR-M-S-3283",
+      "name": "Jaipuria Institute of Management",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "score": 53.23,
+      "parameters": {
+        "TLR": 67.35,
+        "RPC": 28.22,
+        "GO": 76.47,
+        "OI": 67.15,
+        "PERCEPTION": 25.35
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-3283.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 46,
+      "nirfInstituteId": "IR-M-U-0205",
+      "name": "Indian Institute of Technology (Indian School of Mines) Dhanbad",
+      "city": "Dhanbad",
+      "state": "Jharkhand",
+      "score": 52.78,
+      "parameters": {
+        "TLR": 70.67,
+        "RPC": 41.31,
+        "GO": 55.53,
+        "OI": 63.79,
+        "PERCEPTION": 16.96
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0205.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 47,
+      "nirfInstituteId": "IR-M-S-16881",
+      "name": "Indian Institute of Management Amritsar",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "score": 52.57,
+      "parameters": {
+        "TLR": 67.83,
+        "RPC": 18.63,
+        "GO": 87.86,
+        "OI": 67.99,
+        "PERCEPTION": 22.63
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-16881.pdf",
+      "slugs": [
+        "iim-amritsar"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 48,
+      "nirfInstituteId": "IR-M-U-0500",
+      "name": "Banaras Hindu University",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "score": 52.26,
+      "parameters": {
+        "TLR": 62.18,
+        "RPC": 29.5,
+        "GO": 81.82,
+        "OI": 56.41,
+        "PERCEPTION": 27.63
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0500.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 49,
+      "nirfInstituteId": "IR-M-S-92",
+      "name": "Institute of Rural Management Anand (IRMA)",
+      "city": "Anand",
+      "state": "Gujarat",
+      "score": 51.54,
+      "parameters": {
+        "TLR": 65.29,
+        "RPC": 22.36,
+        "GO": 87.73,
+        "OI": 64.13,
+        "PERCEPTION": 12.84
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-92.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 50,
+      "nirfInstituteId": "IR-M-S-6",
+      "name": "Indian Institute of Management Sambalpur",
+      "city": "Sambalpur",
+      "state": "Odisha",
+      "score": 51.47,
+      "parameters": {
+        "TLR": 64.06,
+        "RPC": 18.02,
+        "GO": 81.32,
+        "OI": 75.56,
+        "PERCEPTION": 30.31
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-6.pdf",
+      "slugs": [
+        "iim-sambalpur"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 51,
+      "nirfInstituteId": "IR-M-U-0467",
+      "name": "National Institute of Technology Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "score": 51.4,
+      "parameters": {
+        "TLR": 54.19,
+        "RPC": 39.84,
+        "GO": 71.84,
+        "OI": 61.66,
+        "PERCEPTION": 26.5
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0467.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 52,
+      "nirfInstituteId": "IR-M-S-17295",
+      "name": "Great Lakes Institute of Management",
+      "city": "Gurgaon",
+      "state": "Haryana",
+      "score": 51.35,
+      "parameters": {
+        "TLR": 76.53,
+        "RPC": 18.83,
+        "GO": 72.51,
+        "OI": 79.25,
+        "PERCEPTION": 3.1
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-17295.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 53,
+      "nirfInstituteId": "IR-M-I-1066",
+      "name": "Fore School of Management",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "score": 51.08,
+      "parameters": {
+        "TLR": 70.42,
+        "RPC": 17.93,
+        "GO": 85.12,
+        "OI": 62.4,
+        "PERCEPTION": 13.23
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1066.pdf",
+      "slugs": [
+        "fore-delhi"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 54,
+      "nirfInstituteId": "IR-M-U-0373",
+      "name": "Chitkara University",
+      "city": "Rajpura",
+      "state": "Punjab",
+      "score": 51.02,
+      "parameters": {
+        "TLR": 71.22,
+        "RPC": 33.81,
+        "GO": 57.3,
+        "OI": 75.06,
+        "PERCEPTION": 5.52
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0373.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 55,
+      "nirfInstituteId": "IR-M-U-0146",
+      "name": "Nirma University",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "score": 51.01,
+      "parameters": {
+        "TLR": 64.09,
+        "RPC": 27.69,
+        "GO": 80.98,
+        "OI": 63.98,
+        "PERCEPTION": 8.69
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0146.pdf",
+      "slugs": [
+        "nirma-ahmedabad"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is Nirma University; its MBA is run by the Institute of Management."
+    },
+    {
+      "rank": 56,
+      "nirfInstituteId": "IR-M-I-1408",
+      "name": "International Management Institute, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "score": 50.97,
+      "parameters": {
+        "TLR": 63.64,
+        "RPC": 30.94,
+        "GO": 79.3,
+        "OI": 66.28,
+        "PERCEPTION": 1.06
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1408.pdf",
+      "slugs": [
+        "imi-kolkata"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 57,
+      "nirfInstituteId": "IR-M-S-15911",
+      "name": "Indian Institute of Management Sirmaur",
+      "city": "Sirmaur",
+      "state": "Himachal Pradesh",
+      "score": 50.92,
+      "parameters": {
+        "TLR": 66.29,
+        "RPC": 18.15,
+        "GO": 83.61,
+        "OI": 72.67,
+        "PERCEPTION": 15.88
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-15911.pdf",
+      "slugs": [
+        "iim-sirmaur"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 58,
+      "nirfInstituteId": "IR-M-S-156",
+      "name": "T. A. Pai Management Institute, Manipal",
+      "city": "Manipal",
+      "state": "Karnataka",
+      "score": 50.78,
+      "parameters": {
+        "TLR": 60.1,
+        "RPC": 25.9,
+        "GO": 81.91,
+        "OI": 70.48,
+        "PERCEPTION": 15.51
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-156.pdf",
+      "slugs": [
+        "tapmi-manipal"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 59,
+      "nirfInstituteId": "IR-M-U-0555",
+      "name": "Graphic Era University",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "score": 50.59,
+      "parameters": {
+        "TLR": 69.16,
+        "RPC": 27.41,
+        "GO": 59.0,
+        "OI": 71.68,
+        "PERCEPTION": 26.5
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0555.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 60,
+      "nirfInstituteId": "IR-M-U-0217",
+      "name": "Christ University",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "score": 50.56,
+      "parameters": {
+        "TLR": 61.48,
+        "RPC": 22.09,
+        "GO": 69.9,
+        "OI": 72.45,
+        "PERCEPTION": 42.58
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0217.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 61,
+      "nirfInstituteId": "IR-M-I-1124",
+      "name": "International Management Institute, Bhubaneswar",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "score": 50.38,
+      "parameters": {
+        "TLR": 72.06,
+        "RPC": 16.72,
+        "GO": 78.94,
+        "OI": 76.91,
+        "PERCEPTION": 2.6
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1124.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 62,
+      "nirfInstituteId": "IR-M-U-0363",
+      "name": "Siksha `O` Anusandhan",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "score": 49.69,
+      "parameters": {
+        "TLR": 70.66,
+        "RPC": 19.77,
+        "GO": 69.03,
+        "OI": 75.46,
+        "PERCEPTION": 12.04
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0363.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 63,
+      "nirfInstituteId": "IR-M-C-56616",
+      "name": "K J Somaiya Institute of Management Studies and Research",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "score": 49.66,
+      "parameters": {
+        "TLR": 68.84,
+        "RPC": 23.02,
+        "GO": 72.59,
+        "OI": 66.72,
+        "PERCEPTION": 9.12
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-C-56616.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 64,
+      "nirfInstituteId": "IR-M-S-354",
+      "name": "Birla Institute of Management Technology",
+      "city": "Greater Noida",
+      "state": "Uttar Pradesh",
+      "score": 49.44,
+      "parameters": {
+        "TLR": 67.23,
+        "RPC": 18.69,
+        "GO": 80.54,
+        "OI": 65.89,
+        "PERCEPTION": 9.55
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-354.pdf",
+      "slugs": [
+        "bimtech-greater-noida"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 65,
+      "nirfInstituteId": "IR-M-U-0099",
+      "name": "Guru Gobind Singh Indraprastha University",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "score": 49.4,
+      "parameters": {
+        "TLR": 60.92,
+        "RPC": 32.16,
+        "GO": 73.02,
+        "OI": 54.04,
+        "PERCEPTION": 14.76
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0099.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 66,
+      "nirfInstituteId": "IR-M-S-331",
+      "name": "Loyola Institute of Business Administration",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "score": 49.26,
+      "parameters": {
+        "TLR": 69.63,
+        "RPC": 15.81,
+        "GO": 72.6,
+        "OI": 61.76,
+        "PERCEPTION": 29.25
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-331.pdf",
+      "slugs": [
+        "liba-chennai"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 67,
+      "nirfInstituteId": "IR-M-U-0356",
+      "name": "Kalinga Institute of Industrial Technology",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "score": 49.24,
+      "parameters": {
+        "TLR": 79.12,
+        "RPC": 22.29,
+        "GO": 51.75,
+        "OI": 77.22,
+        "PERCEPTION": 7.36
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0356.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 68,
+      "nirfInstituteId": "IR-M-U-0410",
+      "name": "Malaviya National Institute of Technology",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "score": 49.14,
+      "parameters": {
+        "TLR": 48.9,
+        "RPC": 57.63,
+        "GO": 55.61,
+        "OI": 57.51,
+        "PERCEPTION": 3.1
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0410.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 69,
+      "nirfInstituteId": "IR-M-U-0439",
+      "name": "Anna University",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "score": 48.92,
+      "parameters": {
+        "TLR": 53.37,
+        "RPC": 39.59,
+        "GO": 63.23,
+        "OI": 45.31,
+        "PERCEPTION": 38.52
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0439.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 70,
+      "nirfInstituteId": "IR-M-U-0496",
+      "name": "Aligarh Muslim University",
+      "city": "Aligarh",
+      "state": "Uttar Pradesh",
+      "score": 48.68,
+      "parameters": {
+        "TLR": 54.24,
+        "RPC": 40.29,
+        "GO": 68.52,
+        "OI": 53.44,
+        "PERCEPTION": 12.84
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0496.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 71,
+      "nirfInstituteId": "IR-M-U-0213",
+      "name": "Alliance University",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "score": 48.38,
+      "parameters": {
+        "TLR": 78.59,
+        "RPC": 9.03,
+        "GO": 67.19,
+        "OI": 74.92,
+        "PERCEPTION": 11.64
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0213.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 72,
+      "nirfInstituteId": "IR-M-S-419",
+      "name": "Jaipuria Institute of Management, Lucknow",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "score": 48.32,
+      "parameters": {
+        "TLR": 71.51,
+        "RPC": 12.81,
+        "GO": 72.36,
+        "OI": 60.82,
+        "PERCEPTION": 24.76
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-419.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 73,
+      "nirfInstituteId": "IR-M-U-0749",
+      "name": "Manipal University, Jaipur",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "score": 48.1,
+      "parameters": {
+        "TLR": 66.15,
+        "RPC": 24.92,
+        "GO": 68.06,
+        "OI": 69.07,
+        "PERCEPTION": 2.6
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0749.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 74,
+      "nirfInstituteId": "IR-M-I-1441",
+      "name": "Saveetha Institute of Medical and Technical Sciences",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "score": 47.92,
+      "parameters": {
+        "TLR": 67.57,
+        "RPC": 30.84,
+        "GO": 51.62,
+        "OI": 77.73,
+        "PERCEPTION": 3.1
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1441.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 75,
+      "nirfInstituteId": "IR-M-S-309",
+      "name": "Jaipuria Institute of Management",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "score": 47.56,
+      "parameters": {
+        "TLR": 71.33,
+        "RPC": 13.88,
+        "GO": 74.4,
+        "OI": 56.82,
+        "PERCEPTION": 14.38
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-309.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 76,
+      "nirfInstituteId": "IR-M-U-0263",
+      "name": "National Institute of Technology Calicut",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "score": 47.55,
+      "parameters": {
+        "TLR": 67.49,
+        "RPC": 24.68,
+        "GO": 66.03,
+        "OI": 54.08,
+        "PERCEPTION": 12.84
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0263.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 77,
+      "nirfInstituteId": "IR-M-U-0223",
+      "name": "Jain University, Bangalore",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "score": 47.47,
+      "parameters": {
+        "TLR": 72.0,
+        "RPC": 11.96,
+        "GO": 70.81,
+        "OI": 68.4,
+        "PERCEPTION": 12.84
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0223.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 78,
+      "nirfInstituteId": "IR-M-U-0107",
+      "name": "Jamia Hamdard",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "score": 47.39,
+      "parameters": {
+        "TLR": 67.8,
+        "RPC": 17.57,
+        "GO": 70.05,
+        "OI": 74.13,
+        "PERCEPTION": 3.6
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0107.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 79,
+      "nirfInstituteId": "IR-M-U-0020",
+      "name": "Koneru Lakshmaiah Education Foundation University (K L College of Engineering)",
+      "city": "Vaddeswaram",
+      "state": "Andhra Pradesh",
+      "score": 47.27,
+      "parameters": {
+        "TLR": 70.68,
+        "RPC": 26.18,
+        "GO": 54.41,
+        "OI": 70.35,
+        "PERCEPTION": 3.1
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0020.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 80,
+      "nirfInstituteId": "IR-M-C-37013",
+      "name": "PSG College of Technology",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "score": 47.13,
+      "parameters": {
+        "TLR": 60.45,
+        "RPC": 11.27,
+        "GO": 76.6,
+        "OI": 57.88,
+        "PERCEPTION": 45.02
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-C-37013.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 81,
+      "nirfInstituteId": "IR-M-U-0253",
+      "name": "Cochin University of Science and Technology",
+      "city": "Cochin",
+      "state": "Kerala",
+      "score": 47.08,
+      "parameters": {
+        "TLR": 70.94,
+        "RPC": 19.37,
+        "GO": 66.27,
+        "OI": 58.71,
+        "PERCEPTION": 8.69
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0253.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 82,
+      "nirfInstituteId": "IR-M-C-36557",
+      "name": "Thiagarajar School of Management",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "score": 47.02,
+      "parameters": {
+        "TLR": 66.9,
+        "RPC": 24.31,
+        "GO": 64.38,
+        "OI": 47.67,
+        "PERCEPTION": 20.06
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-C-36557.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 83,
+      "nirfInstituteId": "IR-M-U-0735",
+      "name": "BML Munjal University",
+      "city": "Gurgaon",
+      "state": "Haryana",
+      "score": 46.67,
+      "parameters": {
+        "TLR": 70.47,
+        "RPC": 14.53,
+        "GO": 66.98,
+        "OI": 74.64,
+        "PERCEPTION": 3.1
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0735.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 84,
+      "nirfInstituteId": "IR-M-S-19472",
+      "name": "Prin. L.N. Welingkar Institute of Management Development and Research (PGDM)",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "score": 46.53,
+      "parameters": {
+        "TLR": 67.48,
+        "RPC": 10.7,
+        "GO": 81.8,
+        "OI": 60.71,
+        "PERCEPTION": 6.45
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-19472.pdf",
+      "slugs": [
+        "welingkar-mumbai"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 85,
+      "nirfInstituteId": "IR-M-U-0267",
+      "name": "Atal Bihari Vajpayee Indian Institute of Information Technology and Management",
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "score": 46.47,
+      "parameters": {
+        "TLR": 62.24,
+        "RPC": 23.46,
+        "GO": 71.8,
+        "OI": 52.78,
+        "PERCEPTION": 11.23
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0267.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 86,
+      "nirfInstituteId": "IR-M-U-0498",
+      "name": "Babasaheb Bhimrao Ambedkar University",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "score": 46.42,
+      "parameters": {
+        "TLR": 62.44,
+        "RPC": 11.05,
+        "GO": 78.23,
+        "OI": 82.67,
+        "PERCEPTION": 4.57
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0498.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 87,
+      "nirfInstituteId": "IR-M-S-782",
+      "name": "Jagan Institute of Management Studies Technical Campus",
+      "city": "Delhi",
+      "state": "Delhi",
+      "score": 46.38,
+      "parameters": {
+        "TLR": 66.04,
+        "RPC": 8.36,
+        "GO": 78.75,
+        "OI": 70.66,
+        "PERCEPTION": 12.44
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-782.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 88,
+      "nirfInstituteId": "IR-M-C-32887",
+      "name": "New Delhi Institute of Management",
+      "city": "Delhi",
+      "state": "Delhi",
+      "score": 46.29,
+      "parameters": {
+        "TLR": 70.21,
+        "RPC": 3.47,
+        "GO": 79.1,
+        "OI": 72.49,
+        "PERCEPTION": 11.23
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-C-32887.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 89,
+      "nirfInstituteId": "IR-M-U-0147",
+      "name": "Pandit Deendayal Energy University",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "score": 45.39,
+      "parameters": {
+        "TLR": 60.14,
+        "RPC": 26.68,
+        "GO": 75.31,
+        "OI": 40.8,
+        "PERCEPTION": 2.09
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0147.pdf",
+      "slugs": [
+        "pdeu-som-gandhinagar"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is Pandit Deendayal Energy University; its MBA is run by the School of Management."
+    },
+    {
+      "rank": 90,
+      "nirfInstituteId": "IR-M-U-0202",
+      "name": "Birla Institute of Technology",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "score": 45.0,
+      "parameters": {
+        "TLR": 61.75,
+        "RPC": 23.08,
+        "GO": 64.18,
+        "OI": 54.84,
+        "PERCEPTION": 12.44
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0202.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 91,
+      "nirfInstituteId": "IR-M-S-14565",
+      "name": "National Institute of Bank Management",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "score": 44.85,
+      "parameters": {
+        "TLR": 64.45,
+        "RPC": 8.17,
+        "GO": 85.01,
+        "OI": 58.5,
+        "PERCEPTION": 2.09
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-14565.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 92,
+      "nirfInstituteId": "IR-M-U-0078",
+      "name": "Panjab University",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "score": 44.7,
+      "parameters": {
+        "TLR": 48.21,
+        "RPC": 29.8,
+        "GO": 69.61,
+        "OI": 55.78,
+        "PERCEPTION": 18.02
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0078.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 93,
+      "nirfInstituteId": "IR-M-S-164",
+      "name": "Rajagiri Business School",
+      "city": "Cochin",
+      "state": "Kerala",
+      "score": 44.33,
+      "parameters": {
+        "TLR": 65.55,
+        "RPC": 20.92,
+        "GO": 59.14,
+        "OI": 56.91,
+        "PERCEPTION": 8.69
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-164.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 94,
+      "nirfInstituteId": "IR-M-N-4",
+      "name": "Bharathidasan Institute of Management",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "score": 44.17,
+      "parameters": {
+        "TLR": 63.85,
+        "RPC": 0.69,
+        "GO": 82.36,
+        "OI": 48.63,
+        "PERCEPTION": 34.73
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-N-4.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 95,
+      "nirfInstituteId": "IR-M-U-0056",
+      "name": "Tezpur University",
+      "city": "Tezpur",
+      "state": "Assam",
+      "score": 43.48,
+      "parameters": {
+        "TLR": 63.73,
+        "RPC": 16.91,
+        "GO": 68.04,
+        "OI": 53.22,
+        "PERCEPTION": 3.6
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0056.pdf",
+      "slugs": [
+        "tezpur-university"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is Tezpur University; its MBA is run by the Department of Business Administration."
+    },
+    {
+      "rank": 96,
+      "nirfInstituteId": "IR-M-S-14553",
+      "name": "National Institute of Agricultural Extension Management",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "score": 43.17,
+      "parameters": {
+        "TLR": 69.3,
+        "RPC": 7.76,
+        "GO": 67.84,
+        "OI": 60.66,
+        "PERCEPTION": 4.09
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-S-14553.pdf",
+      "slugs": [
+        "manage-hyderabad"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 97,
+      "nirfInstituteId": "IR-M-I-1132",
+      "name": "Institute of Management Technology",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "score": 43.01,
+      "parameters": {
+        "TLR": 55.45,
+        "RPC": 13.61,
+        "GO": 75.76,
+        "OI": 61.83,
+        "PERCEPTION": 9.55
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1132.pdf",
+      "slugs": [
+        "imt-hyderabad"
+      ],
+      "match": "institute",
+      "matchNote": null
+    },
+    {
+      "rank": 98,
+      "nirfInstituteId": "IR-M-U-0643",
+      "name": "Galgotias University",
+      "city": "Gautam Budh Nagar",
+      "state": "Uttar Pradesh",
+      "score": 42.9,
+      "parameters": {
+        "TLR": 62.42,
+        "RPC": 14.99,
+        "GO": 64.51,
+        "OI": 65.12,
+        "PERCEPTION": 2.6
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0643.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    },
+    {
+      "rank": 99,
+      "nirfInstituteId": "IR-M-I-1238",
+      "name": "Krea University",
+      "city": "Sri City",
+      "state": "Andhra Pradesh",
+      "score": 42.82,
+      "parameters": {
+        "TLR": 69.73,
+        "RPC": 2.22,
+        "GO": 64.61,
+        "OI": 73.15,
+        "PERCEPTION": 9.98
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-I-1238.pdf",
+      "slugs": [
+        "ifmr-gsb-krea"
+      ],
+      "match": "parent",
+      "matchNote": "Ranked entity is Krea University; IFMR GSB is its business school."
+    },
+    {
+      "rank": 100,
+      "nirfInstituteId": "IR-M-U-0025",
+      "name": "National Institute of Technology Warangal",
+      "city": "Warangal",
+      "state": "Telangana",
+      "score": 42.63,
+      "parameters": {
+        "TLR": 63.7,
+        "RPC": 28.57,
+        "GO": 46.53,
+        "OI": 46.36,
+        "PERCEPTION": 9.98
+      },
+      "dataSubmittedPdf": "https://www.nirfindia.org/nirfpdfcdn/2024/pdf/Management/IR-M-U-0025.pdf",
+      "slugs": [],
+      "match": null,
+      "matchNote": null
+    }
+  ]
+}

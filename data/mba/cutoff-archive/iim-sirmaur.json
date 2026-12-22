@@ -1,0 +1,730 @@
+{
+  "slug": "iim-sirmaur",
+  "name": "Indian Institute of Management Sirmaur",
+  "note": "Minimum CAT percentiles for an MBA PI call at IIM Sirmaur, from its admission policies; IIM Sirmaur shortlists through the Common Admission Process (CAP), so these are the CAP minimums it published (gender-specific from 2026-28). Girls' supernumerary admissions (SAP) have separate, lower cut-offs noted per batch. These are eligibility minimums, not closing percentiles.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 93,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sirmaur - MBA Admission Policy 2021 (7th MBA batch, 2021-23), Table 1",
+        "url": "https://iimsirmaur.ac.in/uploadfile/file-187/upload-file-1871610976051.pdf",
+        "archiveUrl": "https://web.archive.org/web/20210507225626/https://iimsirmaur.ac.in/uploadfile/file-187/upload-file-1871610976051.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "IIM Sirmaur shall have the same shortlisting criteria as that of all other nine participating IIMs for CAP-2021 (Except for Supernumerary seats for Girl students). ... Table 1: Minimum percentile for shortlisting the candidates for PI | Criteria → Quantitative Aptitude (QA) Percentile (>=) | Data Interpretation and Logical Reasoning (DI & LR) Percentile (>=) | Verbal & Reading Comprehension (VRC) Percentile (>=) | Total (Overall) (>=) | Category ↓ | General 70 70 70 93 | EWS 50 50 50 74 | NC-OBC 50 50 50 74 | SC 35 35 35 54 | ST 27 27 27 40 | DAP 27 27 27 40"
+      },
+      "notes": "CAP 2021 common minimums. Supernumerary seats for girl students are handled separately."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sirmaur - MBA Admission Policy (Batch 2022-24), Table 1",
+        "url": "https://iimsirmaur.ac.in/uploadfile/file-290/upload-file-2901642676408.pdf",
+        "archiveUrl": "https://web.archive.org/web/20220320084322/https://iimsirmaur.ac.in/uploadfile/file-290/upload-file-2901642676408.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "IIM Sirmaur shall have the same shortlisting criteria as that of all other nine participating IIMs for CAP-2022 (Except for Supernumerary seats for Girl students). ... Table 1: Minimum percentile for shortlisting the candidates for PI | Criteria → Quantitative Aptitude (QA) Percentile (>=) | Data Interpretation and Logical Reasoning (DI & LR) Percentile (>=) | Verbal & Reading Comprehension (VRC) Percentile (>=) | Total (Overall) (>=) | Category ↓ | General >=70 >=70 >=70 >=92 | EWS >=40 >=40 >=40 >=70 | NC-OBC >=45 >=45 >=45 >=74 | SC >=35 >=35 >=35 >=54 | ST >=32.5 >=25 >=25 >=40 | DAP >=32.5 >=25 >=25 >=40"
+      },
+      "notes": "CAP 2022 common minimums (table columns QA, DILR, VRC, Total). IIM Sirmaur's Supernumerary Admission Process (SAP-2022) for girl students had its own policy."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sirmaur - Admission Process for MBA 2023-25 Batch, Table 1",
+        "url": "https://iimsirmaur.ac.in/sites/default/files/announcement/MBA_Admission_Policy_2023-25.pdf",
+        "archiveUrl": "https://web.archive.org/web/20221126145541/https://iimsirmaur.ac.in/sites/default/files/announcement/MBA_Admission_Policy_2023-25.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Criteria for shortlisting the candidates for PI process | Category | Cut-off Percentiles | Verbal & Reading Comprehension (VARC) | Data Interpretation & Logical Reasoning (DI LR) | Quantitative Aptitude (QA) | Total Percentile | General 70 70 70 92 | EWS 40 40 40 70 | NC-OBC 45 45 45 74 | SC 35 35 35 54 | ST 25 25 32.5 40 | DAP 25 25 32.5 40"
+      },
+      "notes": "Same table on the May 2023 corrected PDF and the MBA admissions page (Mar 2023). The final CAP 2023 common criteria (cap2023.iimu.ac.in) had ST/DAP DILR 32 instead of 25. Girls' supernumerary seats had a separate SAP-2023 policy."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 94,
+          "varc": 73,
+          "dilr": 73,
+          "qa": 73
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 44,
+          "dilr": 44,
+          "qa": 44
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sirmaur - Admission Policy MBA 2024-26 (flagship MBA admission policy page), Table 1",
+        "url": "https://iimsirmaur.ac.in/flagship-mba-admission-policy-0",
+        "archiveUrl": "https://web.archive.org/web/20240424020204/https://iimsirmaur.ac.in/flagship-mba-admission-policy-0",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Criteria for Phase 1 shortlisting | CAP-2024 Total Cut-off Percentiles & Sectional Cut-off Percentiles for PI Shortlisting | Candidate category | Verbal & Reading Comprehension(VARC) | Data Interpretation & Logical Reasoning (DI LR) | Quantitative Aptitude (QA) | Overall Percentile | General 73 73 73 94 | EWS 50 50 50 77 | NC-OBC 50 50 50 77 | SC 44 44 44 60 | ST 25 25 30 40 | DAP 25 25 30 40"
+      },
+      "notes": "Final CAP 2024 cut-offs (10 participating IIMs). The February 2024 version of the 2024-26 policy page (www.iimsirmaur.ac.in/admission-policy-mba-2024-26) still printed the provisional table General 92/70, EWS 70/40, NC-OBC 74/45, SC 54/35, ST and DAP 40."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 81,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 81,
+          "varc": 52,
+          "dilr": 52,
+          "qa": 52
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 66,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sirmaur - Admission Policy MBA AY 2025-27 (flagship MBA admission policy page), Table 1",
+        "url": "https://iimsirmaur.ac.in/flagship-mba-admission-policy-0",
+        "archiveUrl": "https://web.archive.org/web/20250422214910/https://iimsirmaur.ac.in/flagship-mba-admission-policy-0",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Criteria for Phase 1 shortlisting | CAP-2024 Total Cut-off Percentiles & Sectional Cut-off Percentiles for PI Shortlisting | Candidate Category | Verbal & Reading Comprehension (VARC) | Data Interpretation & Logical Reasoning (DI LR) | Quantitative Aptitude (QA) | Overall Percentile | General 75 75 75 95 | EWS 55 55 55 81 | NC-OBC 52 52 52 81 | SC 45 45 45 66 | ST 25 25 30 42 | DAP 25 25 30 42"
+      },
+      "notes": "Page is for AY 2025-27 / CAT 2024 although the table caption still says 'CAP-2024'; values equal the CAP 2025 common cut-off (8 IIMs, cap2025.iimbg.ac.in). IIM Sirmaur's separate supernumerary (girls) SAP 2025-27 policy (iimsirmaur.ac.in/admission-policy-mba-2025-27) listed lower cut-offs (General 80/65, EWS 70/40, NC-OBC 55/45, SC 40/30, ST and DAP 35/25)."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Male",
+          "overall": 90,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Female",
+          "overall": 85,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "gender": "Male",
+          "overall": 75,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "gender": "Female",
+          "overall": 70,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": "Male",
+          "overall": 75,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": "Female",
+          "overall": 70,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "gender": "Male",
+          "overall": 60,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "gender": "Female",
+          "overall": 55,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "gender": "Male",
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "gender": "Female",
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "gender": "Male",
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "gender": "Female",
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "gender": "Male",
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "gender": "Female",
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": "Male",
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": "Female",
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "gender": "Male",
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "gender": "Female",
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "gender": "Male",
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "gender": "Female",
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), 'MBA (CAP 2026) Cut Off' table",
+        "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+        "archiveUrl": "https://web.archive.org/web/20260808220102/https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "MBA (CAP 2026) Cut Off | Male | Female | VARC | DILR | QA | Overall | VARC | DILR | QA | Overall | General 65 65 65 90 65 65 65 85 | EWS 50 50 50 75 50 50 50 70 | NC OBC 45 45 45 75 45 45 45 70 | SC 40 40 40 60 40 40 40 55 | ST 25 30 30 38 25 30 30 35 | PwD 25 30 30 38 25 30 30 35"
+      },
+      "notes": "Same records as data/mba/programs/iim-sirmaur.json. The live URL now shows the 2027-29 policy; the archived copy is the 2026-28 one. No Transgender rows published."
+    }
+  ]
+}

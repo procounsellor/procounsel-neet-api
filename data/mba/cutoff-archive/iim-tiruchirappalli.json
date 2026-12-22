@@ -1,0 +1,619 @@
+{
+  "slug": "iim-tiruchirappalli",
+  "name": "Indian Institute of Management Tiruchirappalli",
+  "note": "'Minimum performance expected from candidates to be shortlisted for the PI' (CAT percentiles) from IIM Tiruchirappalli's PGPM (MBA) admission policy page for each batch; 2021-23 to 2025-27 via the Common Admission Process (CAP), 2026-28 via JAP 2026. The page states that 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition for being shortlisted'.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 93,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 27,
+          "dilr": 27,
+          "qa": 27,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Tiruchirappalli - PGPM admission criteria page, 'Admission Policy: PGPM 2021-23 Batch', A. Criteria for shortlisting for PI",
+        "url": "https://www.iimtrichy.ac.in/pgpm-admin-criteria",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Admission Policy: PGPM 2021-23 Batch ... A. Criteria for shortlisting candidates for PI: ... The table below indicates the minimum performance expected from candidates to be shortlisted for the PI. [Quantitative Aptitude (Section 1) / DILR (Section 2) / VRC (Section 3) / Total (Overall Percentile)] General 70 70 70 93 / EWS 50 50 50 74 / NC-OBC 50 50 50 74 / SC 35 35 35 54 / ST 27 27 27 40 / DAP 27 27 27 40",
+        "archiveUrl": "https://web.archive.org/web/20210224230426/https://www.iimtrichy.ac.in/pgpm-admin-criteria"
+      },
+      "notes": "CAP 2021, coordinated by IIM Raipur."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Tiruchirappalli - PGPM admission criteria page, 'Admission Policy: PGPM 2022-24 Batch', A. Criteria for shortlisting for PI",
+        "url": "https://www.iimtrichy.ac.in/pgpm-admin-criteria",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Admission Policy: PGPM 2022-24 Batch ... A. Criteria for shortlisting candidates for PI: ... [Total Percentile / Verbal & Reading Comprehension / DILR / Quantitative Aptitude] General >=92 >=70 >=70 >=70 / EWS >=70 >=40 >=40 >=40 / NC-OBC >=74 >=45 >=45 >=45 / SC >=54 >=35 >=35 >=35 / ST >=40 >=25 >=25 >=32.5 / DAP >=40 >=25 >=25 >=32.5",
+        "archiveUrl": "https://web.archive.org/web/20220524152808/https://www.iimtrichy.ac.in/pgpm-admin-criteria"
+      },
+      "notes": "CAP 2022, coordinated by IIM Tiruchirappalli. An earlier capture of the same 2022-24 page (1 Dec 2021, before CAT 2021 results) still showed the previous year's table (General 70s/93 ...); the post-results table is recorded."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 92,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 74,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 54,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 32,
+          "qa": 32.5,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Tiruchirappalli - PGPM admission criteria page, 'Admission Policy: PGPM 2023-25 Batch', A. Criteria for shortlisting for PI",
+        "url": "https://www.iimtrichy.ac.in/pgpm-admin-criteria",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Admission Policy: PGPM 2023-25 Batch ... The table below indicates the minimum performance expected from candidates to be shortlisted for the PI 2023 process. [Overall Percentile / VARC / DILR / QA] General 92 70 70 70 / EWS 70 40 40 40 / NC-OBC 74 45 45 45 / SC 54 35 35 35 / ST 40 25 32 32.5 / DAP 40 25 32 32.5",
+        "archiveUrl": "https://web.archive.org/web/20230203064936/https://www.iimtrichy.ac.in/pgpm-admin-criteria"
+      },
+      "notes": "CAP 2023, coordinated by IIM Udaipur."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 94,
+          "varc": 73,
+          "dilr": 73,
+          "qa": 73
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 77,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 44,
+          "dilr": 44,
+          "qa": 44
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Tiruchirappalli - PGPM admission criteria page, 'MBA Admission Policy: PGPM 2024-26 Batch', A. Criteria for shortlisting candidates for PI",
+        "url": "https://www.iimtrichy.ac.in/pgpm-admin-criteria",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "MBA ADMISSION POLICY: PGPM 2024-26 BATCH ... A. CRITERIA FOR SHORTLISTING CANDIDATES FOR PERSONAL INTERVIEW (PI): ... [Category / VARC / DILR / QA / Total Percentile] General 73 73 73 94 / EWS 50 50 50 77 / NC-OBC 50 50 50 77 / SC 44 44 44 60 / ST 25 25 30 40 / DAP 25 25 30 40",
+        "archiveUrl": "https://web.archive.org/web/20240713222713/https://www.iimtrichy.ac.in/pgpm-admin-criteria"
+      },
+      "notes": "CAP 2024, coordinated by IIM Kashipur. (Archive captures of this page from Oct 2023 and Jun 2024 hold only a site 'please wait' verification page; the July 2024 capture is used.)"
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 81,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 81,
+          "varc": 52,
+          "dilr": 52,
+          "qa": 52
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 66,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "notes": "single DAP (PwD) row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Tiruchirappalli - PGPM admission criteria page, 'MBA Admission Policy: PGPM 2025-27 Batch', A. Criteria for shortlisting for PI & WAT",
+        "url": "https://www.iimtrichy.ac.in/pgpm-admin-criteria",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "MBA ADMISSION POLICY: PGPM 2025-27 BATCH ... A. Criteria for shortlisting for PI & WAT ... [CATEGORY / VARC / DILR / QA / TOTAL (Overall Percentile)] GEN 75 75 75 95 / EWS 55 55 55 81 / NC-OBC 52 52 52 81 / SC 45 45 45 66 / ST 25 25 30 42 / DAP (PwD) 25 25 30 42",
+        "archiveUrl": "https://web.archive.org/web/20250513222924/https://www.iimtrichy.ac.in/pgpm-admin-criteria"
+      },
+      "notes": "CAP 2025, coordinated by IIM Bodh Gaya."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95.25,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 89,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 88.5,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 44,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+        "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+        "year": 2025,
+        "retrievedAt": "2026-12-19",
+        "quote": "A. Criteria for Shortlisting for PI & WAT ... minimum performance required for candidates to be shortlisted for the PI ... GEN 75 75 75 95.25 / EWS 60 60 60 89 / NC-OBC 60 60 60 88.5 / SC 45 45 45 75 / ST 25 25 25 44 / DAP (PwD) 25 25 25 30 [columns: VARC, DILR, QA, Total (Overall Percentile)]"
+      },
+      "notes": "Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45). Copied from data/mba/programs/iim-tiruchirappalli.json (same values, source and quote). Recorded: IIM Tiruchirappalli's own (higher) PI-shortlisting minimums; the lower JAP 2026 registration minimums are only listed in these notes."
+    }
+  ]
+}

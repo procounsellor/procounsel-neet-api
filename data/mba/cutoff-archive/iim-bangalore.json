@@ -1,0 +1,657 @@
+{
+  "slug": "iim-bangalore",
+  "name": "Indian Institute of Management Bangalore",
+  "note": "First-shortlist CAT percentile cut-offs IIMB says it applied for each batch (sections VARC, DILR, QA and aggregate), printed in its admission procedure for the following batch or in a procedure revised after CAT results. IIMB: 'The scores of those called for interviews were higher.' www.iimb.ac.in returns HTTP 403 to plain curl, so older documents were read from Internet Archive copies.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "applied_cutoff",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bangalore - Admission Process for IIMB PGP 2022-24 Batch, Table 1: For the batch of 2021-23 based on CAT 2020",
+        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admission-process-2022_Sep%2022_2021.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "The percentile cut-off scores applied to CAT 2020 as part of the admission process are shown in Table 1. ... Table 1:For the batch of 2021-23 based on CAT 2020 Minimum Percentile requirements for the 1st shortlist* General 80 75 75 85 / NC-OBC 70 65 65 75 / EWS 70 65 65 75 / SC 65 60 60 70 / ST 55 55 55 65 / PWD 50 50 50 60 (Section 1 VARC, Section 2 DILR, Section 3 QA, Aggregate) * These are cut-offs used for preparing the first short-list. The scores of those called for interviews were higher.",
+        "archiveUrl": "https://web.archive.org/web/20220103142112/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admission-process-2022_Sep%2022_2021.pdf"
+      },
+      "notes": "IIMB prints the cut-offs it applied to the previous CAT in its next admission procedure; footnote: '* These are cut-offs used for preparing the first short-list. The scores of those called for interviews were higher.' A positive raw score in every CAT section was also required. Taken from the 2022-24 procedure (September 2021)."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "applied_cutoff",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bangalore - Admission Process for IIMB PGP 2023-25 Batch, Table 1: For the batch of 2022-24 based on CAT 2021",
+        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admission-process-2023.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1:For the batch of 2022-24 based on CAT 2021 Minimum Percentile requirements for the 1st shortlist* General 80 75 75 85 / NC-OBC 70 65 65 75 / EWS 70 65 65 75 / SC 65 60 60 70 / ST 55 55 55 65 / PWD 50 50 50 60 (Section 1 VARC, Section 2 DILR, Section 3 QA, Aggregate) * These are cut-offs used for preparing the first short-list. The scores of those called for interviews were higher.",
+        "archiveUrl": "https://web.archive.org/web/20221130035501/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admission-process-2023.pdf"
+      },
+      "notes": "IIMB prints the cut-offs it applied to the previous CAT in its next admission procedure; footnote: '* These are cut-offs used for preparing the first short-list. The scores of those called for interviews were higher.' A positive raw score in every CAT section was also required. Taken from the 2023-25 procedure (capture of 30 Nov 2022). Its running text says the table shows cut-offs 'applied to CAT 2022', but the table heading reads 'For the batch of 2022-24 based on CAT 2021'; the heading is followed here."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "applied_cutoff",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bangalore - Admission Process for IIMB PGP 2024-26 Batch, Table 1: Cut-offs for the batch of 2023-25, based on CAT 2022",
+        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2024-Admission-process.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "The percentile cut-off scores for admission, applied to CAT 2022, are shown in Table 1. ... Table 1:Cut-offs for the batch of 2023-25, based on CAT 2022 Minimum Percentile requirements for the 1st shortlist* General 80 80 80 85 / NC-OBC 70 70 70 75 / EWS 70 70 70 75 / SC 60 60 60 70 / ST 55 55 55 65 / PWD 50 50 50 60 (Section 1 VARC, Section 2 DILR, Section 3 QA, Aggregate) * These are cut-offs used for preparing the first short-list. The scores of those called for interviews were higher.",
+        "archiveUrl": "https://web.archive.org/web/20240224034437/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2024-Admission-process.pdf"
+      },
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "IIM Bangalore - Admission Process for IIMB PGP 2023-25 Batch (revised 16 Jan 2023), Table 1: For the batch of 2023-25 based on CAT 2022",
+          "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissionprocess2023_Jan16_2023.pdf",
+          "year": 2022,
+          "retrievedAt": "2026-12-22",
+          "quote": "The percentile cut-off scores applied to CAT 2022 as part of the admission process are shown in Table 1. ... Table 1:For the batch of 2023-25 based on CAT 2022 General 80 80 80 85 / NC-OBC 70 70 70 75 / EWS 70 70 70 75 / SC 60 60 60 70 / ST 55 55 55 65 / PWD 50 50 50 60 (Section 1 VARC, Section 2 DILR, Section 3 QA, Aggregate)",
+          "archiveUrl": "https://web.archive.org/web/20240630014309/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissionprocess2023_Jan16_2023.pdf"
+        }
+      ],
+      "notes": "IIMB prints the cut-offs it applied to the previous CAT in its next admission procedure; footnote: '* These are cut-offs used for preparing the first short-list. The scores of those called for interviews were higher.' A positive raw score in every CAT section was also required. Taken from the 2024-26 procedure; the revised 2023-25 procedure of 16 Jan 2023 prints the same table."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "applied_cutoff",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bangalore - PGP (MBA) 2025-27 Admission Procedure, Annexure I: Cut-offs for the batch of 2024-26, based on CAT 2023",
+        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2025-admissions-process_0.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "The percentile cut-off scores for admission, applied to CAT 2023, are shown in Table 1 in Annexure I. ... ANNEXURE I Cut-offs for the batch of 2024-26, based on CAT 2023 Minimum Percentile requirements for the first shortlist* General 80 80 80 85 / NC-OBC 70 70 70 75 / EWS 70 70 70 75 / SC 60 60 60 70 / ST 55 55 55 65 / PWD 50 50 50 60 (Section 1 VARC, Section 2 DILR, Section 3 QA, Aggregate) * These are cut-offs used for preparing the first shortlist. The scores of those called for interviews were higher.",
+        "archiveUrl": "https://web.archive.org/web/20241104135641/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2025-admissions-process_0.pdf"
+      },
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "IIM Bangalore - Admission Process for IIMB PGP 2024-26 Batch (revised), Table 1: Cut-offs for the batch of 2024-26, based on CAT 2023",
+          "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-Admission-process-2024.pdf",
+          "year": 2023,
+          "retrievedAt": "2026-12-22",
+          "quote": "The percentile cut-off scores for admission, applied to CAT 2023, are shown in Table 1. ... Table 1:Cut-offs for the batch of 2024-26, based on CAT 2023 General 80 80 80 85 / NC-OBC 70 70 70 75 / EWS 70 70 70 75 / SC 60 60 60 70 / ST 55 55 55 65 / PWD 50 50 50 60 (Section 1 VARC, Section 2 DILR, Section 3 QA, Aggregate)",
+          "archiveUrl": "https://web.archive.org/web/20240722000728/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-Admission-process-2024.pdf"
+        }
+      ],
+      "notes": "IIMB prints the cut-offs it applied to the previous CAT in its next admission procedure; footnote: '* These are cut-offs used for preparing the first short-list. The scores of those called for interviews were higher.' A positive raw score in every CAT section was also required. Taken from the 2025-27 procedure; the revised 2024-26 procedure (capture of July 2024) prints the same table."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "applied_cutoff",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bangalore - PGP (MBA) 2026-28 Admission Procedure, Annexure I: Cut-offs for the batch of 2025-27, based on CAT 2024",
+        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2026%20admissions%20process.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "The percentile cut-off scores for admission, applied to CAT 2024, are shown in Table 1 in Annexure I. ... ANNEXURE I Cut-offs for the batch of 2025-27, based on CAT 2024 Minimum Percentile requirements for the first shortlist* General 80 75 75 85 / NC-OBC 70 65 65 75 / EWS 70 65 65 75 / SC 65 60 60 70 / ST 55 55 55 65 / PWD 50 50 50 60 (Section 1 VARC, Section 2 DILR, Section 3 QA, Aggregate) * These are cut-offs used for preparing the first shortlist. The scores of those called for interviews were higher.",
+        "archiveUrl": "https://web.archive.org/web/20251125161434/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2026%20admissions%20process.pdf"
+      },
+      "notes": "IIMB prints the cut-offs it applied to the previous CAT in its next admission procedure; footnote: '* These are cut-offs used for preparing the first short-list. The scores of those called for interviews were higher.' A positive raw score in every CAT section was also required. Taken from the 2026-28 procedure (capture of 25 Nov 2025)."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "applied_cutoff",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Single 'PWD' row in the table, applied to every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
+        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-19",
+        "quote": "General 80 75 75 85 / NC-OBC 70 65 65 75 / EWS 70 65 65 75 / SC 65 60 60 70 / ST 55 55 55 65 / PWD 50 50 50 60 (VARC, DILR, QA, Aggregate)"
+      },
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "IIM Bangalore - PGP (MBA) 2026-28 Admission Procedure (revised), Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
+          "url": "https://www.iimb.ac.in/sites/default/files/inline-files/admissions-process-PGP-2026.pdf",
+          "year": 2025,
+          "retrievedAt": "2026-12-22",
+          "quote": "The percentile cut-off scores for admission, applied to CAT 2025, are shown in Table 1 in Annexure I. ... ANNEXURE I Cut-offs for the batch of 2026-28, based on CAT 2025 General 80 75 75 85 / NC-OBC 70 65 65 75 / EWS 70 65 65 75 / SC 65 60 60 70 / ST 55 55 55 65 / PWD 50 50 50 60 (Section 1 VARC, Section 2 DILR, Section 3 QA, Aggregate)",
+          "archiveUrl": "https://web.archive.org/web/20260211180513/https://www.iimb.ac.in/sites/default/files/inline-files/admissions-process-PGP-2026.pdf"
+        }
+      ],
+      "notes": "IIMB prints the cut-offs it applied to the previous CAT in its next admission procedure; footnote: '* These are cut-offs used for preparing the first short-list. The scores of those called for interviews were higher.' A positive raw score in every CAT section was also required. Source and quote reused from data/mba/programs/iim-bangalore.json (2027-29 procedure, Annexure I). The 2026-28 procedure as revised after CAT 2025 (capture of 11 Feb 2026) prints the same table."
+    }
+  ]
+}

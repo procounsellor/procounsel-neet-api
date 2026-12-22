@@ -1,0 +1,624 @@
+{
+  "slug": "iim-visakhapatnam",
+  "name": "Indian Institute of Management Visakhapatnam",
+  "note": "Minimum CAT percentiles (overall and sectional) for IIM Visakhapatnam's Phase 1 first shortlist for the PGP (MBA), from its admission-process document for each batch. IIM Visakhapatnam runs its own process (not a CAP participant in these years). The documents state these are not admission cut-offs, which 'could be much higher'.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2021-23 (V7), Table-1",
+        "url": "https://iimv.ac.in/images/PGP2021-23_Admissions_Process_V7.pdf",
+        "archiveUrl": "https://web.archive.org/web/20210929011248/https://iimv.ac.in/images/PGP2021-23_Admissions_Process_V7.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table-1: First Shortlist -for the PGP batch of 2021-23 based on CAT 2020 Minimum Percentile Requirements for the first shortlist (CAT - 2020) * Category SEC 1(VARC) SEC 2 (DILR) SEC 3 (QA) Aggregate General 80 80 80 85 EWS 70 70 70 75 NC - OBC 70 70 70 75 SC 50 50 50 55 ST 30 30 30 40 PwD 30 30 30 40 *These cut-offs are not for admission offers, but only for Phase 1 shortlist. The cut-offs for admission offer could be much higher."
+      },
+      "notes": "Phase 1 first-shortlist minimums; a positive raw score in all CAT sections is also required. Same table in the earlier V6_1 version (captured Mar 2021)."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 70,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2022-24, Table-1",
+        "url": "https://www.iimv.ac.in/images/IIM_Visakhapatnam_PGP_2022-24_Admissions_Process.pdf",
+        "archiveUrl": "https://web.archive.org/web/20220509183645/https://www.iimv.ac.in/images/IIM_Visakhapatnam_PGP_2022-24_Admissions_Process.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table-1: First Shortlist -for the PGP batch of 2022-24 based on CAT 2021 | Category | Sec 1 (VARC) Sec 2 (DILR) Sec 3 (QA) Overall General 70 70 70 80 EWS 63 63 63 70 NC-OBC 63 63 63 70 SC 40 40 40 45 ST 30 30 30 35 PwD 30 30 30 35 *These cut-offs are not for admission offers, but only for Phase 1 shortlist. The cut-offs for admission offer could be much higher."
+      },
+      "notes": "Phase 1 first-shortlist minimums; a positive raw score in all CAT sections is also required. The Table-1 values are an image in the PDF; quote transcribed from the rendered page."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 72,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 72,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 35,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Visakhapatnam - Admission Process for Post Graduate Programme for the Batch of 2023-25, Table 1",
+        "url": "https://iimv.ac.in/uploads/Admissions_Process_PGP_2023-25.pdf",
+        "archiveUrl": "https://web.archive.org/web/20230109102313/https://iimv.ac.in/uploads/Admissions_Process_PGP_2023-25.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: First Shortlist -for the PGP batch of 2023-25 based on CAT 2022 Minimum Percentile Requirements for the first shortlist (CAT - 2022) * Category Sec 1 (VARC) Sec 2 (DILR) Sec 3 (QA) Overall Un-reserved 70 70 70 80 EWS 63 63 63 72 NC-OBC 63 63 63 72 SC 40 40 40 45 ST 30 30 30 35 PwD 30 30 30 35 *These cut-offs are not for admission offers, but only for Phase 1 shortlist. The cut-offs for admission offer could be much higher."
+      },
+      "notes": "Phase 1 first-shortlist minimums; a positive raw score in all CAT sections is also required. 'Un-reserved' stored as General. Same table in the April 2023 revision (Admissions-Process-PGP-2023-25-april9th.pdf)."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 82,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 72,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 72,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 50,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Visakhapatnam - PGP Admission Process & Criteria (batch 2024-26), Table 1",
+        "url": "https://www.iimv.ac.in/admission/view/pgp-adms-adm-prcs-crtra",
+        "archiveUrl": "https://web.archive.org/web/20240313230231/https://www.iimv.ac.in/admission/view/pgp-adms-adm-prcs-crtra",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: First Shortlist -for the PGP batch of 2024-26 based on CAT 2023 Minimum Percentile Requirements for the first shortlist (CAT – 2023) * Category Sec 1 (VARC) Sec 2 (DILR) Sec 3 (QA) Overall Un-reserved 70 70 70 82 EWS 63 63 63 72 NC-OBC 63 63 63 72 SC 40 40 40 50 ST 30 30 30 40 PwD 30 30 30 40 *These cut-offs are not for admission offers, but only for Phase 1 shortlist. The cut-offs for admission offer could be much higher."
+      },
+      "notes": "Phase 1 first-shortlist minimums; a positive raw score in all CAT sections is also required. 'Un-reserved' stored as General."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 82,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 72,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 72,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 50,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Visakhapatnam - PGP Admission Process & Criteria (batch 2025-27), Table 1",
+        "url": "https://www.iimv.ac.in/program/pgp-adms-adm-prcs-crtra",
+        "archiveUrl": "https://web.archive.org/web/20250212051204/https://www.iimv.ac.in/program/pgp-adms-adm-prcs-crtra",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: First Shortlist -for the PGP batch of 2025-27 based on CAT 2024 Minimum Percentile Requirements for the first shortlist (CAT – 2024) * Category Sec 1 (VARC) Sec 2 (DILR) Sec 3 (QA) Overall Un-reserved 70 70 70 82 EWS 63 63 63 72 NC-OBC 63 63 63 72 SC 40 40 40 50 ST 30 30 30 40 PwD 30 30 30 40 *These cut-offs are not for admission offers, but only for Phase 1 shortlist. The cut-offs for admission offer could be much higher."
+      },
+      "notes": "Phase 1 first-shortlist minimums; a positive raw score in all CAT sections is also required. 'Un-reserved' stored as General. Same table as 2024-26."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 82,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 72,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 72,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 50,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+        "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: First Shortlist -for the PGP batch of 2026-28 based on CAT 2025 Minimum Percentile Requirements for the first shortlist (CAT – 2025) * Category | Sec 1 (VARC) | Sec 2 (DILR) | Sec 3 (QA) | Overall | General 70 70 70 82 | EWS 63 63 63 72 | NC-OBC 63 63 63 72 | SC 40 40 40 50 | ST 30 30 30 40 | PwD 30 30 30 40 | *These cut-offs are not for admission offers, but only for Phase 1 shortlist. The cut-offs for admission offer could be much higher."
+      },
+      "notes": "Phase 1 first-shortlist minimums; a positive raw score in all CAT sections is also required. Same records as data/mba/programs/iim-visakhapatnam.json."
+    }
+  ]
+}

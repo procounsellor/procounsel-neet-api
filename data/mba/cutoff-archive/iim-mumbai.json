@@ -1,0 +1,335 @@
+{
+  "slug": "iim-mumbai",
+  "name": "Indian Institute of Management Mumbai",
+  "note": "Stage I minimum sectional and overall CAT percentiles from IIM Mumbai's MBA admission policy. They are minimums to be considered for the PI shortlist; the policy says actual cut-offs may be much higher. NITIE (IIM Mumbai's name before 2023) published no CAT percentile minimums for its PGDIM, so the 2021-23 to 2023-25 batches are missing.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "missing",
+      "missingReason": "Before becoming IIM Mumbai (2023) the institute was NITIE, whose CAT-based general programme was the PGDIM (Post Graduate Diploma in Industrial Management; PGDSM also took CAT, PGDIE took GATE). NITIE published no CAT percentile minimums for the 2021-23 intake: the admission-2021 and Admission-2021-Portal pages (nitie.ac.in, archived 2020-11 to 2021-05) give only eligibility and process; the PGDIM-PGDSM Admission Brochure 2021 PDF (nitie.ac.in/sites/default/files/PGDIM-PGDSM-Admission-Brochure-2021_0.pdf, archived 20210619153948, and the Admission-2021-Portal copy archived 20211018003103) is truncated at 1 MiB in the Internet Archive and cannot be opened. CDX of nitie.ac.in checked 2026-12-22."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "missing",
+      "missingReason": "Before becoming IIM Mumbai (2023) the institute was NITIE, whose CAT-based general programme was the PGDIM (Post Graduate Diploma in Industrial Management; PGDSM also took CAT, PGDIE took GATE). The PGDIM Brochure 2022 (nitie.ac.in/sites/default/files/PGDIM_Brochure_2022.pdf, archived 20211128102724) states only 'aggregate 60% marks ... with a valid CAT score for PGDIM' and 'shortlisting' then PI, with no percentile table; the admission-2022 page (archived 2021-11 to 2022-03) has no cut-offs either. Checked 2026-12-22."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "missing",
+      "missingReason": "Before becoming IIM Mumbai (2023) the institute was NITIE, whose CAT-based general programme was the PGDIM (Post Graduate Diploma in Industrial Management; PGDSM also took CAT, PGDIE took GATE). The PGDIM Admission Prospectus 2023 (nitie.ac.in/storage/uploads/admissions/adm-2023/IM-Admission-Prospectus-2023.pdf, archived 20230306224605, image-only, admissions pages 20-22 read visually), its corrigendum (pgdim-corrigendum.pdf) and the admission-2023 page (archived 2023-02-01) give eligibility (60% aggregate, valid CAT score) and a 'CAT Qualification - Shortlisting - Personal Interviews' flow but no CAT percentile minimums. Checked 2026-12-22."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "notes": "Row printed as 'OPEN'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Mumbai - Admission Policy for the MBA Programmes (Batch 2024-26), Table 1",
+        "url": "https://www.iimmumbai.ac.in/storage/uploads/admissions/adm-2024/MBA-IIM-Mumbai.pdf",
+        "archiveUrl": "https://web.archive.org/web/20240914190051/https://www.iimmumbai.ac.in/storage/uploads/admissions/adm-2024/MBA-IIM-Mumbai.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum requirements of CAT percentiles for Stage I / Category | Section I VARC | Section II DILR | Section III QA | Overall Percentile / OPEN ≥80 ≥80 ≥75 ≥85 / NC-OBC ≥70 ≥65 ≥65 ≥75 / EWS ≥70 ≥65 ≥65 ≥75 / SC ≥65 ≥60 ≥60 ≥70 / ST ≥55 ≥55 ≥55 ≥65 / PwD ≥45 ≥45 ≥45 ≥55"
+      },
+      "notes": "First admission policy issued as IIM Mumbai; Table 1 is for the MBA (separate policies exist for MBA-OSCM and MBA-SM)."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "notes": "Row printed as 'OPEN'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2025-2027), Table 1",
+        "url": "https://iimmumbai.ac.in/admission-2025/assets/admission-policy-2025-MBA.pdf",
+        "archiveUrl": "https://web.archive.org/web/20241214061720/https://iimmumbai.ac.in/admission-2025/assets/admission-policy-2025-MBA.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum requirements of CAT percentiles for Stage I / Category | Section I VARC | Section II DILR | Section III QA | Overall Percentile / OPEN ≥80 ≥80 ≥75 ≥85 / NC-OBC ≥70 ≥65 ≥65 ≥75 / EWS ≥70 ≥65 ≥65 ≥75 / SC ≥65 ≥60 ≥60 ≥70 / ST ≥55 ≥55 ≥55 ≥65 / PwD ≥45 ≥45 ≥45 ≥55"
+      }
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "notes": "Row printed as 'OPEN'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028), Table 1",
+        "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+        "archiveUrl": "https://web.archive.org/web/20260225182531/https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum requirements of CAT percentiles for Stage I / Category | Section I VARC | Section II DILR | Section III QA | Overall Percentile / OPEN ≥80 ≥80 ≥75 ≥85 / NC-OBC ≥70 ≥65 ≥65 ≥75 / EWS ≥70 ≥65 ≥65 ≥75 / SC ≥65 ≥60 ≥60 ≥70 / ST ≥55 ≥55 ≥55 ≥65 / PwD ≥45 ≥45 ≥45 ≥55"
+      }
+    }
+  ]
+}

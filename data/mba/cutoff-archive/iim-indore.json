@@ -1,0 +1,621 @@
+{
+  "slug": "iim-indore",
+  "name": "Indian Institute of Management Indore",
+  "note": "Stage-I sectional (QA, DILR, VARC) and overall CAT percentile cut-offs from IIM Indore's two-year PGP admissions procedure for each batch. Only applicants meeting them are considered for the PI shortlist; they are minimums, not closing percentiles.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Indore - Two-Year PGP Admissions Procedure PGP 2021-23 Batch (CAT 2020 applicants), Table 1",
+        "url": "https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2021-23-Batch.pdf",
+        "archiveUrl": "https://web.archive.org/web/20210518141612/https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2021-23-Batch.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: CAT 2020 Sectional and Overall Percentile Cut-offs / Category | QA | DILR | VARC | Overall / General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 45.00 45.00 45.00 50.00 / PwD 45.00 45.00 45.00 50.00"
+      }
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Indore - Two-Year PGP Admissions Procedure PGP 2022-24 Batch (CAT 2021 applicants), Table 1",
+        "url": "https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2022-24-Batch.pdf",
+        "archiveUrl": "https://web.archive.org/web/20220630195308/https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2022-24-Batch.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: CAT 2021 Sectional and Overall Percentile Cut-offs / Category | QA | DILR | VARC | Overall / General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 45.00 45.00 45.00 50.00 / PwD 45.00 45.00 45.00 50.00"
+      }
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Indore - Two-Year PGP Admission Procedure PGP 2023-25 Batch, Domestic (CAT 2022 applicants), Table 1",
+        "url": "https://www.iimidr.ac.in/wp-content/uploads/Admission-Procedure-PGP-2023-25-Batch-Domestic.pdf",
+        "archiveUrl": "https://web.archive.org/web/20230316110806/https://www.iimidr.ac.in/wp-content/uploads/Admission-Procedure-PGP-2023-25-Batch-Domestic.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: CAT 2022 Sectional and Overall Percentile Cut-offs / Category | QA | DILR | VARC | Overall / General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00"
+      }
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Indore - Two-Year PGP Admissions Procedure PGP 2024-26 Batch (CAT 2023 applicants), Table 1",
+        "url": "https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2024-26-Batch.pdf",
+        "archiveUrl": "https://web.archive.org/web/20240207180936/https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2024-26-Batch.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: CAT 2023 Sectional and Overall Percentile Cut-offs / Category | QA | DILR | VARC | Overall / General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00"
+      },
+      "notes": "A later upload, iimidr.ac.in/wp-content/uploads/2024/08/Admissions-Procedure-PGP-2024-26-Batch-3.pdf (archived 20250514105404), is byte-identical to this file."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Indore - Two-Year PGP Admissions Procedure PGP 2025-27 Batch (CAT 2024 applicants), Table 1",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2024/11/Admissions-Procedure-PGP-2025-27-Batch.pdf",
+        "archiveUrl": "https://web.archive.org/web/20250816024340/https://iimidr.ac.in/wp-content/uploads/2024/11/Admissions-Procedure-PGP-2025-27-Batch.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: CAT 2024 Sectional and Overall Percentile Cut-offs / Category | QA | DILR | VARC | Overall / General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00"
+      }
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "notes": "Single 'PwD' row in Table 1, applied to PwD candidates of every category."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Indore - Two-Year PGP Admissions Procedure PGP 2026-28 Batch (CAT 2025 applicants), Table 1",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
+        "archiveUrl": "https://web.archive.org/web/20260611003704/https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs / Category | QA | DILR | VARC | Overall / General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00"
+      },
+      "notes": "An earlier upload, iimidr.ac.in/wp-content/uploads/2025/11/Admission-Procedure-PGP-2026-28-Batch.pdf (archived 20251130145340), has the same Table 1."
+    }
+  ]
+}

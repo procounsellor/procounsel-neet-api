@@ -1,0 +1,660 @@
+{
+  "slug": "iim-ahmedabad",
+  "name": "Indian Institute of Management Ahmedabad",
+  "note": "Minimum CAT percentiles for IIMA's preliminary screening (overall and each section), as printed in its 'Shortlisting Criteria for PGP' document for each batch. They are minimums, not closing percentiles: the AWT-PI shortlist was then drawn by composite score within academic groups. Up to 2025-27 IIMA printed the Transgender group together with NC-OBC; for 2026-28 a note applies the NC-OBC cut-offs to Transgender candidates in the General category.",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'NC-OBC, Transgender': the same minimums apply to Transgender candidates."
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'PwD (ST)'."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ahmedabad - Shortlisting Criteria for PGP 2021-23 batch, Table 1: Minimum Cut-offs of CAT-2020 Percentile Ranks",
+        "url": "https://www.iima.ac.in/c/document_library/Shortlisting%20Criteria%20for%20PGP%202021-23%20batch.pdf",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI). ... Table 1: Minimum Cut-offs of CAT-2020 Percentile Ranks & Cut offs of GMAT scores ... Category (PVRC) (PDILR) (PQA) Overall (PT) General, EWS 70 70 70 80 / NC-OBC, Transgender 65 65 65 75 / SC 60 60 60 70 / ST 50 50 50 60 / PwD (General, EWS, NC-OBC, Transgender, SC) 60 60 60 70 / PwD (ST) 50 50 50 60",
+        "archiveUrl": "https://web.archive.org/web/20210116140128/https://www.iima.ac.in/c/document_library/Shortlisting%20Criteria%20for%20PGP%202021-23%20batch.pdf"
+      },
+      "notes": "From IIMA's 'Shortlisting Criteria' document for the batch, published after CAT results: 'Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI).' Table 1 is the preliminary-screening minimum; the AWT-PI shortlist then used composite scores per academic group, so the percentiles actually needed were higher. The same sectional minimum applies to each of VARC, DILR and QA."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'NC-OBC, Transgender': the same minimums apply to Transgender candidates."
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'PwD (ST)'."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ahmedabad - Shortlisting Criteria for PGP 2022-24 batch, Table 1: Minimum Cut-offs of CAT-2021 Percentile Ranks",
+        "url": "https://www.iima.ac.in/c/document_library/Shortlisting%20Criteria%20for%20PGP%202022-24%20batch.pdf",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI). ... Table 1: Minimum Cut-offs of CAT-2021 Percentile Ranks & Cut offs of GMAT scores ... Category (PVRC) (PDILR) (PQA) Overall (PT) General, EWS 70 70 70 80 / NC-OBC, Transgender 65 65 65 75 / SC 60 60 60 70 / ST 50 50 50 60 / PwD (General, EWS, NC-OBC, Transgender, SC) 60 60 60 70 / PwD (ST) 50 50 50 60",
+        "archiveUrl": "https://web.archive.org/web/20220420024229/https://www.iima.ac.in/c/document_library/Shortlisting%20Criteria%20for%20PGP%202022-24%20batch.pdf"
+      },
+      "notes": "From IIMA's 'Shortlisting Criteria' document for the batch, published after CAT results: 'Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI).' Table 1 is the preliminary-screening minimum; the AWT-PI shortlist then used composite scores per academic group, so the percentiles actually needed were higher. The same sectional minimum applies to each of VARC, DILR and QA."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'NC-OBC, Transgender': the same minimums apply to Transgender candidates."
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'PwD (ST)'."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ahmedabad - Shortlisting Criteria for PGP 2023-25 batch, Table 1: Minimum Cut-offs of CAT-2022 Percentile Ranks",
+        "url": "https://www.iima.ac.in/sites/default/files/2023-01/Shortlisting%20Criteria%20for%20PGP%202023-25%20batch.pdf",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI). ... Table 1: Minimum Cut-offs of CAT-2022 Percentile Ranks & Cut offs of GMAT scores ... Category (PVRC) (PDILR) (PQA) Overall (PT) General, EWS 70 70 70 80 / NC-OBC, Transgender 65 65 65 75 / SC 60 60 60 70 / ST 50 50 50 60 / PwD (General, EWS, NC-OBC, Transgender, SC) 60 60 60 70 / PwD (ST) 50 50 50 60",
+        "archiveUrl": "https://web.archive.org/web/20230424004747/https://www.iima.ac.in/sites/default/files/2023-01/Shortlisting%20Criteria%20for%20PGP%202023-25%20batch.pdf"
+      },
+      "notes": "From IIMA's 'Shortlisting Criteria' document for the batch, published after CAT results: 'Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI).' Table 1 is the preliminary-screening minimum; the AWT-PI shortlist then used composite scores per academic group, so the percentiles actually needed were higher. The same sectional minimum applies to each of VARC, DILR and QA."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'NC-OBC, Transgender': the same minimums apply to Transgender candidates."
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'PwD (ST)'."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ahmedabad - Shortlisting Criteria for PGP 2024-26 batch, Table 1: Minimum Cut-offs of CAT-2023 Percentile Ranks",
+        "url": "https://www.iima.ac.in/sites/default/files/2024-02/ShortlistingCriteria_PGP%202024-26%20Batch_Feb%202%2C%202024.pdf",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI). ... Table 1: Minimum Cut-offs of CAT-2023 Percentile Ranks & Cut offs of GMAT scores ... Category (PVRC) (PDILR) (PQA) Overall (PT) General, EWS 70 70 70 80 / NC-OBC, Transgender 65 65 65 75 / SC 60 60 60 70 / ST 50 50 50 60 / PwD (General, EWS, NC-OBC, Transgender, SC) 60 60 60 70 / PwD (ST) 50 50 50 60",
+        "archiveUrl": "https://web.archive.org/web/20240504141801/https://www.iima.ac.in/sites/default/files/2024-02/ShortlistingCriteria_PGP%202024-26%20Batch_Feb%202%2C%202024.pdf"
+      },
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "IIM Ahmedabad - Shortlisting Criteria for PGP 2024-26 Batch (January 2024 version), Table 1",
+          "url": "https://www.iima.ac.in/sites/default/files/2024-01/ShortlistingCriteria_PGP%202024-26%20Batch.pdf",
+          "year": 2023,
+          "retrievedAt": "2026-12-22",
+          "quote": "Table 1: Minimum Cut-offs of CAT-2023 Percentile Ranks & Cut offs of GMAT scores ... General, EWS 70 70 70 80 / NC-OBC, Transgender 65 65 65 75 / SC 60 60 60 70 / ST 50 50 50 60 / PwD (General, EWS, NC-OBC, Transgender, SC) 60 60 60 70 / PwD (ST) 50 50 50 60",
+          "archiveUrl": "https://web.archive.org/web/20240718175544/https://www.iima.ac.in/sites/default/files/2024-01/ShortlistingCriteria_PGP%202024-26%20Batch.pdf"
+        }
+      ],
+      "notes": "From IIMA's 'Shortlisting Criteria' document for the batch, published after CAT results: 'Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI).' Table 1 is the preliminary-screening minimum; the AWT-PI shortlist then used composite scores per academic group, so the percentiles actually needed were higher. The same sectional minimum applies to each of VARC, DILR and QA. The February 2, 2024 revision is cited; the January 2024 version has the same Table 1."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "notes": "Row printed as 'NC-OBC, Transgender': the same minimums apply to Transgender candidates."
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 70,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "notes": "Row printed as 'PwD (General, EWS, NC-OBC, Transgender, SC)'."
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "notes": "Row printed as 'PwD (ST)'."
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ahmedabad - Shortlisting Criteria for PGP 2025-27 Batch (updated January 9, 2025), Table 1: Minimum Cut-offs of CAT-2024 Percentile Ranks",
+        "url": "https://www.iima.ac.in/sites/default/files/2025-01/ShortlistingCriteria_PGP%202025-27%20Batch_Updated%20-%20Jan%2009%2C%202025.pdf",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI). ... Table 1: Minimum Cut-offs of CAT-2024 Percentile Ranks & Cut offs of GMAT scores ... Category (PVARC) (PDILR) (PQA) (PT) General, EWS 70 70 70 80 / NC-OBC/ Transgender 65 65 65 75 / SC 60 60 60 70 / ST 50 50 50 60 / PwD (in General/ EWS/ NC-OBC/ Transgender/ SC) 60 60 60 70 / PwD (in ST) 50 50 50 60",
+        "archiveUrl": "https://web.archive.org/web/20250218010554/https://www.iima.ac.in/sites/default/files/2025-01/ShortlistingCriteria_PGP%202025-27%20Batch_Updated%20-%20Jan%2009%2C%202025.pdf"
+      },
+      "notes": "From IIMA's 'Shortlisting Criteria' document for the batch, published after CAT results: 'Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI).' Table 1 is the preliminary-screening minimum; the AWT-PI shortlist then used composite scores per academic group, so the percentiles actually needed were higher. The same sectional minimum applies to each of VARC, DILR and QA."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 95,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 95,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "notes": "Row printed as 'General, EWS'."
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55
+        },
+        {
+          "category": "General",
+          "pwd": false,
+          "gender": "Transgender",
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80,
+          "notes": "'For Transgender candidates in the General Category, same cut-offs as NC-OBC will be applicable.'"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Ahmedabad - Shortlisting Criteria for PGP 2026-28 (January 9, 2026), Table 1: Minimum Cut-offs of CAT-2025 Percentile Ranks",
+        "url": "https://www.iima.ac.in/sites/default/files/2026-01/ShortlistingCriteria_PGP_2026-28_Jan%2009%2C%202026.pdf",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI). ... Table 1: Minimum Cut-offs of CAT-2025 Percentile Ranks & Cut offs of GMAT scores ... Non-PwD: Overall percentile rank (PT), Sectionwise percentile rank (PVARC, PDILR, PQA); PwD: Overall, Sectionwise ... General, EWS 95 85 85 75 / NC-OBC 90 80 80 70 / SC 85 75 75 65 / ST 75 65 65 55 ... Note: For Transgender candidates in the General Category, same cut-offs as NC-OBC will be applicable.",
+        "archiveUrl": "https://web.archive.org/web/20260119101713/https://www.iima.ac.in/sites/default/files/2026-01/ShortlistingCriteria_PGP_2026-28_Jan%2009%2C%202026.pdf"
+      },
+      "notes": "From IIMA's 'Shortlisting Criteria' document for the batch, published after CAT results: 'Candidates meeting the following minimum cut-offs have been called for Analytical Writing Test (AWT) & Personal Interview (PI).' Table 1 is the preliminary-screening minimum; the AWT-PI shortlist then used composite scores per academic group, so the percentiles actually needed were higher. The same sectional minimum applies to each of VARC, DILR and QA. From this batch the table gives separate PwD columns for each category instead of PwD rows."
+    }
+  ]
+}

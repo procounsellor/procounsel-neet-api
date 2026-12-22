@@ -1,0 +1,617 @@
+{
+  "slug": "iim-amritsar",
+  "name": "Indian Institute of Management Amritsar",
+  "note": "Minimum CAT percentiles (overall and sectional) for IIM Amritsar's first shortlist for the MBA, from the institute's own admission-process page for each batch. They are eligibility minimums, not closing percentiles. IIM Amritsar ran its own process (it is not listed among the CAP 2021-2026 participants).",
+  "batches": [
+    {
+      "batch": "2021-23",
+      "catYear": 2020,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Amritsar - Admission Process for the MBA batch of 2021-2023 (CAT 2020), Table 1",
+        "url": "https://iimamritsar.ac.in/p/admission",
+        "archiveUrl": "https://web.archive.org/web/20210125161525/https://iimamritsar.ac.in/p/admission",
+        "year": 2020,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Percentile Scores applicable to CAT2020 for the MBA batch of 2021-2023 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Section-1 | Section-2 | Section-3 | General 80 75 75 85 | Non Creamy Other Backward Classes (NC- OBC) 65 60 60 75 | Scheduled Castes (SC) 55 50 50 55 | Scheduled Tribes (ST) 35 35 35 40 | Persons with Disabilities(PwD) 35 35 35 40"
+      },
+      "notes": "First shortlist (Phase 1) minimums. Table columns are QA, DILR, VARC, Overall. Candidates also need a positive (greater than zero) raw score in all CAT sections. The 2021-23 table has no EWS row."
+    },
+    {
+      "batch": "2022-24",
+      "catYear": 2021,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Amritsar - Admission Process for the MBA batch of 2022-2024 (CAT 2021), Table 1",
+        "url": "https://iimamritsar.ac.in/p/admission",
+        "archiveUrl": "https://web.archive.org/web/20211210070646/https://iimamritsar.ac.in/p/admission",
+        "year": 2021,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Percentile Scores applicable to CAT2021 for the MBA batch of 2022-2024 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Section-1 | Section-2 | Section-3 | General 80 75 75 85 | EWS 80 75 75 85 | Non Creamy Other Backward Classes (NC-OBC) 65 60 60 75 | Scheduled Castes (SC) 55 50 50 55 | Scheduled Tribes (ST) 35 35 35 40 | Persons with Disabilities (PwD) 35 35 35 40"
+      },
+      "notes": "First shortlist (Phase 1) minimums. Table columns are QA, DILR, VARC, Overall. Candidates also need a positive (greater than zero) raw score in all CAT sections."
+    },
+    {
+      "batch": "2023-25",
+      "catYear": 2022,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Amritsar - Admission Process for the MBA batch of 2023-2025 (CAT 2022), Table 1",
+        "url": "https://iimamritsar.ac.in/p/admission",
+        "archiveUrl": "https://web.archive.org/web/20221204112747/https://iimamritsar.ac.in/p/admission",
+        "year": 2022,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Percentile Scores applicable to CAT2022 for the MBA batch of 2023-2025 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Section-1 | Section-2 | Section-3 | General 80 75 75 85 | EWS 80 75 75 85 | Non Creamy Other Backward Classes (NC-OBC) 65 60 60 75 | Scheduled Castes (SC) 55 50 50 55 | Scheduled Tribes (ST) 35 35 35 40 | Persons with Disabilities (PwD) 35 35 35 40"
+      },
+      "notes": "First shortlist (Phase 1) minimums; same table as 2022-24. Table columns are QA, DILR, VARC, Overall. Candidates also need a positive (greater than zero) raw score in all CAT sections."
+    },
+    {
+      "batch": "2024-26",
+      "catYear": 2023,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 88,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 88,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 78,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Amritsar - Admission Process for the MBA batch of 2024-2026 (CAT 2023), Table 1",
+        "url": "https://iimamritsar.ac.in/p/admission",
+        "archiveUrl": "https://web.archive.org/web/20240108181702/https://iimamritsar.ac.in/p/admission",
+        "year": 2023,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Percentile Scores applicable to CAT2023 for the MBA batch of2024-2026 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Section-1 | Section-2 | Section-3 | General 80 75 75 88 | EWS 80 75 75 88 | Non Creamy Other Backward Classes (NC-OBC) 65 60 60 78 | Scheduled Castes (SC) 55 50 50 55 | Scheduled Tribes (ST) 35 35 35 40 | Persons with Disabilities (PwD) 35 35 35 40"
+      },
+      "notes": "First shortlist (Phase 1) minimums. Table columns are QA, DILR, VARC, Overall. Candidates also need a positive (greater than zero) raw score in all CAT sections."
+    },
+    {
+      "batch": "2025-27",
+      "catYear": 2024,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 80,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 35,
+          "dilr": 35,
+          "qa": 35,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Amritsar - Admission Process for the MBA batch of 2025-2027 (CAT 2024), Table 1",
+        "url": "https://iimamritsar.ac.in/academics/mba/admission",
+        "archiveUrl": "https://web.archive.org/web/20250115022219/https://iimamritsar.ac.in/academics/mba/admission",
+        "year": 2024,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2025-2027 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Section-1 | Section-2 | Section-3 | General 80 75 75 90 | EWS 80 75 75 90 | Non Creamy Other Backward Classes (NC-OBC) 65 60 60 80 | Scheduled Castes (SC) 55 50 50 55 | Scheduled Tribes (ST) 35 35 35 40 | Persons with Disabilities (PwD) 35 35 35 40"
+      },
+      "notes": "First shortlist (Phase 1) minimums. Table columns are QA, DILR, VARC, Overall. Candidates also need a positive (greater than zero) raw score in all CAT sections."
+    },
+    {
+      "batch": "2026-28",
+      "catYear": 2025,
+      "status": "found",
+      "cutoffType": "published_minimum",
+      "records": [
+        {
+          "category": "General",
+          "pwd": false,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "EWS",
+          "pwd": false,
+          "overall": 90,
+          "varc": 77,
+          "dilr": 75,
+          "qa": 80
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": false,
+          "overall": 80,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 65
+        },
+        {
+          "category": "SC",
+          "pwd": false,
+          "overall": 55,
+          "varc": 52,
+          "dilr": 50,
+          "qa": 55
+        },
+        {
+          "category": "ST",
+          "pwd": false,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40
+        },
+        {
+          "category": "General",
+          "pwd": true,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "EWS",
+          "pwd": true,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "NC-OBC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "SC",
+          "pwd": true,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "notes": "single PwD row in the document, applied to every category"
+        },
+        {
+          "category": "ST",
+          "pwd": true,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "notes": "single PwD row in the document, applied to every category"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "title": "IIM Amritsar - Admission Process for the MBA batch of 2026-2028 (CAT 2025), Table 1",
+        "url": "https://iimamritsar.ac.in/academics/mba/admission",
+        "archiveUrl": "https://web.archive.org/web/20251208020439/https://iimamritsar.ac.in/academics/mba/admission",
+        "year": 2025,
+        "retrievedAt": "2026-12-22",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Section-1 | Section-2 | Section-3 | General 80 75 80 90 | EWS 80 75 77 90 | Non Creamy Other Backward Classes (NC-OBC) 65 60 65 80 | Scheduled Castes (SC) 55 50 52 55 | Scheduled Tribes (ST) 40 35 37 40 | Persons with Disabilities (PwD) 40 35 37 40"
+      },
+      "notes": "First shortlist (Phase 1) minimums. Table columns are QA, DILR, VARC, Overall. Candidates also need a positive (greater than zero) raw score in all CAT sections. The same URL now shows the 2027-29 policy (programs/iim-amritsar.json); this is the archived 2026-28 version."
+    }
+  ]
+}
