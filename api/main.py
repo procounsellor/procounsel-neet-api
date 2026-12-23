@@ -83,6 +83,22 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+
+# CORSMiddleware only adds Access-Control-Allow-Origin when the request carries
+# an Origin header. Vercel's edge caches some GETs (s-maxage) without varying on
+# Origin, so one request without Origin (a crawler, a monitor, curl) left a copy
+# with no CORS header that the edge then served to every browser for 5 minutes:
+# the browser blocked it and, e.g., the predictor pop-ups stayed off (seen live
+# 23 Dec 2026). Every origin is allowed and credentials never are, so the header
+# is the same for every request: always send it.
+@app.middleware("http")
+async def always_allow_any_origin(request: Request, call_next: Any) -> Any:
+    response = await call_next(request)
+    if "access-control-allow-origin" not in response.headers:
+        response.headers["Access-Control-Allow-Origin"] = "*"
+    return response
+
+
 app.include_router(mht_cet_router)
 app.include_router(jee_main_router)
 app.include_router(db_router)
