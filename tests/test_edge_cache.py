@@ -61,3 +61,16 @@ def test_middleware_sets_the_header_only_for_public_200s():
     assert c.get("/api/v1/mba/exams/cat").headers.get("cache-control") == EDGE_CACHE_CONTROL
     assert "s-maxage" not in c.get("/api/v1/mba/me/dashboard").headers.get("cache-control", "")
     assert "s-maxage" not in c.post("/api/v1/mba/exams/cat").headers.get("cache-control", "")
+
+
+def test_cors_header_is_sent_even_without_an_origin():
+    # The edge caches without varying on Origin, so a copy made for a request
+    # without Origin must still carry the header browsers need.
+    client = TestClient(app)
+    plain = client.get("/api/health")
+    assert plain.headers.get("access-control-allow-origin") == "*"
+    browser = client.get("/api/health", headers={"Origin": "https://procounsel.co.in"})
+    assert browser.headers.get("access-control-allow-origin") == "*"
+    assert "access-control-allow-credentials" not in browser.headers
+    error = client.get("/api/v1/mba/me/dashboard")
+    assert error.status_code != 200 and error.headers.get("access-control-allow-origin") == "*"
