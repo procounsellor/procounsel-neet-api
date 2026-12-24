@@ -1,0 +1,87 @@
+{
+ "exam": "gmat",
+ "metric": "score",
+ "year": "2026",
+ "round": null,
+ "retrievedAt": "2026-12-24",
+ "sources": [
+  {
+   "title": "Admissions 2026-27: Cut Off Report for M.Mgt Programme (03-04-2026)",
+   "publisher": "Indian Institute of Science, Bengaluru",
+   "url": "https://www.iisc.ac.in/wp-content/uploads/2026/04/MMgt_cutoff_2026.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2025-26",
+   "publisher": "Goa Institute of Management",
+   "url": "https://gim.ac.in/sites/default/files/inline-files/Mandatory%20Disclosure-2025-26.pdf"
+  },
+  {
+   "title": "Admissions 2027: entrance exam cutoff scores for batch 2027-29",
+   "publisher": "Institute of Management Technology, Nagpur",
+   "url": "https://www.imtnagpur.ac.in/admissions/"
+  },
+  {
+   "title": "Eligibility Criteria for MBA 2027-29 Intake",
+   "publisher": "IFMR Graduate School of Business, Krea University",
+   "url": "https://krea.edu.in/ifmr-gsb/admissions/mba/eligibility/"
+  },
+  {
+   "title": "Mandatory Disclosure 2026",
+   "publisher": "FORE School of Management, New Delhi",
+   "url": "https://www.fsm.ac.in/pdf/Mandatory-Disclosure-2026.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure (academic year 2025-26)",
+   "publisher": "T A Pai Management Institute, Manipal",
+   "url": "https://www.tapmi.edu.in/wp-content/uploads/2026/01/Mandatory-Disclosure.pdf"
+  },
+  {
+   "title": "AICTE Mandatory Disclosures (February 2026)",
+   "publisher": "S. P. Jain Institute of Management & Research, Mumbai",
+   "url": "https://www.spjimr.org/wp-content/uploads/2026/02/mandatory-disclosures-aicte.pdf"
+  }
+ ],
+ "notes": [
+  "Choose the scale your score report uses: 805 for the current GMAT (Focus Edition), 800 for the older 10th Edition. The two scales cannot be compared directly.",
+  "ISB requires a GMAT or GRE score but sets no minimum, so it is not listed.",
+  "SPJIMR sets its PGDM minimum as a GMAT percentile (85 overall, 75 in each section), not a score.",
+  "Where an institute publishes one cut-off for everyone, that figure is used for every category.",
+  "A minimum only makes you eligible or brings you into consideration. Institutes then look at academics, work experience, group discussion and interview.",
+  "Each institute's latest published figure is used, and some are a few years old. Older ones show their batch year.",
+  "FORE, TAPMI and SPJIMR do not say which GMAT edition their cut-off is for. Scores ending in 5 are taken as the current GMAT and scores ending in 0 as the older one."
+ ],
+ "categoryRule": "generalForAll",
+ "rows": [
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "General", "quota": null, "gender": null, "cutoff": 675, "maxScore": 805, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "OBC", "quota": null, "gender": null, "cutoff": 595, "maxScore": 805, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "SC", "quota": null, "gender": null, "cutoff": 550, "maxScore": 805, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "ST", "quota": null, "gender": null, "cutoff": 500, "maxScore": 805, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "EWS", "quota": null, "gender": null, "cutoff": 550, "maxScore": 805, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "PwD", "quota": null, "gender": null, "cutoff": 500, "maxScore": 805, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "Kashmiri migrant", "quota": null, "gender": null, "cutoff": 500, "maxScore": 805, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "General", "quota": null, "gender": null, "cutoff": 675, "maxScore": 800, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "OBC", "quota": null, "gender": null, "cutoff": 595, "maxScore": 800, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "SC", "quota": null, "gender": null, "cutoff": 550, "maxScore": 800, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "ST", "quota": null, "gender": null, "cutoff": 500, "maxScore": 800, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "EWS", "quota": null, "gender": null, "cutoff": 550, "maxScore": 800, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "PwD", "quota": null, "gender": null, "cutoff": 500, "maxScore": 800, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Indian Institute of Science (IISc)", "city": "Bengaluru", "state": "Karnataka", "course": "Master of Management (M.Mgt)", "category": "Kashmiri migrant", "quota": null, "gender": null, "cutoff": 500, "maxScore": 800, "kind": "minimum", "year": null, "round": null, "note": "Cut-off for the interview and group discussion call.", "source": 0},
+{"college": "Goa Institute of Management (GIM)", "city": "Sanquelim", "state": "Goa", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 575, "maxScore": 805, "kind": "closing", "year": "2025", "round": null, "note": null, "source": 1},
+{"college": "Goa Institute of Management (GIM)", "city": "Sanquelim", "state": "Goa", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 620, "maxScore": 800, "kind": "closing", "year": "2025", "round": null, "note": null, "source": 1},
+{"college": "Institute of Management Technology (IMT) Nagpur", "city": "Nagpur", "state": "Maharashtra", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 605, "maxScore": 805, "kind": "minimum", "year": "2027", "round": null, "note": null, "source": 2},
+{"college": "Institute of Management Technology (IMT) Nagpur", "city": "Nagpur", "state": "Maharashtra", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 650, "maxScore": 800, "kind": "minimum", "year": "2027", "round": null, "note": null, "source": 2},
+{"college": "IFMR Graduate School of Business, Krea University", "city": "Sri City", "state": "Andhra Pradesh", "course": "MBA", "category": "General", "quota": null, "gender": null, "cutoff": 525, "maxScore": 805, "kind": "minimum", "year": "2027", "round": null, "note": null, "source": 3},
+{"college": "FORE School of Management", "city": "New Delhi", "state": "Delhi", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 600, "maxScore": 800, "kind": "closing", "year": null, "round": null, "note": null, "source": 4},
+{"college": "FORE School of Management", "city": "New Delhi", "state": "Delhi", "course": "PGDM (IB)", "category": "General", "quota": null, "gender": null, "cutoff": 580, "maxScore": 800, "kind": "closing", "year": null, "round": null, "note": null, "source": 4},
+{"college": "FORE School of Management", "city": "New Delhi", "state": "Delhi", "course": "PGDM (FM)", "category": "General", "quota": null, "gender": null, "cutoff": 580, "maxScore": 800, "kind": "closing", "year": null, "round": null, "note": null, "source": 4},
+{"college": "FORE School of Management", "city": "New Delhi", "state": "Delhi", "course": "PGDM (BDA)", "category": "General", "quota": null, "gender": null, "cutoff": 550, "maxScore": 800, "kind": "closing", "year": null, "round": null, "note": null, "source": 4},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA", "category": "General", "quota": null, "gender": null, "cutoff": 630, "maxScore": 800, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Banking and Financial Services)", "category": "General", "quota": null, "gender": null, "cutoff": 630, "maxScore": 800, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Human Resource Management)", "category": "General", "quota": null, "gender": null, "cutoff": 630, "maxScore": 800, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Marketing Management)", "category": "General", "quota": null, "gender": null, "cutoff": 630, "maxScore": 800, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (International Business)", "category": "General", "quota": null, "gender": null, "cutoff": 630, "maxScore": 800, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Artificial Intelligence & Data Science)", "category": "General", "quota": null, "gender": null, "cutoff": 630, "maxScore": 800, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "S. P. Jain Institute of Management & Research (SPJIMR)", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM (BA)", "category": "General", "quota": null, "gender": null, "cutoff": 425, "maxScore": 805, "kind": "closing", "year": "2025", "round": null, "note": null, "source": 6},
+{"college": "S. P. Jain Institute of Management & Research (SPJIMR)", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM (EMP), weekend", "category": "General", "quota": null, "gender": null, "cutoff": 425, "maxScore": 805, "kind": "closing", "year": null, "round": null, "note": "For working professionals.", "source": 6}
+ ]
+}

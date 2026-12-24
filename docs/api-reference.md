@@ -643,3 +643,41 @@ POST   /api/v1/abroad/admin/universities/{slug}/images   (multipart)
 
 Environment: `ABROAD_ADMIN_ROLES`, `ABROAD_CACHE_SECONDS` (per-instance cache of the collection, default 300),
 `ABROAD_MEDIA_BUCKET` (defaults to `BUCKET_NAME`).
+
+## Exam college predictors
+
+Base path `/api/v1/exam-predictors`. One predictor per file in `data/reference/exam-cutoffs/` (format in its README);
+adding a file adds the exam. Cut-offs come only from official documents, listed under `sources`.
+
+```http
+GET  /api/v1/exam-predictors
+GET  /api/v1/exam-predictors/{exam}/options
+POST /api/v1/exam-predictors/{exam}/predict
+```
+
+- `predict` body: `{value, category, max_score?, course?, state?, quota?, gender?: "Female"|"Male", limit?: 1-500}`.
+  `value` is a rank, percentile or score (see `metric` in options); `max_score` is needed when an exam's scores have
+  different maximums. `course` matches any part of the course name. For exams with `domicile: true`, `quota` is the
+  student's home state and adds the seats kept for it.
+- Answer: `{exam, metric, year, round, total, colleges: [{college, city, state, chance, cutoff, courses: [...]}]}`.
+  `chance` is `High`, `Medium` or `Low` against a closing cut-off, `Eligible` against a published minimum.
+- After changing a data file, run `python -m scripts.export_exam_predictors <Website>/src/data/examPredictors`.
+
+## College name search
+
+`GET /api/v1/college-search?q=vit%20pune&limit=20` returns `{results: [{id, college_name, university_name, state,
+district, college_type, university_type}]}` over 71,642 colleges. The list is stored as compressed shards in the
+`collegeDirectory` collection (`scripts/college_search/import_colleges.py`) and searched in memory.
+
+## Website visits
+
+- `POST /api/v1/visits/track`: `{source, referrerUrl, landingPage, utmSource, utmMedium, utmCampaign}`, public.
+- `GET /api/v1/visits/referrers?period=24h|7d|30d` or `?date=YYYY-MM-DD` (UTC): admin login (`superAdmin` or `marketing`).
+
+Each visit is stored in `siteVisits` and counted into hourly totals in `siteVisitHours`; reports read only the totals.
+`scripts/visits/import_neon.py --after-id N` copies later rows of the old Neon table.
+
+## Study abroad matcher and career assessment
+
+`POST /api/v1/study-abroad/predict` and `POST /api/v1/career-assessment`. Both need `OPENAI_API_KEY`, are limited per
+IP address, and answer errors in `detail`. Models: `OPENAI_STUDY_ABROAD_MODEL`, `OPENAI_ASSESSMENT_MODEL`.

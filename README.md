@@ -85,6 +85,9 @@ GET https://your-vercel-domain.vercel.app/api/v1/states
 - `GET /api/v1/mht-cet/categories`
 - `GET /api/v1/mht-cet/branches`
 - `GET /api/v1/mht-cet/colleges`
+- `POST /api/v1/exam-predictors/{exam}/predict`
+- `GET /api/v1/college-search`
+- `POST /api/v1/visits/track`
 
 Full API reference: `docs/api-reference.md`
 
@@ -93,6 +96,7 @@ Full API reference: `docs/api-reference.md`
 - `data/reference/`: college directory, score-rank anchors, fee-benefit guidance
 - `data/reference/mht-cet/`: MHT-CET college cutoff CSV
 - `data/reference/jee-main/`: JoSAA opening/closing ranks (NIT, IIIT, GFTI) for the JEE Main college predictor
+- `data/reference/exam-cutoffs/`: official cut-offs behind the exam college predictors
 - `data/official/normalized/`: normalized MCC and official state cutoff JSON
 
 ## Import Official PDFs

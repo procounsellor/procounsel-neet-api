@@ -7,6 +7,7 @@ that is not in ``WRITABLE_COLLECTIONS`` still fails exactly as it would in produ
 from __future__ import annotations
 
 import itertools
+import operator
 from datetime import datetime, timezone
 from typing import Any
 
@@ -61,19 +62,33 @@ class _Doc:
         self._store.pop(self.id, None)
 
 
+_OPS = {"==": operator.eq, ">=": operator.ge, "<": operator.lt}
+
+
 class _Query:
-    def __init__(self, store: dict[str, dict[str, Any]], filters: tuple[tuple[str, str, Any], ...] = ()) -> None:
-        self._store, self._filters = store, filters
+    def __init__(self, store: dict[str, dict[str, Any]], filters: tuple[tuple[str, str, Any], ...] = (),
+                 order: tuple[str, bool] | None = None, limit: int | None = None) -> None:
+        self._store, self._filters, self._order, self._limit = store, filters, order, limit
 
     def where(self, filter: Any = None, **_: Any) -> "_Query":  # noqa: A002 - Firestore's own keyword
-        return _Query(self._store, (*self._filters, (filter.field_path, filter.op_string, filter.value)))
+        return _Query(self._store, (*self._filters, (filter.field_path, filter.op_string, filter.value)),
+                      self._order, self._limit)
+
+    def order_by(self, field: str, direction: str = "ASCENDING") -> "_Query":
+        return _Query(self._store, self._filters, (field, direction == "DESCENDING"), self._limit)
+
+    def limit(self, count: int) -> "_Query":
+        return _Query(self._store, self._filters, self._order, count)
 
     def stream(self, timeout: Any = None, **_: Any) -> list[_Snap]:
         out = []
         for doc_id, data in list(self._store.items()):
-            if all(op == "==" and data.get(field) == value for field, op, value in self._filters):
+            if all(op in _OPS and field in data and _OPS[op](data[field], value) for field, op, value in self._filters):
                 out.append(_Snap(doc_id, data, None))
-        return out
+        if self._order:
+            field, descending = self._order
+            out.sort(key=lambda snap: (snap.to_dict() or {}).get(field), reverse=descending)
+        return out if self._limit is None else out[: self._limit]
 
 
 class _Collection(_Query):
