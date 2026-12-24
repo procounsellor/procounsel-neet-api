@@ -1,0 +1,181 @@
+{
+ "exam": "xat",
+ "metric": "percentile",
+ "year": "2026",
+ "round": null,
+ "retrievedAt": "2026-12-24",
+ "sources": [
+  {
+   "title": "XLRI Unveils XAT 2025 Cutoffs (press release)",
+   "publisher": "XLRI - Xavier School of Management",
+   "url": "https://xatonline.in/assets/pdf/Press_Release_XLRI%20Cutoffs.pdf"
+  },
+  {
+   "title": "PGDM admissions: Cut-off for 2027",
+   "publisher": "Xavier Institute of Social Service (XISS), Ranchi",
+   "url": "https://xiss.ac.in/admission/"
+  },
+  {
+   "title": "Mandatory Disclosure 2026",
+   "publisher": "FORE School of Management, New Delhi",
+   "url": "https://www.fsm.ac.in/pdf/Mandatory-Disclosure-2026.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2025-26",
+   "publisher": "Goa Institute of Management",
+   "url": "https://gim.ac.in/sites/default/files/inline-files/Mandatory%20Disclosure-2025-26.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure (academic year 2025-26)",
+   "publisher": "T A Pai Management Institute, Manipal",
+   "url": "https://www.tapmi.edu.in/wp-content/uploads/2026/01/Mandatory-Disclosure.pdf"
+  },
+  {
+   "title": "Mandatory Disclosures 2025-26",
+   "publisher": "National Insurance Academy, Pune",
+   "url": "https://pgdm.niapune.org.in/uploads/Mandatory%20Disclosures%202025-26-20.11.2025.pdf"
+  },
+  {
+   "title": "PGDM (Banking & Financial Services) Mandatory Disclosure",
+   "publisher": "National Institute of Bank Management, Pune",
+   "url": "https://pgdm.nibmindia.org/media/documents/MD-1.pdf"
+  },
+  {
+   "title": "Admissions 2027: entrance exam cutoff scores for batch 2027-29",
+   "publisher": "Institute of Management Technology, Nagpur",
+   "url": "https://www.imtnagpur.ac.in/admissions/"
+  },
+  {
+   "title": "Eligibility Criteria for MBA 2027-29 Intake",
+   "publisher": "IFMR Graduate School of Business, Krea University",
+   "url": "https://krea.edu.in/ifmr-gsb/admissions/mba/eligibility/"
+  },
+  {
+   "title": "PGDM programme page: Entrance Exam Test cut off for PGDM 2026-28 batch",
+   "publisher": "Prin. L. N. Welingkar Institute of Management Development & Research",
+   "url": "https://www.welingkar.org/programmes/full-time-programme-in-mumbai/pgdm"
+  },
+  {
+   "title": "Mandatory Disclosure 2025-26",
+   "publisher": "Loyola Institute of Business Administration, Chennai",
+   "url": "https://liba.edu/wp-content/uploads/2025/12/Mandatory-Disclosure-2025-26_signed.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2026",
+   "publisher": "New Delhi Institute of Management",
+   "url": "https://www.ndimdelhi.org/wp-content/uploads/2026/02/Mandatory_Disclosure-2026.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2022-2024",
+   "publisher": "Thiagarajar School of Management, Madurai",
+   "url": "https://tsm.ac.in/documents/1771588641041-Mandatory-Disclosure-2024.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2026",
+   "publisher": "SCMS Cochin School of Business",
+   "url": "https://scms.edu.in/wp-content/uploads/2026/09/SCMS-Cochin-Mandatory-Disclosure-2026-.pdf"
+  },
+  {
+   "title": "Admissions",
+   "publisher": "Jagannath International Management School, Kalkaji, New Delhi",
+   "url": "https://www.jagannath.org/admissions/index.html"
+  },
+  {
+   "title": "PGDM Admissions",
+   "publisher": "SSIM-IIBS, New Delhi",
+   "url": "https://www.iibsdelhi.com/admissions"
+  },
+  {
+   "title": "PGDM PRIME Programme",
+   "publisher": "Pune Institute of Business Management",
+   "url": "https://www.pibm.in/pgdm-prime-programme.html"
+  },
+  {
+   "title": "MBA admissions",
+   "publisher": "ATLAS SkillTech University (ISME), Mumbai",
+   "url": "https://atlasuniversity.edu.in/schools/isme/admissions/postgraduate/admissions-mba-master-of-business-administration"
+  },
+  {
+   "title": "AICTE Mandatory Disclosures (February 2026)",
+   "publisher": "S. P. Jain Institute of Management & Research, Mumbai",
+   "url": "https://www.spjimr.org/wp-content/uploads/2026/02/mandatory-disclosures-aicte.pdf"
+  }
+ ],
+ "notes": [
+  "XLRI figures are the interview cut-offs it announced for XAT 2025. Women have lower cut-offs than men, and each section has its own minimum too.",
+  "Where an institute publishes one cut-off for everyone, that figure is used for every category.",
+  "A minimum only makes you eligible or brings you into consideration. Institutes then look at academics, work experience, group discussion and interview.",
+  "Each institute's latest published figure is used, and some are a few years old. Older ones show their batch year."
+ ],
+ "categoryRule": "generalForAll",
+ "rows": [
+{"college": "XLRI Xavier School of Management", "city": "Jamshedpur", "state": "Jharkhand", "course": "PGDM Business Management (BM), engineering/technology graduates", "category": "General", "quota": null, "gender": "Male", "cutoff": 96, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": "Interview cut-off. Sectional minimums: Quantitative 88, Verbal & Logical 84, Decision Making 84. Offered at Jamshedpur and Delhi-NCR.", "source": 0},
+{"college": "XLRI Xavier School of Management", "city": "Jamshedpur", "state": "Jharkhand", "course": "PGDM Business Management (BM), engineering/technology graduates", "category": "General", "quota": null, "gender": "Female", "cutoff": 91, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": "Interview cut-off. Sectional minimums: Quantitative 82, Verbal & Logical 80, Decision Making 80. Offered at Jamshedpur and Delhi-NCR.", "source": 0},
+{"college": "XLRI Xavier School of Management", "city": "Jamshedpur", "state": "Jharkhand", "course": "PGDM Business Management (BM), non-engineering graduates", "category": "General", "quota": null, "gender": "Male", "cutoff": 96, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": "Interview cut-off. Sectional minimums: Quantitative 88, Verbal & Logical 84, Decision Making 84. Offered at Jamshedpur and Delhi-NCR.", "source": 0},
+{"college": "XLRI Xavier School of Management", "city": "Jamshedpur", "state": "Jharkhand", "course": "PGDM Business Management (BM), non-engineering graduates", "category": "General", "quota": null, "gender": "Female", "cutoff": 91, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": "Interview cut-off. Sectional minimums: Quantitative 82, Verbal & Logical 80, Decision Making 80. Offered at Jamshedpur and Delhi-NCR.", "source": 0},
+{"college": "XLRI Xavier School of Management", "city": "Jamshedpur", "state": "Jharkhand", "course": "PGDM Human Resource Management (HRM), engineering/technology graduates", "category": "General", "quota": null, "gender": "Male", "cutoff": 95, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": "Interview cut-off. Sectional minimums: Quantitative 83, Verbal & Logical 90, Decision Making 87.", "source": 0},
+{"college": "XLRI Xavier School of Management", "city": "Jamshedpur", "state": "Jharkhand", "course": "PGDM Human Resource Management (HRM), engineering/technology graduates", "category": "General", "quota": null, "gender": "Female", "cutoff": 90, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": "Interview cut-off. Sectional minimums: Quantitative 73, Verbal & Logical 85, Decision Making 80.", "source": 0},
+{"college": "XLRI Xavier School of Management", "city": "Jamshedpur", "state": "Jharkhand", "course": "PGDM Human Resource Management (HRM), non-engineering graduates", "category": "General", "quota": null, "gender": "Male", "cutoff": 93, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": "Interview cut-off. Sectional minimums: Quantitative 76, Verbal & Logical 90, Decision Making 87.", "source": 0},
+{"college": "XLRI Xavier School of Management", "city": "Jamshedpur", "state": "Jharkhand", "course": "PGDM Human Resource Management (HRM), non-engineering graduates", "category": "General", "quota": null, "gender": "Female", "cutoff": 87, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": "Interview cut-off. Sectional minimums: Quantitative 68, Verbal & Logical 85, Decision Making 80.", "source": 0},
+{"college": "Xavier Institute of Social Service (XISS)", "city": "Ranchi", "state": "Jharkhand", "course": "PGDM - HRM", "category": "General", "quota": null, "gender": null, "cutoff": 60, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "For the GDPI call. The institute says it may revise this after seeing applications and score trends.", "source": 1},
+{"college": "Xavier Institute of Social Service (XISS)", "city": "Ranchi", "state": "Jharkhand", "course": "PGDM - HRM", "category": "Reserved category", "quota": null, "gender": null, "cutoff": 45, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "For the GDPI call. The institute says it may revise this after seeing applications and score trends.", "source": 1},
+{"college": "Xavier Institute of Social Service (XISS)", "city": "Ranchi", "state": "Jharkhand", "course": "PGDM - RM", "category": "General", "quota": null, "gender": null, "cutoff": 25, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "For the GDPI call. The institute says it may revise this after seeing applications and score trends.", "source": 1},
+{"college": "Xavier Institute of Social Service (XISS)", "city": "Ranchi", "state": "Jharkhand", "course": "PGDM - RM", "category": "Reserved category", "quota": null, "gender": null, "cutoff": 20, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "For the GDPI call. The institute says it may revise this after seeing applications and score trends.", "source": 1},
+{"college": "Xavier Institute of Social Service (XISS)", "city": "Ranchi", "state": "Jharkhand", "course": "PGDM - MM", "category": "General", "quota": null, "gender": null, "cutoff": 35, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "For the GDPI call. The institute says it may revise this after seeing applications and score trends.", "source": 1},
+{"college": "Xavier Institute of Social Service (XISS)", "city": "Ranchi", "state": "Jharkhand", "course": "PGDM - MM", "category": "Reserved category", "quota": null, "gender": null, "cutoff": 30, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "For the GDPI call. The institute says it may revise this after seeing applications and score trends.", "source": 1},
+{"college": "Xavier Institute of Social Service (XISS)", "city": "Ranchi", "state": "Jharkhand", "course": "PGDM - FM", "category": "General", "quota": null, "gender": null, "cutoff": 35, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "For the GDPI call. The institute says it may revise this after seeing applications and score trends.", "source": 1},
+{"college": "Xavier Institute of Social Service (XISS)", "city": "Ranchi", "state": "Jharkhand", "course": "PGDM - FM", "category": "Reserved category", "quota": null, "gender": null, "cutoff": 30, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "For the GDPI call. The institute says it may revise this after seeing applications and score trends.", "source": 1},
+{"college": "FORE School of Management", "city": "New Delhi", "state": "Delhi", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 80, "maxScore": null, "kind": "closing", "year": null, "round": null, "note": "Printed as the cut-off of admission for AY 2026-27.", "source": 2},
+{"college": "FORE School of Management", "city": "New Delhi", "state": "Delhi", "course": "PGDM (IB)", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "closing", "year": null, "round": null, "note": "Printed as the cut-off of admission for AY 2026-27.", "source": 2},
+{"college": "FORE School of Management", "city": "New Delhi", "state": "Delhi", "course": "PGDM (FM)", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "closing", "year": null, "round": null, "note": "Printed as the cut-off of admission for AY 2026-27.", "source": 2},
+{"college": "FORE School of Management", "city": "New Delhi", "state": "Delhi", "course": "PGDM (BDA)", "category": "General", "quota": null, "gender": null, "cutoff": 60, "maxScore": null, "kind": "closing", "year": null, "round": null, "note": "Printed as the cut-off of admission for AY 2026-27.", "source": 2},
+{"college": "Goa Institute of Management (GIM)", "city": "Sanquelim", "state": "Goa", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 87, "maxScore": null, "kind": "closing", "year": "2025", "round": null, "note": "2025-27 batch. The HCM, BDA and BIFS programmes are shortlisted on profile, with no cut-off.", "source": 3},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA", "category": "General", "quota": null, "gender": null, "cutoff": 85, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 4},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Banking and Financial Services)", "category": "General", "quota": null, "gender": null, "cutoff": 85, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 4},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Human Resource Management)", "category": "General", "quota": null, "gender": null, "cutoff": 85, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 4},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Marketing Management)", "category": "General", "quota": null, "gender": null, "cutoff": 85, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 4},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (International Business)", "category": "General", "quota": null, "gender": null, "cutoff": 85, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 4},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Artificial Intelligence & Data Science)", "category": "General", "quota": null, "gender": null, "cutoff": 85, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 4},
+{"college": "National Insurance Academy (NIA)", "city": "Pune", "state": "Maharashtra", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 80, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "National Insurance Academy (NIA)", "city": "Pune", "state": "Maharashtra", "course": "PGDM", "category": "EWS", "quota": null, "gender": null, "cutoff": 80, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "National Insurance Academy (NIA)", "city": "Pune", "state": "Maharashtra", "course": "PGDM", "category": "OBC", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "National Insurance Academy (NIA)", "city": "Pune", "state": "Maharashtra", "course": "PGDM", "category": "SC", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "National Insurance Academy (NIA)", "city": "Pune", "state": "Maharashtra", "course": "PGDM", "category": "ST", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "National Insurance Academy (NIA)", "city": "Pune", "state": "Maharashtra", "course": "PGDM", "category": "PwD", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 5},
+{"college": "National Institute of Bank Management (NIBM)", "city": "Pune", "state": "Maharashtra", "course": "PGDM (Banking & Financial Services)", "category": "General", "quota": null, "gender": null, "cutoff": 94, "maxScore": null, "kind": "closing", "year": "2024", "round": null, "note": "Printed as \"Cut off/last candidate admitted\" for Batch 2024-26.", "source": 6},
+{"college": "National Institute of Bank Management (NIBM)", "city": "Pune", "state": "Maharashtra", "course": "PGDM (Banking & Financial Services)", "category": "OBC", "quota": null, "gender": null, "cutoff": 84, "maxScore": null, "kind": "closing", "year": "2024", "round": null, "note": "Printed as \"Cut off/last candidate admitted\" for Batch 2024-26.", "source": 6},
+{"college": "National Institute of Bank Management (NIBM)", "city": "Pune", "state": "Maharashtra", "course": "PGDM (Banking & Financial Services)", "category": "EWS", "quota": null, "gender": null, "cutoff": 84, "maxScore": null, "kind": "closing", "year": "2024", "round": null, "note": "Printed as \"Cut off/last candidate admitted\" for Batch 2024-26.", "source": 6},
+{"college": "National Institute of Bank Management (NIBM)", "city": "Pune", "state": "Maharashtra", "course": "PGDM (Banking & Financial Services)", "category": "SC", "quota": null, "gender": null, "cutoff": 79, "maxScore": null, "kind": "closing", "year": "2024", "round": null, "note": "Printed as \"Cut off/last candidate admitted\" for Batch 2024-26.", "source": 6},
+{"college": "National Institute of Bank Management (NIBM)", "city": "Pune", "state": "Maharashtra", "course": "PGDM (Banking & Financial Services)", "category": "ST", "quota": null, "gender": null, "cutoff": 74, "maxScore": null, "kind": "closing", "year": "2024", "round": null, "note": "Printed as \"Cut off/last candidate admitted\" for Batch 2024-26.", "source": 6},
+{"college": "National Institute of Bank Management (NIBM)", "city": "Pune", "state": "Maharashtra", "course": "PGDM (Banking & Financial Services)", "category": "PwD", "quota": null, "gender": null, "cutoff": 74, "maxScore": null, "kind": "closing", "year": "2024", "round": null, "note": "Printed as \"Cut off/last candidate admitted\" for Batch 2024-26.", "source": 6},
+{"college": "Institute of Management Technology (IMT) Nagpur", "city": "Nagpur", "state": "Maharashtra", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": null, "source": 7},
+{"college": "IFMR Graduate School of Business, Krea University", "city": "Sri City", "state": "Andhra Pradesh", "course": "MBA", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "XAT 2026 or 2027.", "source": 8},
+{"college": "Welingkar Institute of Management (WeSchool), Mumbai", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 80, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "General merit list shortlist.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Mumbai", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM E-Business", "category": "General", "quota": null, "gender": null, "cutoff": 80, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "General merit list shortlist.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Mumbai", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM Research & Business Analytics", "category": "General", "quota": null, "gender": null, "cutoff": 80, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "General merit list shortlist.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Mumbai", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM Retail", "category": "General", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "General merit list shortlist.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Mumbai", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM Media and Entertainment", "category": "General", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "General merit list shortlist.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Mumbai", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM Business Design", "category": "General", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "General merit list shortlist.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Mumbai", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM Healthcare Management", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "70 percentile in any accepted entrance test.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Mumbai", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM Rural Management", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "70 percentile in any accepted entrance test.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Bengaluru", "city": "Bengaluru", "state": "Karnataka", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "General merit list shortlist.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Bengaluru", "city": "Bengaluru", "state": "Karnataka", "course": "PGDM E-Business", "category": "General", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "General merit list shortlist.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Bengaluru", "city": "Bengaluru", "state": "Karnataka", "course": "PGDM Research & Business Analytics", "category": "General", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "General merit list shortlist.", "source": 9},
+{"college": "Welingkar Institute of Management (WeSchool), Bengaluru", "city": "Bengaluru", "state": "Karnataka", "course": "PGDM Business Design & Innovation", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "70 percentile in any accepted entrance test.", "source": 9},
+{"college": "Loyola Institute of Business Administration (LIBA)", "city": "Chennai", "state": "Tamil Nadu", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 10},
+{"college": "Loyola Institute of Business Administration (LIBA)", "city": "Chennai", "state": "Tamil Nadu", "course": "PGDM", "category": "Christian", "quota": null, "gender": null, "cutoff": 50, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 10},
+{"college": "New Delhi Institute of Management (NDIM)", "city": "New Delhi", "state": "Delhi", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 11},
+{"college": "New Delhi Institute of Management (NDIM)", "city": "New Delhi", "state": "Delhi", "course": "PGDM (Financial Management)", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 11},
+{"college": "New Delhi Institute of Management (NDIM)", "city": "New Delhi", "state": "Delhi", "course": "PGDM (Marketing)", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 11},
+{"college": "Thiagarajar School of Management (TSM)", "city": "Madurai", "state": "Tamil Nadu", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 50, "maxScore": null, "kind": "minimum", "year": "2023", "round": null, "note": null, "source": 12},
+{"college": "Thiagarajar School of Management (TSM)", "city": "Madurai", "state": "Tamil Nadu", "course": "MBA", "category": "General", "quota": null, "gender": null, "cutoff": 50, "maxScore": null, "kind": "minimum", "year": "2023", "round": null, "note": null, "source": 12},
+{"college": "SCMS Cochin School of Business", "city": "Kochi", "state": "Kerala", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 50, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": null, "source": 13},
+{"college": "Jagannath International Management School (JIMS), Kalkaji", "city": "New Delhi", "state": "Delhi", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 60, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": null, "source": 14},
+{"college": "Jagannath International Management School (JIMS), Kalkaji", "city": "New Delhi", "state": "Delhi", "course": "PGDM (International Business)", "category": "General", "quota": null, "gender": null, "cutoff": 60, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": null, "source": 14},
+{"college": "SSIM-IIBS", "city": "New Delhi", "state": "Delhi", "course": "PGDM", "category": "General", "quota": null, "gender": null, "cutoff": 50, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "XAT 2026.", "source": 15},
+{"college": "SSIM-IIBS", "city": "New Delhi", "state": "Delhi", "course": "PGDM NextGen Flagship Program", "category": "General", "quota": null, "gender": null, "cutoff": 60, "maxScore": null, "kind": "minimum", "year": null, "round": null, "note": "Also needs 60% in Class 10, Class 12 and graduation.", "source": 15},
+{"college": "Pune Institute of Business Management (PIBM)", "city": "Pune", "state": "Maharashtra", "course": "PGDM PRIME", "category": "General", "quota": null, "gender": null, "cutoff": 75, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": "XAT 2025. Also needs 60% in Class 10, Class 12 and graduation.", "source": 16},
+{"college": "ISME School of Management & Entrepreneurship, ATLAS SkillTech University", "city": "Mumbai", "state": "Maharashtra", "course": "MBA", "category": "General", "quota": null, "gender": null, "cutoff": 70, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "A suggested cut-off: an entrance score is preferred, not compulsory.", "source": 17},
+{"college": "S. P. Jain Institute of Management & Research (SPJIMR)", "city": "Mumbai", "state": "Maharashtra", "course": "PGDM (EMP), weekend", "category": "General", "quota": null, "gender": null, "cutoff": 60.5, "maxScore": null, "kind": "closing", "year": null, "round": null, "note": "For working professionals. Only one student in this batch came through XAT.", "source": 18}
+ ]
+}

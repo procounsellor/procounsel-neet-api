@@ -20,6 +20,10 @@ from .mht_cet import router as mht_cet_router
 from .jee_main import router as jee_main_router
 from .mba import router as mba_router
 from .abroad import router as abroad_router
+from .college_search import router as college_search_router
+from .exam_predictors import router as exam_predictors_router
+from .student_ai import router as student_ai_router
+from .visits import router as visits_router
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -105,6 +109,10 @@ app.include_router(db_router)
 app.include_router(auth_router)
 app.include_router(mba_router)
 app.include_router(abroad_router)
+app.include_router(college_search_router)
+app.include_router(exam_predictors_router)
+app.include_router(student_ai_router)
+app.include_router(visits_router)
 
 
 # Public MBA reference data (exams, papers, colleges, programs) is the same for

@@ -1,0 +1,42 @@
+{
+ "exam": "nmat",
+ "metric": "score",
+ "maxScore": 360,
+ "year": "2026",
+ "round": null,
+ "retrievedAt": "2026-12-24",
+ "sources": [
+  {
+   "title": "Mandatory Disclosure (academic year 2025-26)",
+   "publisher": "T A Pai Management Institute, Manipal",
+   "url": "https://www.tapmi.edu.in/wp-content/uploads/2026/01/Mandatory-Disclosure.pdf"
+  },
+  {
+   "title": "Eligibility Criteria for MBA 2027-29 Intake",
+   "publisher": "IFMR Graduate School of Business, Krea University",
+   "url": "https://krea.edu.in/ifmr-gsb/admissions/mba/eligibility/"
+  },
+  {
+   "title": "MBA admissions",
+   "publisher": "ATLAS SkillTech University (ISME), Mumbai",
+   "url": "https://atlasuniversity.edu.in/schools/isme/admissions/postgraduate/admissions-mba-master-of-business-administration"
+  }
+ ],
+ "notes": [
+  "Only three institutes publish an NMAT cut-off. NMIMS and most others decide it each year and do not publish it.",
+  "TAPMI printed 230 for its main MBA too, but that programme no longer accepts NMAT, so it is not listed.",
+  "Where an institute publishes one cut-off for everyone, that figure is used for every category.",
+  "A minimum only makes you eligible or brings you into consideration. Institutes then look at academics, work experience, group discussion and interview.",
+  "Each institute's latest published figure is used, and some are a few years old. Older ones show their batch year."
+ ],
+ "categoryRule": "generalForAll",
+ "rows": [
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Banking and Financial Services)", "category": "General", "quota": null, "gender": null, "cutoff": 230, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 0},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Human Resource Management)", "category": "General", "quota": null, "gender": null, "cutoff": 230, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 0},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Marketing Management)", "category": "General", "quota": null, "gender": null, "cutoff": 230, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 0},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (International Business)", "category": "General", "quota": null, "gender": null, "cutoff": 230, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 0},
+{"college": "T A Pai Management Institute (TAPMI)", "city": "Manipal", "state": "Karnataka", "course": "MBA (Artificial Intelligence & Data Science)", "category": "General", "quota": null, "gender": null, "cutoff": 230, "maxScore": null, "kind": "minimum", "year": "2025", "round": null, "note": null, "source": 0},
+{"college": "IFMR Graduate School of Business, Krea University", "city": "Sri City", "state": "Andhra Pradesh", "course": "MBA", "category": "General", "quota": null, "gender": null, "cutoff": 210, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "NMAT taken October 2026 to February 2027.", "source": 1},
+{"college": "ISME School of Management & Entrepreneurship, ATLAS SkillTech University", "city": "Mumbai", "state": "Maharashtra", "course": "MBA", "category": "General", "quota": null, "gender": null, "cutoff": 200, "maxScore": null, "kind": "minimum", "year": "2027", "round": null, "note": "A suggested cut-off: an entrance score is preferred, not compulsory.", "source": 2}
+ ]
+}

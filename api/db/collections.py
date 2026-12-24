@@ -40,6 +40,9 @@ WRITABLE_COLLECTIONS: frozenset[str] = frozenset({
     "mbaCollegeQuestions", "mbaCollegeAnswers",  # college/exam public Q&A, pre-moderated (staff answers too)
     # Study abroad (docs/api-reference.md -> "Abroad universities")
     "abroadUniversities",  # abroad universities: seed list + Wikidata facts + campus images, admin-editable
+    # Moved from college-search-api (docs/api-reference.md)
+    "collegeDirectory",  # AISHE college list for name search, gzipped shards (was colleges.db)
+    "siteVisits", "siteVisitHours",  # website visitor sources: every visit + hourly totals (was Neon referrer_logs)
 })
 
 # Top-level collections used by the Java backend (snapshot taken 2026-11-11 from
