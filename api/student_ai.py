@@ -1,6 +1,10 @@
 """Student AI tools moved from college-search-api: the study-abroad matcher and the career assessment report.
 
 Env: OPENAI_API_KEY (else 503), OPENAI_STUDY_ABROAD_MODEL and OPENAI_ASSESSMENT_MODEL (default gpt-4o-mini).
+
+Both need a ProCounsel login (Java JWT, any account). Each call is counted in ``studentAiUsage`` per student and in
+total per IST day, before the paid AI call and handed back if the call fails. Limits (env, defaults):
+STUDY_ABROAD_DAILY_LIMIT 5 and CAREER_ASSESSMENT_DAILY_LIMIT 3 per student, STUDENT_AI_DAILY_CAP 500 per tool.
 """
 
 from __future__ import annotations
@@ -11,15 +15,68 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from typing import Annotated, Any, Literal
 
-from fastapi import APIRouter, HTTPException, Request
+from fastapi import APIRouter, Depends, HTTPException, Request
 from pydantic import BaseModel, Field, StringConstraints
 
+from api.auth import CurrentUser, get_current_user
+from api.db import SafeFirestore, get_db
 from api.mba.rate_limit import TokenBucket, client_ip
+from api.mba.store import iso, local_date, occ_update, utcnow
 
 router = APIRouter(prefix="/api/v1", tags=["Student AI tools"])
 DEFAULT_MODEL = "gpt-4o-mini"
 MATCHER_BUCKET = TokenBucket(capacity=8, refill_per_second=8 / 600)  # per IP: 8 per 10 minutes
 ASSESS_BUCKET = TokenBucket(capacity=5, refill_per_second=5 / 600)
+
+USAGE = "studentAiUsage"
+# tool -> (env name of the per-student daily limit, its default)
+DAILY_LIMITS = {"studyAbroad": ("STUDY_ABROAD_DAILY_LIMIT", 5), "careerAssessment": ("CAREER_ASSESSMENT_DAILY_LIMIT", 3)}
+
+
+def ai_user(user: CurrentUser = Depends(get_current_user)) -> CurrentUser:
+    """Any ProCounsel login (401 without a token): the tools spend money on every call."""
+    return user
+
+
+def _env_int(name: str, default: int) -> int:
+    try:
+        return max(0, int(os.getenv(name) or default))
+    except ValueError:
+        return default
+
+
+def _bump(db: SafeFirestore, doc_id: str, fields: dict[str, Any], step: int, limit: int | None) -> bool:
+    """Add ``step`` to the doc's count; False (and no write) when that would pass ``limit``."""
+    def mutate(current: dict[str, Any] | None) -> tuple[dict[str, Any] | None, bool]:
+        count = int((current or {}).get("count") or 0) + step
+        if limit is not None and count > limit:
+            return None, False
+        return {**fields, "count": max(0, count), "updatedAt": iso(utcnow())}, True
+    return occ_update(db, USAGE, doc_id, mutate)
+
+
+def reserve(db: SafeFirestore, tool: str, user: CurrentUser) -> tuple[str, str]:
+    """Count one call for the student and in total, or 429. Returns the two doc ids for ``release``."""
+    day = local_date().isoformat()
+    env_name, default = DAILY_LIMITS[tool]
+    limit, cap = _env_int(env_name, default), _env_int("STUDENT_AI_DAILY_CAP", 500)
+    own, total = f"{tool}_{user.user_id}_{day}", f"{tool}_all_{day}"
+    if not _bump(db, own, {"tool": tool, "userId": user.user_id, "date": day}, 1, limit):
+        raise HTTPException(429, f"You have used this tool {limit} times today. It resets at midnight IST.")
+    if not _bump(db, total, {"tool": tool, "userId": None, "date": day}, 1, cap):
+        _bump(db, own, {"tool": tool, "userId": user.user_id, "date": day}, -1, None)
+        raise HTTPException(429, "This tool is very busy today. Please try again tomorrow.")
+    return own, total
+
+
+def release(db: SafeFirestore, ids: tuple[str, str]) -> None:
+    """Hand a counted call back after the AI call failed, so the student is not charged for our error."""
+    for doc_id in ids:
+        try:
+            _bump(db, doc_id, {}, -1, None)
+        except Exception as error:  # best effort: never hide the original failure
+            print(f"student_ai: usage not handed back for {doc_id}: {type(error).__name__}")
+
 
 Text = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1)]
 Destination = Literal["United States", "United Kingdom", "Canada", "Australia",
@@ -179,13 +236,19 @@ def _run(label: str, failure: str, call: Any, *args: Any) -> dict[str, Any]:
 
 
 @router.post("/study-abroad/predict", summary="Indicative university shortlist for a study-abroad profile")
-def predict_study_abroad(profile: StudyAbroadProfile, request: Request) -> dict[str, Any]:
+def predict_study_abroad(profile: StudyAbroadProfile, request: Request, user: CurrentUser = Depends(ai_user),
+                         db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
     MATCHER_BUCKET.check(client_ip(request), "Too many match requests. Please try again in a few minutes.")
     data = profile.model_dump()
     data["score"] = str(profile.score)
     data["preferredCountries"] = list(dict.fromkeys(profile.preferredCountries))[:5]
-    result = _run("study-abroad/predict", "We could not create your matches right now. Please try again.",
-                  call_matcher, data)
+    ids = reserve(db, "studyAbroad", user)
+    try:
+        result = _run("study-abroad/predict", "We could not create your matches right now. Please try again.",
+                      call_matcher, data)
+    except HTTPException:
+        release(db, ids)
+        raise
     return {**result, "generatedAt": datetime.now(timezone.utc).isoformat()}
 
 
@@ -217,7 +280,13 @@ def assessment_prompt(body: AssessmentRequest) -> str:
 
 
 @router.post("/career-assessment", summary="Career report from the Mettle assessment answers")
-def career_assessment(body: AssessmentRequest, request: Request) -> dict[str, Any]:
+def career_assessment(body: AssessmentRequest, request: Request, user: CurrentUser = Depends(ai_user),
+                      db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
     ASSESS_BUCKET.check(client_ip(request))
-    return _run("career-assessment", "We could not create your report right now. Please try again.",
-                call_assessment, assessment_prompt(body))
+    ids = reserve(db, "careerAssessment", user)
+    try:
+        return _run("career-assessment", "We could not create your report right now. Please try again.",
+                    call_assessment, assessment_prompt(body))
+    except HTTPException:
+        release(db, ids)
+        raise

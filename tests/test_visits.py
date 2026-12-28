@@ -49,8 +49,9 @@ def test_dashboard_needs_an_allowed_admin(api):
 
 
 def test_long_values_are_cut_and_floods_stopped(api, db):
-    api.post("/api/v1/visits/track", json={"referrerUrl": "x" * 9999})
+    api.post("/api/v1/visits/track", json={"referrerUrl": "https://x.com/" + "x" * 3000})
     assert len(next(iter(db.data["siteVisits"].values()))["referrerUrl"]) == 512
+    assert api.post("/api/v1/visits/track", json={"referrerUrl": "x" * 9999}).status_code == 422
     assert 429 in {api.post("/api/v1/visits/track", json={}).status_code for _ in range(30)}
 
 
@@ -78,3 +79,42 @@ def test_one_utc_day(api, db):
 def visits_db():
     from api.db import get_db
     return app.dependency_overrides[get_db]()
+
+
+def test_unsafe_or_unknown_values_are_not_stored(api, db):
+    body = {"source": "<script>", "referrerUrl": "javascript:alert(1)", "landingPage": "evil"}
+    assert api.post("/api/v1/visits/track", json=body).json() == {"ok": True}
+    stored = next(iter(db.data["siteVisits"].values()))
+    assert (stored["source"], stored["referrerUrl"], stored["landingPage"]) == ("referral", "", "/")
+    assert api.post("/api/v1/visits/track", json={"source": " Google "}).status_code == 200
+    assert {v["source"] for v in db.data["siteVisits"].values()} == {"referral", "google"}
+
+
+def test_old_unsafe_links_are_not_shown_to_admins(api, db):
+    hour = visits.hour_of(NOW)
+    key, text = visits.combo_key({**visits.clean({}), "referrerUrl": "javascript:alert(1)"})
+    db.data.setdefault("siteVisitHours", {})["old"] = {"hour": hour, "total": 1, "combos": {key: {"k": text, "n": 1}}}
+    db.data.setdefault("siteVisits", {})["old"] = {**visits.clean({}), "referrerUrl": "javascript:alert(1)", "createdAt": NOW}
+    sign_in("superAdmin")
+    data = api.get("/api/v1/visits/referrers").json()
+    assert data["total"] == 1 and data["referrerUrls"] == [] and data["recent"][0]["referrerUrl"] == ""
+
+
+def test_an_hour_is_spread_over_shards_and_still_adds_up(api, db):
+    for i in range(40):
+        visits.record_visit(visits_db(), visits.clean({"landingPage": f"/page-{i}"}), NOW)
+    docs = db.data["siteVisitHours"]
+    assert len(docs) > 8 and all(d["hour"] == visits.hour_of(NOW) for d in docs.values())
+    assert sum(d["total"] for d in docs.values()) == 40
+    sign_in("superAdmin")
+    assert api.get("/api/v1/visits/referrers").json()["total"] == 40
+
+
+def test_a_failed_hour_update_keeps_the_visit_and_never_fails_the_page(api, db, monkeypatch):
+    class Broken:
+        def set(self, *a, **k): pass
+        def commit(self, *a, **k): raise RuntimeError("contention")
+
+    monkeypatch.setattr(type(visits_db()), "batch", lambda self: Broken())
+    assert api.post("/api/v1/visits/track", json={"source": "bing"}).json() == {"ok": True}
+    assert [v["source"] for v in db.data["siteVisits"].values()] == ["bing"]
