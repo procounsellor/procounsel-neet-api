@@ -1,7 +1,8 @@
 """Website visitor sources (was college-search-api + Neon ``referrer_logs``).
 
 ``siteVisits/{id}``          one document per visit, kept as the full record and for "recent visits".
-``siteVisitHours/{hour}``    totals per UTC hour and distinct (source, referrer, page, utm) combination.
+``siteVisitHours/{hour}-{n}`` totals per UTC hour and distinct (source, referrer, page, utm) combination, spread
+                             over ``SHARDS`` documents by combination so one hour never reaches Firestore's 1 MiB limit.
 
 The dashboard reads the hourly documents (at most 720 for 30 days) instead of every visit. History imported
 from Neon lives in its own ``{hour}-neon`` documents, so the import can be re-run without double counting.
@@ -16,10 +17,9 @@ from datetime import datetime, timedelta, timezone
 from typing import Any, Iterable, Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
-from google.api_core.exceptions import InvalidArgument
 from google.cloud.firestore_v1.base_query import FieldFilter
 from google.cloud.firestore_v1.transforms import Increment
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 from api.auth import require_admin_roles
 from api.db import SafeFirestore, get_db
@@ -33,6 +33,10 @@ QUERY_TIMEOUT = 25
 FIELDS = ("source", "referrerUrl", "landingPage", "utmSource", "utmMedium", "utmCampaign")
 LIMITS = dict(zip(FIELDS, (64, 512, 256, 128, 128, 128)))
 DEFAULTS = {"source": "direct", "landingPage": "/"}
+# The values the website sends (Website src/App.tsx useVisitorTracking); anything else counts as a referral.
+SOURCES = frozenset({"direct", "google", "bing", "yahoo", "facebook", "instagram", "twitter/x", "linkedin",
+                     "youtube", "whatsapp", "quora", "reddit", "telegram", "referral"})
+SHARDS = 16
 
 router = APIRouter(prefix="/api/v1/visits", tags=["Visits"])
 # Same roles as the Admin panel's /referrers page (Admin src/lib/rbac.ts).
@@ -41,16 +45,28 @@ TRACK_BUCKET = TokenBucket(capacity=20, refill_per_second=0.2)
 
 
 class Visit(BaseModel):
-    source: str = "direct"
-    referrerUrl: str = ""
-    landingPage: str = "/"
-    utmSource: str = ""
-    utmMedium: str = ""
-    utmCampaign: str = ""
+    # Generous caps that only reject junk bodies; clean() cuts every field to LIMITS for storage.
+    source: str = Field(default="direct", max_length=200)
+    referrerUrl: str = Field(default="", max_length=4096)
+    landingPage: str = Field(default="/", max_length=2048)
+    utmSource: str = Field(default="", max_length=1024)
+    utmMedium: str = Field(default="", max_length=1024)
+    utmCampaign: str = Field(default="", max_length=1024)
+
+
+def safe_url(value: str) -> str:
+    """Only http(s) links reach the admin page (it renders them as <a href>), never javascript: or data:."""
+    return value if value.lower().startswith(("https://", "http://")) else ""
 
 
 def clean(values: dict[str, Any]) -> dict[str, str]:
-    return {f: str(values.get(f) or DEFAULTS.get(f, ""))[: LIMITS[f]] for f in FIELDS}
+    out = {f: str(values.get(f) or DEFAULTS.get(f, ""))[: LIMITS[f]] for f in FIELDS}
+    source = out["source"].strip().lower()
+    out["source"] = source if source in SOURCES else "referral"
+    out["referrerUrl"] = safe_url(out["referrerUrl"])
+    if not out["landingPage"].startswith("/"):
+        out["landingPage"] = "/"
+    return out
 
 
 def hour_of(created_at: int) -> int:
@@ -59,6 +75,10 @@ def hour_of(created_at: int) -> int:
 
 def hour_id(hour: int) -> str:
     return datetime.fromtimestamp(hour / 1000, timezone.utc).strftime("%Y%m%d%H")
+
+
+def shard_of(key: str) -> int:
+    return int(key[1:], 16) % SHARDS
 
 
 def combo_key(visit: dict[str, str]) -> tuple[str, str]:
@@ -74,12 +94,16 @@ def record_visit(db: SafeFirestore, visit: dict[str, str], created_at: int) -> N
     key, text = combo_key(visit)
     batch = db.batch()
     batch.set(raw_ref, raw)
-    batch.set(db.collection(HOURS).document(hour_id(hour)),
+    batch.set(db.collection(HOURS).document(f"{hour_id(hour)}-{shard_of(key)}"),
               {"hour": hour, "total": Increment(1), "combos": {key: {"k": text, "n": Increment(1)}}}, merge=True)
     try:
         batch.commit(timeout=DB_TIMEOUT)
-    except InvalidArgument:  # hour document at Firestore's size limit: keep the visit itself
-        raw_ref.set(raw, timeout=DB_TIMEOUT)
+    except Exception as error:  # e.g. a full or busy hour document: keep the visit itself
+        print(f"visits/track: hour totals not updated: {type(error).__name__}: {error}")
+        try:
+            raw_ref.set(raw, timeout=DB_TIMEOUT)
+        except Exception as raw_error:  # tracking must never fail the page
+            print(f"visits/track: visit not saved: {type(raw_error).__name__}: {raw_error}")
 
 
 @router.post("/track", summary="Record one website visit")
@@ -105,7 +129,7 @@ def summarise(hours: Iterable[dict[str, Any]]) -> dict[str, Any]:
             count = combo["n"]
             sources[source] += count
             pages[page][source] += count
-            if url:
+            if safe_url(url):
                 urls[url, source] += count
             if utm_campaign:
                 campaigns[utm_campaign, utm_source, utm_medium] += count
@@ -155,5 +179,6 @@ def referrers(
     return {
         "period": f"day:{date}" if date else period,
         **summarise(hours),
-        "recent": [{**{f: row.get(f, "") for f in FIELDS}, "timestamp": row["createdAt"]} for row in recent],
+        "recent": [{**{f: row.get(f, "") for f in FIELDS}, "referrerUrl": safe_url(str(row.get("referrerUrl") or "")),
+                    "timestamp": row["createdAt"]} for row in recent],
     }

@@ -43,6 +43,7 @@ WRITABLE_COLLECTIONS: frozenset[str] = frozenset({
     # Moved from college-search-api (docs/api-reference.md)
     "collegeDirectory",  # AISHE college list for name search, gzipped shards (was colleges.db)
     "siteVisits", "siteVisitHours",  # website visitor sources: every visit + hourly totals (was Neon referrer_logs)
+    "studentAiUsage",  # daily use of the study-abroad matcher and career report, per student and in total
 })
 
 # Top-level collections used by the Java backend (snapshot taken 2026-11-11 from

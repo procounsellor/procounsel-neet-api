@@ -674,10 +674,15 @@ district, college_type, university_type}]}` over 71,642 colleges. The list is st
 - `POST /api/v1/visits/track`: `{source, referrerUrl, landingPage, utmSource, utmMedium, utmCampaign}`, public.
 - `GET /api/v1/visits/referrers?period=24h|7d|30d` or `?date=YYYY-MM-DD` (UTC): admin login (`superAdmin` or `marketing`).
 
-Each visit is stored in `siteVisits` and counted into hourly totals in `siteVisitHours`; reports read only the totals.
+Each visit is stored in `siteVisits` and counted into hourly totals in `siteVisitHours` (`{hour}-{0..15}`, split by
+combination); reports read only the totals. `source` must be one the website sends (else `referral`), `referrerUrl`
+is kept only if it is an http(s) link and `landingPage` only if it starts with `/`; oversized fields get 422.
 `scripts/visits/import_neon.py --after-id N` copies later rows of the old Neon table.
 
 ## Study abroad matcher and career assessment
 
-`POST /api/v1/study-abroad/predict` and `POST /api/v1/career-assessment`. Both need `OPENAI_API_KEY`, are limited per
-IP address, and answer errors in `detail`. Models: `OPENAI_STUDY_ABROAD_MODEL`, `OPENAI_ASSESSMENT_MODEL`.
+`POST /api/v1/study-abroad/predict` and `POST /api/v1/career-assessment`. Both need a ProCounsel login (Bearer JWT,
+401 without), `OPENAI_API_KEY`, and answer errors in `detail`. Limits: per IP address, per student per IST day
+(`STUDY_ABROAD_DAILY_LIMIT` 5, `CAREER_ASSESSMENT_DAILY_LIMIT` 3) and in total per day (`STUDENT_AI_DAILY_CAP` 500 per
+tool), counted in `studentAiUsage`; over a limit gives 429, and a failed AI call is not counted.
+Models: `OPENAI_STUDY_ABROAD_MODEL`, `OPENAI_ASSESSMENT_MODEL`.
