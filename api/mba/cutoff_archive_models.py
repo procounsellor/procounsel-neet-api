@@ -51,6 +51,9 @@ def is_official_url(url: str) -> bool:
 
 class ArchiveSource(OfficialSource):
     archiveUrl: str | None = None  # Internet Archive copy of ``url`` when that is what was read
+    # The day ``url`` was found gone from the IIM's site (HTTP 404, or a redirect to
+    # its home page). The archived copy then becomes the link to follow.
+    offlineSince: str | None = None
 
     @model_validator(mode="after")
     def _official(self) -> "ArchiveSource":
@@ -58,6 +61,11 @@ class ArchiveSource(OfficialSource):
             raise ValueError(f"source url is not an official IIM host: {self.url}")
         if not (self.quote or "").strip():
             raise ValueError(f"source needs a verbatim quote: {self.url}")
+        if self.offlineSince is not None:
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", self.offlineSince):
+                raise ValueError(f"offlineSince must be YYYY-MM-DD: {self.offlineSince}")
+            if self.archiveUrl is None:
+                raise ValueError(f"an offline source needs an archived copy: {self.url}")
         if self.archiveUrl is not None:
             m = ARCHIVE_URL_RE.match(self.archiveUrl)
             if not m:

@@ -231,7 +231,9 @@
         "title": "Media Release for Common Admission Test 2022 (CAT 2022), CAT Centre IIM Bangalore, 21 Dec 2022",
         "url": "https://cdn.digialm.com/per/g01/pub/756/ASM/WebPortal/19/PDF/Media_Release_CAT_2022_21st_Dec_2022_v1.pdf",
         "year": 2022,
-        "retrievedAt": "2026-11-13"
+        "retrievedAt": "2026-11-13",
+        "archiveUrl": "https://web.archive.org/web/20221223215121/https://cdn.digialm.com/per/g01/pub/756/ASM/WebPortal/19/PDF/Media_Release_CAT_2022_21st_Dec_2022_v1.pdf",
+        "offlineSince": "2026-12-30"
       }
     },
     {
@@ -461,7 +463,9 @@
         "title": "Media Release for CAT 2017, IIM Lucknow, 29 Jul 2017",
         "url": "https://iimcat.ac.in/per/g01/pub/756/ASM/WebPortal/1/PDF/CAT-2017_MediaRelease.pdf",
         "year": 2017,
-        "retrievedAt": "2026-11-13"
+        "retrievedAt": "2026-11-13",
+        "archiveUrl": "https://web.archive.org/web/20240229060856/https://iimcat.ac.in/per/g01/pub/756/ASM/WebPortal/1/PDF/CAT-2017_MediaRelease.pdf",
+        "offlineSince": "2026-12-30"
       }
     }
   ]

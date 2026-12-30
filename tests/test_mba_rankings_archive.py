@@ -141,6 +141,21 @@ def test_archive_rejects_bad_data():
     bad["batches"][0]["catYear"] = 2021  # 2021-23 is CAT 2020
     with pytest.raises(ValidationError):
         ca.CutoffArchive.model_validate(bad)
+    bad = copy.deepcopy(base)
+    bad["batches"][0]["source"]["offlineSince"] = "30 Dec 2026"  # not YYYY-MM-DD
+    with pytest.raises(ValidationError):
+        ca.CutoffArchive.model_validate(bad)
+    bad = copy.deepcopy(base)
+    bad["batches"][0]["source"]["offlineSince"] = "2026-12-30"
+    bad["batches"][0]["source"]["archiveUrl"] = None  # offline with nothing to link to
+    with pytest.raises(ValidationError):
+        ca.CutoffArchive.model_validate(bad)
+
+
+def test_offline_sources_keep_an_archived_copy():
+    offline = [b.source for a in ARCHIVES.values() for b in a.batches if b.source and b.source.offlineSince]
+    assert offline  # IIMs move or delete old policy PDFs
+    assert all(s.archiveUrl for s in offline)
 
 
 def test_missing_batches_hold_no_values():
